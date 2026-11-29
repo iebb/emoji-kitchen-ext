@@ -2,6 +2,8 @@
 
 Unofficial Emoji Kitchen mashups drawn from Google's 2D Noto Emoji artwork. The first batch starts with the full-body pig 🐖 and the black cat 🐈‍⬛.
 
+The animal collection covers all 75 Unicode Emoji 18.0 animal entries with zero pairs in the indexed Emoji Kitchen catalog. [Browse the animal gallery](ANIMALS.md)
+
 | Mashup | Preview | Vector |
 | --- | --- | --- |
 | 🐖 + 🍓 Pig × Strawberry | <img width="80" alt="Pig with strawberry skin, seeds and leaves" src="extensions/u1f416/u1f416_u1f353.png"> | [SVG](extensions/u1f416/u1f416_u1f353.svg) |
