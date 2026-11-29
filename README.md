@@ -20,7 +20,7 @@ Each base has a grid of every extension mashup that uses it. [Pig grid](previews
 
 ## Asset layout
 
-- `20210521/<left>/<left>_<right>.png` contains the 534 original PNGs reachable through the published indexes for Google's `20210521` CDN path. The folder counts are `u1f34b` (175), `u1f3a7` (176), and `u1fa84` (183). The CDN root provides no listing. Seven additional URLs from the historical index returned HTTP 404. [Google CDN example](https://www.gstatic.com/android/keyboard/emojikitchen/20210521/u1fa84/u1fa84_u1f437.png) · [Historical URL index](https://gist.github.com/ryanseddon/0925ba915d4f865228ee3e6e0ddbe52c/aa5cc2dbab3a9f3eaa1dc5d22dc1dc88d184dc4f)
+- `official/<left>/<left>_<right>.png` contains the official Google Emoji Kitchen archive. Earlier versions of the same filename are in `variants/`, with their release date in the filename. [Official archive](OFFICIAL.md) · [Google CDN example](https://www.gstatic.com/android/keyboard/emojikitchen/20210521/u1fa84/u1fa84_u1f437.png)
 - `extensions/<left>/<left>_<right>.{png,svg}` contains transparent 534 × 534 PNGs and matching vector masters. The names follow the CDN example, with lowercase hex and `-` joining the codepoints in sequences such as `u1f408-u200d-u2b1b`.
 - `previews/<base>.png` shows all extension mashups for that base, including pairs where it appears second in the filename.
 
