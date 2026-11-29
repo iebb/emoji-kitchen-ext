@@ -4,6 +4,8 @@ Unofficial Emoji Kitchen mashups drawn from Google's 2D Noto Emoji artwork. The 
 
 The animal collection covers all 75 Unicode Emoji 18.0 animal entries with zero pairs in the indexed Emoji Kitchen catalog. [Browse the animal gallery](ANIMALS.md)
 
+Each base has a grid of every extension mashup that uses it. [Pig grid](previews/u1f416.png) · [Black cat grid](previews/u1f408-u200d-u2b1b.png) · [All preview images](previews/)
+
 | Mashup | Preview | Vector |
 | --- | --- | --- |
 | 🐖 + 🍓 Pig × Strawberry | <img width="80" alt="Pig with strawberry skin, seeds and leaves" src="extensions/u1f416/u1f416_u1f353.png"> | [SVG](extensions/u1f416/u1f416_u1f353.svg) |
@@ -20,6 +22,7 @@ The animal collection covers all 75 Unicode Emoji 18.0 animal entries with zero 
 
 - `20210521/<left>/<left>_<right>.png` contains the 534 original PNGs reachable through the published indexes for Google's `20210521` CDN path. The folder counts are `u1f34b` (175), `u1f3a7` (176), and `u1fa84` (183). The CDN root provides no listing. Seven additional URLs from the historical index returned HTTP 404. [Google CDN example](https://www.gstatic.com/android/keyboard/emojikitchen/20210521/u1fa84/u1fa84_u1f437.png) · [Historical URL index](https://gist.github.com/ryanseddon/0925ba915d4f865228ee3e6e0ddbe52c/aa5cc2dbab3a9f3eaa1dc5d22dc1dc88d184dc4f)
 - `extensions/<left>/<left>_<right>.{png,svg}` contains transparent 534 × 534 PNGs and matching vector masters. The names follow the CDN example, with lowercase hex and `-` joining the codepoints in sequences such as `u1f408-u200d-u2b1b`.
+- `previews/<base>.png` shows all extension mashups for that base, including pairs where it appears second in the filename.
 
 The Emoji Kitchen metadata snapshot through April 29, 2026 lists no pair containing U+1F416 or U+1F408 U+200D U+2B1B. [Coverage metadata](https://github.com/xsalazar/emoji-kitchen-backend/blob/248eb9c8478f547fe1458ebd646c8a0113f81fbf/app/metadata.json)
 
