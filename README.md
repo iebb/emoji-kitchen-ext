@@ -4,8 +4,6 @@ Unofficial Emoji Kitchen mashups drawn from Google's 2D Noto Emoji artwork. The 
 
 The animal collection covers all 75 Unicode Emoji 18.0 animal entries with zero pairs in the indexed Emoji Kitchen catalog. [Browse the animal gallery](ANIMALS.md)
 
-The pig collection has 383 mashups. [Browse all pig pairings](PIG.md)
-
 Each base has a grid of every extension mashup that uses it. [Pig grid](previews/u1f416.png) · [Black cat grid](previews/u1f408-u200d-u2b1b.png) · [All preview images](previews/)
 
 | Mashup | Preview | Vector |

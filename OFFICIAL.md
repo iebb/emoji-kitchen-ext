@@ -5,7 +5,7 @@ The archive contains 166,506 original PNGs in [`official/`](official/). The firs
 - `official/<left>/<left>_<right>.png` holds the latest available PNG for each original filename.
 - `official/<left>/variants/<left>_<right>.<date>.png` holds each earlier dated PNG when that filename was reused.
 
-The original `20210521` snapshot is in the initial commit. [Initial commit](https://github.com/iebb/emoji-kitchen-ext/tree/7d2e9be798b2cb39dbef12b9cb0fa505b8a48995)
+The original `20210521` snapshot is in the initial commit. [Initial commit](https://github.com/iebb/emoji-kitchen-ext/tree/2aea78e220fda66918fe2947244256da0e21f6e9)
 
 The import checked 166,511 distinct paths across 45 indexed dates. The compressed manifest maps every mirrored CDN path to its repository file. [Source path manifest](OFFICIAL-PNGS.tsv.gz) · [2026 catalog](https://github.com/xsalazar/emoji-kitchen-backend/blob/248eb9c8478f547fe1458ebd646c8a0113f81fbf/app/metadata.json) · [Historical URL index](https://gist.github.com/ryanseddon/0925ba915d4f865228ee3e6e0ddbe52c/aa5cc2dbab3a9f3eaa1dc5d22dc1dc88d184dc4f)
 
