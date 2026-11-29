@@ -1,0 +1,5 @@
+https://www.gstatic.com/android/keyboard/emojikitchen/20260128/u1f44a/u1f44a_u1f96f.png
+https://www.gstatic.com/android/keyboard/emojikitchen/20260128/u1f512/u1f512_u1f42f.png
+https://www.gstatic.com/android/keyboard/emojikitchen/20260128/u1f99a/u1f99a_u2702-ufe0f.png
+https://www.gstatic.com/android/keyboard/emojikitchen/20260128/u1f9a8/u1f9a8_u2702-ufe0f.png
+https://www.gstatic.com/android/keyboard/emojikitchen/20260202/u1f44d/u1f44d_u1f399-ufe0f.png
