@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Honeybee × Jellyfish</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="46" ry="11" fill="#c4d9d4" />
+<path d="M42 69c-8 12 8 17 4 28-3 7-14 4-18 11m26-34c10 7-3 17 1 22l5 11m7-29q-6 13 6 16 9 2 10 14m3-33q5 4 5 11c-1 7 6 13 15 13m-7-28q14 13 20 8" fill="none" stroke="#b283a9" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M36 72c4 15-13 19-17 11m35-9 3 9m14-2q-2 10 8 12m14-12q8 14 17 10" fill="none" stroke="#83aab8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 61c0-20 20-40 44-41 21-1 41 14 47 34 2 10-8 20-18 19-7 9-17 6-23 5-9 8-16 5-23 0-14 3-28-5-27-17Z" fill="#c89958" />
+<path d="M24 59c2-19 20-37 43-38 20-1 41 14 45 30-6 20-34 24-56 20-15-3-27-5-32-12Z" fill="#e2b96a" />
+<path d="M29 45q29 11 72-8l7 10c-17 16-52 21-84 9Zm-4 15q39 16 87-5 2 5-2 10-39 21-81 4Z" fill="#987a63" />
+<g transform="translate(67 40) rotate(-17) scale(0.51 0.51) translate(0 0)"><path d="M0 0c6-21 18-37 33-42 11-3 12 12 2 25-9 11-22 16-35 17Z" fill="#82b8bb" /><path d="M2-2c7-18 16-27 27-35 8-5 12 3 7 10C30-15 14-4 2-2Z" fill="#b4d2c8" /><path d="M4-5q11-10 20-22" fill="none" stroke="#cce0d8" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(63 40) rotate(-7) scale(-0.45 0.45) translate(0 0)"><path d="M0 0c6-21 18-37 33-42 11-3 12 12 2 25-9 11-22 16-35 17Z" fill="#8caeb9" /><path d="M2-2c7-18 16-27 27-35 8-5 12 3 7 10C30-15 14-4 2-2Z" fill="#b2cbca" /><path d="M4-5q11-10 20-22" fill="none" stroke="#cce0d8" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="53" cy="56" rx="2.4" ry="2.85" fill="#453f42" transform="rotate(-10 53 56)" />
+<ellipse cx="52.35" cy="55.2" rx="0.6" ry="0.6" fill="#f9e7ac" />
+<ellipse cx="77" cy="53" rx="2.592" ry="3.0780000000000003" fill="#453f42" transform="rotate(-10 77 53)" />
+<ellipse cx="76.298" cy="52.136" rx="0.648" ry="0.648" fill="#f9e7ac" />
+<path d="M60 61q5 3 10-2" fill="none" stroke="#68534e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M45 32q13-7 25-5" fill="none" stroke="#f5d693" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="107" cy="87" rx="2" ry="2" fill="#a7b4c2" />
+</svg>

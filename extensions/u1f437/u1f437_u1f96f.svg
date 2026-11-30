@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pig face × Bagel</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="47" ry="4.6" fill="#e1c89e" />
+<ellipse cx="65" cy="74" rx="43" ry="32" fill="#a4774c" transform="rotate(-11 65 74)" />
+<ellipse cx="64" cy="70" rx="41" ry="29" fill="#d19e62" transform="rotate(-11 64 70)" />
+<ellipse cx="67" cy="74" rx="12" ry="8" fill="#946447" transform="rotate(-8 67 74)" />
+<ellipse cx="69" cy="76" rx="9" ry="4.8" fill="#e1c9a0" transform="rotate(-8 69 76)" />
+<g transform="translate(65 65) rotate(-8) scale(0.61 0.61) translate(-64 -74)"><path d="M95.81,69.06c0,4.2-2.25,8.09-6.02,8.02c-3.56-0.07-6.09-3.4-6.09-7.6c0-4.2,2.88-7.6,6.09-7.6 C93,61.88,95.81,64.86,95.81,69.06z" fill="#5c4233" /><path d="M42.67,69.34c0,4.2-2.11,7.53-5.88,7.6c-3.84,0.07-6.23-3.19-6.23-7.39c0-4.2,2.99-7.6,6.19-7.6 S42.67,65.14,42.67,69.34z" fill="#5c4233" /></g>
+<ellipse cx="42" cy="59" rx="4.4" ry="3.0" fill="#b48552" transform="rotate(-18 42 59)" />
+<ellipse cx="87" cy="54" rx="4.8" ry="3.1" fill="#a9794a" transform="rotate(17 87 54)" />
+<path d="M31 63l5-1m5 18 4 1m32-32 3 2m18 8 4 0m-40 35h6" fill="none" stroke="#efce94" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

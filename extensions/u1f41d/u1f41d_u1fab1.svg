@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Honeybee × Worm</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="49" ry="5" fill="#e7ccaa" />
+<defs><clipPath id="worm"><path d="M14 64c2-11 12-16 21-12 12 6 18 25 30 33 10 7 23 1 21-9-2-13-19-13-28-17-14-6-16-20-5-28C68 20 89 33 108 24q12-3 14 7c0 7-8 13-19 15-12 2-23-2-31 1 19 1 32 11 34 26 3 18-8 31-25 33-26 6-39-20-55-24q-14 0-12-18Z" /></clipPath></defs>
+<path d="M14 64c2-11 12-16 21-12 12 6 18 25 30 33 10 7 23 1 21-9-2-13-19-13-28-17-14-6-16-20-5-28C68 20 89 33 108 24q12-3 14 7c0 7-8 13-19 15-12 2-23-2-31 1 19 1 32 11 34 26 3 18-8 31-25 33-26 6-39-20-55-24q-14 0-12-18Z" fill="#dfa183" />
+<g clip-path="url(#worm)"><path d="M37 61q1 14-8 20m20-6q5 8 0 14m13-4q4 9 0 15m15-12q9 8 5 17m5-28 18 4m-27-16 8-11m-23 3 3-12m-5-21 4 11m11-9 1 13m11-12 3 14m12-16 4 16" fill="none" stroke="#b57667" stroke-width="3.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M40 63q3 8 0 14m17 5 1 12m14-5 1 12m17-13 12 2m-8-20 8-3m-26-8 4-8m-11-18 4 11m20-15 3 12" fill="none" stroke="#f1c38f" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(37 62) rotate(-12) scale(0.48 0.48) translate(0 0)"><path d="M0 0c6-21 18-37 33-42 11-3 12 12 2 25-9 11-22 16-35 17Z" fill="#8fb2b1" /><path d="M2-2c7-18 16-27 27-35 8-5 12 3 7 10C30-15 14-4 2-2Z" fill="#b6cec8" /><path d="M4-5q11-10 20-22" fill="none" stroke="#cce0d8" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(37 63) rotate(-10) scale(-0.4 0.4) translate(0 0)"><path d="M0 0c6-21 18-37 33-42 11-3 12 12 2 25-9 11-22 16-35 17Z" fill="#85a9ad" /><path d="M2-2c7-18 16-27 27-35 8-5 12 3 7 10C30-15 14-4 2-2Z" fill="#bdd4c9" /><path d="M4-5q11-10 20-22" fill="none" stroke="#cce0d8" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(27 54) rotate(-23) scale(0.52 0.52) translate(0 0)"><path d="M-4 4Q-8-11-16-10M4 3q2-15 12-16" fill="none" stroke="#79766a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="26" cy="64" rx="14" ry="12" fill="#edb96e" transform="rotate(-5 26 64)" />
+<ellipse cx="19" cy="64" rx="2.256" ry="2.679" fill="#373b38" transform="rotate(-10 19 64)" />
+<ellipse cx="18.389" cy="63.248" rx="0.564" ry="0.564" fill="#f9e7ac" />
+<ellipse cx="30" cy="63" rx="2.112" ry="2.508" fill="#373b38" transform="rotate(-10 30 63)" />
+<ellipse cx="29.428" cy="62.296" rx="0.528" ry="0.528" fill="#f9e7ac" />
+<path d="M20 69q4 4 8 0" fill="none" stroke="#88664f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pig face × Nazar amulet</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M58 104q-3 13 7 13 7 0 5-13" fill="none" stroke="#5283a4" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(64 68) rotate(-2) scale(0.72 0.72) translate(0 0)"><path d="M-47 1q-16-14-18-27c2-9 11-14 24-13 10 0 21 4 26 15l-10 15Z" fill="#aacad1" /><path d="M45 0q16-13 19-27c-3-7-16-13-28-10-9 1-15 6-20 16l10 8Z" fill="#aacad1" /><path d="M-63-27q13 5 17 14 6-11 17-15-5 14-17 24-13-7-17-23Zm125 1q-13 5-18 14-5-11-16-15 4 14 15 23 14-8 19-22Z" fill="#c986a6" /></g>
+<ellipse cx="63" cy="70" rx="45" ry="39" fill="#4a81a4" transform="rotate(-3 63 70)" />
+<ellipse cx="63" cy="65" rx="44" ry="38" fill="#75b1ca" transform="rotate(-3 63 65)" />
+<ellipse cx="63" cy="65" rx="32" ry="26" fill="#e1e7db" transform="rotate(-3 63 65)" />
+<ellipse cx="63" cy="65" rx="21" ry="17" fill="#96c8c8" transform="rotate(-2 63 65)" />
+<ellipse cx="63" cy="65" rx="13" ry="11" fill="#53718a" />
+<g transform="translate(64 52) rotate(0) scale(0.78 0.78) translate(-64 -64)"><path style="fill:#c986a6;" d="M63.36,69.41C55.55,69.03,44,74.62,44.14,84.69c0.14,10.07,9.71,11.88,18.86,12.11 c8.59,0.21,18.79-3.38,18.72-12.39C81.67,76.23,74.83,69.98,63.36,69.41z" /><path style="fill:#42556a;" d="M73.85,83.69c0,4.2-1.01,8.04-3.52,8.09c-2.96,0.07-3.52-3.69-3.52-7.88s0.99-7.32,3.52-7.25 C72.92,76.72,73.85,79.49,73.85,83.69z" /><path style="fill:#42556a;" d="M59.69,83.34c0,4.2-1.01,8.04-3.52,8.09c-2.96,0.07-3.52-3.69-3.52-7.88s0.99-7.32,3.52-7.25 C58.76,76.37,59.69,79.14,59.69,83.34z" /></g>
+<path d="M28 60q1-12 10-19" fill="none" stroke="#c2dfe1" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="49" cy="54" r="2.65" fill="#496375" />
+<circle cx="79" cy="54" r="2.65" fill="#496375" />
+</svg>

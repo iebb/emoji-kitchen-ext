@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pig face × Moai</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="63" cy="111" rx="43" ry="6" fill="#c5c4b2" />
+<path d="M34 100l10-19-7-10q-3-12 4-24l-3-11q-4-15 11-22 12-8 32-3 17 2 26 18l-5 15 9 13-10 18-14 2q-2 13 7 26-13 12-37 10-25 1-23-13Z" fill="#8a958b" />
+<path d="M45 97l11-17-7-13 7-20-4-10 7-14 17-3 19 11-3 13 10 13-10 14-12 4q-2 13 1 24-18 8-36-2Z" fill="#abb49e" />
+<g transform="translate(71 44) rotate(-10) scale(0.64 0.64) translate(0 0)"><path d="M-47 1q-16-14-18-27c2-9 11-14 24-13 10 0 21 4 26 15l-10 15Z" fill="#b9b6a5" /><path d="M45 0q16-13 19-27c-3-7-16-13-28-10-9 1-15 6-20 16l10 8Z" fill="#b9b6a5" /><path d="M-63-27q13 5 17 14 6-11 17-15-5 14-17 24-13-7-17-23Zm125 1q-13 5-18 14-5-11-16-15 4 14 15 23 14-8 19-22Z" fill="#a5aa9c" /></g>
+<path d="M45 38q11-15 24-16 15-4 26 5l-5 17-9 6 7 10-7 11-14 4-17-5Z" fill="#aeb7a7" />
+<g transform="translate(67 38) rotate(-9) scale(0.58 0.58) translate(-64 -64)"><path style="fill:#536057;" d="M95.81,69.06c0,4.2-2.25,8.09-6.02,8.02c-3.56-0.07-6.09-3.4-6.09-7.6c0-4.2,2.88-7.6,6.09-7.6 C93,61.88,95.81,64.86,95.81,69.06z" /><path style="fill:#536057;" d="M42.67,69.34c0,4.2-2.11,7.53-5.88,7.6c-3.84,0.07-6.23-3.19-6.23-7.39c0-4.2,2.99-7.6,6.19-7.6 S42.67,65.14,42.67,69.34z" /></g>
+<path d="M65 47 79 41l14 15-4 11-17 3-11-7Z" fill="#77887a" />
+<ellipse cx="75" cy="57" rx="2.6" ry="4.4" fill="#53665c" transform="rotate(-19 75 57)" />
+<ellipse cx="85" cy="56" rx="2.5" ry="4.2" fill="#53665c" transform="rotate(-13 85 56)" />
+<path d="M64 72q12 3 26-3l-3 9q-12 7-23-2Z" fill="#879487" />
+<path d="M48 101q14 5 32 1" fill="none" stroke="#c5cab5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
