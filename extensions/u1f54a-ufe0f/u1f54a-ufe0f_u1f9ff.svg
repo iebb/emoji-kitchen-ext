@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dove × Nazar amulet</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M62 110c-3 7 3 11 9 3q3-6-1-11" fill="none" stroke="#6f91aa" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="63" cy="72" rx="43" ry="38" fill="#557fa1" transform="rotate(-8 63 72)" />
+<ellipse cx="61" cy="67" rx="43" ry="37" fill="#7cadd0" transform="rotate(-8 61 67)" />
+<ellipse cx="63" cy="67" rx="31" ry="26" fill="#e3e8db" transform="rotate(-8 63 67)" />
+<ellipse cx="62" cy="67" rx="20" ry="17" fill="#82bac8" transform="rotate(-8 62 67)" />
+<ellipse cx="61" cy="67" rx="11" ry="11" fill="#485e77" />
+<path d="M34 45q9-10 20-11" fill="none" stroke="#bfdaeb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(61 34) rotate(11) scale(-0.81 0.81) translate(0 0)"><path d="M-38-3c0-13 11-23 24-21C0-22 6-15 15-13c12 1 23-1 37-10 4-1 5 1 3 4L42-3c-3 6-6 10-13 16C18 25-3 30-21 21c-9-4-15-13-17-24Z" fill="#dbe9eb" /><path d="M-9 1C0-6 12-5 23-13c5-4 10-9 14-8 6 2 2 11-4 17-5 5-11 9-18 10 6 0 11-3 13-2 1 3-7 9-17 10C1 16-9 11-9 1Z" fill="#9eb8c2" /><path d="M9 9Q21 7 28 2" fill="none" stroke="#dbe9eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-42-9l10-3-1 7Z" fill="#e4aa49" /><circle cx="-27" cy="-12" r="2.6" fill="#45464e" /><path d="M-10 24l2 12-8 1m15-12 3 10 7-1" fill="none" stroke="#e4aa49" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M55 54q2 6 8 6 5-1 5-5L67 48Z" fill="#c9af72" />
+</svg>

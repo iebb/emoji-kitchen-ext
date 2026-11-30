@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Camera × Dove</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M23 47q3-9 12-9h13l6-10h22l7 9h17q10 0 11 10l3 38q1 17-14 20H25q-14-2-14-16l2-31q0-7 10-11Z" fill="#697688" />
+<path d="M16 53h95l3 26q0 13-13 17H28q-13 0-14-10Z" fill="#899ca9" />
+<ellipse cx="65" cy="70" rx="24" ry="25" fill="#495a70" />
+<ellipse cx="65" cy="70" rx="18" ry="19" fill="#6a90a6" />
+<ellipse cx="65" cy="70" rx="12" ry="13" fill="#56708b" />
+<path d="M22 57h14v13H22Z" fill="#c9b699" />
+<g transform="translate(78 52) rotate(-11) scale(0.79 0.79) translate(0 0)"><path d="M0 2C-6-7-2-18 14-27c10-6 22-14 30-22 5 0 8 6 6 13-2 6-6 10-10 12 7-4 11-4 10 1-1 7-9 12-15 15 5-1 8-1 5 3-6 8-29 14-40 7Z" fill="#dbe9eb" /><path d="M20-5q13-5 20-13M28-17q12-6 18-14" fill="none" stroke="#9eb8c2" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M58 58q-5-9 1-14 6-5 15-1 4 2 6 8-6 9-17 8Z" fill="#dbe9eb" />
+<circle cx="64" cy="48" r="2.3" fill="#48555d" />
+<path d="M56 49 49 51l7 3Z" fill="#e3ae53" />
+<circle cx="96" cy="58" r="3.6" fill="#f5ce71" />
+</svg>

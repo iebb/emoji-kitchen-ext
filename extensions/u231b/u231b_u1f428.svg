@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hourglass done × Koala</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M26 26h76c-3 18-14 30-29 39v4c16 10 27 24 30 42H27c2-18 14-32 27-42v-3C40 57 30 46 26 26z" fill="#b9d9d4" />
+<path d="M34 106c9-13 18-21 29-21 17 0 26 10 32 20z" fill="#e5bc7b" />
+<g transform="translate(64 93) rotate(-13) scale(0.26 0.26)"><path d="M-40 2c-14-4-23-22-16-34 8-13 26-12 38-3 12 8 14 27 2 34zM23-32c13-12 32-12 42 1 8 12-1 30-14 33-15 5-26-1-28-34z" fill="#b78766" /><path d="M-54-23c1-10 9-14 17-11l-3-8c8-5 17-1 20 4 7 2 9 11 6 15zm78-9c4-7 10-12 21-12 3 0 10 3 12 6l-7 4c8 0 13 4 15 8l-7 3-26-4z" fill="#b78766" /><ellipse cx="-36" cy="-23" rx="13" ry="13" fill="#e6ae93" transform="rotate(-12 -36 -23)" /><ellipse cx="45" cy="-23" rx="12" ry="14" fill="#e6ae93" transform="rotate(18 45 -23)" /><path d="M-40 3c1-20 15-32 41-34 25 0 44 12 47 33 5 24-13 42-43 44-28 2-50-15-45-43z" fill="#dcb68a" /><path d="M-13 26q9-10 19-10 13 0 19 9-1 13-17 17-18 0-21-16z" fill="#f3e0ba" /><path d="M-4-6c6-5 17-4 20 3 2 5 3 18-1 23-3 5-16 6-21 0-4-5-3-20 2-26z" fill="#674b3e" /><path d="M-24 3q4-6 9-1m40 0q4-6 10-1" fill="none" stroke="#674b3e" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-5 27q11 6 23-1-3 10-12 11-8-2-11-10z" fill="#674b3e" /><path d="M1 32l11 0" fill="none" stroke="#d19b96" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M35 104c17-5 38-8 59-1v4H34z" fill="#f3d391" />
+<rect x="21" y="17" width="86" height="11" rx="4" fill="#a87758" />
+<rect x="21" y="106" width="86" height="11" rx="4" fill="#a87758" />
+<path d="M36 36l8 14m43 28 7 12" fill="none" stroke="#e9ecdc" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
