@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Thermometer × Flamingo</title>
+<desc>The flamingo’s curve tops a liquid thermometer, with its pink bulb folded into feathers. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="#7da9b6" d="M55 26c0-11 5-16 12-16 8 0 14 6 14 16v51c13 6 20 18 16 29-5 13-24 17-39 10-12-6-17-22-10-33 2-3 4-4 7-7z" />
+<path fill="#d5ddcf" d="M62 25c0-8 3-9 6-9 4 0 7 4 7 10v54c14 8 20 15 15 24-5 10-17 12-28 7-12-7-8-18 0-27z" />
+<path fill="none" stroke="#e67c99" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M68 29v56" />
+<ellipse cx="70" cy="96" rx="13" ry="11" fill="#ed7d9c" />
+<path fill="none" stroke="#7e91a1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M75 40h7m-7 10h10m-10 9h7m-7 10h10" />
+<path fill="#ef88a7" d="M61 94c12-15 28-13 44-5l-9 3 8 6-11 1 4 6c-18-1-29-4-36-11z" />
+<path fill="#f7a7b1" d="M73 93q10-11 22-6l-4 5 8 3-11 3z" />
+<path fill="none" stroke="#f18ab0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M65 33c-15 4-22-5-17-11 4-5 5-9-1-12" />
+<g transform="translate(45 13) rotate(-6) scale(0.84 0.84) translate(-42 -20)"><ellipse cx="43" cy="19" rx="11" ry="9" fill="#f18ab0" /><path fill="#45414c" d="M34 14c-8-2-13 1-15 7-2 5-1 9 1 9 4 0 4-5 9-7l9-2z" /><path fill="#e7a7a2" d="M28 15c3-2 8-3 12 1l-2 6c-3-1-7 1-12 3l2-4-4 1c1-3 2-5 4-7z" /><path fill="#fde2b7" d="M42 15c3-2 8-1 10 1 2 2 1 5-2 6-2 2-7 2-10 0-1-2-1-4 2-7z" /><circle cx="46" cy="17" r="2.4" fill="#443c47" /></g>
+<path fill="#ecd498" d="M31 69q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+<path fill="none" stroke="#e6acb6" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M97 55l12-3m-7 12h12" />
+</svg>

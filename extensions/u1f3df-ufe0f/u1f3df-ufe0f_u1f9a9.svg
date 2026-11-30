@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Stadium × Flamingo</title>
+<desc>A flamingo stands on the playing field of a semicircular stadium with coral stands and a little scoreboard. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="#85828d" d="M11 85c1-19 22-32 54-32 32 0 51 13 51 32v15c-3 16-29 23-57 21-27-2-47-9-48-20z" />
+<path fill="#db8e95" d="M12 86c0-18 24-30 53-30 27 0 50 12 50 30 0 9-25 19-51 19-32 0-52-8-52-19z" />
+<ellipse cx="63" cy="87" rx="38" ry="13" fill="#9eb87a" />
+<path fill="none" stroke="#dae2b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M32 87q31-8 64 0m-63 5q29 7 62 0m-33-11v17" />
+<path fill="#a8a3a5" d="M16 99q45 27 97 0v5c-13 20-82 23-96 1z" />
+<path fill="none" stroke="#635f6e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M28 106l1 7m19-3v8m21-5-1 7m21-8v5m15-12v5" />
+<g transform="translate(62 63) rotate(-2) scale(0.69 0.69) translate(-64 -64)"><path fill="none" stroke="#eb5f98" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round" d="M79 76l12 11-16 6-2 6" /><path fill="none" stroke="#da6190" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" d="M75 76l-3 24-8 1" /><path fill="none" stroke="#f580ae" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" d="M66 66c-23 1-31-3-28-13 3-8 9-12 4-17" /><path fill="none" stroke="#eb5f98" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M53 65c-9-1-11-7-8-13" /><path fill="#f580ae" d="M51 61c3-16 22-21 38-16 15 5 24 15 30 29l-12-3 3 8-12-4 2 8-15-5c-16 4-33-1-34-17z" /><path fill="#eb5f98" d="M54 64c16 13 37 10 56 7l-4 7-14-2-5 4c-17 1-29-4-33-16z" /><path fill="#f7a4b5" d="M62 59c7-15 27-15 43 2l-12-1 8 10-14-3 7 10-13-3c-10-3-20-6-19-15z" /><path fill="none" stroke="#eb5f98" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M69 58q11-1 20 6" /><g transform="translate(42 35) rotate(-9) scale(1 1) translate(-42 -20)"><ellipse cx="43" cy="19" rx="11" ry="9" fill="#f580ae" /><path fill="#45414c" d="M34 14c-8-2-13 1-15 7-2 5-1 9 1 9 4 0 4-5 9-7l9-2z" /><path fill="#e7a7a2" d="M28 15c3-2 8-3 12 1l-2 6c-3-1-7 1-12 3l2-4-4 1c1-3 2-5 4-7z" /><path fill="#fff0dd" d="M42 15c3-2 8-1 10 1 2 2 1 5-2 6-2 2-7 2-10 0-1-2-1-4 2-7z" /><circle cx="46" cy="17" r="2.4" fill="#443c47" /></g></g>
+<path fill="#758c9c" d="M86 40h26v14H86z" />
+<path fill="none" stroke="#85858c" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" d="M92 54v10m15-10v10" />
+<path fill="none" stroke="#d8d7ae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M91 44h15m-15 4h6m5 0h4" />
+<path fill="#efbc7b" d="M24 28q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>

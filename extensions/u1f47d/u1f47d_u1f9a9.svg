@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Alien × Flamingo</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M74 78v33H61m16-33 22 12-15 10" fill="none" stroke="#82a678" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 37c13 18-10 20-10 38 0 13 22 13 32 4" fill="none" stroke="#9fb982" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(80 76) rotate(8) scale(0.88 0.88) translate(-77 -60)"><path d="M43 62c8-18 19-26 38-26 18 0 30 13 34 21l-10-3 14 12c-7 3-14 0-19-2l11 11c-9 2-19-2-25-6l4 9C70 80 51 73 43 62z" fill="#709875" /><path d="M52 56c13-17 35-25 51-5l-15-2 12 11c-7 1-13-3-19-4l7 12c-9 1-18-5-22-10l4 11c-8-1-16-5-18-13z" fill="#9fb982" /></g>
+<path d="M27 32c-1-15 11-24 26-23 14 1 20 12 16 24-3 10-10 15-18 21-10-3-22-10-24-22z" fill="#a8c58c" />
+<path d="M30 34c-7 4-11 11-10 18 5 4 11-2 14-7l8-7z" fill="#5c7368" />
+<ellipse cx="42" cy="29" rx="6" ry="11" fill="#354541" transform="rotate(-43 42 29)" />
+<ellipse cx="57" cy="29" rx="7" ry="12" fill="#354541" transform="rotate(39 57 29)" />
+<ellipse cx="46" cy="44" rx="3.5" ry="2" fill="#4a6453" />
+<path d="M104 22q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#b7c38c" />
+</svg>

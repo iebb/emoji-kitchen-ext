@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Flamingo × Thread</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#e4ceb5" />
+<rect x="31" y="50" width="50" height="48" rx="4" fill="#d87c9f" />
+<ellipse cx="57" cy="49" rx="31" ry="9" fill="#ba8b66" />
+<ellipse cx="57" cy="98" rx="31" ry="9" fill="#b27c60" />
+<ellipse cx="57" cy="46" rx="30" ry="8" fill="#e8bd86" />
+<ellipse cx="56" cy="46" rx="10" ry="3" fill="#9e6d5d" />
+<path d="M32 63q15 5 48 0m-48 8q21 6 48 1m-48 7q25 7 48 0m-48 9q22 5 48-2" fill="none" stroke="#f0abbb" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M75 88c30 4 31 20 20 24-13 5-14-10 8-10" fill="none" stroke="#cf6194" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M63 23c11 10-6 14-6 22" fill="none" stroke="#ef85ad" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(62 20) rotate(-5) scale(0.65 0.65) translate(-44 -13)"><path d="M32 10c4-8 21-8 27 0 3 5 2 12-2 19l-10-3c4-7 1-11-4-11-4 0-9 1-13 4z" fill="#f577a5" /><path d="M32 9c5-4 13-2 17 1 4 3 6 6 4 9-6 1-11-2-16-2-5-1-7 2-11 3z" fill="#f6c5b2" /><path d="M32 10c-6-4-12 2-14 6-3 4-4 11 1 12 4 1 6-5 11-7l6-3z" fill="#60616b" /><path d="m26 20 8-3" fill="none" stroke="#3b3943" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="45" cy="11.9" r="2.7" fill="#3b3943" /></g>
+<path d="M25 82l-12 7" fill="none" stroke="#e7b3b0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

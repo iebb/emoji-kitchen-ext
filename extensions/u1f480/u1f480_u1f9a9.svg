@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Skull × Flamingo</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M76 82v28H63m16-31 25 9-20 10" fill="none" stroke="#aaa8a0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M48 34c16 21-10 27-9 42 1 11 20 12 31 4" fill="none" stroke="#dedacc" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(80 74) rotate(7) scale(0.86 0.86) translate(-77 -60)"><path d="M43 62c8-18 19-26 38-26 18 0 30 13 34 21l-10-3 14 12c-7 3-14 0-19-2l11 11c-9 2-19-2-25-6l4 9C70 80 51 73 43 62z" fill="#a8acaa" /><path d="M52 56c13-17 35-25 51-5l-15-2 12 11c-7 1-13-3-19-4l7 12c-9 1-18-5-22-10l4 11c-8-1-16-5-18-13z" fill="#dedacc" /></g>
+<path d="M61 69c7 10 16 12 25 7m-24 4c9 9 16 10 30 3m-11-20 15 9" fill="none" stroke="#eee4d0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M27 26c0-12 12-19 25-18 17 1 22 12 18 23-2 6-4 12-11 14v9H42l-8-6-2-9z" fill="#e7e2d4" />
+<path d="M29 28c-8 3-13 10-13 17 3 5 9 3 12-3l10-5z" fill="#77747b" />
+<ellipse cx="44" cy="28" rx="8" ry="8.8" fill="#554f54" />
+<ellipse cx="61" cy="27" rx="4.6" ry="6" fill="#554f54" />
+<path d="m49 37-3 6h6z" fill="#5e5657" />
+<path d="M44 47v4m6-4v5m6-6v5" fill="none" stroke="#9c928b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

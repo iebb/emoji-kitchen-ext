@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bus × Flamingo</title>
+<desc>A little transit bus has a flamingo driver tucked visibly into its big windscreen. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="#d29973" d="M22 63q3-9 9-11l65-2c12 0 18 6 18 16v29c0 7-5 9-12 9H24c-10-1-13-6-13-13l1-18z" />
+<path fill="#a5c6ca" d="M24 60c4-9 15-10 21-10h51c11 0 18 6 18 16v17H12z" />
+<path fill="#edd0a1" d="M15 82l99-3v7l-101 4z" />
+<path fill="#668fa3" d="M58 57h14v22H57zM78 57h15v21H77zM98 57l10 2 1 18H97z" />
+<path fill="#6493a6" d="M26 60l24-3-2 23-30 2 3-14z" />
+<g transform="translate(34 70) rotate(-8) scale(0.56 0.56) translate(-42 -20)"><ellipse cx="43" cy="19" rx="11" ry="9" fill="#f684ac" /><path fill="#45414c" d="M34 14c-8-2-13 1-15 7-2 5-1 9 1 9 4 0 4-5 9-7l9-2z" /><path fill="#e7a7a2" d="M28 15c3-2 8-3 12 1l-2 6c-3-1-7 1-12 3l2-4-4 1c1-3 2-5 4-7z" /><path fill="#f9dbb8" d="M42 15c3-2 8-1 10 1 2 2 1 5-2 6-2 2-7 2-10 0-1-2-1-4 2-7z" /><circle cx="46" cy="17" r="2.4" fill="#443c47" /></g>
+<path fill="none" stroke="#eca2b0" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round" d="M38 78q5 3 2 6" />
+<circle cx="36" cy="103" r="10" fill="#62626f" />
+<circle cx="36" cy="103" r="5.6000000000000005" fill="#a19da2" />
+<circle cx="36" cy="103" r="2.7" fill="#e2c2a9" />
+<circle cx="94" cy="103" r="10" fill="#62626f" />
+<circle cx="94" cy="103" r="5.6000000000000005" fill="#a19da2" />
+<circle cx="94" cy="103" r="2.7" fill="#e2c2a9" />
+<path fill="none" stroke="#f3ce9b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M14 95h10m79 0h9" />
+<path fill="#e6bd8b" d="M38 44h33v8H38z" />
+<path fill="#efbc7b" d="M94 24q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>

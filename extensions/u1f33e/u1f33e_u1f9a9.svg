@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sheaf of rice × Flamingo</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#e2d2a2" />
+<path d="M72 79 61 113H48m20-35 23 7-18 14" fill="none" stroke="#b19058" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 25C63 43 41 47 43 65c2 10 13 10 25 5" fill="none" stroke="#d9b36d" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(48 23) rotate(8) scale(0.82 0.82) translate(-44 -13)"><path d="M32 10c4-8 21-8 27 0 3 5 2 12-2 19l-10-3c4-7 1-11-4-11-4 0-9 1-13 4z" fill="#e0b771" /><path d="M32 9c5-4 13-2 17 1 4 3 6 6 4 9-6 1-11-2-16-2-5-1-7 2-11 3z" fill="#ebd5a3" /><path d="M32 10c-6-4-12 2-14 6-3 4-4 11 1 12 4 1 6-5 11-7l6-3z" fill="#665b57" /><path d="m26 20 8-3" fill="none" stroke="#40372d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="45" cy="11.9" r="2.7" fill="#40372d" /></g>
+<g transform="translate(77 70) rotate(-9) scale(0.81 0.81) translate(-77 -60)"><path d="M43 62c8-18 19-26 38-26 18 0 30 13 34 21l-10-3 14 12c-7 3-14 0-19-2l11 11c-9 2-19-2-25-6l4 9C70 80 51 73 43 62z" fill="#c69b56" /><path d="M52 56c13-17 35-25 51-5l-15-2 12 11c-7 1-13-3-19-4l7 12c-9 1-18-5-22-10l4 11c-8-1-16-5-18-13z" fill="#e8be71" /></g>
+<path d="M65 77q25-15 37-52m-16 31c14-3 28-4 35-12" fill="none" stroke="#ad9458" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="96" cy="26" rx="8" ry="3.8" fill="#e9ba67" transform="rotate(-43 96 26)" />
+<ellipse cx="105" cy="35" rx="8" ry="4" fill="#efc37a" transform="rotate(-18 105 35)" />
+<ellipse cx="111" cy="43" rx="7" ry="4" fill="#e4b462" transform="rotate(-15 111 43)" />
+<ellipse cx="81" cy="42" rx="8" ry="3.8" fill="#e8b66f" transform="rotate(36 81 42)" />
+<ellipse cx="88" cy="54" rx="7" ry="4" fill="#eab967" transform="rotate(29 88 54)" />
+</svg>

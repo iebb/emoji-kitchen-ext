@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Motorway × Flamingo</title>
+<desc>A divided motorway bends into a flamingo’s S neck, with a wing-shaped exit and the original green overhead sign. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="#b5c895" d="M11 100q0-14 14-21l26-8c15-3 22 3 27 9l33 8 9 17-10 12H19z" />
+<path fill="#8d8495" d="M20 113c15-12 23-22 22-33-1-16 13-26 28-30 10-3 23-12 19-24-2-6-5-6-11-7l-1-10c17-2 28 9 28 22 0 15-12 26-28 31-12 4-14 9-10 18 4 11 14 21 32 35z" />
+<path fill="#ec9eb5" d="M64 70c13-7 30-5 38 5l11 20-17 10-12-11-14-2z" />
+<path fill="none" stroke="#e8d5bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M39 110l8-10m4-8 3-11m0-10 6-7m8-5 10-5m10-6 8-10m2-9-3-8" />
+<path fill="none" stroke="#f7c6b5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M62 83l-1-13 10-9m8 26 16-11" />
+<g transform="translate(79 16) rotate(-7) scale(0.77 0.77) translate(-42 -20)"><ellipse cx="43" cy="19" rx="11" ry="9" fill="#a695a9" /><path fill="#45414c" d="M34 14c-8-2-13 1-15 7-2 5-1 9 1 9 4 0 4-5 9-7l9-2z" /><path fill="#e7a7a2" d="M28 15c3-2 8-3 12 1l-2 6c-3-1-7 1-12 3l2-4-4 1c1-3 2-5 4-7z" /><path fill="#e9d5ba" d="M42 15c3-2 8-1 10 1 2 2 1 5-2 6-2 2-7 2-10 0-1-2-1-4 2-7z" /><circle cx="46" cy="17" r="2.4" fill="#443c47" /></g>
+<path fill="none" stroke="#8ca39a" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" d="M22 79V50m38 20V50" />
+<path fill="#86b09c" d="M18 48h47v20H18z" />
+<path fill="none" stroke="#e9e8c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M28 57h8m6-1h9m5 1-4 4-4-4" />
+<path fill="#edcf87" d="M29 19q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>
