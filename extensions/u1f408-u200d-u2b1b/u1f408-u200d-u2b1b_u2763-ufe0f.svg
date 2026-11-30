@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Heart Exclamation</title>
+  <path fill="#4b3c55" d="M64 100.45C40.3 88.6 12.65 64.9 12.65 37.25S44.25-2.25 64 25.4c19.75-27.65 51.35-15.8 51.35 11.85S87.7 88.6 64 100.45"/>
+  <path fill="#62516a" d="M64 93.68C40.72 82.04 13.56 58.76 13.56 31.6S44.6-7.2 64 19.96C83.4-7.2 114.44 4.44 114.44 31.6S87.28 82.04 64 93.68"/>
+  <path fill="#62516a" d="m22 30-4-20q0-4 5-2l21 15Zm64-7 20-14q5-2 6 4l-4 20Z"/>
+  <path fill="#b67d9c" d="m24 15 12 10-10 5Zm82 1L94 26l12 4Z"/>
+  <path fill="#8a6b88" d="M30 30q-7-5-12 1-6 14 2 21 3 0 7-6 2-6 7-7 5-6-4-9"/>
+  <path fill="none" stroke="#eec698" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.67" d="M36.639 51.34q6.687-8.561 12.443.652m30.836 1q5.756-9.213 12.443-.652"/>
+  <path fill="#ec9cae" d="M58.84 58.28q5.16-2.58 10.062-.172 1.118 1.032-.516 2.924L65.118 64.3q-1.118.86-2.236 0l-3.526-3.44q-1.376-1.72-.516-2.58"/>
+  <path fill="none" stroke="#292630" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.277" d="M64 68.55q-1.38 6.9-6.21 6.21-3.45 0-5.52-3.45M64 68.55q1.38 6.9 6.21 6.21 3.45 0 4.83-3.45"/>
+  <path fill="none" stroke="#cfb5cf" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="m16 57 14 4m-8 6 11-2m63-4 15-5M96 66l12 2"/>
+  <path fill="#d994b2" d="M64 117.33c-6.18-3.09-13.39-9.27-13.39-16.48s8.24-10.3 13.39-3.09c5.15-7.21 13.39-4.12 13.39 3.09S70.18 114.24 64 117.33"/>
+</svg>

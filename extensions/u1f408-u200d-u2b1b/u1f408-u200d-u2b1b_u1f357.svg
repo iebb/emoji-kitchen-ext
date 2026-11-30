@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Poultry Leg</title>
+  <path fill="#c4b39f" d="m70.45 66.75 17.1-22.8c-.95-5.7.95-9.5 5.7-10.45 2.85 0 4.75 2.85 5.7 5.7 5.7-.95 10.45-.95 11.4 3.8 1.9 7.6-6.65 11.4-13.3 7.6l-17.1 27.55Z"/>
+  <path fill="#fff0d7" d="M73.3 66.75 90.4 41.1c-.95-4.75.95-9.5 5.7-9.5 3.8 0 5.7 2.85 5.7 5.7 6.65-1.9 12.35 0 13.3 4.75.95 7.6-8.55 10.45-15.2 6.65L82.8 75.3Z"/>
+  <path fill="#aa5b3c" d="M22 65.8c12.35-19 30.4-20.9 49.4-13.3C84.7 60.1 88.5 67.7 85.65 81c-3.8 26.6-37.05 35.15-57.95 24.7-16.15-7.6-19-22.8-5.7-39.9"/>
+  <path fill="#df8348" d="M22 62.95c12.35-19 30.4-20.9 49.4-13.3 13.3 7.6 17.1 15.2 14.25 28.5-3.8 26.6-36.1 35.15-57 24.7-16.15-7.6-19-22.8-6.65-39.9"/>
+  <path fill="#f4ab59" d="M26.75 65.8c7.6-14.25 20.9-17.1 31.35-15.2 5.7.95 6.65 4.75 1.9 5.7-15.2.95-20.9 7.6-27.55 12.35-3.8 2.85-7.6.95-5.7-2.85"/>
+  <g transform="rotate(-21 240.355 -120.228)scale(.665)">
+    <path fill="#3f3e4b" d="M-33-9c-5-15-4-31 0-35 4-2 21 11 26 22ZM7-21c6-9 21-24 25-22 7 2 7 17 2 32Z"/>
+    <path fill="#cf89a9" d="M-30-20c-2-6-3-12-1-16 6 3 13 9 16 16Zm43 1c4-7 11-14 17-16 3 3 1 11-1 15Z"/>
+    <path fill="#2b2a35" d="M-35-4c0-17 13-25 34-25s37 9 37 26c0 21-13 31-36 31S-36 15-35-4"/>
+    <path fill="#3f3e4b" d="M-35-5c0-15 13-25 34-25S36-20 36-4c0 17-13 28-36 29-22 0-35-10-35-30"/>
+    <path fill="#565566" d="M-28-11c7-13 19-17 34-16 4 1 4 4-1 5-11 0-21 3-28 13-4 4-7 2-5-2"/>
+    <path fill="none" stroke="#b0b1b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="m-23 6-14-4m14 9-13 1m14 2-11 5M23 6l14-4m-14 9 13 1m-14 2 11 5"/>
+    <path fill="none" stroke="#ffd86a" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M-20-4q7-12 14 0M6-4q7-12 14 0"/>
+    <path fill="#cf89a9" d="M-5 6Q0 3 5 6c-1 3-3 5-5 5s-4-2-5-5"/>
+    <path fill="#25232e" d="M-8 15q8 5 16 0c-1 9-4 12-8 12-5 0-8-6-8-12"/>
+    <ellipse cy="22" fill="#e783a1" rx="4.3" ry="2.4"/>
+  </g>
+  <path fill="#c67449" d="M22 92.4q18.05 14.25 46.55 8.55c.95 3.8-5.7 6.65-14.25 8.55-13.3.95-24.7-3.8-32.3-17.1"/>
+  <g transform="rotate(-18 349.432 -46.592)scale(.4655)">
+    <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+    <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+    <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+  </g>
+  <g transform="rotate(29 -155.324 189.403)scale(.4845)">
+    <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+    <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+    <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+  </g>
+  <path fill="none" stroke="#2b2a35" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.6" d="M75.2 99.05q21.85 12.35 29.45-3.8"/>
+  <path fill="none" stroke="#3f3e4b" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.7" d="M75.2 99.05q21.85 12.35 29.45-3.8"/>
+</svg>

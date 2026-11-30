@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Rocket</title>
+  <g transform="rotate(35 -64.148 128.32)scale(.89)">
+    <path fill="#e77e62" d="M-14 35q0 18 14 29 15-15 15-28Z"/>
+    <path fill="#ffc772" d="M-10 39q2 15 10 21 8-7 11-21Z"/>
+    <path fill="#fff0b5" d="M-5 41q1 9 5 13 6-6 5-13Z"/>
+    <path fill="#ad596c" d="M-17 9q-14 7-16 29l20-8h28l18 7Q32 15 17 8Z"/>
+    <path fill="#e9867d" d="M-20 19q-9 7-11 17l17-7m35-10q9 7 11 17l-17-7"/>
+    <path fill="#696780" d="M0-52q-24 14-26 39l3 31q2 14 11 21h24q9-4 12-19l3-31Q25-35 0-52"/>
+    <path fill="#dc786e" d="M0-52q-16 7-22 24 21 7 44 0-6-16-22-24"/>
+    <path fill="#f7ba80" d="M-23-26q20 7 46 2l1 8q-23 5-48-2Z"/>
+    <path fill="#554f67" d="M-13 34h26l-1 7h-24Z"/>
+    <circle cy="-1" r="19" fill="#343a55"/>
+    <ellipse cy="-2" fill="#abcbcc" rx="15.6" ry="15.8"/>
+    <path fill="none" stroke="#dcf2e6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M-11-7q3-7 8-7"/>
+    <g transform="matrix(.34 0 0 .34 0 1)">
+      <path fill="#626277" d="M-34-5q-1-21 5-32 4-5 18 14 11-4 23 0 15-17 18-12 6 10 2 29 11 17 1 35-9 12-33 12t-33-12q-9-16-1-34"/>
+      <path fill="#d795a1" d="M-28-28q7 2 12 10L-30-8Zm55 1 2 20-13-11ZM-5 8Q0 4 5 8q2 2-5 6-7-4-5-6"/>
+      <ellipse cx="-15.5" cy="2" fill="#fff8df" rx="6.8" ry="8"/>
+      <ellipse cx="15.5" cy="2" fill="#fff8df" rx="6.8" ry="8"/>
+      <ellipse cx="-15.5" cy="2" fill="#292938" rx="2.5" ry="3.75"/>
+      <ellipse cx="15.5" cy="2" fill="#292938" rx="2.5" ry="3.75"/>
+      <ellipse cy="23" fill="#292938" rx="6.3" ry="5.9"/>
+    </g>
+  </g>
+  <path fill="#eeba76" d="m105 28.24.94 2.82 2.82.94-2.82.94-.94 2.82-.94-2.82-2.82-.94 2.82-.94Z"/>
+  <path fill="none" stroke="#e8a380" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.1" d="m15 82 15-8M19 96l10-5"/>
+</svg>

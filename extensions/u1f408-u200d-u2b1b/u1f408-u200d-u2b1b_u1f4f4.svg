@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Mobile Phone Off</title>
+  <rect width="116" height="115" x="6" y="7" fill="#8c6e80" rx="11"/>
+  <rect width="109" height="108" x="6" y="7" fill="#b88d9d" rx="10"/>
+  <path fill="#d9aab0" d="M13 33V21q0-7 10-7h15q6 1 2 4-10 1-17 8-8 10-10 7"/>
+  <path fill="#fff1d9" d="M29 24q-9 0-9 8v63q0 8 9 8h32q8 0 8-8V76h-5v17q0 3-4 3H30q-4 0-4-4V36q0-4 4-4h30q4 0 4 4v12h5V32q0-8-8-8Z"/>
+  <path fill="none" stroke="#c3929c" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" d="M38 28h15m-14 72h14"/>
+  <path fill="none" stroke="#fff1d9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.33" d="M32.08 61.1q-.38-7.98 1.9-12.16 1.52-1.9 6.84 5.32 4.18-1.52 8.74 0 5.7-6.46 6.84-4.56 2.28 3.8.76 11.02 4.18 6.46.38 13.3-3.42 4.56-12.54 4.56t-12.54-4.56q-3.42-6.08-.38-12.92"/>
+  <path fill="none" stroke="#fff1d9" stroke-linecap="round" stroke-linejoin="round" stroke-width=".95" d="m34.36 52.36 4.56 3.8m16.34-3.42-4.18 3.42"/>
+  <path fill="#fff1d9" d="M43.1 66.04q1.9-1.52 3.8 0 .76.76-1.9 2.28-2.66-1.52-1.9-2.28"/>
+  <path fill="none" stroke="#fff1d9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.026" d="M36.26 64.52q1.9-2.66 4.56-.38m8.36 0q2.28-2.66 4.56.38"/>
+  <path fill="none" stroke="#fff1d9" stroke-linecap="round" stroke-linejoin="round" stroke-width=".988" d="M45 68.32v1.52m-3.8 0q1.9 2.66 3.8 0 1.9 2.66 3.8 0"/>
+  <path fill="none" stroke="#fff1d9" stroke-linecap="round" stroke-linejoin="round" stroke-width=".855" d="M34.36 68.32 29.8 66.8m4.56 3.42-4.94.38m5.32 1.52-3.8 1.52m24.7-5.32 4.56-1.52m-4.56 3.42 4.94.38m-5.32 1.52 3.8 1.52"/>
+  <path fill="#fff1d9" d="M67.68 66.388h17.94v3.99h-12.6v5.435h11.33v3.99H73.02v8.918h-5.33V66.388zm22.63 0h17.94v3.99H95.64v5.435h11.33v3.99H95.64v8.918h-5.33zh.01z"/>
+</svg>

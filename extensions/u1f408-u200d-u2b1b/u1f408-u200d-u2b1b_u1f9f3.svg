@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Luggage</title>
+  <g transform="rotate(13 63 63)">
+    <ellipse cx="47" cy="106" fill="#55566a" rx="6" ry="9"/>
+    <ellipse cx="81" cy="106" fill="#55566a" rx="6" ry="9"/>
+    <circle cx="47" cy="108" r="2.5" fill="#b3aeb2"/>
+    <circle cx="81" cy="108" r="2.5" fill="#b3aeb2"/>
+    <path fill="none" stroke="#818891" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.6" d="M51 32V18q0-6 6-6h17q6 0 6 6v14"/>
+    <rect width="19" height="7" x="56" y="9" fill="#606980" rx="2.8"/>
+    <rect width="66" height="72" x="31" y="31" fill="#aa7188" rx="9"/>
+    <rect width="61" height="68" x="28" y="31" fill="#da9795" rx="8"/>
+    <path fill="none" stroke="#f2b5a6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M36 42v46m43-47v47"/>
+    <rect width="7" height="18" x="87" y="49" fill="#bd8790" rx="2.1"/>
+    <circle cx="60" cy="62" r="17" fill="#f4ca79"/>
+    <path fill="none" stroke="#8a646f" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.242" d="M47.93 60.225q-.355-7.455 1.775-11.36 1.42-1.775 6.39 4.97 3.905-1.42 8.165 0 5.325-6.035 6.39-4.26 2.13 3.55.71 10.295 3.905 6.035.355 12.425-3.195 4.26-11.715 4.26t-11.715-4.26q-3.195-5.68-.355-12.07"/>
+    <path fill="none" stroke="#8a646f" stroke-linecap="round" stroke-linejoin="round" stroke-width=".887" d="m50.06 52.06 4.26 3.55m15.265-3.195L65.68 55.61"/>
+    <path fill="#8a646f" d="M58.225 64.84q1.775-1.42 3.55 0 .71.71-1.775 2.13-2.485-1.42-1.775-2.13"/>
+    <path fill="none" stroke="#8a646f" stroke-linecap="round" stroke-linejoin="round" stroke-width=".959" d="M51.835 63.42q1.775-2.485 4.26-.355m7.81 0q2.13-2.485 4.26.355"/>
+    <path fill="none" stroke="#8a646f" stroke-linecap="round" stroke-linejoin="round" stroke-width=".923" d="M60 66.97v1.42m-3.55 0q1.775 2.485 3.55 0 1.775 2.485 3.55 0"/>
+    <path fill="none" stroke="#8a646f" stroke-linecap="round" stroke-linejoin="round" stroke-width=".799" d="m50.06 66.97-4.26-1.42m4.26 3.195-4.615.355m4.97 1.42-3.55 1.42m23.075-4.97 4.26-1.42m-4.26 3.195 4.615.355m-4.97 1.42 3.55 1.42"/>
+    <path fill="#f4d990" d="m41 76 1.69 3.67 4.02.48-2.97 2.74.79 3.96L41 84.88l-3.53 1.97.79-3.96-2.97-2.74 4.02-.48z"/>
+    <rect width="16" height="8" x="63" y="81" fill="#9cc5c0" rx="1.7" transform="rotate(16 71 85)"/>
+    <path fill="none" stroke="#fff0af" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m68 41 4-3m1 7 4-3"/>
+  </g>
+  <path fill="none" stroke="#e2ab91" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" d="m17 93-6 4m12 3-6 7"/>
+</svg>

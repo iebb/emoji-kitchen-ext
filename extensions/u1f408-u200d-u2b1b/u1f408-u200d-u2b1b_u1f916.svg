@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Robot Face</title>
+  <path fill="#627481" d="M111.812 92.361c-1.558-6.525 10.26-10.175 7.47-17.234-2.33-7.444-10.783-8.183-14.148-3.793-1.6 3.693 1.247 5.22 3.545 3.292 3.218-2.7 6.763.591 5.547 4.744-1.215 4.152-6.123 6.704-2.414 12.991"/>
+  <path fill="none" stroke="#82969e" stroke-linecap="round" stroke-linejoin="round" stroke-width=".69" d="M111.722 88.52q1.675-4.538 4.966-8.083"/>
+  <path fill="#a3bac3" stroke="#657e8f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" d="m16 47-2-21q2-6 8-3l25 13q15-7 38 0l17-14q6-3 8 3l-1 27q4 6 5 19l-3 26q-5 15-19 17l-55 1q-20-4-23-18l-1-31Z"/>
+  <path fill="#718b9c" d="M14 93q20 10 38 9l34 1q15 1 27-10l-2 4q-5 15-19 17l-55 1q-20-4-23-18Z"/>
+  <path fill="#678d9e" d="m23 30 14 10-13 7Zm77-1L90 39l11 6Z"/>
+  <path fill="#7896a6" d="M30 71q33-10 67 0l-2 29-62 1Z"/>
+  <g transform="rotate(3 -1105.06 850.552)scale(.9)">
+    <rect width="18" height="18" x="-9" y="-9" fill="#283b4b" rx="4"/>
+    <rect width="10" height="10" x="-5" y="-5" fill="#8be1de" rx="2"/>
+    <rect width="3" height="3" x="-1" y="-4" fill="#d3f4ee" rx="1"/>
+  </g>
+  <g transform="rotate(-3 1188.654 -1612.104)scale(.9)">
+    <rect width="18" height="18" x="-9" y="-9" fill="#283b4b" rx="4"/>
+    <rect width="10" height="10" x="-5" y="-5" fill="#8be1de" rx="2"/>
+    <rect width="3" height="3" x="-1" y="-4" fill="#d3f4ee" rx="1"/>
+  </g>
+  <path fill="#e79bad" d="M59 75q6-3 11.7-.2 1.3 1.2-.6 3.4L66.3 82q-1.3 1-2.6 0l-4.1-4q-1.6-2-.6-3"/>
+  <rect width="42" height="10" x="44" y="89" fill="#2e4354" rx="3"/>
+  <path fill="none" stroke="#8cbdc3" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="M49 92h31m-31 4h31"/>
+  <path fill="none" stroke="#698599" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="m65 36 2-23"/>
+  <circle cx="67" cy="11" r="6" fill="#de869e"/>
+  <circle cx="65" cy="9" r="1.8" fill="#fbe3de"/>
+  <path fill="none" stroke="#adccd4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M23 78h11m-11 6h10m63-5h9m-9 6h9"/>
+</svg>

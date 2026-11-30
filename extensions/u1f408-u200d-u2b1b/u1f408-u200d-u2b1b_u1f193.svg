@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Free Button</title>
+  <rect width="116" height="115" x="6" y="7" fill="#946a69" rx="11"/>
+  <rect width="109" height="108" x="6" y="7" fill="#d9a264" rx="10"/>
+  <path fill="#edc38b" d="M14 36V21q0-7 9-7h17q5 1 2 4-7 3-13 5-8 3-11 12-2 5-4 1"/>
+  <path d="M19.15 80.3h-6.7V48.18h18.41v5.58H19.15v8.28h10.9v5.56h-10.9zm24.36-12.32V80.3H36.7V48.18h9.36c4.37 0 7.6.79 9.69 2.38s3.14 4 3.14 7.24q0 2.835-1.56 5.04c-1.04 1.47-2.51 2.62-4.42 3.46l9.45 14H54.8l-7.67-12.33h-3.62zm0-5.54h2.2q3.225 0 4.77-1.08c1.545-1.08 1.54-1.85 1.54-3.38 0-1.52-.52-2.61-1.57-3.25s-2.67-.97-4.87-.97h-2.07zm41.4 17.86h-18.5V48.18h18.5v5.58H73.22v7.05H84.1v5.58H73.22v8.28h11.69zm23.95 0h-18.5V48.18h18.5v5.58H97.17v7.05h10.88v5.58H97.17v8.28h11.69z" style="fill:#fff8ed" transform="matrix(.89 0 0 .96 11 -23)"/>
+  <path fill="none" stroke="#fff4dd" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.24" d="M39.24 74.8q-.64-13.44 3.2-20.48 2.56-3.2 11.52 8.96 7.04-2.56 14.72 0 9.6-10.88 11.52-7.68 3.84 6.4 1.28 18.56 7.04 10.88.64 22.4-5.76 7.68-21.12 7.68t-21.12-7.68q-5.76-10.24-.64-21.76"/>
+  <path fill="none" stroke="#fff4dd" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m43.08 60.08 7.68 6.4m27.52-5.76-7.04 5.76"/>
+  <path fill="#fff4dd" d="M57.8 83.12q3.2-2.56 6.4 0 1.28 1.28-3.2 3.84-4.48-2.56-3.2-3.84"/>
+  <path fill="none" stroke="#fff4dd" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.728" d="M46.28 80.56q3.2-4.48 7.68-.64m14.08 0q3.84-4.48 7.68.64"/>
+  <path fill="none" stroke="#fff4dd" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.664" d="M61 86.96v2.56m-6.4 0q3.2 4.48 6.4 0 3.2 4.48 6.4 0"/>
+  <path fill="none" stroke="#fff4dd" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.44" d="M43.08 86.96 35.4 84.4m7.68 5.76-8.32.64m8.96 2.56-6.4 2.56m41.6-8.96 7.68-2.56m-7.68 5.76 8.32.64m-8.96 2.56 6.4 2.56"/>
+</svg>

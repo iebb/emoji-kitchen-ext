@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+  <title>Black Cat × Squinting Face With Tongue</title>
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <defs>
+    <clipPath id="a">
+      <path fill="#fff" d="M21 57c3-13 15-29 43-30 26-1 37 10 43 29 14 14 11 30 0 39-12 10-30 14-45 13-24-1-40-7-47-21-5-11-3-20 6-30"/>
+    </clipPath>
+  </defs>
+  <path fill="none" stroke="#2d2d37" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.994" d="M77.206 103.71q23.412 2.432 28.112-9.81c1.566-4.08.874-7.156-4.023-9.035"/>
+  <path fill="#494953" d="M24.28 80.584c10.223-11.994 35.013-15.588 54.98-4.178 13.75 8.087 16.52 20.387 8.053 30.247-8.277 11.805-29.81 4.475-48.77-4.676-12.746-5.828-21.79-13.982-14.262-21.393"/>
+  <path fill="#2d2d37" d="M54.42 99.645q22.473 4.88 33.453.668c-3.759 9.794-18.318 13.57-36.586 7.493-21.533-7.33-26.998-15.046-29.01-19.563Z"/>
+  <path fill="#494953" d="M60.396 93.33c4.843-.763 9.205 1.906 9.968 6.748 1.079 4.063-.496 7.96-4.79 8.491-3.516.847-5.854-.098-7.563-2.602l-7.413-.728q-4.909-2.437-1.693-7.03l5.705-1.776c1.177-1.792 3.365-2.72 5.786-3.103"/>
+  <path fill="#2d2d37" d="M53.83 96.118q-2.287 6.783 4.181 9.85l-6.866-.961q-6.783-2.287-1.693-7.031Z"/>
+  <path fill="none" stroke="#5a5a64" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.04" d="M63.034 98.023q-2.338-.945-4.527-.016m6.468 3.067-3.516.846"/>
+  <path fill="#494953" d="M72.503 107.396c-1.241-4.069.525-8.139 4.593-9.38 3.36-1.417 6.9-.535 7.875 3.091 1.151 2.919.622 5.042-1.323 6.812l.27 6.457q-1.501 4.513-5.837 2.304l-2.214-4.687c-1.681-.795-2.744-2.563-3.364-4.597"/>
+  <path fill="#2d2d37" d="M75.69 112.7q6.104 1.147 7.958-4.78l.004 6.014q-1.146 6.104-5.837 2.304Z"/>
+  <path fill="none" stroke="#5a5a64" stroke-linecap="round" stroke-linejoin="round" stroke-width=".903" d="M76.216 104.563q-.53 2.123.533 3.891m1.854-5.927 1.152 2.918"/>
+  <g transform="rotate(28 28.47 76.595)scale(.73433)">
+    <path fill="#494953" d="M24 58C12 45 4 30 9 23c2-6 23 2 39 16Zm78 1c12-13 20-30 15-38-6-2-22 5-38 18Z"/>
+    <path fill="#cb818d" d="M14 29q0 12 12 21l12-9q-12-9-24-12m99-1q-1 12-12 23l-12-9q13-10 24-14"/>
+    <path fill="#494953" d="M21 57c3-13 15-29 43-30 26-1 37 10 43 29 14 14 11 30 0 39-12 10-30 14-45 13-24-1-40-7-47-21-5-11-3-20 6-30"/>
+    <g clip-path="url(#a)">
+      <path fill="#2d2d37" d="M12 75c18 17 43 21 52 21 18 0 40-9 53-24l4 33-46 21H13Z"/>
+      <path fill="#5a5a64" d="M39 39q19-11 41-4c4 1 4 5 0 5-21-3-25-3-36 3-4 1-7-1-5-4"/>
+    </g>
+    <path fill="none" stroke="#aeb0b6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M37.96 76.64q-10.92-4.2-16.8-2.52m16.8 7.56q-10.08-.84-16.8 3.36m19.32.84q-7.56 2.52-10.92 5.88m60.48-15.12q10.08-4.2 16.8-2.52m-16.8 7.56q10.08-.84 16.8 3.36m-18.48.84q7.56 2.52 10.92 5.88"/>
+    <path fill="none" stroke="#f4c86b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7" d="M39 57q6 6 13 6-7 0-13 6m50-12q-6 6-13 6 7 0 13 6"/>
+    <ellipse cx="32" cy="75" fill="#915f77" rx="8" ry="3.8"/>
+    <ellipse cx="95" cy="75" fill="#915f77" rx="8" ry="3.8"/>
+    <path fill="#251e2a" d="M50 83q16 6 30 0c-1 10-7 15-15 15-9 0-15-6-15-15"/>
+    <path fill="#f488a1" d="M59 89q6-4 12 0v13q-1 6-6 6-6 0-6-7Z"/>
+    <path fill="none" stroke="#c05d83" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="M65 92v10"/>
+    <path fill="#e999a0" d="M58 69c0-4 12-4 12 0 0 2-4 7-6 7s-6-5-6-7"/>
+  </g>
+  <g transform="rotate(96 -7.553 87.661)scale(.61194)">
+    <path fill="#494953" d="M-13-6c2-8 9-13 17-11 7 1 12 6 10 13-1 6-4 9-9 10l-6 11q-7 6-12-2l1-10c-2-3-2-7-1-11"/>
+    <path fill="#2d2d37" d="M-13 6q9 8 18 0l-6 10q-8 9-12-2Z"/>
+    <ellipse cy="-5" fill="#c38796" rx="6" ry="4.5"/>
+    <ellipse cx="-6" cy="-10" fill="#e0a0a9" rx="2" ry="2.2"/>
+    <ellipse cy="-13" fill="#e0a0a9" rx="2.1" ry="2.3"/>
+    <ellipse cx="6" cy="-10" fill="#e0a0a9" rx="2" ry="2.2"/>
+  </g>
+  <path fill="none" stroke="#ebc18e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.139" d="m21.03 42.07-2.67.743m2.34-3.606-2.835-.689m4.13-1.926-1.76-2.698"/>
+</svg>

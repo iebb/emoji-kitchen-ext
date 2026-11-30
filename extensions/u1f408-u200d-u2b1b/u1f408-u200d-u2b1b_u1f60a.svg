@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+  <title>Black Cat × Smiling Face With Smiling Eyes</title>
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <defs>
+    <clipPath id="a">
+      <path fill="#fff" d="M21 57c3-13 15-29 43-30 26-1 37 10 43 29 14 14 11 30 0 39-12 10-30 14-45 13-24-1-40-7-47-21-5-11-3-20 6-30"/>
+    </clipPath>
+  </defs>
+  <g transform="rotate(5 -21.577 151.71)scale(.8742)">
+    <path fill="#494953" d="M20 54c-7-22-4-44 1-46 7-1 20 13 32 25Zm89-1c8-20 4-43-3-45-7 1-17 14-30 26Z"/>
+    <path fill="#cb818d" d="M23 16q-3 15 4 29l16-10q-9-13-20-19m82 0q4 15-5 28l-14-9q9-14 19-19"/>
+    <path fill="#494953" d="M21 57c3-13 15-29 43-30 26-1 37 10 43 29 14 14 11 30 0 39-12 10-30 14-45 13-24-1-40-7-47-21-5-11-3-20 6-30"/>
+    <g clip-path="url(#a)">
+      <path fill="#2d2d37" d="M12 75c18 17 43 21 52 21 18 0 40-9 53-24l4 33-46 21H13Z"/>
+      <path fill="#5a5a64" d="M39 39q19-11 41-4c4 1 4 5 0 5-21-3-25-3-36 3-4 1-7-1-5-4"/>
+    </g>
+    <path fill="none" stroke="#aeb0b6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M37.96 78.64q-10.92-4.2-16.8-2.52m16.8 7.56q-10.08-.84-16.8 3.36m19.32.84q-7.56 2.52-10.92 5.88m60.48-15.12q10.08-4.2 16.8-2.52m-16.8 7.56q10.08-.84 16.8 3.36m-18.48.84q7.56 2.52 10.92 5.88"/>
+    <path fill="none" stroke="#f4c86b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7" d="M38 64q7-10 14 0m37 0q-7-10-14 0"/>
+    <ellipse cx="32" cy="75" fill="#915f77" rx="8" ry="3.8"/>
+    <ellipse cx="95" cy="75" fill="#915f77" rx="8" ry="3.8"/>
+    <path fill="none" stroke="#282532" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M64 79v3q-4 7-9 4m9-4q4 7 9 4"/>
+    <path fill="#e999a0" d="M58 71c0-4 12-4 12 0 0 2-4 7-6 7s-6-5-6-7"/>
+    <path fill="none" stroke="#cd879d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" d="m26 73 3 4m4-5 3 5m54-5 3 5m4-6 3 5"/>
+  </g>
+  <path fill="#494953" d="M30.327 85c5.59-3.354 12.298-2.236 15.651 3.353 3.354 4.472 3.354 10.062-1.677 12.857-3.912 2.795-7.266 2.795-10.62.559l-9.502 2.794q-7.267-.558-5.59-7.825l6.149-5.03c.559-2.796 2.794-5.031 5.59-6.708"/>
+  <path fill="#2d2d37" d="M23.62 91.707q.559 9.503 10.061 10.062l-8.943 2.236q-9.503.558-5.59-7.826Z"/>
+  <path fill="none" stroke="#5a5a64" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.383" d="M35.917 89.471q-3.354 0-5.59 2.236m9.503.56-3.913 2.794"/>
+  <path fill="#494953" d="M83.237 99.206c-3.685-5.47-2.91-12.307 2.56-15.991 4.34-3.626 9.988-3.922 13.078 1.013 3.031 3.806 3.209 7.194 1.127 10.701l3.327 9.453q-.18 7.372-7.61 6.062l-5.41-5.946c-2.853-.417-5.23-2.557-7.072-5.292"/>
+  <path fill="#2d2d37" d="M90.369 105.628q9.571-1.068 9.633-10.699l2.733 8.918q1.068 9.572-7.611 6.062Z"/>
+  <path fill="none" stroke="#5a5a64" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="M87.459 93.321q.177 3.389 2.555 5.53m.061-9.631 3.031 3.805"/>
+</svg>

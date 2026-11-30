@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Low battery</title>
+  <g transform="rotate(-9 62 71)">
+    <rect width="87" height="41" x="18" y="45" fill="#708895" rx="9"/>
+    <rect width="79" height="33" x="22" y="49" fill="#9cabaf" rx="5"/>
+    <rect width="13" height="16" x="103" y="59" fill="#718f9e" rx="3"/>
+    <rect width="72" height="27" x="25" y="52" fill="#ced2c0" rx="4"/>
+    <rect width="13" height="25" x="27" y="53" fill="#d69a9a" rx="3"/>
+    <path fill="none" stroke="#e7cdba" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M29 61h8m-7 4h7"/>
+  </g>
+  <path fill="none" stroke="#32333f" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" d="M80 69q30 18 38 8 5-6-4-11"/>
+  <path fill="none" stroke="#45444f" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" d="M80 69q30 18 38 8 5-6-4-11"/>
+  <g transform="rotate(11 -325.296 377.218)">
+    <ellipse cy="1" fill="#32333f" rx="22" ry="12"/>
+    <ellipse cx="-2" cy="-3" fill="#45444f" rx="20.68" ry="10.92"/>
+    <ellipse cx="10.56" cy="4.56" fill="#32333f" rx="5.06" ry="5.04"/>
+  </g>
+  <path fill="#45444f" d="M37.131 68.018q-6.108-5.98-8.139-16.439l-.134-2.852q2.038-1.085 12.357 5.576 4.211-1.627 8.693-2.167Q56.027 41.953 58.2 41.41l1.22 2.581q2.983 9.646.668 18.88Z"/>
+  <path fill="#d48c9f" d="M32.253 50.766q.272-1.222 6.924 4.622l-4.486 5.159-3.527-7.2q-.541-2.174 1.089-2.58m23.908-5.96q-.815-.952-3.944 7.331l6.382 2.449-.266-8.014q-.542-2.173-2.172-1.767"/>
+  <path fill="#45444f" d="M33.603 63.127c-.676-5.026 4.624-9.233 11.687-10.994s13.719-.535 16.296 5.171q3.53 2.583 3.39 6.657c-.003 6.927-7.204 10.454-13.725 12.08s-14.534 1.892-17.79-4.222q-2.034-3.533.142-8.692"/>
+  <path fill="#32333f" d="M34.14 72.227q6.652 5.844 16.976 3.27T64.569 64.64q-.141 8.693-13.047 12.488-13.176 2.708-17.381-4.901"/>
+  <path fill="none" stroke="#efd29b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.232" d="M40.12 66.119q3.395 2.04 5.434-1.355m5.434-1.355q3.394 2.04 5.433-1.354"/>
+  <path fill="#d48c9f" d="M46.64 66.802c.136-1.765 3.94-2.714 4.346-1.084-.272 1.222-.545 2.445-1.631 2.716s-2.445-.545-2.716-1.632"/>
+  <path fill="none" stroke="#d1bfc4" stroke-linecap="round" stroke-linejoin="round" stroke-width=".896" d="M45.822 70.469q3.259 1.496 3.804-.949 2.172 1.767 3.803-.948"/>
+  <path fill="none" stroke="#aaa0ad" stroke-linecap="round" stroke-linejoin="round" stroke-width=".896" d="m39.303 69.785-8.828-.684m9.235 2.315-8.015 2.575m9.1-.537-5.3 4.207m23.37-12.753 7.472-4.749m-7.066 6.38 8.286-1.49m-8.288 3.798 6.655 1.227"/>
+  <g transform="rotate(9 -477.248 433.892)">
+    <ellipse fill="#45444f" rx="6" ry="3.5"/>
+    <path fill="none" stroke="#83808b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M-1.333 2.5v-2m2.666 2v-2"/>
+  </g>
+  <path fill="none" stroke="#b7abbf" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="m24 36 5-4-5-4 8-4m1 9h6"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Wind Face</title>
+  <path fill="#7598b4" d="M90 22q14-4 20 15l-1 61q0 12-12 14-14-12-29-12-22-2-27-16-6-15 9-33l11-6 6-18 9 10Z"/>
+  <path fill="#5c789c" d="M103 33q11 13 8 38l-1 27q0 10-11 14-3-15-14-18 8-17 8-39Z"/>
+  <path fill="#9dbcd0" d="m61 44 6-17 10 12m12-16 9 21-15-3Z"/>
+  <ellipse cx="60" cy="73" fill="#a8cbd9" rx="20" ry="17"/>
+  <path fill="none" stroke="#4c617e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" d="M60 61q6 6 13-1"/>
+  <path fill="#546f8e" d="M45 70q5-5 11-1 2 3-5 8-4 0-6-7"/>
+  <path fill="none" stroke="#6bb9db" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M51 79q-17 7-29 2Q9 77 9 67q0-8 8-10 11-1 10 8-1 5-6 4m28 17q-11 6-17 14-4 8 6 11 7 1 10-5"/>
+  <path fill="none" stroke="#d8edf1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" d="m47 58-11-5m9 11-13-1"/>
+</svg>

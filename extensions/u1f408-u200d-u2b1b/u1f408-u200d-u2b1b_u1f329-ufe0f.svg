@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Cloud With Lightning</title>
+  <g transform="matrix(.33 0 0 .33 44 2)">
+    <path d="M107.35 50.2s1.29-34.78-27.45-39C53.01 7.26 48.23 32.6 48.23 32.6s-11.68-2.67-18.02 4.79-6.48 13.23-6.48 13.23-17.6-1.69-19.15 12.67 11.54 8.45 11.54 8.45l107.13-4.72s2.95-8.03-4.65-13.73c-4.49-3.37-11.25-3.09-11.25-3.09" style="fill:#e4eaee"/>
+    <radialGradient id="a" cx="65.427" cy="79.054" r="29.294" fx="52.312" fy="79.18" gradientTransform="matrix(.0288 -.9996 1.4975 .0432 -54.843 141.038)" gradientUnits="userSpaceOnUse">
+      <stop offset=".193" style="stop-color:#ffe366"/>
+      <stop offset=".331" style="stop-color:#eddd82"/>
+      <stop offset=".571" style="stop-color:#d0d4ad"/>
+      <stop offset=".759" style="stop-color:#bfcfc7"/>
+      <stop offset=".87" style="stop-color:#b8cdd1"/>
+    </radialGradient>
+    <path d="M58.78 55.69c.84-.28 6.05 4.22 19.85 3.8s26.61-7.32 26.61-7.32-.7 4.93-2.25 7.32-4.22 5.21-4.22 5.21 7.18 1.69 13.66.84c6.48-.84 11.26-3.94 11.26-3.94s.84 3.24.28 6.34c-.72 3.97-4.22 6.9-7.18 7.32s-29.56 1.76-39.98 2.11c-8.45.29-56.63.68-61.52.14-5.07-.56-8.87-2.82-10.28-7.18-1.07-3.31-.56-5.35-.56-5.35s6.36 2.73 11.54 1.83c6.48-1.13 10-6.19 10-6.19s6.34 3.24 15.49 2.11c9.14-1.13 17.3-7.04 17.3-7.04" style="fill:url(#a)"/>
+  </g>
+  <path fill="#f7c85e" d="m65 17 8 18 20-10-2 18 20-4-10 18 22 8-18 13 13 10-21 4 3 20-21-8-14 15-7-19-22 12 3-21-21 2 9-18L5 65l18-12-5-16 19 5 4-18 13 14Z"/>
+  <path fill="#4a425b" d="m25 74-4-13-3-13 15 8 10-4 5 11q10-11 24-15 13-4 25 8 18-3 16-18-1-8-7-10 13-4 15 9 4 20-18 27 6 13 2 37h-8l-5-17-12-5-7 20h-8l2-22-14 4-5 21h-7V77Z"/>
+  <circle cx="34" cy="69" r="11" fill="#fff0cb"/>
+  <ellipse cx="76" cy="64" fill="#fff0cb" rx="14" ry="8"/>
+  <path fill="none" stroke="#fff0cb" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M42 72q14 1 29-6m16-6q15-1 23-8M49 76l-4 19m23-18-3 19m20-18 13 18"/>
+  <path fill="none" stroke="#574762" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M73 57v15m7-15 1 14m6-14v10"/>
+  <circle cx="31" cy="68" r="3" fill="#4a425b"/>
+  <circle cx="39" cy="67" r="3" fill="#4a425b"/>
+  <path fill="#54475a" d="m34 73 3 4h-6Z"/>
+  <path fill="none" stroke="#eeb563" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.75" d="m15 82-8 6m103-68 8-5"/>
+</svg>

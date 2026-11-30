@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Turtle</title>
+  <g transform="translate(3 3)scale(.95313)">
+    <path fill="#91a47c" d="M17 92c-3 7-5 16 2 19 8 3 19-1 23-8l4-14Zm61 3c-2 8-1 15 8 17 11 2 22-3 24-10l-3-10Z"/>
+    <path fill="none" stroke="#3d404a" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.8" d="M100 87c13-1 17-7 15-11"/>
+    <path fill="none" stroke="#50535c" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.8" d="M100 87c13-1 17-7 15-11"/>
+    <path fill="#809269" d="M30 77c2-27 21-51 45-53 27-3 47 18 48 45 1 25-23 35-50 34-23 0-43-8-43-26"/>
+    <path fill="#acaf79" d="M35 68c4-26 22-41 41-42 20-1 41 16 44 41-8 18-59 23-85 1"/>
+    <path fill="#969f73" d="M36 66c17 14 59 15 83-4 2 10-1 16-4 18-21 18-63 15-79-1Z"/>
+    <path fill="none" stroke="#718163" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.9" d="m51 37 13 10 14-6 15 9 12-11m-41 8 1 16 12 8 17-8V50M65 63l-17 8m29 0 2 10m15-18 15 7M78 41l1-14"/>
+    <g transform="rotate(-10 340.687 -10.505)scale(.74)">
+      <path fill="#50535c" d="M20 25c-5-6-6-16-2-20 6 1 12 6 15 12 4-5 10-11 15-10 4 4 3 11 0 17Z"/>
+      <path fill="#be8b99" d="M19 9c5 1 8 5 10 8l-7 3Zm20 8 8-6v8l-6 3Z"/>
+      <path fill="#50535c" d="M7 33c6-2 8-7 13-12 9-8 25-6 31 4 10 13 2 27-11 31-13 5-25-1-29-11-7-2-10-7-4-12"/>
+      <path fill="#3d404a" d="M10 42c8 8 17 13 31 11-10 7-24 5-31-5l-4-6Z"/>
+      <ellipse cx="10" cy="37" fill="#be8b99" rx="4.7" ry="2.9"/>
+      <path fill="none" stroke="#34333c" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 42c2 4 6 5 10 3"/>
+      <path fill="none" stroke="#31313a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M23 31c3 3 7 4 10 1"/>
+      <path fill="none" stroke="#a8a1a7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45" d="M13 39 2 36m12 6L1 43m20-4 11-1m-10 5 12 4"/>
+    </g>
+    <circle cx="21" cy="101" r="2.2" fill="#d4bd90"/>
+  </g>
+</svg>

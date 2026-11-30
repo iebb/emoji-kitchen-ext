@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Vertical Traffic Light</title>
+  <rect width="56" height="114" x="35" y="7" fill="#44485b" rx="22"/>
+  <rect width="49" height="111" x="34" y="7" fill="#5c5b70" rx="22"/>
+  <path fill="none" stroke="#787689" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" d="M39 26q1-10 8-14m37 89q0 8-4 12"/>
+  <circle cx="60" cy="30" r="15" fill="#b8606c"/>
+  <circle cx="59.8" cy="29.2" r="12.2" fill="#e67c70"/>
+  <path fill="none" stroke="#f6a492" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M52 26q1-5 7-6"/>
+  <circle cx="60" cy="62" r="15" fill="#c6885f"/>
+  <circle cx="59.8" cy="61.2" r="12.2" fill="#efbd65"/>
+  <path fill="none" stroke="#ffe39a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M52 58q1-5 7-6"/>
+  <circle cx="60" cy="94" r="15" fill="#578982"/>
+  <circle cx="59.8" cy="93.2" r="12.2" fill="#83b78c"/>
+  <path fill="none" stroke="#b0d2a0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M52 90q1-5 7-6"/>
+  <path fill="none" stroke="#f7efab" stroke-linecap="round" stroke-linejoin="round" stroke-width=".707" d="M53.132 92.99q-.202-4.242 1.01-6.464.808-1.01 3.636 2.828 2.222-.808 4.646 0 3.03-3.434 3.636-2.424 1.212 2.02.404 5.858 2.222 3.434.202 7.07-1.818 2.424-6.666 2.424t-6.666-2.424q-1.818-3.232-.202-6.868"/>
+  <path fill="none" stroke="#f7efab" stroke-linecap="round" stroke-linejoin="round" stroke-width=".505" d="m54.344 88.344 2.424 2.02m8.686-1.818-2.222 1.818"/>
+  <path fill="#f7efab" d="M58.99 95.616q1.01-.808 2.02 0 .404.404-1.01 1.212-1.414-.808-1.01-1.212"/>
+  <path fill="none" stroke="#f7efab" stroke-linecap="round" stroke-linejoin="round" stroke-width=".545" d="M55.354 94.808q1.01-1.414 2.424-.202m4.444 0q1.212-1.414 2.424.202"/>
+  <path fill="none" stroke="#f7efab" stroke-linecap="round" stroke-linejoin="round" stroke-width=".525" d="M60 96.828v.808m-2.02 0q1.01 1.414 2.02 0 1.01 1.414 2.02 0"/>
+  <path fill="none" stroke="#f7efab" stroke-linecap="round" stroke-linejoin="round" stroke-width=".455" d="m54.344 96.828-2.424-.808m2.424 1.818-2.626.202m2.828.808-2.02.808m13.13-2.828 2.424-.808m-2.424 1.818 2.626.202m-2.828.808 2.02.808"/>
+  <path fill="none" stroke="#91bca2" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="m25 93-11-4m86 2 11-4"/>
+</svg>

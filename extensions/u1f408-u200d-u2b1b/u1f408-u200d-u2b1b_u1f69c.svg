@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Tractor</title>
+  <path fill="none" stroke="#65798a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.7" d="M106 112V43m-10 4v15q1 6 10 6t10-6V46"/>
+  <path fill="none" stroke="#879ca1" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" d="M106 48V37"/>
+  <path fill="#789179" d="M16 113q3-18 16-26l17-7h28l15 8q14 8 17 25Z"/>
+  <path fill="#ab9a71" d="M41 88h40l8 25H35Z"/>
+  <rect width="24" height="10" x="49" y="101" fill="#c2ad7e" rx="2"/>
+  <path fill="none" stroke="#e4b977" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" d="m41 91 8 6m31-6-7 6"/>
+  <path fill="#555460" d="M31.44 59.8q-.84-17.64 4.2-26.88 3.36-4.2 15.12 11.76 9.24-3.36 19.32 0Q82.68 30.4 85.2 34.6q5.04 8.4 1.68 24.36 9.24 14.28.84 29.4Q80.16 98.44 60 98.44T32.28 88.36q-7.56-13.44-.84-28.56"/>
+  <path fill="#d795a1" d="M36.48 40.48q5.88 1.68 10.08 8.4l-11.76 8.4Zm46.2.84 1.68 16.8-10.92-9.24ZM55.8 70.72q4.2-3.36 8.4 0 1.68 1.68-4.2 5.04-5.88-3.36-4.2-5.04"/>
+  <path fill="none" stroke="#f7d894" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.268" d="M40.68 67.36q4.2-5.88 10.08-.84m18.48 0q5.04-5.88 10.08.84"/>
+  <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.184" d="M60 75.76v3.36m-8.4 0q4.2 5.88 8.4 0 4.2 5.88 8.4 0"/>
+  <path fill="none" stroke="#b7acb9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.89" d="M36.48 75.76 26.4 72.4m10.08 7.56-10.92.84m11.76 3.36-8.4 3.36m54.6-11.76L93.6 72.4m-10.08 7.56 10.92.84m-11.76 3.36 8.4 3.36"/>
+  <path fill="#efc17c" d="M27 40q3-19 15-23 20-6 38 2 10 4 13 21Z"/>
+  <path fill="#bf8d69" d="M32 34q30-7 55 1l3 7H30Z"/>
+  <ellipse cx="60" cy="42" fill="#f4d394" rx="39" ry="7.5"/>
+  <path fill="none" stroke="#fbdfa3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M34 33q4-8 12-10"/>
+</svg>

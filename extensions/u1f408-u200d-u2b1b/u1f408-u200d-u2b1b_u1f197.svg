@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Ok Button</title>
+  <defs>
+    <g id="a">
+      <path fill="#5e5b70" d="M-34-5q-1-21 5-32 4-5 18 14 11-4 23 0 15-17 18-12 6 10 2 29 11 17 1 35-9 12-33 12t-33-12q-9-16-1-34"/>
+      <path fill="#ce8a9f" d="M-28-28q7 2 12 10L-30-8Zm55 1 2 20-13-11Z"/>
+      <path fill="#df96a5" d="M-5 8Q0 4 5 8q2 2-5 6-7-4-5-6"/>
+      <ellipse cx="-15.5" cy="2" fill="#f6cf8a" rx="5.3" ry="6.1"/>
+      <ellipse cx="15.5" cy="2" fill="#f6cf8a" rx="5.3" ry="6.1"/>
+      <ellipse cx="-15.5" cy="2.3" fill="#33314a" rx="1.8" ry="4.3"/>
+      <ellipse cx="15.5" cy="2.3" fill="#33314a" rx="1.8" ry="4.3"/>
+      <path fill="none" stroke="#33314a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M0 14v4m-10 0q5 7 10 0 5 7 10 0"/>
+    </g>
+  </defs>
+  <use xlink:href="#a" href="#a" transform="translate(26.5 33)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(39 33)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(14 48.1)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(51.5 48.1)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(14 63.2)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(51.5 63.2)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(14 78.3)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(51.5 78.3)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(26.5 93.4)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(39 93.4)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(75.7 33)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(113.2 33)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(75.7 48.1)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(100.7 48.1)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(75.7 63.2)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(88.2 63.2)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(75.7 78.3)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(100.7 78.3)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(75.7 93.4)scale(.145)"/>
+  <use xlink:href="#a" href="#a" transform="translate(113.2 93.4)scale(.145)"/>
+</svg>

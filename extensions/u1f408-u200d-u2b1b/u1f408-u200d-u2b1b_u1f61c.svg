@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+  <title>Black Cat × Winking Face With Tongue</title>
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <defs>
+    <clipPath id="a">
+      <path fill="#fff" d="M22 51c9-19 24-30 47-27 25 3 39 17 39 42 0 22-14 39-42 40-18 1-45-9-51-23-4-10 1-22 7-32"/>
+    </clipPath>
+  </defs>
+  <g transform="rotate(-17 96.732 43.41)scale(.8835)">
+    <path fill="#494953" d="M20 54c-7-22-4-44 1-46 7-1 20 13 32 25Zm89-1c8-20 4-43-3-45-7 1-17 14-30 26Z"/>
+    <path fill="#cb818d" d="M23 16q-3 15 4 29l16-10q-9-13-20-19m82 0q4 15-5 28l-14-9q9-14 19-19"/>
+    <path fill="#494953" d="M22 51c9-19 24-30 47-27 25 3 39 17 39 42 0 22-14 39-42 40-18 1-45-9-51-23-4-10 1-22 7-32"/>
+    <g clip-path="url(#a)">
+      <path fill="#2d2d37" d="M12 75c18 17 43 21 52 21 18 0 40-9 53-24l4 33-46 21H13Z"/>
+      <path fill="#5a5a64" d="M39 39q19-11 41-4c4 1 4 5 0 5-21-3-25-3-36 3-4 1-7-1-5-4"/>
+    </g>
+    <path fill="none" stroke="#aeb0b6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M35.96 78.64q-10.92-4.2-16.8-2.52m16.8 7.56q-10.08-.84-16.8 3.36m19.32.84q-7.56 2.52-10.92 5.88m60.48-15.12q10.08-4.2 16.8-2.52m-16.8 7.56q10.08-.84 16.8 3.36m-18.48.84q7.56 2.52 10.92 5.88"/>
+    <path fill="none" stroke="#f4c86b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.959" d="M35.51 64.21q8.56-10.7 14.98-4.28"/>
+    <g transform="matrix(-1.07 0 0 1.07 78 58)">
+      <ellipse fill="#fff0c3" rx="8.45" ry="9.1"/>
+      <ellipse fill="#f4c86b" rx="5.65" ry="6.5"/>
+      <ellipse cx=".8" cy=".3" fill="#211e2a" rx="3.2" ry="5.35"/>
+      <ellipse cx="-1" cy="-2.6" fill="#fff7e9" rx="1.6" ry="1.85"/>
+    </g>
+    <ellipse cx="32" cy="75" fill="#915f77" rx="8" ry="3.8"/>
+    <ellipse cx="95" cy="75" fill="#915f77" rx="8" ry="3.8"/>
+    <path fill="#251e2a" d="M46.5 83.6q17.6 6.6 33 0c-1.1 11-7.7 16.5-16.5 16.5-9.9 0-16.5-6.6-16.5-16.5"/>
+    <path fill="#f488a1" d="M67.4 91.3q6.6-4.4 12.1 0l2.2 9.9q2.2 7.7-5.5 7.7t-8.8-8.8Z"/>
+    <path fill="none" stroke="#c05d83" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.595" d="m74 93.5 2.2 8.8"/>
+    <path fill="#e999a0" d="M56 71c0-4 12-4 12 0 0 2-4 7-6 7s-6-5-6-7"/>
+  </g>
+  <path fill="none" stroke="#f0ba99" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.232" d="m106.617 35.692 1.289-2.707m1.282 4.47 2.574-1.826m-1.358 4.738 3.452.477"/>
+</svg>

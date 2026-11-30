@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Light bulb</title>
+  <path fill="#edb96c" d="M65 12c24 1 42 20 39 41-2 17-15 24-21 38H45c-4-15-16-25-18-39-3-23 16-41 38-40"/>
+  <path fill="#f8d397" d="M62 13c23 1 42 15 39 39-1 10-13 24-20 32H45c-4-14-16-24-16-39 1-19 14-32 33-32"/>
+  <path fill="none" stroke="#fff0c1" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7" d="M36 42q8-20 24-21"/>
+  <rect width="40" height="18" x="44" y="85" fill="#608c9f" rx="5"/>
+  <path fill="#7da6ad" d="M48 101h31q-3 17-15 17t-16-17"/>
+  <path fill="none" stroke="#b0c6be" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7" d="m46 93 34-3m-31 12 30-3"/>
+  <path fill="none" stroke="#32333f" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.9" d="M55 85q-2-11 15-15 23-3 14-17-5-6-12 1"/>
+  <path fill="none" stroke="#9e6665" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.9" d="M55 85q-2-11 15-15 23-3 14-17-5-6-12 1"/>
+  <path fill="#b87969" d="M40 56q-5-17 2-16l13 9 14-2q9-11 12-10l2 18q5 11-8 16-17 12-31 0-6-5-4-15"/>
+  <path fill="none" stroke="#f9cc9c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M47 60q4 4 8 0m8-2q4 4 8-1"/>
+  <path fill="none" stroke="#915b60" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" d="m52 74 2 13m17-13-2 13"/>
+  <path fill="none" stroke="#e7bc81" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" d="m18 44-7-3m10-7-6-6m91 4 9-6m-6 17 8-1"/>
+</svg>

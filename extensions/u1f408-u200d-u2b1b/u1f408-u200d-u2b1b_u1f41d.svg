@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Bee</title>
+  <g transform="translate(3 3)scale(.95313)">
+    <path fill="#a9c5c4" d="M29 58C9 50 5 28 14 20c10-10 32 5 40 22 8-14 26-20 39-14 13 7 9 22-3 28-13 8-41 8-61 2"/>
+    <path fill="none" stroke="#c5d8ca" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M17 27c11 2 25 11 30 21m14 0c10-10 21-14 28-13"/>
+    <path fill="#695d53" d="M93 95c8 0 16 0 22 8-6 8-14 4-21 0Z"/>
+    <path fill="#e6bb74" d="M15 78c2-25 18-38 44-39 29 0 49 12 50 36 3 23-14 38-45 40-26 1-51-12-49-37"/>
+    <defs>
+      <clipPath id="a">
+        <path fill="#e6bb74" d="M15 78c2-25 18-38 44-39 29 0 49 12 50 36 3 23-14 38-45 40-26 1-51-12-49-37"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#a)">
+      <path fill="#716551" d="M17 66c24 12 60 18 91-3l2 12c-30 21-67 16-94 5Zm3 27c24 15 59 15 86-2l-8 15c-21 12-48 13-71 0Z"/>
+    </g>
+    <path fill="none" stroke="#8a7461" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M41 54c-2-11-5-18-14-23m37 18c3-10 7-14 13-17"/>
+    <circle cx="27" cy="31" r="2.4" fill="#927860"/>
+    <circle cx="77" cy="32" r="2.4" fill="#927860"/>
+    <g transform="rotate(-6 540.272 -86.487)scale(.84)">
+      <path fill="#68606a" d="M20 25c-5-6-6-16-2-20 6 1 12 6 15 12 4-5 10-11 15-10 4 4 3 11 0 17Z"/>
+      <path fill="#be8b99" d="M19 9c5 1 8 5 10 8l-7 3Zm20 8 8-6v8l-6 3Z"/>
+      <path fill="#68606a" d="M7 33c6-2 8-7 13-12 9-8 25-6 31 4 10 13 2 27-11 31-13 5-25-1-29-11-7-2-10-7-4-12"/>
+      <path fill="#574f59" d="M10 42c8 8 17 13 31 11-10 7-24 5-31-5l-4-6Z"/>
+      <ellipse cx="10" cy="37" fill="#be8b99" rx="4.7" ry="2.9"/>
+      <path fill="none" stroke="#34333c" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 42c2 4 6 5 10 3"/>
+      <ellipse cx="27" cy="30" fill="#e7c983" rx="5" ry="4.7"/>
+      <ellipse cx="26" cy="30" fill="#30313a" rx="1.55" ry="3.74"/>
+      <ellipse cx="25" cy="28" fill="#f4e7bd" rx="1.15" ry="1.3"/>
+      <path fill="none" stroke="#a8a1a7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45" d="M13 39 2 36m12 6L1 43m20-4 11-1m-10 5 12 4"/>
+    </g>
+    <path fill="#d8b37c" d="M113 26.8c1.5 3.224 1.976 4.264 5.2 5.2-.62 1.144-4.16 1.924-5.2 5.2-.2-3.276-1.976-4.16-5.2-5.2.62-.936.8-1.976 5.2-5.2"/>
+  </g>
+</svg>

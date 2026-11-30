@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Floppy disk</title>
+  <path fill="#59667f" d="M24 17h68l15 14v71q0 8-8 8H30q-8 0-8-8V25q0-8 2-8"/>
+  <path fill="#7a89a1" d="M24 16h66l16 15v68q0 8-8 8H31q-8 0-8-9V24q0-8 1-8"/>
+  <rect width="48" height="27" x="37" y="17" fill="#b2c3c3" rx="3"/>
+  <rect width="10" height="17" x="67" y="21" fill="#5a667a" rx="1"/>
+  <rect width="57" height="38" x="34" y="61" fill="#e8ddc4" rx="3"/>
+  <rect width="57" height="12" x="34" y="87" fill="#8aacc2" rx="2"/>
+  <path fill="none" stroke="#a7b0ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M39 67h12m23 0h11"/>
+  <path fill="none" stroke="#32333f" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" d="M85 80q18-10 22-20 4-8-5-11"/>
+  <path fill="none" stroke="#45444f" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" d="M85 80q18-10 22-20 4-8-5-11"/>
+  <g transform="rotate(-3 1424.879 -1147.342)scale(.64)">
+    <path fill="#45444f" d="M-21 4q-8-13-7-32l1-5q4-1 19 15 8-1 16 0 15-15 19-15l1 5q1 18-7 33Z"/>
+    <path fill="#d48c9f" d="M-22-28q1-2 10 11l-10 7-3-14q0-4 3-4m44 0q-1-2-10 11l10 7 3-14q0-4-3-4"/>
+    <path fill="#45444f" d="M-25-6c1-9 12-14 25-14s24 5 26 16q5 6 3 13C26 21 12 24 0 24s-26-3-29-15q-2-7 4-15"/>
+    <path fill="#32333f" d="M-28 10q9 13 28 13t28-13Q24 25 0 26q-24-1-28-16"/>
+    <path fill="none" stroke="#efd29b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M-16 1q5-4 10 0"/>
+    <ellipse cx="10" cy="-1" fill="#efd29b" rx="4.5" ry="5.2"/>
+    <ellipse cx="11" fill="#262532" rx="1.7" ry="3.6"/>
+    <path fill="#d48c9f" d="M-4 6c1-3 8-3 8 0-1 2-2 4-4 4s-4-2-4-4"/>
+    <path fill="none" stroke="#d1bfc4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M-7 12q5 4 7 0 3 4 7 0"/>
+    <path fill="none" stroke="#aaa0ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m-18 8-15-5m15 8-15 1m16 3-11 5M18 8l15-5m-15 8 15 1m-16 3 11 5"/>
+  </g>
+  <g transform="rotate(-8 674.18 -290.566)">
+    <ellipse fill="#45444f" rx="7.5" ry="4"/>
+    <path fill="none" stroke="#83808b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M-1.667 3V1m3.334 2V1"/>
+  </g>
+  <g transform="rotate(10 -481.567 485.557)">
+    <ellipse fill="#45444f" rx="7.5" ry="4"/>
+    <path fill="none" stroke="#83808b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M-1.667 3V1m3.334 2V1"/>
+  </g>
+</svg>

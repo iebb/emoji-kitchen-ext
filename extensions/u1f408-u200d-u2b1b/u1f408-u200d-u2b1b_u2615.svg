@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Hot Beverage</title>
+  <g transform="matrix(.94 0 0 .94 3 6)">
+    <ellipse cx="59" cy="103" fill="#8ca4ae" rx="50" ry="13"/>
+    <ellipse cx="59" cy="100" fill="#d5d9d5" rx="49" ry="11"/>
+    <ellipse cx="59" cy="98" fill="#f3e9da" rx="43" ry="8"/>
+    <path fill="none" stroke="#2b2a35" stroke-linecap="round" stroke-linejoin="round" stroke-width="12" d="M88 53q30-15 32 9 0 15-25 21"/>
+    <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.4" d="M92 53q21-7 22 5 1 11-17 17"/>
+    <path fill="#2b2a35" d="M20 51c7-12 55-14 79-3-2 14-4 29-7 38-6 14-15 19-36 20-20-1-31-8-34-23-2-7-3-17-2-32"/>
+    <path fill="#3f3e4b" d="M21 49c7-12 53-13 77-2-2 14-4 29-7 37-5 16-18 18-35 19-19-1-31-7-34-22-1-7-3-17-1-32"/>
+    <ellipse cx="58" cy="49" fill="#73666c" rx="38" ry="13"/>
+    <ellipse cx="58" cy="48" fill="#704c40" rx="34" ry="10"/>
+    <ellipse cx="59" cy="46" fill="#ac7756" rx="27" ry="7"/>
+    <ellipse cx="57" cy="46" fill="#d5a978" rx="17" ry="4"/>
+    <path fill="#f3d4a4" d="M44 48q10-8 18-4 12-2 10 4-6 5-15 5-8-2-13-5"/>
+    <path fill="#3f3e4b" d="M33.785 69.98c-4.15-9.574-4.413-20.151-2.013-23.011 2.515-1.545 14.44 6.024 18.36 12.969Zm25.609-10.19c3.428-6.262 12.427-16.988 15.172-15.903 4.718.913 5.58 10.775 3.156 20.925Z"/>
+    <path fill="#d19aa3" d="M35.125 62.576c-1.66-3.83-2.663-7.717-1.578-10.462 4.118 1.627 9.065 5.17 11.44 9.6Zm28.33-1.816c2.227-4.833 6.426-9.838 10.256-11.498 2.145 1.8 1.29 7.175.206 9.92Z"/>
+    <path fill="none" stroke="#aeb3ae" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.122" d="m41.223 79.268-9.435-1.825m9.723 5.112-8.49 1.406m9.32.51-6.945 3.92m36.071-11.77 8.975-3.434m-8.687 6.722 8.605-.09m-9.09 2.12 7.52 2.655"/>
+    <path fill="none" stroke="#f9cf7d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.98" d="M43.335 73.12q4.348 4.258 7.89-.69m9.205-.805q4.347 4.257 7.89-.69"/>
+    <path fill="#d19aa3" d="M53.058 78.233q3.115-2.26 6.575-.576c-.485 2.03-1.685 3.46-3 3.575s-2.745-1.085-3.575-3"/>
+    <path fill="none" stroke="#25232e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.914" d="m56.575 80.575.23 2.63q-2.227 4.832-5.745 2.49m5.745-2.49q3.033 4.372 6.09 1.455"/>
+    <path fill="#3f3e4b" d="m25 60-7-8 17 4Zm54-5 17-9-3 17Z"/>
+    <path fill="#d9bcaa" d="M56 37c-10-3-12-9-5-13 6-5 7-9 1-14 9-2 16 6 11 12-4 7-6 10-1 14Z"/>
+    <path fill="#edd3ba" d="M72 32c-3-7 3-10 6-11 4-2 4-5 3-8 5 1 6 8 0 11-4 3-6 5-5 8Z"/>
+    <path fill="#eac483" d="M103 26.1q.49 3.92 4.9 4.9-3.92.49-4.9 4.9-.49-3.92-4.9-4.9 3.92-.49 4.9-4.9"/>
+  </g>
+</svg>

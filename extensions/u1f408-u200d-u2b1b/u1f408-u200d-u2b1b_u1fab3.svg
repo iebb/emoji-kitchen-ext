@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Cockroach</title>
+  <path fill="none" stroke="#9c7d74" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.574" d="M48.75 49.703 29.688 39.22 15.39 44.937m34.312 13.344-22.875 3.813-12.39 12.39m38.125-4.765-18.11 15.25-6.672 14.297m54.33-49.563 20.97-11.437 11.437 3.812M83.062 58.281 104.985 64l8.579 11.438m-33.36-4.766 18.11 13.344 4.765 17.156"/>
+  <path fill="#a48477" d="M42.078 63.047c0-16.203 8.578-27.64 22.875-27.64 17.156 0 26.688 14.296 28.594 34.312 1.906 19.062-7.625 41.937-25.734 44.797-18.11 1.906-23.829-27.641-25.735-51.47"/>
+  <path fill="#c19b85" d="M46.844 65.906C45.89 51.61 53.516 40.172 65.906 39.22c13.344 0 23.828 15.25 24.781 31.453.954 17.156-7.624 39.078-20.968 41.937-14.297-1.906-22.875-31.453-22.875-46.703"/>
+  <path fill="none" stroke="#9c7d78" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.002" d="M64.953 62.094c1.906 15.25 5.719 37.172 4.766 47.656M49.703 69.719c5.719 3.812 8.578 8.578 10.484 13.344m-4.765-5.72C60.188 81.157 64 87.829 65.906 93.548M84.97 68.766c-6.673 5.718-11.44 10.484-11.44 17.156m9.531-6.672c-3.812 5.719-6.671 10.484-6.671 13.344"/>
+  <path fill="none" stroke="#9b7c72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.478" d="M56.375 43.031c-3.812-12.39-14.297-21.922-25.734-30.5m38.125 27.64c1.906-11.437 11.437-21.921 20.968-26.687"/>
+  <g transform="rotate(6 -333.99 438.292)scale(.64813)">
+    <path fill="#50535c" d="M8 22C5 16 5 7 8 2c3-3 13 6 19 13 5-2 10-3 16-1 5-7 14-11 17-9 4 4 1 15-3 21l-5 4H15Z"/>
+    <path fill="#be8b99" d="M10 8c4 2 9 6 12 10l-9 4c-2-5-3-9-3-14m40 12c3-4 6-7 9-8 0 4-1 9-4 12Z"/>
+    <path fill="#50535c" d="M7 32c0-12 11-22 27-22 17 0 29 12 28 27-1 13-13 21-29 21C18 58 7 47 7 32"/>
+    <path fill="#3d404a" d="M8 38c6 11 17 15 28 15 12 1 19-4 25-10-4 9-14 15-28 15-13 0-23-9-25-20"/>
+    <path fill="none" stroke="#a7a0a5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.47" d="M13 38 2 34m11 7L1 42m12 2-8 4m51-10 11-3m-11 6 12 1m-13 2 9 4"/>
+    <ellipse cx="22" cy="32" fill="#ddc27d" rx="4.8" ry="3.3"/>
+    <ellipse cx="22" cy="32" fill="#33333e" rx="1.15" ry="2.8"/>
+    <ellipse cx="46" cy="32" fill="#ddc27d" rx="4.8" ry="3.3"/>
+    <ellipse cx="46" cy="32" fill="#33333e" rx="1.15" ry="2.8"/>
+    <path fill="none" stroke="#35333b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m17 29 11 3m12 0 12-3"/>
+    <path fill="#be8b99" d="M30 38c2-2 7-2 9 0 0 2-2 4-5 4z"/>
+    <path fill="none" stroke="#32323a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55" d="M34 42c-1 4-4 5-7 3m7-3c1 3 4 5 7 3"/>
+  </g>
+</svg>

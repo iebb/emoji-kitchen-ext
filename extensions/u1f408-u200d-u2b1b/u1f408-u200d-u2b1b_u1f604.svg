@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+  <title>Black Cat × Grinning Face With Smiling Eyes</title>
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <defs>
+    <clipPath id="a">
+      <path fill="#fff" d="M16 70c0-20 8-28 15-34 17-13 46-13 64-1q17 11 17 34 0 19-17 28c-18 9-46 9-67-2-8-5-12-13-12-25"/>
+    </clipPath>
+  </defs>
+  <g transform="rotate(-11 106.96 39.385)scale(.9021)">
+    <path fill="#494953" d="M23 51c-8-16-6-39-1-39 7 0 22 14 32 24Zm81 1c7-15 6-37 0-41-7-3-19 13-29 25Z"/>
+    <path fill="#cb818d" d="M24 19q-3 13 3 25l17-9Q34 25 24 19m77-1q4 13 0 26l-17-9q8-11 17-17"/>
+    <path fill="#494953" d="M16 70c0-20 8-28 15-34 17-13 46-13 64-1q17 11 17 34 0 19-17 28c-18 9-46 9-67-2-8-5-12-13-12-25"/>
+    <g clip-path="url(#a)">
+      <path fill="#2d2d37" d="M12 75c18 17 43 21 52 21 18 0 40-9 53-24l4 33-46 21H13Z"/>
+      <path fill="#5a5a64" d="M39 39q19-11 41-4c4 1 4 5 0 5-21-3-25-3-36 3-4 1-7-1-5-4"/>
+    </g>
+    <path fill="none" stroke="#aeb0b6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M37.96 75.64q-10.92-4.2-16.8-2.52m16.8 7.56q-10.08-.84-16.8 3.36m19.32.84q-7.56 2.52-10.92 5.88m60.48-15.12q10.08-4.2 16.8-2.52m-16.8 7.56q10.08-.84 16.8 3.36m-18.48.84q7.56 2.52 10.92 5.88"/>
+    <path fill="none" stroke="#f4c86b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7" d="M38 63q7-10 14 0m39 0q-7-10-14 0"/>
+    <ellipse cx="32" cy="75" fill="#915f77" rx="8" ry="3.8"/>
+    <ellipse cx="95" cy="75" fill="#915f77" rx="8" ry="3.8"/>
+    <path fill="#201c24" d="M45.3 76.3q18.7 9.9 37.4 0c-2.2 15.4-8.8 22-18.7 22-12.1 0-17.6-7.7-18.7-22"/>
+    <path fill="#fff4ec" d="M49.7 78.5q14.3 6.6 28.6 0l-2.2 6.6q-12.1 5.5-24.2 0Z"/>
+    <path fill="#f488a1" d="M55.2 95q8.8-8.8 17.6 0-9.9 6.6-17.6 0"/>
+    <path fill="#e999a0" d="M58 68c0-4 12-4 12 0 0 2-4 7-6 7s-6-5-6-7"/>
+  </g>
+</svg>

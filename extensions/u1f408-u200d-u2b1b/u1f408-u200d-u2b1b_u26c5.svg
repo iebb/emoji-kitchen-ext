@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Sun Behind Cloud</title>
+  <path fill="#f3b15c" d="M22.58 52.76 9 47l13.58-5.76Zm.93-14.98L14.63 26l14.64 1.8Zm8.29-12.51L30 10.63l11.78 8.88Zm13.44-6.69L51 5l5.76 13.58Zm14.98.93L72 10.63l-1.8 14.64Zm12.51 8.29L87.37 26l-8.88 11.78Zm6.69 13.44L93 47l-13.58 5.76Zm-.93 14.98L87.37 68l-14.64-1.8ZM70.2 68.73 72 83.37l-11.78-8.88Z"/>
+  <circle cx="51" cy="47" r="31" fill="#ffd67d"/>
+  <path fill="#656071" d="M31.28 43.1q-.58-12.18 2.9-18.56 2.32-2.9 10.44 8.12 6.38-2.32 13.34 0 8.7-9.86 10.44-6.96 3.48 5.8 1.16 16.82 6.38 9.86.58 20.3-5.22 6.96-19.14 6.96t-19.14-6.96q-5.22-9.28-.58-19.72"/>
+  <path fill="#d995a0" d="M34.76 29.76q4.06 1.16 6.96 5.8l-8.12 5.8Zm31.9.58 1.16 11.6-7.54-6.38ZM48.1 50.64q2.9-2.32 5.8 0 1.16 1.16-2.9 3.48-4.06-2.32-2.9-3.48"/>
+  <path fill="none" stroke="#fee29b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.566" d="M37.66 48.32q2.9-4.06 6.96-.58m12.76 0q3.48-4.06 6.96.58"/>
+  <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.508" d="M51 54.12v2.32m-5.8 0q2.9 4.06 5.8 0 2.9 4.06 5.8 0"/>
+  <path fill="none" stroke="#ddd3c5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.305" d="M34.76 54.12 27.8 51.8m6.96 5.22-7.54.58m8.12 2.32-5.8 2.32m37.7-8.12 6.96-2.32m-6.96 5.22 7.54.58m-8.12 2.32 5.8 2.32"/>
+  <path fill="#b6ccd7" d="M17 88q4-15 22-16 6-19 25-21 20-2 32 19 18-4 24 9 6 12-5 22-8 6-21 6H36q-16 0-21-8-3-5 2-11"/>
+  <path fill="#dce8eb" d="M17 86q4-13 22-14 6-22 25-23 20-2 31 18 18-3 24 9 6 10-8 19-9 4-21 4H36q-16 0-21-8-1-3 2-5"/>
+  <path fill="none" stroke="#eef0e9" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" d="M40 72q4-12 13-13"/>
+</svg>

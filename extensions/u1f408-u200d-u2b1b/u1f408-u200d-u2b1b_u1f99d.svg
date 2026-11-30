@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Raccoon</title>
+  <g transform="translate(3 3)scale(.95313)">
+    <path fill="#858793" d="M86 81c13-15 24-28 36-28 11 12-1 30-22 39Z"/>
+    <path fill="#4f5567" d="M98 65c8 0 13 4 17 9l-6 7-14-12Zm12-8c5 1 10 3 13 6l1-6-2-4-7 1Z"/>
+    <path fill="#7894a4" d="M16 37c5-12 17-23 27-26l70 13 6 14c-30 7-68 6-103-1"/>
+    <path fill="none" stroke="#abc1bd" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M25 34c24 1 47 4 83-1M41 15l15 4"/>
+    <g transform="rotate(-5 393.412 -338.508)scale(.93)">
+      <path fill="#737382" d="M8 22C5 16 5 7 8 2c3-3 13 6 19 13 5-2 10-3 16-1 5-7 14-11 17-9 4 4 1 15-3 21l-5 4H15Z"/>
+      <path fill="#be8b99" d="M10 8c4 2 9 6 12 10l-9 4c-2-5-3-9-3-14m40 12c3-4 6-7 9-8 0 4-1 9-4 12Z"/>
+      <path fill="#737382" d="M7 32c0-12 11-22 27-22 17 0 29 12 28 27-1 13-13 21-29 21C18 58 7 47 7 32"/>
+      <path fill="#3d404a" d="M8 38c6 11 17 15 28 15 12 1 19-4 25-10-4 9-14 15-28 15-13 0-23-9-25-20"/>
+      <path fill="none" stroke="#a7a0a5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.47" d="M13 38 2 34m11 7L1 42m12 2-8 4m51-10 11-3m-11 6 12 1m-13 2 9 4"/>
+      <ellipse cx="22" cy="32" fill="#ddc27d" rx="4.1" ry="4.5"/>
+      <ellipse cx="22" cy="32" fill="#33333e" rx="1.1" ry="3.6"/>
+      <ellipse cx="21.2" cy="30.7" fill="#f6ecd1" rx="1.02" ry="1.25"/>
+      <ellipse cx="46" cy="32" fill="#ddc27d" rx="4.1" ry="4.5"/>
+      <ellipse cx="46" cy="32" fill="#33333e" rx="1.1" ry="3.6"/>
+      <ellipse cx="45.2" cy="30.7" fill="#f6ecd1" rx="1.02" ry="1.25"/>
+      <path fill="#be8b99" d="M30 38c2-2 7-2 9 0 0 2-2 4-5 4z"/>
+      <path fill="none" stroke="#32323a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55" d="M34 42c-1 4-4 5-7 3m7-3c1 3 4 5 7 3"/>
+    </g>
+    <path fill="none" stroke="#4f4d60" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M46 64c5-3 11-3 16 0m10-2c4-2 10-3 13-2"/>
+    <path fill="#8399a6" d="M18 81c0-12 18-17 45-17 26 0 44 4 44 17l-7 31c-3 6-18 10-37 10-19 1-36-5-38-11Z"/>
+    <path fill="#a2afb1" d="M23 90c24 8 57 7 80-2l-3 9c-24 9-52 9-75 1Z"/>
+    <path fill="none" stroke="#758b99" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m38 104 3 11m22-8v13m22-14-3 11"/>
+    <ellipse cx="42" cy="88" fill="#788b9a" rx="7.5" ry="4.6"/>
+    <ellipse cx="78" cy="88" fill="#788b9a" rx="7.1" ry="4.55"/>
+  </g>
+</svg>

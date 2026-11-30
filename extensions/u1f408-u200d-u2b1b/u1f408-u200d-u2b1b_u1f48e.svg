@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Gem stone</title>
+  <defs>
+    <clipPath id="a">
+      <path d="m24 45-1-26q2-6 8-2l17 11 31-1 20-13q5 0 6 7l-2 26 7 20-26 33-22 14-22-14-24-32Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#a)">
+    <path fill="#577891" d="m24 45-1-26q2-6 8-2l17 11 31-1 20-13q5 0 6 7l-2 26 7 20-26 33-22 14-22-14-24-32Z"/>
+    <path fill="#94b4bf" d="m0 63 30-46 30 10-15 51Zm43 15 17-51 21-1-10 48Zm22-3 16-50 42 27-14 17Zm-20 4-11 29 29 10 9-44Z"/>
+    <path fill="#425970" d="m44 78 16-51 9 48Zm24-3 41-7-22 39-24 11ZM0 66l45 12-21 36Z"/>
+    <path fill="#638fa3" d="m35 19 12 13-13 11Zm58 3 12-7-2 23ZM41 79l-9 30 28 5Z"/>
+  </g>
+  <ellipse cx="47" cy="58" fill="#e7cf9c" rx="5" ry="6"/>
+  <ellipse cx="79" cy="59" fill="#e7cf9c" rx="5" ry="6"/>
+  <ellipse cx="47" cy="58" fill="#35445a" rx="2" ry="4.5"/>
+  <ellipse cx="79" cy="59" fill="#35445a" rx="2" ry="4.5"/>
+  <path fill="#d0a3b4" d="M58 72q6-7 12 0-5 8-12 0"/>
+  <path fill="none" stroke="#b6c5c8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M53 79q5 5 11 1 5 4 10-1m-46-8-13-5m13 10-12 1m82-6 11-5M98 76l13 1"/>
+  <path fill="#dbdabc" d="M112 21c1.12 5.6 2.4 6.88 8 8-5.6 1.12-6.88 2.4-8 8-1.12-5.6-2.4-6.88-8-8 5.6-1.12 6.88-2.4 8-8"/>
+  <path fill="#bacece" d="M14 32c.84 4.2 1.8 5.16 6 6-4.2.84-5.16 1.8-6 6-.84-4.2-1.8-5.16-6-6 4.2-.84 5.16-1.8 6-6"/>
+</svg>

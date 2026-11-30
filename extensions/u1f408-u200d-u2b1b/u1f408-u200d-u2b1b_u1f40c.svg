@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Snail</title>
+  <g transform="translate(3 3)scale(.95313)">
+    <path fill="#5a5967" d="M7 96C5 81 20 69 42 74c17 3 38 3 64 6 13 1 18 14 10 23-12 13-92 15-107 1Z"/>
+    <path fill="#72727a" d="M13 97c29 9 66 7 103-2-1 11-17 16-53 18-25 1-47-1-50-16"/>
+    <path fill="#bd899c" d="M41 66c-6-29 13-49 37-50 28 1 46 20 44 44s-23 44-48 42c-19-2-31-17-33-36"/>
+    <path fill="#d2a2ac" d="M46 56c1-21 17-37 37-37 19 3 35 15 36 32 2 20-11 37-33 43-17 4-39-13-40-38"/>
+    <path fill="none" stroke="#956e91" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.3" d="M66 78c14 11 35 0 38-15 4-17-11-31-24-27-16 5-20 26-9 32 9 5 18-1 16-6"/>
+    <path fill="none" stroke="#6e6e78" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M18 68c-3-11-5-21-10-25m27 20q4.5-15 12-18"/>
+    <circle cx="8" cy="43" r="3" fill="#aaa2aa"/>
+    <circle cx="47" cy="45" r="3" fill="#aaa2aa"/>
+    <g transform="rotate(-1 2982.305 -317.766)scale(.76)">
+      <path fill="#50535c" d="M20 25c-5-6-6-16-2-20 6 1 12 6 15 12 4-5 10-11 15-10 4 4 3 11 0 17Z"/>
+      <path fill="#be8b99" d="M19 9c5 1 8 5 10 8l-7 3Zm20 8 8-6v8l-6 3Z"/>
+      <path fill="#50535c" d="M7 33c6-2 8-7 13-12 9-8 25-6 31 4 10 13 2 27-11 31-13 5-25-1-29-11-7-2-10-7-4-12"/>
+      <path fill="#3d404a" d="M10 42c8 8 17 13 31 11-10 7-24 5-31-5l-4-6Z"/>
+      <ellipse cx="10" cy="37" fill="#be8b99" rx="4.7" ry="2.9"/>
+      <path fill="none" stroke="#34333c" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 42c2 4 6 5 10 3"/>
+      <ellipse cx="27" cy="30" fill="#ddc27d" rx="5" ry="4.7"/>
+      <ellipse cx="26" cy="30" fill="#30313a" rx="1.55" ry="3.74"/>
+      <ellipse cx="25" cy="28" fill="#f4e7bd" rx="1.15" ry="1.3"/>
+      <path fill="none" stroke="#a8a1a7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45" d="M13 39 2 36m12 6L1 43m20-4 11-1m-10 5 12 4"/>
+    </g>
+  </g>
+</svg>

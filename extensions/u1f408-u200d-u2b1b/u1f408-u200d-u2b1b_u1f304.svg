@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Sunrise Over Mountains</title>
+  <defs>
+    <clipPath id="a">
+      <rect width="114" height="114" x="7" y="7" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#a)">
+    <defs>
+      <linearGradient id="b" x2="0" y2="1">
+        <stop stop-color="#86649d"/>
+        <stop offset=".53" stop-color="#e88372"/>
+        <stop offset="1" stop-color="#ffbf72"/>
+      </linearGradient>
+    </defs>
+    <rect width="114" height="114" x="7" y="7" fill="url(#b)" rx="0"/>
+    <path fill="#f9a86a" d="M64 81 3 31l11 2Zm0 0L20 6l11 2Zm0 0L50 6l11 2Zm0 0 9-75 11 2Zm0 0L98 6l11 2Zm0 0 51-53 11 2Z"/>
+    <circle cx="64" cy="69" r="28" fill="#ffd078"/>
+    <path fill="#6b5364" d="M45.83 65.475q-.505-10.605 2.525-16.16 2.02-2.525 9.09 7.07 5.555-2.02 11.615 0 7.575-8.585 9.09-6.06 3.03 5.05 1.01 14.645 5.555 8.585.505 17.675-4.545 6.06-16.665 6.06t-16.665-6.06q-4.545-8.08-.505-17.17"/>
+    <path fill="#e5a295" d="M48.86 53.86q3.535 1.01 6.06 5.05l-7.07 5.05Zm27.775.505 1.01 10.1-6.565-5.555ZM60.475 72.04q2.525-2.02 5.05 0 1.01 1.01-2.525 3.03-3.535-2.02-2.525-3.03"/>
+    <path fill="none" stroke="#f8ce7d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.364" d="M51.385 70.02q2.525-3.535 6.06-.505m11.11 0q3.03-3.535 6.06.505"/>
+    <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.313" d="M63 75.07v2.02m-5.05 0q2.525 3.535 5.05 0 2.525 3.535 5.05 0"/>
+    <path fill="none" stroke="#cf9d8c" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.136" d="m48.86 75.07-6.06-2.02m6.06 4.545-6.565.505m7.07 2.02-5.05 2.02m32.825-7.07 6.06-2.02m-6.06 4.545 6.565.505m-7.07 2.02 5.05 2.02"/>
+    <path fill="#68435b" d="m0 98 27-32q5-5 9 0l25 27 17-16 19-22 31 33v40H0Z"/>
+    <path fill="#a55c68" d="m0 111 27-39 5-4 15 24 20 20 14-17 18-38 29 38v30H0Z"/>
+    <path fill="#4a354e" d="m0 123 37-35 20 23 16-6 13 13 23-14 19 2v22H0Z"/>
+  </g>
+</svg>

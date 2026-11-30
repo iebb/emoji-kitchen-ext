@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Taxi</title>
+  <path fill="#efb757" d="m19 52 16-21h58l16 21 10 18-4 31H13L9 73Z"/>
+  <path fill="#e5a958" d="m37 33-9-10q-4-9 4-9 13 3 23 17m22 0q11-13 21-17 8-2 5 7l-9 13Z"/>
+  <path fill="#f5c766" d="M20 54h85l13 16-5 25H15L9 72Z"/>
+  <path fill="#d99a57" d="M17 80q47 6 95 0l-1 17H18Z"/>
+  <path fill="#9bc5cc" d="m25 53 14-18h51l13 18Z"/>
+  <path fill="#b9d8d8" d="m29 52 11-13h47l8 13Z"/>
+  <rect width="34" height="12" x="48" y="22" fill="#f7db86" rx="3"/>
+  <path fill="none" stroke="#fff3ba" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M53 26h24"/>
+  <rect width="8.5" height="4" x="28" y="87" fill="#5d4b64" rx=".2"/>
+  <rect width="8.5" height="4" x="37" y="91" fill="#5d4b64" rx=".2"/>
+  <rect width="8.5" height="4" x="46" y="87" fill="#5d4b64" rx=".2"/>
+  <rect width="8.5" height="4" x="55" y="91" fill="#5d4b64" rx=".2"/>
+  <rect width="8.5" height="4" x="64" y="87" fill="#5d4b64" rx=".2"/>
+  <rect width="8.5" height="4" x="73" y="91" fill="#5d4b64" rx=".2"/>
+  <rect width="8.5" height="4" x="82" y="87" fill="#5d4b64" rx=".2"/>
+  <rect width="8.5" height="4" x="91" y="91" fill="#5d4b64" rx=".2"/>
+  <g transform="matrix(.64 0 0 .64 65 66)">
+    <path fill="#cc8c73" d="M-5 8Q0 4 5 8q2 2-5 6-7-4-5-6"/>
+    <ellipse cx="-15.5" cy="2" fill="#fff0aa" rx="5.3" ry="6.1"/>
+    <ellipse cx="15.5" cy="2" fill="#fff0aa" rx="5.3" ry="6.1"/>
+    <ellipse cx="-15.5" cy="2.3" fill="#655064" rx="1.8" ry="4.3"/>
+    <ellipse cx="15.5" cy="2.3" fill="#655064" rx="1.8" ry="4.3"/>
+    <path fill="none" stroke="#655064" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M0 14v4m-10 0q5 7 10 0 5 7 10 0"/>
+  </g>
+  <rect width="17" height="16" x="16" y="92" fill="#554b62" rx="3"/>
+  <rect width="17" height="16" x="95" y="92" fill="#554b62" rx="3"/>
+  <path fill="none" stroke="#886263" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="m27 75-13-3m13 8-11 2m86-7 11-3m-11 8 11 2"/>
+</svg>

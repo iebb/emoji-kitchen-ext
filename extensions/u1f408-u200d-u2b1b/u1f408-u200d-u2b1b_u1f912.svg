@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Face with Thermometer</title>
+  <path fill="#bc9a9b" d="M18 75q30-13 59-6 32-5 43 9l-1 21q-2 16-19 17l-73 1q-17-3-19-18Z"/>
+  <path fill="#9b808f" d="M12 89q54 10 107-3l-1 15q0 15-17 15l-74 1q-17-3-19-18Z"/>
+  <path fill="none" stroke="#d4aaa4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 100q12 7 28 6m11 3q23 2 44-6"/>
+  <g transform="rotate(-6 376.582 -66.365)scale(.62)">
+    <path fill="#5a444e" d="M24 54q-9-8-4-27 0-6 5-3l23 18q14-5 32-1l23-18q5-3 6 3 4 17-5 28 17 17 13 36-6 21-53 23-44-1-53-21-5-17 13-38"/>
+    <path fill="#3e323e" d="M12 89q25 16 57 16 33 2 48-18-4 24-52 26-43-1-53-24"/>
+    <path fill="#c18590" d="m24 30 18 15q-11 1-17 6Zm80-3L87 44q10 2 16 6Z"/>
+    <path fill="#79616b" d="M30 79q7-9 28-7 6-4 14 0 20-4 29 10 1 12-15 19-18 8-40 0-14-5-16-22"/>
+    <path fill="#e3c5c7" d="M24.656 76.875c-.031 0-3.591 0-6.017-.069-2.436-.068-4.704-.137-4.704-.137s-1.123-.03-1.123-1.058c0-1.039 1.165-.99 1.165-.99s2.279.069 4.725.137c2.394.069 5.922.069 5.954.069.609 0 1.103.46 1.103 1.029s-.494 1.019-1.103 1.019m-10.657 6.223s-1.04.265-1.271-.794c-.231-1.068.798-1.215.798-1.215s3.014-.833 5.093-1.245c2.058-.411 6.342-1.166 6.384-1.176.598-.107 1.176.265 1.291.824.116.558-.284 1.097-.882 1.205-.042.01-4.294.764-6.331 1.166-2.069.402-5.082 1.235-5.082 1.235m91.345-7.223c.032 0 3.591 0 6.017-.069 2.435-.068 4.703-.137 4.703-.137s1.124-.03 1.124-1.058c0-1.039-1.165-.99-1.165-.99s-2.279.069-4.725.137c-2.394.069-5.922.069-5.954.069-.609 0-1.102.46-1.102 1.029s.493 1.019 1.102 1.019m10.658 6.223s1.039.265 1.27-.794c.231-1.068-.798-1.215-.798-1.215s-3.014-.833-5.093-1.245c-2.058-.411-6.342-1.166-6.384-1.176-.598-.107-1.176.265-1.291.824-.116.558.283 1.097.882 1.205.042.01 4.295.764 6.332 1.166 2.068.402 5.081 1.235 5.081 1.235"/>
+    <path fill="none" stroke="#cfbecca" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M36.062 60.635q6.624 7.357 13.98.733m28.915 1q7.357 6.624 13.981-.733"/>
+    <path fill="none" stroke="#d7b1bb" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M36 52q7 0 13-7m30 2q6 6 14 6"/>
+    <path fill="#f0a2a8" d="M59 74q6-3 11.7-.2 1.3 1.2-.6 3.4L66.3 81q-1.3 1-2.6 0l-4.1-4q-1.6-2-.6-3"/>
+    <path fill="none" stroke="#292630" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M56.2 92.2q8.8-8 17.6 0"/>
+    <ellipse cx="31" cy="81" fill="#c6879c" rx="7" ry="3.6" transform="rotate(11 31 81)"/>
+    <ellipse cx="99" cy="81" fill="#c6879c" rx="7" ry="3.6" transform="rotate(-9 99 81)"/>
+  </g>
+  <path fill="#88a4c9" d="M60 73q20-8 47-3 14 4 14 23-2 9-11 11-18 0-32-3-13-4-19 1Z"/>
+  <path fill="#687ea8" d="M60 98q21-3 39 1 14 1 20-5-2 10-10 10-17 0-31-3-13-4-19 1Z"/>
+  <path fill="none" stroke="#a8bad3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" d="M72 78q16-5 34 2m-34 7q12-3 37 3"/>
+  <path fill="none" stroke="#eceded" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.1" d="m44 90 26 9"/>
+  <path fill="none" stroke="#b3b4bb" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25" d="m44 90 26 9"/>
+  <path fill="none" stroke="#df6e86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.15" d="m55 94 15 5"/>
+  <ellipse cx="70" cy="99" fill="#df6e86" rx="4.4" ry="3.8" transform="rotate(18 70 99)"/>
+  <path fill="none" stroke="#9a9dab" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.15" d="m53 92-1 3m6-1-1 2"/>
+  <path fill="#cda0b2" d="m75 40.3 1.11 2.59 2.59.37-1.85 1.85.444 2.59L75 46.22l-2.294 1.48.444-2.59-1.85-1.85 2.59-.37Z"/>
+</svg>

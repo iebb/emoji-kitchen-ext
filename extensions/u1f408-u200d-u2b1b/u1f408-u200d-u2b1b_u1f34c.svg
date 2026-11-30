@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Banana</title>
+  <g transform="translate(3 7)scale(.935)">
+    <path fill="#ce902a" d="M33 90c5-6 16-7 28-1 13 3 26 3 39-5 7-4 10 0 9 5-5 20-24 31-42 28-24-2-38-16-34-27"/>
+    <path fill="#ffce40" d="M34 86c4-6 14-8 26-3 13 4 26 3 39-4 8-4 11 0 9 5-7 20-24 28-41 26-23-2-37-15-33-24"/>
+    <path fill="#ffdc69" d="M61 92c-12-11-19-7-27-21-7-12-5-19 1-17 5 16 20 18 37 20-1 5-4 12-11 18"/>
+    <path fill="#fbb831" d="M66 87q20-21 37-19 7 0 7 4c-11 3-14 17-35 25Z"/>
+    <path fill="#936d37" d="M102 69q5-4 8 0l-1 6-6-1Zm-66-7-4-5 1-4 4 2Z"/>
+    <path fill="none" stroke="#2b2a35" stroke-linecap="round" stroke-linejoin="round" stroke-width="11" d="M81 42c11-13 31-13 33-26-2-8-8-8-14-6"/>
+    <path fill="none" stroke="#3f3e4b" stroke-linecap="round" stroke-linejoin="round" stroke-width="9" d="M81 42c11-13 31-13 33-26-2-8-8-8-14-6"/>
+    <ellipse cx="67" cy="48" fill="#2b2a35" rx="34" ry="22" transform="rotate(-12 67 48)"/>
+    <ellipse cx="64" cy="43" fill="#3f3e4b" rx="33" ry="22" transform="rotate(-12 64 43)"/>
+    <g transform="rotate(-23 110.812 -192.437)scale(.58)">
+      <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+      <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+      <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+    </g>
+    <g transform="rotate(38 -43.03 167.498)scale(.62)">
+      <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+      <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+      <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+    </g>
+    <g transform="rotate(34 -68.813 90.782)scale(.71)">
+      <path fill="#3f3e4b" d="M-33-9c-5-15-4-31 0-35 4-2 21 11 26 22ZM7-21c6-9 21-24 25-22 7 2 7 17 2 32Z"/>
+      <path fill="#cf89a9" d="M-30-20c-2-6-3-12-1-16 6 3 13 9 16 16Zm43 1c4-7 11-14 17-16 3 3 1 11-1 15Z"/>
+      <path fill="#2b2a35" d="M-35-4c0-17 13-25 34-25s37 9 37 26c0 21-13 31-36 31S-36 15-35-4"/>
+      <path fill="#3f3e4b" d="M-35-5c0-15 13-25 34-25S36-20 36-4c0 17-13 28-36 29-22 0-35-10-35-30"/>
+      <path fill="#565566" d="M-28-11c7-13 19-17 34-16 4 1 4 4-1 5-11 0-21 3-28 13-4 4-7 2-5-2"/>
+      <path fill="none" stroke="#b0b1b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="m-23 6-14-4m14 9-13 1m14 2-11 5M23 6l14-4m-14 9 13 1m-14 2 11 5"/>
+      <ellipse cx="-13" cy="-4" fill="#ffd86a" rx="6.8" ry="7.7" transform="rotate(-13 -13 -4)"/>
+      <ellipse cx="13" cy="-4" fill="#ffd86a" rx="6.8" ry="7.7" transform="rotate(13 13 -4)"/>
+      <ellipse cx="-12.5" cy="-3.5" fill="#25232e" rx="4" ry="5.7" transform="rotate(-8 -12.5 -3.5)"/>
+      <ellipse cx="12.5" cy="-3.5" fill="#25232e" rx="4" ry="5.7" transform="rotate(8 12.5 -3.5)"/>
+      <circle cx="-14.3" cy="-6.8" r="1.45" fill="#fff6d9"/>
+      <circle cx="11.8" cy="-7.1" r="1.45" fill="#fff6d9"/>
+      <path fill="#cf89a9" d="M-5 6Q0 3 5 6c-1 3-3 5-5 5s-4-2-5-5"/>
+      <path fill="#25232e" d="M-8 15q8 5 16 0c-1 9-4 12-8 12-5 0-8-6-8-12"/>
+      <ellipse cy="22" fill="#e783a1" rx="4.3" ry="2.4"/>
+    </g>
+    <g transform="rotate(80 -26.732 46.801)scale(.55)">
+      <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+      <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+      <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+    </g>
+    <g transform="rotate(40 -88.525 94.45)scale(.49)">
+      <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+      <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+      <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+    </g>
+    <path fill="none" stroke="#eaa5a0" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2" d="m15 26-7-5m19 2-2-10m72 38 13-3"/>
+  </g>
+</svg>

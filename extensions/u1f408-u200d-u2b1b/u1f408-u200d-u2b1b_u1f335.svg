@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Cactus</title>
+  <g transform="translate(3 3)scale(.95313)">
+    <path fill="#87a878" d="M35 79c-14 2-25-8-24-20l1-19c0-7 5-10 10-7 5 4 4 12 4 19v7c1 5 8 4 13 0"/>
+    <path fill="#73956e" d="M29 98c-3-17 4-41 13-56 1-14-2-25 3-34 10 4 16 12 21 20 7-2 12-2 20-2l9-17c9 7 13 15 10 33 12 19 15 46 5 62-13 20-65 23-81-6"/>
+    <path fill="#547e65" d="M85 30c24 17 32 46 25 65-9 20-30 25-49 20 24-8 37-29 33-49-4-17-7-22-9-36"/>
+    <path fill="none" stroke="#9cba7e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M44 54c-6 16-7 32-4 48m12-55c0-10 1-18 4-25m20 17c11 9 15 19 17 34m-32 5c0 12-1 20-4 27"/>
+    <path fill="none" stroke="#d7c08d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25" d="M13.3 40.75 15 42l1.7-1.25m2.6 15L21 57l1.7-1.25m18.6-5L43 52l1.7-1.25m1.6-9L48 43l1.7-1.25m12.6-5L64 38l1.7-1.25m21.6 5L89 43l1.7-1.25m2.6-14L95 29l1.7-1.25m2.6 33L101 62l1.7-1.25m-8.4 38L96 100l1.7-1.25m-19.4 3L80 103l1.7-1.25m-36.4-5L47 98l1.7-1.25"/>
+    <ellipse cx="52" cy="68" fill="#d2ce8a" rx="5" ry="6"/>
+    <ellipse cx="51.6" cy="68" fill="#374841" rx="1.4" ry="4.7"/>
+    <ellipse cx="81" cy="68" fill="#d2ce8a" rx="5" ry="6"/>
+    <ellipse cx="80.6" cy="68" fill="#374841" rx="1.4" ry="4.7"/>
+    <path fill="#d1a7a2" d="M60 79c4-3 10-3 13 0-1 4-4 5-7 6Z"/>
+    <path fill="none" stroke="#40574c" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M66 85c-1 4-4 5-7 3m7-3c1 3 4 4 7 2"/>
+    <circle cx="101" cy="45" r="5" fill="#e6a8b0"/>
+    <circle cx="105" cy="41" r="4.5" fill="#e6a8b0"/>
+    <circle cx="109" cy="45" r="5" fill="#e6a8b0"/>
+    <circle cx="106" cy="45" r="2.55" fill="#dfba7d"/>
+  </g>
+</svg>

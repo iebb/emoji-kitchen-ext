@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Microbe</title>
+  <g transform="translate(3 3)scale(.95313)">
+    <path fill="none" stroke="#86a48a" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.15" d="M23 61 9 58m17-15-11-7m20-6-5-12m20 6-1-12m19 13 5-14m12 20 9-10m4 24 14-4m-6 20 13 2m-10 16 11 8m-18 10 6 12m-18-5 1 13m-14-13-6 14M58 98l-9 9m-5-17-12 2"/>
+    <path fill="#83ae89" d="M18 60c3-22 17-41 37-42 24-1 51 20 58 44 8 22-4 44-24 48s-40-10-55-25C24 74 16 72 18 60"/>
+    <path fill="#a4bd90" d="M26 58c3-18 17-31 31-31 21 0 42 19 49 38 7 16-1 29-15 32-14 4-28-1-40-12S25 68 26 58"/>
+    <ellipse cx="59" cy="62" fill="#c9c98c" rx="25.5" ry="22.4"/>
+    <circle cx="38" cy="43" r="3" fill="#73977d"/>
+    <ellipse cx="53" cy="34" fill="#73977d" rx="2.6" ry="2.4"/>
+    <ellipse cx="75" cy="39" fill="#73977d" rx="3.2" ry="2.1"/>
+    <ellipse cx="88" cy="44" fill="#73977d" rx="3.5" ry="2.6"/>
+    <ellipse cx="99" cy="63" fill="#73977d" rx="3.8" ry="3.1"/>
+    <ellipse cx="90" cy="81" fill="#73977d" rx="4.1" ry="3.3"/>
+    <ellipse cx="80" cy="96" fill="#73977d" rx="3.2" ry="2.6"/>
+    <ellipse cx="46" cy="84" fill="#73977d" rx="3" ry="2.7"/>
+    <ellipse cx="34" cy="72" fill="#73977d" rx="3" ry="2.2"/>
+    <g transform="rotate(3 -782.458 765.675)scale(.64)">
+      <path fill="#50535c" d="M8 22C5 16 5 7 8 2c3-3 13 6 19 13 5-2 10-3 16-1 5-7 14-11 17-9 4 4 1 15-3 21l-5 4H15Z"/>
+      <path fill="#be8b99" d="M10 8c4 2 9 6 12 10l-9 4c-2-5-3-9-3-14m40 12c3-4 6-7 9-8 0 4-1 9-4 12Z"/>
+      <path fill="#50535c" d="M7 32c0-12 11-22 27-22 17 0 29 12 28 27-1 13-13 21-29 21C18 58 7 47 7 32"/>
+      <path fill="#3d404a" d="M8 38c6 11 17 15 28 15 12 1 19-4 25-10-4 9-14 15-28 15-13 0-23-9-25-20"/>
+      <path fill="none" stroke="#a7a0a5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.47" d="M13 38 2 34m11 7L1 42m12 2-8 4m51-10 11-3m-11 6 12 1m-13 2 9 4"/>
+      <ellipse cx="22" cy="32" fill="#bbcb8a" rx="4.1" ry="4.5"/>
+      <ellipse cx="22" cy="32" fill="#33333e" rx="1.1" ry="3.6"/>
+      <ellipse cx="21.2" cy="30.7" fill="#f6ecd1" rx="1.02" ry="1.25"/>
+      <ellipse cx="46" cy="32" fill="#bbcb8a" rx="4.1" ry="4.5"/>
+      <ellipse cx="46" cy="32" fill="#33333e" rx="1.1" ry="3.6"/>
+      <ellipse cx="45.2" cy="30.7" fill="#f6ecd1" rx="1.02" ry="1.25"/>
+      <path fill="#be8b99" d="M30 38c2-2 7-2 9 0 0 2-2 4-5 4z"/>
+      <path fill="none" stroke="#32323a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55" d="M34 42c-1 4-4 5-7 3m7-3c1 3 4 5 7 3"/>
+    </g>
+  </g>
+</svg>

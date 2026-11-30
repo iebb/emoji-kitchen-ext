@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Blossom</title>
+  <g transform="translate(3 3)scale(.95313)">
+    <path fill="#87a173" d="M60 93h7l-1 29h-8Z"/>
+    <path fill="#8ea978" d="M66 114c12-14 23-18 36-16-2 15-13 23-34 23Zm-7 3c-12-13-26-15-34-9 6 11 17 15 34 14Z"/>
+    <ellipse cx="63" cy="21" fill="#f6e9d7" rx="10" ry="18"/>
+    <ellipse cx="63" cy="21" fill="#eee4d7" rx="10" ry="18" transform="rotate(36 63 57)"/>
+    <ellipse cx="63" cy="21" fill="#f6e9d7" rx="10" ry="18" transform="rotate(72 63 57)"/>
+    <ellipse cx="63" cy="21" fill="#eee4d7" rx="10" ry="18" transform="rotate(108 63 57)"/>
+    <ellipse cx="63" cy="21" fill="#f6e9d7" rx="10" ry="18" transform="rotate(144 63 57)"/>
+    <ellipse cx="63" cy="21" fill="#eee4d7" rx="10" ry="18" transform="rotate(180 63 57)"/>
+    <ellipse cx="63" cy="21" fill="#f6e9d7" rx="10" ry="18" transform="rotate(216 63 57)"/>
+    <ellipse cx="63" cy="21" fill="#eee4d7" rx="10" ry="18" transform="rotate(252 63 57)"/>
+    <ellipse cx="63" cy="21" fill="#f6e9d7" rx="10" ry="18" transform="rotate(288 63 57)"/>
+    <ellipse cx="63" cy="21" fill="#eee4d7" rx="10" ry="18" transform="rotate(324 63 57)"/>
+    <circle cx="63" cy="56" r="30.6" fill="#e8b770"/>
+    <circle cx="63" cy="54" r="26" fill="#efc584"/>
+    <path fill="#50535c" d="M43.495 43.672c-2.714-4.785-3.1-12.154-.858-16.378 2.328-2.585 10.903 4.356 16.116 9.83 4.009-1.852 8.06-2.885 13.06-1.505 3.793-5.947 10.992-9.609 13.534-8.1 3.447 3.104 1.463 12.24-1.555 17.326l-3.923 3.49-30.298 1.588Z"/>
+    <path fill="#be8b99" d="M44.532 32.122c3.361 1.466 7.627 4.527 10.256 7.674l-7.198 3.661c-1.853-4.008-2.843-7.24-3.058-11.335m33.27 8.11c2.285-3.405 4.613-5.99 7.027-6.937.171 3.275-.433 7.412-2.76 9.998Z"/>
+    <path fill="#50535c" d="M43.105 51.904c-.515-9.827 8.064-18.488 21.166-19.174 13.92-.73 24.262 8.582 24.087 20.908-.26 10.688-9.744 17.754-22.846 18.44-12.283.644-21.763-7.891-22.407-20.174"/>
+    <path fill="#3d404a" d="M44.182 56.774c5.385 8.75 14.564 11.554 23.572 11.081 9.87.304 15.387-4.09 20.043-9.261-2.89 7.541-10.82 12.884-22.285 13.485-10.645.558-19.22-6.383-21.33-15.305"/>
+    <path fill="none" stroke="#a7a0a5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.205" d="m48.276 56.56-9.18-2.804m9.309 5.26L38.62 60.35m9.913 1.123-6.38 3.618m41.334-10.377 8.879-2.929m-8.75 5.386 9.869.304m-10.56 2.195 7.542 2.89"/>
+    <path fill="none" stroke="#2f313a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.804" d="M51.294 51.474c2.628 3.147 5.947 3.794 9.05.347m10.69.261c2.542 1.51 5.817 1.338 8.145-1.248"/>
+    <path fill="#be8b99" d="M62.197 55.83c1.552-1.724 5.646-1.938 7.37-.386.086 1.637-1.466 3.36-3.923 3.49z"/>
+    <path fill="none" stroke="#32323a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.271" d="M65.644 58.934c-.647 3.318-3.06 4.266-5.603 2.757m5.603-2.757c.948 2.413 3.49 3.922 5.861 2.156"/>
+    <circle cx="35" cy="58" r="2.15" fill="#f8d694"/>
+    <circle cx="41" cy="77" r="2.15" fill="#f8d694"/>
+    <circle cx="53" cy="80" r="2.15" fill="#f8d694"/>
+    <circle cx="79" cy="79" r="2.15" fill="#f8d694"/>
+    <circle cx="89" cy="66" r="2.15" fill="#f8d694"/>
+    <circle cx="77" cy="29" r="2.15" fill="#f8d694"/>
+  </g>
+</svg>

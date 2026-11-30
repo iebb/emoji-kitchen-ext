@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Bullseye</title>
+  <g transform="rotate(-18 221.594 -155.41)scale(.93)">
+    <ellipse fill="#8e536c" rx="49" ry="47"/>
+    <ellipse cy="-2" fill="#edac95" rx="47" ry="45"/>
+    <ellipse cy="-2" fill="#cb6175" rx="38" ry="37"/>
+    <ellipse cy="-2" fill="#f4d8ae" rx="32" ry="31"/>
+    <circle cy="-2" r="24" fill="#cf6a7f"/>
+    <circle cy="-2" r="17" fill="#f1c6a1"/>
+  </g>
+  <g transform="rotate(-11 381.179 -291.321)scale(.5394)">
+    <path fill="#3f3e4b" d="M-33-9c-5-15-4-31 0-35 4-2 21 11 26 22ZM7-21c6-9 21-24 25-22 7 2 7 17 2 32Z"/>
+    <path fill="#cf89a9" d="M-30-20c-2-6-3-12-1-16 6 3 13 9 16 16Zm43 1c4-7 11-14 17-16 3 3 1 11-1 15Z"/>
+    <path fill="#2b2a35" d="M-35-4c0-17 13-25 34-25s37 9 37 26c0 21-13 31-36 31S-36 15-35-4"/>
+    <path fill="#3f3e4b" d="M-35-5c0-15 13-25 34-25S36-20 36-4c0 17-13 28-36 29-22 0-35-10-35-30"/>
+    <path fill="#565566" d="M-28-11c7-13 19-17 34-16 4 1 4 4-1 5-11 0-21 3-28 13-4 4-7 2-5-2"/>
+    <path fill="none" stroke="#b0b1b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="m-23 6-14-4m14 9-13 1m14 2-11 5M23 6l14-4m-14 9 13 1m-14 2 11 5"/>
+    <ellipse cx="-13" cy="-4" fill="#ffd86a" rx="6.8" ry="7.7" transform="rotate(-13 -13 -4)"/>
+    <ellipse cx="13" cy="-4" fill="#ffd86a" rx="6.8" ry="7.7" transform="rotate(13 13 -4)"/>
+    <ellipse cx="-12.5" cy="-3.5" fill="#25232e" rx="4" ry="5.7" transform="rotate(-8 -12.5 -3.5)"/>
+    <ellipse cx="12.5" cy="-3.5" fill="#25232e" rx="4" ry="5.7" transform="rotate(8 12.5 -3.5)"/>
+    <circle cx="-14.3" cy="-6.8" r="1.45" fill="#fff6d9"/>
+    <circle cx="11.8" cy="-7.1" r="1.45" fill="#fff6d9"/>
+    <path fill="#cf89a9" d="M-5 6Q0 3 5 6c-1 3-3 5-5 5s-4-2-5-5"/>
+    <path fill="#25232e" d="M-8 15q8 5 16 0c-1 9-4 12-8 12-5 0-8-6-8-12"/>
+    <ellipse cy="22" fill="#e783a1" rx="4.3" ry="2.4"/>
+  </g>
+  <g transform="rotate(19 -227.497 167.474)scale(.372)">
+    <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+    <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+    <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+  </g>
+  <g transform="rotate(-22 256.975 -166.783)scale(.3534)">
+    <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+    <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+    <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+  </g>
+  <path fill="none" stroke="#615371" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.883" d="m66.31 69.24 41.85-34.41"/>
+  <path fill="#6e8ca6" d="m94.21 45.99 3.72-14.88 11.16-9.3 1.86 9.3 10.23-.93-11.16 13.02-12.09 5.58Z"/>
+  <path fill="#91b4bc" d="m98.86 40.41.93-7.44 10.23-7.44-.93 7.44Zm6.51 3.72 13.95-11.16-10.23.93-6.51 7.44Z"/>
+  <path fill="#ffc88f" d="M70.96 62.544q.39 3.125 3.906 3.906-3.125.39-3.906 3.906-.39-3.125-3.906-3.906 3.125-.39 3.906-3.906"/>
+</svg>

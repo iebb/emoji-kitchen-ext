@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Cyclone</title>
+  <defs>
+    <g id="a">
+      <path fill="#555460" d="M-34-5q-1-21 5-32 4-5 18 14 11-4 23 0 15-17 18-12 6 10 2 29 11 17 1 35-9 12-33 12t-33-12q-9-16-1-34"/>
+      <path fill="#d795a1" d="M-28-28q7 2 12 10L-30-8Zm55 1 2 20-13-11ZM-5 8Q0 4 5 8q2 2-5 6-7-4-5-6"/>
+      <ellipse cx="-15.5" cy="2" fill="#f7ce7a" rx="5.3" ry="6.1"/>
+      <ellipse cx="15.5" cy="2" fill="#f7ce7a" rx="5.3" ry="6.1"/>
+      <ellipse cx="-15.5" cy="2.3" fill="#292938" rx="1.8" ry="4.3"/>
+      <ellipse cx="15.5" cy="2.3" fill="#292938" rx="1.8" ry="4.3"/>
+      <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M0 14v4m-10 0q5 7 10 0 5 7 10 0"/>
+    </g>
+  </defs>
+  <use xlink:href="#a" href="#a" transform="rotate(157.52 27.09 38.775)scale(.105)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-88.54 66.833 4.28)scale(.105)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-32.83 139.559 -56.542)scale(.105)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(10.68 -282.594 301.436)scale(.105)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(47.15 -28.942 87.96)scale(.105)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(78.27 3.916 61.277)scale(.105)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(106.72 19.352 49.416)scale(.105)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(132.57 29.288 42.281)scale(.105)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(157.11 37.159 37.025)scale(.105)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(180.35 44.058 32.745)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(202.33 50.59 28.96)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(223.04 57.172 25.37)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(242.51 64.199 21.72)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-98.05 72.715 17.458)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-79.84 83.175 12.354)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-61.65 98.316 5.068)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-44.69 121.811 -6.179)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-27.73 171.49 -29.975)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-12 337.898 -109.917)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(3.72 -885.95 479.383)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(19.44 -127.482 114.533)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(33.93 -49.274 77.158)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(48.43 -16.81 61.831)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(62.92 1.528 53.348)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(77.4 13.704 47.876)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(90.67 22.005 44.274)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(103.94 28.68 41.495)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(117.2 34.307 39.267)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(130.46 39.245 37.417)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(142.51 43.33 35.979)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(154.56 47.16 34.711)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(166.61 50.83 33.577)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(178.65 54.421 32.55)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(190.7 58.009 31.597)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(202.74 61.66 30.706)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(214.77 65.453 29.86)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(225.61 69.072 29.112)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(236.44 72.962 28.371)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(247.27 77.237 27.617)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(258.1 82.045 26.828)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-91.08 87.593 25.983)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-80.25 94.225 25.028)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-69.42 102.458 23.904)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-58.6 113.184 22.506)scale(.119)"/>
+  <use xlink:href="#a" href="#a" transform="rotate(-47.78 128.133 20.617)scale(.119)"/>
+</svg>

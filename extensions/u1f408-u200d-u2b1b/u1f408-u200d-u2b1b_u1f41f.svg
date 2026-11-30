@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Fish</title>
+  <g transform="translate(3 3)scale(.95313)">
+    <path fill="#5d91a8" d="M90 83c10-7 23-17 32-12 3 5-3 13-13 19 7-1 13 5 10 10-5 8-22 6-33 3Z"/>
+    <path fill="none" stroke="#8db4bd" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M96 93c7-8 16-14 21-17M98 95c8 1 12 3 18 5"/>
+    <path fill="#73a7b4" d="M44 55c12 9 31 14 43 18 13 5 14 17 6 26-13 11-39 8-51-7-9-11-7-26 2-37"/>
+    <path fill="none" stroke="#a7c4bd" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M53 83q4 5 8 0m0 4q4 5 8 0m1 4q4 5 8 0m-14 6q4 5 8 0m6-15q4 5 8 0m-3 14q4 5 8 0"/>
+    <g transform="rotate(-13 89.992 -87.546)scale(.99)">
+      <path fill="#50535c" d="M8 22C5 16 5 7 8 2c3-3 13 6 19 13 5-2 10-3 16-1 5-7 14-11 17-9 4 4 1 15-3 21l-5 4H15Z"/>
+      <path fill="#be8b99" d="M10 8c4 2 9 6 12 10l-9 4c-2-5-3-9-3-14m40 12c3-4 6-7 9-8 0 4-1 9-4 12Z"/>
+      <path fill="#50535c" d="M7 32c0-12 11-22 27-22 17 0 29 12 28 27-1 13-13 21-29 21C18 58 7 47 7 32"/>
+      <path fill="#3d404a" d="M8 38c6 11 17 15 28 15 12 1 19-4 25-10-4 9-14 15-28 15-13 0-23-9-25-20"/>
+      <path fill="none" stroke="#a7a0a5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.47" d="M13 38 2 34m11 7L1 42m12 2-8 4m51-10 11-3m-11 6 12 1m-13 2 9 4"/>
+      <ellipse cx="22" cy="32" fill="#ddc27d" rx="4.1" ry="4.5"/>
+      <ellipse cx="22" cy="32" fill="#33333e" rx="1.1" ry="3.6"/>
+      <ellipse cx="21.2" cy="30.7" fill="#f6ecd1" rx="1.02" ry="1.25"/>
+      <ellipse cx="46" cy="32" fill="#ddc27d" rx="4.1" ry="4.5"/>
+      <ellipse cx="46" cy="32" fill="#33333e" rx="1.1" ry="3.6"/>
+      <ellipse cx="45.2" cy="30.7" fill="#f6ecd1" rx="1.02" ry="1.25"/>
+      <path fill="#be8b99" d="M30 38c2-2 7-2 9 0 0 2-2 4-5 4z"/>
+      <path fill="none" stroke="#32323a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55" d="M34 42c-1 4-4 5-7 3m7-3c1 3 4 5 7 3"/>
+    </g>
+    <path fill="#50535c" d="M46 65c-4 7-14 20-23 21-5-3 1-7 5-13l10-9Zm26 4c10 4 15 8 19 14-2 4-7 4-13 0l-12-8Z"/>
+    <circle cx="16" cy="66" r="3.7" fill="#b2d0c2"/>
+    <circle cx="12" cy="54" r="2.2" fill="#b2d0c2"/>
+    <circle cx="106" cy="53" r="3.2" fill="#a8c8c0"/>
+  </g>
+</svg>

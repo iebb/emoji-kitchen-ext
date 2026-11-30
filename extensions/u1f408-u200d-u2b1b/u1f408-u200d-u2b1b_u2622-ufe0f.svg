@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Radioactive</title>
+  <g transform="translate(64 62)scale(1.14)">
+    <defs>
+      <filter id="a" width="1.2" height="1.2" x="-.1" y="-.1">
+        <feGaussianBlur stdDeviation="2.5"/>
+      </filter>
+    </defs>
+    <path fill="#b4ee7d" stroke="#b2f97a" stroke-linejoin="round" stroke-width="9" d="M-34-5q-1-21 5-32 4-5 18 14 11-4 23 0 15-17 18-12 6 10 2 29 11 17 1 35-9 12-33 12t-33-12q-9-16-1-34Z" filter="url(#a)"/>
+    <path fill="#9ae46e" stroke="#a8ed77" stroke-linejoin="round" stroke-width="5.8" d="M-34-5q-1-21 5-32 4-5 18 14 11-4 23 0 15-17 18-12 6 10 2 29 11 17 1 35-9 12-33 12t-33-12q-9-16-1-34Z"/>
+    <path fill="#61616c" d="M-34-5q-1-21 5-32 4-5 18 14 11-4 23 0 15-17 18-12 6 10 2 29 11 17 1 35-9 12-33 12t-33-12q-9-16-1-34"/>
+    <path fill="#acb875" d="M-28-28q7 2 12 10L-30-8Zm55 1 2 20-13-11Z"/>
+    <path fill="#c9b179" d="M-5 8Q0 4 5 8q2 2-5 6-7-4-5-6"/>
+    <ellipse cx="-15.5" cy="2" fill="#d8e891" rx="5.3" ry="6.1"/>
+    <ellipse cx="15.5" cy="2" fill="#d8e891" rx="5.3" ry="6.1"/>
+    <ellipse cx="-15.5" cy="2.3" fill="#3d4554" rx="1.8" ry="4.3"/>
+    <ellipse cx="15.5" cy="2.3" fill="#3d4554" rx="1.8" ry="4.3"/>
+    <path fill="none" stroke="#3d4554" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M0 14v4m-10 0q5 7 10 0 5 7 10 0"/>
+    <path fill="none" stroke="#a4cf98" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" d="m-28 14-12-4m12 9-13 1m14 4-10 4m65-14 12-4m-12 9 13 1m-14 4 10 4"/>
+    <ellipse cy="-12" fill="#cde699" rx="5.8" ry="7.5"/>
+    <ellipse cy="-12" fill="#465569" rx="2.5" ry="5"/>
+  </g>
+</svg>

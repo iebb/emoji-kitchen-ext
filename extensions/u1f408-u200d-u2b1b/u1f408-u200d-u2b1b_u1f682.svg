@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Locomotive</title>
+  <path fill="#a67b77" d="m13 121 34-39h34l33 39Z"/>
+  <path fill="#e6c299" d="m27 120 26-38h5l-21 38Zm66 0L69 82h6l29 38Z"/>
+  <rect width="36" height="3" x="46" y="86" fill="#be9385" rx="1"/>
+  <rect width="50" height="3" x="39" y="92" fill="#be9385" rx="1"/>
+  <rect width="66" height="3" x="32" y="101" fill="#be9385" rx="1"/>
+  <rect width="80" height="3" x="24" y="113" fill="#be9385" rx="1"/>
+  <path fill="none" stroke="#b7ccd1" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" d="M52 22q-14-7-4-13 8-4 12 0m13 12q10-15 22-9"/>
+  <path fill="#636a7c" d="M31 90V50q0-18 20-27h27q21 11 21 27v40Z"/>
+  <path fill="#745c77" d="M31 48q7-22 20-25h28q15 4 20 25l6 24H22Z"/>
+  <rect width="47" height="13" x="40" y="39" fill="#b1c6c7" rx="3"/>
+  <rect width="8" height="11" x="59" y="40" fill="#758d9e" rx="1"/>
+  <rect width="82" height="12" x="22" y="82" fill="#bd6b6f" rx="4"/>
+  <path fill="#da8e79" d="M25 83h77l-6 11H30Z"/>
+  <g transform="matrix(.56 0 0 .56 64 66)">
+    <path fill="#5a556c" d="M-34-5q-1-21 5-32 4-5 18 14 11-4 23 0 15-17 18-12 6 10 2 29 11 17 1 35-9 12-33 12t-33-12q-9-16-1-34"/>
+    <path fill="#d7919f" d="M-28-28q7 2 12 10L-30-8Zm55 1 2 20-13-11ZM-5 8Q0 4 5 8q2 2-5 6-7-4-5-6"/>
+    <ellipse cx="-15.5" cy="2" fill="#f5bc72" rx="5.3" ry="6.1"/>
+    <ellipse cx="15.5" cy="2" fill="#f5bc72" rx="5.3" ry="6.1"/>
+    <ellipse cx="-15.5" cy="2.3" fill="#292938" rx="1.8" ry="4.3"/>
+    <ellipse cx="15.5" cy="2.3" fill="#292938" rx="1.8" ry="4.3"/>
+    <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M0 14v4m-10 0q5 7 10 0 5 7 10 0"/>
+    <path fill="none" stroke="#c7a3ac" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25" d="m-28 14-12-4m12 9-13 1m14 4-10 4m65-14 12-4m-12 9 13 1m-14 4 10 4"/>
+  </g>
+  <circle cx="24" cy="76" r="6" fill="#ffd68b"/>
+  <circle cx="104" cy="76" r="6" fill="#ffd68b"/>
+</svg>

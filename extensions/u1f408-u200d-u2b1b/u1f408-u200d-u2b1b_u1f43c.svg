@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Panda Face</title>
+  <g transform="translate(3 3)scale(.95313)">
+    <path fill="none" stroke="#8ea37d" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.2" d="m102 119 15-58"/>
+    <path fill="#a3b684" d="M107 99c-11-4-14-14-10-19 8 3 11 10 10 19m5-16c5-12 10-17 14-16 1 9-5 14-14 16"/>
+    <path fill="#6f6d79" d="M28 82c-11 5-14 19-7 28 5 6 13 6 19-1m54-26c13 3 22 12 18 21-3 8-13 10-19 3Z"/>
+    <path fill="#e5dacc" d="M28 85c6-15 19-26 40-25 22 1 39 15 39 31-1 19-19 29-42 29-22 0-42-13-37-35"/>
+    <circle cx="33" cy="29" r="15.2" fill="#6e6d7a"/>
+    <circle cx="95" cy="28" r="15.2" fill="#6e6d7a"/>
+    <path fill="#eee0d0" d="M22 53c4-20 22-35 45-36 24 0 45 17 46 37 1 27-22 44-47 44S16 79 22 53"/>
+    <ellipse cx="40" cy="55" fill="#817784" rx="10.8" ry="13.1"/>
+    <ellipse cx="92" cy="54" fill="#817784" rx="10.7" ry="13.2"/>
+    <g transform="matrix(.95 0 0 .95 34 33)">
+      <path fill="#50535c" d="M8 22C5 16 5 7 8 2c3-3 13 6 19 13 5-2 10-3 16-1 5-7 14-11 17-9 4 4 1 15-3 21l-5 4H15Z"/>
+      <path fill="#be8b99" d="M10 8c4 2 9 6 12 10l-9 4c-2-5-3-9-3-14m40 12c3-4 6-7 9-8 0 4-1 9-4 12Z"/>
+      <path fill="#50535c" d="M7 32c0-12 11-22 27-22 17 0 29 12 28 27-1 13-13 21-29 21C18 58 7 47 7 32"/>
+      <path fill="#3d404a" d="M8 38c6 11 17 15 28 15 12 1 19-4 25-10-4 9-14 15-28 15-13 0-23-9-25-20"/>
+      <path fill="none" stroke="#a7a0a5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.47" d="M13 38 2 34m11 7L1 42m12 2-8 4m51-10 11-3m-11 6 12 1m-13 2 9 4"/>
+      <ellipse cx="22" cy="32" fill="#ddc27d" rx="4.1" ry="4.5"/>
+      <ellipse cx="22" cy="32" fill="#33333e" rx="1.1" ry="3.6"/>
+      <ellipse cx="21.2" cy="30.7" fill="#f6ecd1" rx="1.02" ry="1.25"/>
+      <ellipse cx="46" cy="32" fill="#ddc27d" rx="4.1" ry="4.5"/>
+      <ellipse cx="46" cy="32" fill="#33333e" rx="1.1" ry="3.6"/>
+      <ellipse cx="45.2" cy="30.7" fill="#f6ecd1" rx="1.02" ry="1.25"/>
+      <path fill="#be8b99" d="M30 38c2-2 7-2 9 0 0 2-2 4-5 4z"/>
+      <path fill="none" stroke="#32323a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55" d="M34 42c-1 4-4 5-7 3m7-3c1 3 4 5 7 3"/>
+    </g>
+    <ellipse cx="40" cy="112" fill="#817886" rx="11.2" ry="5.6"/>
+    <ellipse cx="89" cy="113" fill="#817886" rx="11.2" ry="5.8"/>
+  </g>
+</svg>

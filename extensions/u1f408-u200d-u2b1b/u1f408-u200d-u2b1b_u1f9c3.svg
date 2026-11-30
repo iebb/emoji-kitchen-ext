@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Beverage Box</title>
+  <g transform="translate(5 6)scale(.925)">
+    <path fill="#bb7857" d="m13 55 27-28 39 2 13 16 1 62-29 15-51-10Z"/>
+    <path fill="#e29262" d="m13 51 27-28 39 2 13 16 1 61-29 17-51-10Z"/>
+    <path fill="#ffd28d" d="m13 51 52 8-1 60-51-10Z"/>
+    <path fill="#f1b574" d="m65 59 27-18 1 61-29 17Z"/>
+    <path fill="#fae0ac" d="m13 50 27-26 39 1-14 25Z"/>
+    <path fill="#d78a5f" d="m65 50 14-26 13 17-27 18Z"/>
+    <path fill="none" stroke="#bc7a60" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M52 51V20q0-8 9-8l24 2"/>
+    <path fill="none" stroke="#f4c1a0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M52 49V20q0-8 9-8l24 2"/>
+    <ellipse cx="39" cy="83" fill="#e59d58" rx="13" ry="16" transform="rotate(-19 39 83)"/>
+    <ellipse cx="39" cy="81" fill="#ffc16b" rx="11" ry="14" transform="rotate(-19 39 81)"/>
+    <path fill="#7e9c4e" d="M42 71c-1.246-3.304 1.507-8.21 5.861-9.114C47.717 65.898 45.488 70.974 42 71"/>
+    <path fill="none" stroke="#2b2a35" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" d="M94 83c18 8 26 9 28-4-1-6-4-8-8-8"/>
+    <path fill="none" stroke="#3f3e4b" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" d="M94 83c18 8 26 9 28-4-1-6-4-8-8-8"/>
+    <ellipse cx="99" cy="80" fill="#3f3e4b" rx="15" ry="29" transform="rotate(-9 99 80)"/>
+    <path fill="#3f3e4b" d="M80.77 45.11c1.566-8.393 6.227-15.688 9.163-16.53 2.413.102 7.039 10.693 6.52 17.197Zm22.034 4.804c5.19-2.68 16.201-5.837 17.567-3.845 2.782 2.777-1.145 9.861-7.433 15.637Z"/>
+    <path fill="#cf89a9" d="M85.067 40.7c.626-3.357 1.725-6.453 3.717-7.818 2.048 2.987 3.783 7.654 3.368 11.745Zm20.047 11.73c3.722-2.26 8.86-3.733 12.218-3.106.631 2.202-2.408 5.457-4.4 6.822Z"/>
+    <path fill="#2b2a35" d="M78.517 46.948c4.45-8.03 12.685-8.404 22.603-2.906s15.119 13.937 10.668 21.966c-5.498 9.918-14.256 11.238-25.118 5.216s-13.6-15.564-8.153-24.276"/>
+    <path fill="#3f3e4b" d="M78.779 46.476c3.927-7.085 12.684-8.404 22.603-2.907s14.857 14.41 10.668 21.967c-4.45 8.029-13.47 9.82-24.595 4.271-10.39-5.76-13.912-13.885-8.676-23.331"/>
+    <path fill="#565566" d="M83.656 45.474c6.709-4.307 13.424-3.054 20.246 1.345 1.628 1.52.842 2.936-1.781 2.1-5.195-2.88-10.704-4.081-16.628-1.191-2.936.842-3.83-.888-1.837-2.254"/>
+    <path fill="none" stroke="#b0b1b2" stroke-linecap="round" stroke-linejoin="round" stroke-width=".918" d="m81.566 54.812-5.564-5.554m4.255 7.916-6.401-2.931m6.088 4.61-6.504-.519m29.852 8.521 7.66 1.776m-8.969.586 5.878 3.875m-7.136-2.72 3.887 5.24"/>
+    <path fill="none" stroke="#ffd86a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.62" d="m86.387 49.458 4.569 6.237-7.71-.57m22.032 4.805-7.71-.57 4.569 6.237"/>
+    <path fill="#cf89a9" d="M90.068 59.525q3.147-.108 4.723 2.618c-1.258 1.155-2.726 1.576-3.67 1.052s-1.366-1.992-1.053-3.67"/>
+    <path fill="none" stroke="#25232e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.404" d="M86.243 64.196q3.881-.318 6.14 3.404"/>
+    <g transform="rotate(-36 147.297 -76.335)scale(.44)">
+      <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+      <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+      <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+    </g>
+    <g transform="rotate(-33 191.793 -77.222)scale(.5)">
+      <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+      <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+      <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+    </g>
+    <path fill="#f1c187" d="M60 20q14 3 21-3l8 1-8 4-12 1Z"/>
+    <path fill="#f3cc8b" d="M103 20.9q.51 4.08 5.1 5.1-4.08.51-5.1 5.1-.51-4.08-5.1-5.1 4.08-.51 5.1-5.1"/>
+  </g>
+</svg>

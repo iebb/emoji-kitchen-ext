@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Sun With Face</title>
+  <path fill="#ed9e52" d="M102.3 56.63 119 64l-16.7 7.37Z"/>
+  <path fill="#f9bb5c" d="m100.85 76.77 10.78 14.73-18.15-1.97ZM89.53 93.48l1.97 18.15-14.73-10.78Z"/>
+  <path fill="#ed9e52" d="M71.37 102.3 64 119l-7.37-16.7Z"/>
+  <path fill="#f9bb5c" d="M51.23 100.85 36.5 111.63l1.97-18.15ZM34.52 89.53 16.37 91.5l10.78-14.73Z"/>
+  <path fill="#ed9e52" d="M25.7 71.37 9 64l16.7-7.37Z"/>
+  <path fill="#f9bb5c" d="M27.15 51.23 16.37 36.5l18.15 1.97Zm11.32-16.71L36.5 16.37l14.73 10.78Z"/>
+  <path fill="#ed9e52" d="M56.63 25.7 64 9l7.37 16.7Z"/>
+  <path fill="#f9bb5c" d="M76.77 27.15 91.5 16.37l-1.97 18.15Zm16.71 11.32 18.15-1.97-10.78 14.73Z"/>
+  <circle cx="64" cy="64" r="43" fill="#f0a14f"/>
+  <circle cx="63" cy="62" r="39" fill="#ffd673"/>
+  <path fill="#555165" d="M35.1 58.75q-.85-17.85 4.25-27.2 3.4-4.25 15.3 11.9 9.35-3.4 19.55 0Q86.95 29 89.5 33.25q5.1 8.5 1.7 24.65 9.35 14.45.85 29.75Q84.4 97.85 64 97.85t-28.05-10.2q-7.65-13.6-.85-28.9"/>
+  <path fill="#d996a0" d="M40.2 39.2q5.95 1.7 10.2 8.5l-11.9 8.5Zm46.75.85 1.7 17L77.6 47.7ZM59.75 69.8q4.25-3.4 8.5 0 1.7 1.7-4.25 5.1-5.95-3.4-4.25-5.1"/>
+  <path fill="none" stroke="#ffdc8b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.295" d="M44.45 66.4q4.25-5.95 10.2-.85m18.7 0q5.1-5.95 10.2.85"/>
+  <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.21" d="M64 74.9v3.4m-8.5 0q4.25 5.95 8.5 0 4.25 5.95 8.5 0"/>
+  <path fill="none" stroke="#b7a1b3" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.912" d="M40.2 74.9 30 71.5m10.2 7.65L29.15 80m11.9 3.4-8.5 3.4M87.8 74.9 98 71.5m-10.2 7.65 11.05.85m-11.9 3.4 8.5 3.4"/>
+</svg>

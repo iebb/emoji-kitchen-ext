@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Hot Springs</title>
+  <path fill="#b7837e" d="M8 91q2-18 30-25 23-6 53 0 25 7 29 23 4 15-24 23-28 9-59 1-29-7-29-22"/>
+  <path fill="#8fc5c8" d="M11 87q5-14 30-20 25-5 49 2 20 5 25 17 3 12-23 19-24 6-53 1-22-5-28-19"/>
+  <ellipse cx="63" cy="86" fill="#a9dada" rx="38" ry="11"/>
+  <path fill="none" stroke="#df9b80" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7" d="M42 52q-11-11-1-18 8-6 1-16m22 27q-11-11-1-18 8-6 1-16m23 41q-10-11-1-18 7-7 1-16"/>
+  <path fill="#555460" d="M46.769 69.265q.814-10.902 4.608-16.2 2.382-2.327 8.403 8.367 5.931-1.367 11.871 1.458 8.82-7.824 10.05-5.053 2.464 5.541-.805 15.094 4.6 9.471-1.702 18.128-5.405 5.623-17.792 4.102T45.13 86.876q-3.63-8.828 1.64-17.611"/>
+  <path fill="#d795a1" d="M51.323 57.774q3.486 1.476 5.56 5.922l-7.86 4.274Zm28.323 4.002-.235 10.449-6.012-6.501ZM60.912 77.812q2.835-1.748 5.162.634.905 1.159-2.961 2.78-3.36-2.508-2.2-3.414"/>
+  <path fill="none" stroke="#f8ce7d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.404" d="M52.066 73.059q2.2 3.413 6.13 1.276M69.55 75.73q2.716 3.477 6.256.245"/>
+  <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.352" d="m63.113 81.226-.254 2.064m-5.16-.633q2.136 3.93 5.16.633 2.137 3.93 5.162.634"/>
+  <path fill="none" stroke="#aaa3b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.17" d="m48.661 79.451-5.94-2.825m5.623 5.406-6.773-.308m6.973 2.952-5.415 1.43M77.564 83l6.447-1.304m-6.764 3.885 6.647 1.34m-7.48 1.177 4.908 2.698"/>
+  <path fill="none" stroke="#c9e7e0" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2" d="M13 91q16 10 37 9m25 2q21 0 37-10"/>
+  <ellipse cx="39" cy="92" fill="#c4e4de" rx="7.5" ry="2.7"/>
+  <ellipse cx="86" cy="93" fill="#c4e4de" rx="8.9" ry="2.7"/>
+</svg>

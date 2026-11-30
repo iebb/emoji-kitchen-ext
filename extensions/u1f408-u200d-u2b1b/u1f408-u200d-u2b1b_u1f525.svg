@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Fire</title>
+  <path fill="#e77455" d="M14 81q-2-20 11-31 2 14 12 15 4-12 17-31 12-13 9-24 27 15 22 41 5 15 15 17 6-7 7-13 14 16 10 37-8 30-52 29-40 0-51-40"/>
+  <path fill="#faa64f" d="M22 85q1-15 10-21 5 12 14 12 3-14 17-27 8-8 8-15 11 15 10 29 1 15 10 17 8-5 9-10 9 12 3 27-8 20-40 21-29 0-41-33"/>
+  <path fill="#ffcf69" d="M44 101q0-10 6-16l6 9 10-16 8 19 10-9q9 21-16 25-18-1-24-12"/>
+  <path fill="#665368" d="M41.9 84.75q-.65-13.65 3.25-20.8 2.6-3.25 11.7 9.1 7.15-2.6 14.95 0 9.75-11.05 11.7-7.8 3.9 6.5 1.3 18.85 7.15 11.05.65 22.75-5.85 7.8-21.45 7.8t-21.45-7.8q-5.85-10.4-.65-22.1"/>
+  <path fill="#ee9d8a" d="M45.8 69.8q4.55 1.3 7.8 6.5l-9.1 6.5Zm35.75.65 1.3 13-8.45-7.15ZM60.75 93.2q3.25-2.6 6.5 0 1.3 1.3-3.25 3.9-4.55-2.6-3.25-3.9"/>
+  <path fill="none" stroke="#ffdf83" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.755" d="M49.05 90.6q3.25-4.55 7.8-.65m14.3 0q3.9-4.55 7.8.65"/>
+  <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.69" d="M64 97.1v2.6m-6.5 0q3.25 4.55 6.5 0 3.25 4.55 6.5 0"/>
+  <path fill="none" stroke="#d2a0a7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.463" d="M45.8 97.1 38 94.5m7.8 5.85-8.45.65m9.1 2.6-6.5 2.6m42.25-9.1 7.8-2.6m-7.8 5.85 8.45.65m-9.1 2.6 6.5 2.6"/>
+  <path fill="#f5a267" d="m109 32.44 1.14 3.42 3.42 1.14-3.42 1.14-1.14 3.42-1.14-3.42-3.42-1.14 3.42-1.14Z"/>
+  <circle cx="22" cy="40" r="2.7" fill="#ed9970"/>
+</svg>

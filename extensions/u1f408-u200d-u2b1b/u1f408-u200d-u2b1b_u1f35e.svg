@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Bread</title>
+  <g transform="matrix(.94 0 0 .94 3 6)">
+    <path fill="none" stroke="#2b2a35" stroke-linecap="round" stroke-linejoin="round" stroke-width="11" d="M84 90c7 13 23 15 27 4 4-7-1-13-9-12"/>
+    <path fill="none" stroke="#3f3e4b" stroke-linecap="round" stroke-linejoin="round" stroke-width="9" d="M84 90c7 13 23 15 27 4 4-7-1-13-9-12"/>
+    <g transform="rotate(12 -476.504 271.33)scale(.52)">
+      <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+      <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+      <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+    </g>
+    <g transform="rotate(-6 1034.72 -758.948)scale(.54)">
+      <ellipse cy="1" fill="#2b2a35" rx="13" ry="8"/>
+      <ellipse cy="-1" fill="#3f3e4b" rx="12.7" ry="7.6"/>
+      <path fill="none" stroke="#565566" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.14" d="m-7 1-1 3m7-2v4m6-4 1 3"/>
+    </g>
+    <path fill="#9a5737" d="M27 45c-9-7-11-17-4-24 8-13 25-13 41-9 14-2 25-3 36 5 12 8 10 18 4 27l-2 47c-4 14-64 16-73 3-7-7-4-26-2-49"/>
+    <path fill="#cb8040" d="M27 41c-7-7-9-14-3-23C32 5 52 6 65 9c14-2 25-3 36 5s10 18 4 26l-3 47c-3 13-63 15-73 3-7-6-5-28-2-49"/>
+    <path fill="#f2b56a" d="M33 39c-12-7-9-15-1-21 11-7 21-2 32-1 17-3 23-3 32 2s8 12 0 19l-1 47c-8 10-46 13-57 3-7-6-7-29-5-49"/>
+    <path fill="#f7d393" d="M39 40c-9-10-8-15 2-19 6-3 12 2 25 1 18-5 27-3 29 4 1 5-5 9-5 14v40c-5 9-43 13-51 5-5-7-4-28 0-45"/>
+    <path fill="#3f3e4b" d="M40.092 57.494c-4.653-10.736-4.948-22.595-2.257-25.802 2.82-1.732 16.19 6.755 20.586 14.541Zm28.714-11.426c3.843-7.022 13.933-19.047 17.01-17.83 5.29 1.022 6.257 12.08 3.539 23.46Z"/>
+    <path fill="#cf89a9" d="M41.595 49.191c-1.862-4.294-2.986-8.653-1.77-11.73 4.617 1.824 10.164 5.796 12.827 10.763Zm31.763-2.036c2.497-5.418 7.206-11.03 11.5-12.891 2.405 2.018 1.447 8.044.23 11.122Z"/>
+    <path fill="#2b2a35" d="M38.94 61.309c-1.096-12.533 7.972-19.268 23.452-20.623s27.857 4.248 28.953 16.78c1.355 15.481-7.584 23.692-24.54 25.175S39.43 75.38 38.942 61.31"/>
+    <path fill="#3f3e4b" d="M38.876 60.571c-.967-11.057 7.971-19.268 23.452-20.622s27.92 4.985 28.953 16.78c1.096 12.533-7.778 21.48-24.669 23.7-16.218 1.42-26.446-5.114-27.736-19.858"/>
+    <path fill="#565566" d="M43.65 55.697c4.321-10.035 12.91-13.758 24.032-13.988 3.013.48 3.206 2.69-.415 3.75-8.109.71-15.287 3.566-19.803 11.39-2.69 3.206-5.031 1.926-3.815-1.152"/>
+    <path fill="none" stroke="#b0b1b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.258" d="m48.432 67.906-10.579-2.045m10.901 5.731-9.519 1.576m10.45.571-7.787 4.396M82.342 64.94l10.063-3.852m-9.74 7.538 9.648-.102M82.12 70.902l8.431 2.976"/>
+    <path fill="none" stroke="#ffd86a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.22" d="M50.8 61.014q4.875 4.773 8.846-.774m10.32-.903q4.875 4.773 8.847-.774"/>
+    <path fill="#cf89a9" d="M61.701 66.746q3.492-2.534 7.372-.645c-.544 2.276-1.89 3.879-3.364 4.008s-3.077-1.216-4.008-3.363"/>
+    <path fill="none" stroke="#25232e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.146" d="m65.645 69.372.258 2.949q-2.497 5.418-6.441 2.792m6.44-2.792q3.401 4.902 6.83 1.63"/>
+    <circle cx="38" cy="44" r="1.4" fill="#d7a35d"/>
+    <circle cx="93" cy="39" r="1.6" fill="#d7a35d"/>
+    <circle cx="47" cy="31" r="1.6" fill="#d7a35d"/>
+    <circle cx="41" cy="77" r="1.5" fill="#d7a35d"/>
+    <circle cx="89" cy="82" r="1.8" fill="#d7a35d"/>
+    <path fill="#e6c285" d="M114 27.9q.41 3.28 4.1 4.1-3.28.41-4.1 4.1-.41-3.28-4.1-4.1 3.28-.41 4.1-4.1"/>
+  </g>
+</svg>

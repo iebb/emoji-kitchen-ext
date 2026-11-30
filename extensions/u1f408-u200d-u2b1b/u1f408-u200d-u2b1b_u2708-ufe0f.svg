@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Airplane</title>
+  <path fill="#596884" d="M14 115q3-17 19-27l17-10h26l16 10q17 9 22 27Z"/>
+  <path fill="#f1ebdd" d="m45 85 19 8 18-7-18 31Z"/>
+  <path fill="#c99387" d="M58 91h12l-3 7 6 17H55l6-17Z"/>
+  <path fill="#75839b" d="m37 88 11-8 16 15-16 10m44-17-12-8-16 15 16 10"/>
+  <path fill="#555460" d="M35.44 59.8q-.84-17.64 4.2-26.88 3.36-4.2 15.12 11.76 9.24-3.36 19.32 0Q86.68 30.4 89.2 34.6q5.04 8.4 1.68 24.36 9.24 14.28.84 29.4Q84.16 98.44 64 98.44T36.28 88.36q-7.56-13.44-.84-28.56"/>
+  <path fill="#d795a1" d="M40.48 40.48q5.88 1.68 10.08 8.4l-11.76 8.4Zm46.2.84 1.68 16.8-10.92-9.24ZM59.8 70.72q4.2-3.36 8.4 0 1.68 1.68-4.2 5.04-5.88-3.36-4.2-5.04"/>
+  <path fill="none" stroke="#f4d888" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.268" d="M44.68 67.36q4.2-5.88 10.08-.84m18.48 0q5.04-5.88 10.08.84"/>
+  <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.184" d="M64 75.76v3.36m-8.4 0q4.2 5.88 8.4 0 4.2 5.88 8.4 0"/>
+  <path fill="none" stroke="#aaa3b2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.89" d="M40.48 75.76 30.4 72.4m10.08 7.56-10.92.84m11.76 3.36-8.4 3.36m54.6-11.76L97.6 72.4m-10.08 7.56 10.92.84m-11.76 3.36 8.4 3.36"/>
+  <path fill="#56627d" d="M28 44q2-13 15-19 14-7 34-4 15 2 23 16 6 10-4 12H34Z"/>
+  <path fill="#444e6b" d="M29 44q30-11 67-1l-6 10H39Z"/>
+  <path fill="#e2b97b" d="M34 44q27-7 60-3l-5 4H42Z"/>
+  <path fill="none" stroke="#e1be89" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" d="M54 29q9 8 18 0m-9 0v8"/>
+  <path fill="none" stroke="#e9c885" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="m87 94 4 3 4-3m-9 3h10"/>
+  <path fill="none" stroke="#b0cada" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.75" d="M15 47q11-7 15-16m70 15 9-11"/>
+</svg>

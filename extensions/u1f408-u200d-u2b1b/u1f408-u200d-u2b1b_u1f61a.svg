@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+  <title>Black Cat × Kissing Face With Closed Eyes</title>
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <defs>
+    <clipPath id="a">
+      <path fill="#fff" d="M16 70c0-20 8-28 15-34 17-13 46-13 64-1q17 11 17 34 0 19-17 28c-18 9-46 9-67-2-8-5-12-13-12-25"/>
+    </clipPath>
+  </defs>
+  <g transform="rotate(13 12.074 96.402)scale(.837)">
+    <path fill="#494953" d="M24 58C12 45 4 30 9 23c2-6 23 2 39 16Zm78 1c12-13 20-30 15-38-6-2-22 5-38 18Z"/>
+    <path fill="#cb818d" d="M14 29q0 12 12 21l12-9q-12-9-24-12m99-1q-1 12-12 23l-12-9q13-10 24-14"/>
+    <path fill="#494953" d="M16 70c0-20 8-28 15-34 17-13 46-13 64-1q17 11 17 34 0 19-17 28c-18 9-46 9-67-2-8-5-12-13-12-25"/>
+    <g clip-path="url(#a)">
+      <path fill="#2d2d37" d="M12 75c18 17 43 21 52 21 18 0 40-9 53-24l4 33-46 21H13Z"/>
+      <path fill="#5a5a64" d="M39 39q19-11 41-4c4 1 4 5 0 5-21-3-25-3-36 3-4 1-7-1-5-4"/>
+    </g>
+    <path fill="none" stroke="#aeb0b6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M37.96 77.64q-10.92-4.2-16.8-2.52m16.8 7.56q-10.08-.84-16.8 3.36m19.32.84q-7.56 2.52-10.92 5.88m60.48-15.12q10.08-4.2 16.8-2.52m-16.8 7.56q10.08-.84 16.8 3.36m-18.48.84q7.56 2.52 10.92 5.88"/>
+    <path fill="none" stroke="#d0b7c8" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.367" d="M39.63 60.18q6.37 7.28 12.74 0m36 0q-6.37 7.28-12.74 0"/>
+    <ellipse cx="32" cy="75" fill="#915f77" rx="8" ry="3.8"/>
+    <ellipse cx="95" cy="75" fill="#915f77" rx="8" ry="3.8"/>
+    <path fill="none" stroke="#24202c" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.65" d="M61 79q10-2 4 4 6 1 3 5-3 3-7 0"/>
+    <path fill="#e999a0" d="M58 70c0-4 12-4 12 0 0 2-4 7-6 7s-6-5-6-7"/>
+  </g>
+  <path fill="#494953" d="M37.997 83.764c5.261-3.156 11.574-2.104 14.73 3.157 3.157 4.209 3.157 9.47-1.577 12.1-3.683 2.63-6.84 2.63-9.996.526l-8.944 2.63q-6.839-.526-5.26-7.365l5.787-4.735c.526-2.63 2.63-4.734 5.26-6.313"/>
+  <path fill="#2d2d37" d="M31.684 90.077q.526 8.944 9.47 9.47l-8.417 2.104q-8.944.526-5.261-7.365Z"/>
+  <path fill="none" stroke="#5a5a64" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.302" d="M43.258 87.973q-3.156 0-5.26 2.104m8.943.526-3.683 2.63"/>
+  <path fill="#494953" d="M65.214 99.442c-2.278-5.944-.065-12.205 5.879-14.482 4.868-2.467 10.244-1.52 12.078 3.792 2.024 4.237 1.456 7.462-1.263 10.308l1.076 9.612q-1.77 6.893-8.473 4.048l-3.795-6.766c-2.593-1.011-4.364-3.54-5.502-6.512"/>
+  <path fill="#2d2d37" d="M70.527 107.03q9.232 1.073 11.381-7.97l.634 8.98q-1.074 9.232-8.474 4.048Z"/>
+  <path fill="none" stroke="#5a5a64" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.351" d="M70.462 94.825q-.57 3.225 1.202 5.754m2.149-9.043 2.024 4.237"/>
+</svg>

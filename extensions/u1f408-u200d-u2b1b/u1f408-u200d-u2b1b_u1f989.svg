@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Owl</title>
+  <g transform="translate(3 3)scale(.95313)">
+    <path fill="none" stroke="#a08473" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.7" d="M8 113c30-4 70 2 108-6m-24 5 15-14"/>
+    <path fill="#9faa80" d="M106 102c0-9 9-15 18-11-4 8-10 11-18 11"/>
+    <path fill="#686371" d="M34 48C21 34 13 22 17 12c14-1 28 6 35 13m22 0c9-12 24-17 36-11 3 13-5 27-18 35Z"/>
+    <path fill="#aa8d9c" d="M22 19c8 0 17 5 22 11l-9 5Zm65 12c6-7 15-12 19-11-2 8-7 12-12 16Z"/>
+    <path fill="#77707d" d="M30 55c1-23 15-38 35-38 23 0 38 22 36 47-1 22-14 43-33 45-22 1-40-25-38-54"/>
+    <path fill="#afa094" d="M39 78c0-15 12-22 26-23 16 0 28 8 28 24 0 15-12 27-26 29-14 0-27-12-28-30"/>
+    <path fill="none" stroke="#978f93" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M51 78q4 7 9 0m10 0q5 7 9-1M61 89q4 7 8 0"/>
+    <ellipse cx="48" cy="53" fill="#d7ba99" rx="14" ry="15"/>
+    <ellipse cx="84" cy="53" fill="#d7ba99" rx="14" ry="15"/>
+    <ellipse cx="48" cy="53" fill="#e5ce9f" rx="10.3" ry="11.3"/>
+    <ellipse cx="84" cy="53" fill="#e5ce9f" rx="10.3" ry="11.3"/>
+    <ellipse cx="48" cy="54" fill="#54535f" rx="5.4" ry="6.6"/>
+    <ellipse cx="84" cy="54" fill="#54535f" rx="5.4" ry="6.6"/>
+    <ellipse cx="47" cy="51" fill="#f3e0c0" rx="1.9" ry="2.3"/>
+    <ellipse cx="83" cy="51" fill="#f3e0c0" rx="1.9" ry="2.3"/>
+    <path fill="#be9c8c" d="M59 61c2-4 10-4 13 0l-5 9Z"/>
+    <path fill="none" stroke="#7f7380" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" d="M66 69c-1 3-4 4-7 2m7-2c1 2 4 3 7 1"/>
+    <path fill="none" stroke="#d4a888" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M49 107v7m6-6v7m21-7v7m6-8v6"/>
+  </g>
+</svg>

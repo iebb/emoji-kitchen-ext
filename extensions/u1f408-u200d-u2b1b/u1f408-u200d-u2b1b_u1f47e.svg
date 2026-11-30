@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+  <title>Black Cat × Alien Monster</title>
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <g transform="matrix(.93 0 0 .93 4.48 4.48)">
+    <path fill="#46366a" d="M19 49h8V20h12v12h11v12h28V32h12V20h12v29h8v13h10v19h-9v11h-10v12H29V93H18V81H8V63h11Z"/>
+    <path fill="#7356a6" d="M26 57h10V28h5v12h10v10h25V40h13V28h5v29h10v11h7v13h-10v10H88v8H41v-8H27V80H16V69h10Z"/>
+    <path fill="#d491cb" d="M36 30h6v18h-6Zm54 0h6v18h-6ZM52 52h24v5H52Z"/>
+    <rect width="14" height="11" x="37" y="64" fill="#ffe281" rx="0"/>
+    <rect width="14" height="11" x="78" y="64" fill="#ffe281" rx="0"/>
+    <rect width="4" height="8" x="43" y="65" fill="#37274c" rx="0"/>
+    <rect width="4" height="8" x="83" y="65" fill="#37274c" rx="0"/>
+    <rect width="7" height="6" x="61" y="77" fill="#ef96c6" rx="0"/>
+    <path fill="#e9a9d3" d="M53 87h23v5H53ZM12 76h18v5H12Zm95 0h8v5h-8Z"/>
+    <rect width="7" height="6" x="17" y="13" fill="#b08ddc" rx="0"/>
+    <rect width="7" height="7" x="113" y="27" fill="#b08ddc" rx="0"/>
+    <rect width="7" height="6" x="102" y="9" fill="#d492bd" rx="0"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
+<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
+  <title>Black Cat × Wood</title>
+  <path fill="none" stroke="#9f6e58" stroke-linecap="round" stroke-linejoin="round" stroke-width="8.5" d="M89 85q18-12 16-33-2-15-10-14-7 1-6 8"/>
+  <path fill="none" stroke="#daa278" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M94 80q12-14 9-28-1-8-6-9"/>
+  <path fill="#bf865f" d="m22 64 2-26 20 12 16-1 15-16 7 23 5 12 11 11-3 33H80l-1-20-15 8-3 13H46l2-25-10-3-11-10Z"/>
+  <path fill="#d7a06e" d="m24 38 20 12 16-1 15-16 6 23-9 10-25-4-25 2Z"/>
+  <path fill="#a7755e" d="M75 69q22 3 23 14l-3 28H81l-1-20-17 10-3 11H46l3-25Z"/>
+  <path fill="none" stroke="#e8b782" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M48 76q18-4 32 2m-10 8q12-2 22-8M29 53l6 8m42 36 11-6m-40 16 6-4"/>
+  <g transform="matrix(.57 0 0 .57 49 67)">
+    <path fill="#cd9b72" d="M-5 8Q0 4 5 8q2 2-5 6-7-4-5-6"/>
+    <ellipse cx="-15.5" cy="2" fill="#664859" rx="5.3" ry="6.1"/>
+    <ellipse cx="15.5" cy="2" fill="#664859" rx="5.3" ry="6.1"/>
+    <ellipse cx="-15.5" cy="2.3" fill="#704a55" rx="1.8" ry="4.3"/>
+    <ellipse cx="15.5" cy="2.3" fill="#704a55" rx="1.8" ry="4.3"/>
+    <path fill="none" stroke="#704a55" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M0 14v4m-10 0q5 7 10 0 5 7 10 0"/>
+  </g>
+  <path fill="none" stroke="#e6b27c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m27 73-9-1m51 5 9-4"/>
+</svg>
