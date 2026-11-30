@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img">
+<title>Red Apple × Pie</title>
+<desc>Original compositions adapted from Google Noto Emoji. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<defs><clipPath id="pastry"><path d="M9 70c2-13 25-27 56-27 26 0 47 12 52 26-1 7-22 19-53 21-28 1-52-8-55-20z" /></clipPath></defs>
+<path fill="#a53e37" d="M50 21c6-6 15-6 23-1 10-6 22-2 28 4 10 10 5 25-2 33-8 8-16 9-26 4-10 2-22-7-26-18-4-7-2-16 3-22z" />
+<path fill="#ff5245" d="M50 22c5-6 15-7 23-2 10-6 21-2 27 4 7 7 4 23-4 29-7 7-15 8-23 4-11 3-22-8-25-16-3-7-3-15 2-19z" />
+<path fill="#ff876b" d="M51 33c-1-3 1-8 6-9 2-1 4-1 4 1-3 3-5 4-7 9-1 3-3 2-3-1z" />
+<path d="M73 21c1-4 0-10-4-13" stroke="#663b28" stroke-width="4" fill="none" stroke-linecap="round" />
+<path d="M73 19c4-10 11-12 21-10-3 9-11 13-21 10z" fill="#679a3e" />
+<path fill="#9ea09d" d="M12 79 22 107c8 15 74 18 86-1l7-27z" />
+<path fill="#d3cec2" d="M14 82c8 11 28 18 50 19 23 1 40-4 49-15l-5 13c-9 13-35 16-55 14-13-1-27-6-34-12z" />
+<path fill="#b56a25" d="M9 68c6-14 30-23 56-23 27 0 47 11 52 23 3 11-4 20-15 25-17 8-51 12-74 1-12-6-23-13-19-26z" />
+<path fill="#f6b14e" d="M9 70c2-13 25-27 56-27 26 0 47 12 52 26-1 7-22 19-53 21-28 1-52-8-55-20z" />
+<g clip-path="url(#pastry)"><path d="M20 57l65 28M36 46l68 30M59 42l62 24M23 79l48-37M45 88l49-38M70 93l47-33" fill="none" stroke="#ffd078" stroke-width="6" stroke-linecap="round" /><path fill="#a55129" d="M52 64c6-4 13-5 23-2l26 16-23 11-23 1-10-11c-4-5 3-12 7-15z" /><path fill="#ffd282" d="M54 69c6-5 18-8 26-3l20 12c-10 9-30 12-40 7-9-4-11-11-6-16z" /><path d="M56 69c5 10 15 15 29 16m-18-20c4 5 11 8 18 9m-27 2c6 4 12 6 20 8" fill="none" stroke="#d6583b" stroke-width="2.9" stroke-linecap="round" /></g>
+<path d="M12 76c8 10 27 17 51 18 20 1 42-4 51-15" fill="none" stroke="#ffc366" stroke-width="5.2" stroke-linecap="round" />
+<path d="M20 85l6 1m7 5 6-1m8 4 5-1m8 2 5-2m8 1 5-2m7 1 4-2m7-2 5-3" fill="none" stroke="#d98c34" stroke-width="2.5" stroke-linecap="round" />
+</svg>
