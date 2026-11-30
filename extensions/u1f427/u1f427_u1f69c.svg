@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Penguin × Tractor</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="49" ry="7" fill="#c8bc94" />
+<circle cx="31" cy="91" r="24" fill="#615b52" />
+<circle cx="31" cy="91" r="12.48" fill="#b0b17f" />
+<circle cx="31" cy="91" r="4.4399999999999995" fill="#615b52" />
+<circle cx="100" cy="101" r="13" fill="#615b52" />
+<circle cx="100" cy="101" r="6.76" fill="#b0b17f" />
+<circle cx="100" cy="101" r="2.405" fill="#615b52" />
+<path d="M40 71h37V58h29l11 24-7 14H54z" fill="#8fa168" />
+<path d="M99 59V45h8" fill="none" stroke="#4e654f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52 81h59v7H57z" fill="#b8bf82" />
+<g transform="translate(53 70) rotate(-12) scale(-0.57 0.57)"><path d="M-14 26c-8 4-12 10-5 14h17c5-3 5-8 2-12zm30 2c10 3 15 8 9 12H10l-4-10z" fill="#c4956a" /><path d="M-28-17c-14 20-9 49 7 55 8 4 27 3 37 2 16-3 23-26 15-44-6-12-25-14-33-17z" fill="#936547" /><path d="M-31-24c0-11 9-22 24-22 16-1 27 9 28 24 1 4 1 8 5 13l-38 16-15-15z" fill="#936547" /><path d="M-19-14c11-9 20-7 31 2 7 9 9 31 1 47-7 10-24 9-32-2-7-10-8-29 0-47z" fill="#fff2c8" /><path d="M-20-12c8-7 18-8 29-4-3 10-7 14-13 17-5 2-13 1-20-2z" fill="#efbc65" /><ellipse cx="13" cy="-18" rx="9" ry="11.5" fill="#efbc65" transform="rotate(-15 13 -18)" /><path d="M-29-31c-9 0-15 3-23 8l22-1 8-4z" fill="#c4956a" /><path d="M-29-24l-19 4 25-4z" fill="#936547" /><circle cx="-16" cy="-30" r="3.8" fill="#4f342e" /><path d="M18-13c12 5 22 14 24 25 1 5-2 8-8 6-11-1-16-13-19-17z" fill="#af8260" /></g>
+<path d="M62 74q7-8 16-9" fill="none" stroke="#af8260" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="106" y="68" width="10" height="6" rx="3" fill="#f1d49d" />
+</svg>

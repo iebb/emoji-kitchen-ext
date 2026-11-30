@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Comet × Penguin</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M12 112c17-22 30-37 46-66 14-26 42-38 52-20 13 19 1 42-13 49-17 10-48 14-78 37z" fill="#df795b" />
+<path d="M26 105c13-21 39-45 61-57 11-6 17-3 21 1 1 12-15 21-29 28-16 9-31 16-53 28z" fill="#f3b762" />
+<g transform="translate(74 60) rotate(151) scale(0.67 0.67)"><path d="M44 13l15-5m-19 12 19-3" fill="none" stroke="#c4956a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M-39-16c10-11 22-12 37-5 12 7 22 7 34 6 19 1 29 5 29 17 0 7-15 14-37 17-15 3-45 5-61-3-9-4-13-19-6-32z" fill="#936547" /><path d="M-36-1c18-17 32-4 49-2 16 3 31-2 41 5-13 15-30 14-54 16-16 1-28-7-36-19z" fill="#fff2c8" /><path d="M-25-12c18-1 14 14 3 17l-9-7z" fill="#efbc65" /><path d="M-12-7c14-8 30-1 38 15-14 3-25 1-38-15z" fill="#af8260" /><path d="M-40-17c-5 0-13 3-19 9l18-1 7-5z" fill="#c4956a" /><circle cx="-30" cy="-15" r="3.5" fill="#4f342e" /></g>
+<path d="M31 35q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#efbf85" />
+<path d="M106 83q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7z" fill="#db9a77" />
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Castle × Penguin</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#c7c39d" />
+<path d="M17 105V53l16-13 14 13v18h8V47l16-16 15 16v20h9V50l13-12 11 12v55c-22 14-80 16-102 0z" fill="#b1a4af" />
+<path d="m14 53 19-23 18 23zm36-6 22-28 20 28zm42 4 16-22 15 22z" fill="#9d698a" />
+<path d="M51 108V87c0-13 8-19 20-19 14 0 21 9 21 20v20z" fill="#7c647c" />
+<g transform="translate(69 91) rotate(3) scale(0.53 0.53)"><path d="M-31-24c0-11 9-22 24-22 16-1 27 9 28 24 1 4 1 8 5 13l-38 16-15-15z" fill="#55566c" /><path d="M-25-9c4-10 10-13 18-12 9 0 18 3 22 13-5 15-33 21-40-1z" fill="#e2dced" /><ellipse cx="7" cy="-16" rx="9" ry="11" fill="#d9ae87" transform="rotate(-15 7 -16)" /><path d="M-29-31c-9 0-15 3-23 8l22-1 8-4z" fill="#b5a4b7" /><path d="M-29-24l-19 4 25-4z" fill="#55566c" /><circle cx="-16" cy="-30" r="3.8" fill="#34334c" /></g>
+<path d="M26 69h10m61 0h10m-57 38h40" fill="none" stroke="#d6c0ca" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

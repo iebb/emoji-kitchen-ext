@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Penguin × Locomotive</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#d6c49d" />
+<path d="M13 74h55V43h39v48H13z" fill="#c27163" />
+<rect x="66" y="37" width="44" height="11" rx="3" fill="#d99174" />
+<rect x="77" y="48" width="23" height="28" rx="4" fill="#f0d38f" />
+<rect x="22" y="49" width="13" height="25" rx="3" fill="#ab6552" />
+<rect x="19" y="43" width="19" height="9" rx="3" fill="#b16d58" />
+<g transform="translate(85 71) rotate(-5) scale(0.35 0.35)"><path d="M-31-24c0-11 9-22 24-22 16-1 27 9 28 24 1 4 1 8 5 13l-38 16-15-15z" fill="#936547" /><path d="M-25-9c4-10 10-13 18-12 9 0 18 3 22 13-5 15-33 21-40-1z" fill="#fff2c8" /><ellipse cx="7" cy="-16" rx="9" ry="11" fill="#efbc65" transform="rotate(-15 7 -16)" /><path d="M-29-31c-9 0-15 3-23 8l22-1 8-4z" fill="#c4956a" /><path d="M-29-24l-19 4 25-4z" fill="#936547" /><circle cx="-16" cy="-30" r="3.8" fill="#4f342e" /></g>
+<path d="M15 83h98v15H13L6 108H4z" fill="#a06055" />
+<circle cx="27" cy="101" r="11" fill="#454a52" />
+<circle cx="27" cy="101" r="5.720000000000001" fill="#b2c3bf" />
+<circle cx="27" cy="101" r="2.035" fill="#454a52" />
+<circle cx="62" cy="101" r="12" fill="#454a52" />
+<circle cx="62" cy="101" r="6.24" fill="#b2c3bf" />
+<circle cx="62" cy="101" r="2.2199999999999998" fill="#454a52" />
+<circle cx="97" cy="100" r="13" fill="#454a52" />
+<circle cx="97" cy="100" r="6.76" fill="#b2c3bf" />
+<circle cx="97" cy="100" r="2.405" fill="#454a52" />
+<path d="M25 101h70" fill="none" stroke="#daa776" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="31" cy="32" rx="10" ry="5" fill="#c7bbb1" />
+<ellipse cx="46" cy="24" rx="11" ry="5" fill="#d7c7b2" />
+</svg>

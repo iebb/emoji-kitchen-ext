@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Thermometer × Penguin</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M60 32c0-14 9-22 19-22 13 0 20 8 20 22v45c8 6 14 13 14 21 0 16-13 25-30 25-15 0-29-10-29-24 0-10 4-17 7-21z" fill="#bcdbd8" />
+<path d="M80 77V27" fill="none" stroke="#e7eee1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M81 52v42" fill="none" stroke="#cc726d" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="83" cy="98" r="16" fill="#d57f79" />
+<g transform="translate(52 88) rotate(-17) scale(-0.66 0.66)"><path d="M-9 39c-1 2-13 6-10 10 3 3 12 0 17-2l6-6zm20 1c9 3 13 6 9 10-4 3-14 2-18-1l-2-7z" fill="#d79b9d" /><path d="M-28-14c-8 14-8 35 0 47 6 11 22 17 37 12 19 0 26-12 21-36l-8-23z" fill="#a65d7f" /><path d="M-31-24c0-11 9-22 24-22 16-1 27 9 28 24 1 4 1 8 5 13l-38 16-15-15z" fill="#a65d7f" /><path d="M-19-14c11-9 20-7 31 2 7 9 9 31 1 47-7 10-24 9-32-2-7-10-8-29 0-47z" fill="#f9e7de" /><path d="M-20-12c8-7 18-8 29-4-3 10-7 14-13 17-5 2-13 1-20-2z" fill="#ecad82" /><ellipse cx="13" cy="-18" rx="9" ry="11.5" fill="#ecad82" transform="rotate(-15 13 -18)" /><path d="M-29-31c-9 0-15 3-23 8l22-1 8-4z" fill="#d79b9d" /><path d="M-29-24l-19 4 25-4z" fill="#a65d7f" /><circle cx="-16" cy="-30" r="3.8" fill="#612e4c" /><path d="M20-12c-6 8-13 17-31 24-8 5-21 3-18-4 4-6 16-6 21-11l14-16z" fill="#c77a98" /></g>
+<path d="M100 44h9m-9 11h9m-9 10h9" fill="none" stroke="#829fa9" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

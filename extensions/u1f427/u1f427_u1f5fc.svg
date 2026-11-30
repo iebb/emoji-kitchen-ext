@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Penguin × Tokyo tower</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#d5c19c" />
+<path d="M59 26l8-16 7 16c0 36 9 56 28 77l15 10H95L67 87l-26 26H20l14-13c16-20 23-46 25-74z" fill="#c98374" />
+<path d="M54 66h27v7H54zm-7 16h43v8H47zm12-39h17v7H59z" fill="#f1c599" />
+<g transform="translate(67 92) rotate(-3) scale(0.49 0.49)"><path d="M-9 39c-1 2-13 6-10 10 3 3 12 0 17-2l6-6zm20 1c9 3 13 6 9 10-4 3-14 2-18-1l-2-7z" fill="#d79b9d" /><path d="M-28-14c-8 14-8 35 0 47 6 11 22 17 37 12 19 0 26-12 21-36l-8-23z" fill="#a65d7f" /><path d="M-31-24c0-11 9-22 24-22 16-1 27 9 28 24 1 4 1 8 5 13l-38 16-15-15z" fill="#a65d7f" /><path d="M-19-14c11-9 20-7 31 2 7 9 9 31 1 47-7 10-24 9-32-2-7-10-8-29 0-47z" fill="#f9e7de" /><path d="M-20-12c8-7 18-8 29-4-3 10-7 14-13 17-5 2-13 1-20-2z" fill="#ecad82" /><ellipse cx="13" cy="-18" rx="9" ry="11.5" fill="#ecad82" transform="rotate(-15 13 -18)" /><path d="M-29-31c-9 0-15 3-23 8l22-1 8-4z" fill="#d79b9d" /><path d="M-29-24l-19 4 25-4z" fill="#a65d7f" /><circle cx="-16" cy="-30" r="3.8" fill="#612e4c" /><path d="M18-16c13 6 26 20 26 32-3 11-14 2-20-5-6-7-10-17-6-27z" fill="#c77a98" /></g>
+<path d="M16 65l-7 4m108-27-8 4" fill="none" stroke="#e0a99b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

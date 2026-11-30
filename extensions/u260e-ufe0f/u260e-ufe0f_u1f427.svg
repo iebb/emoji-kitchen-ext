@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Telephone × Penguin</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M102 94c14-1 18 5 16 11-3 5-10 5-12-1-5-9 12-12 17 1" fill="none" stroke="#ad6a66" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M31 65c7-13 21-20 34-20 14 0 28 7 33 19l15 23c7 16-12 24-43 25-26 2-48-5-53-17Z" fill="#b8796c" />
+<path d="M18 88c23 12 74 10 94-2l3 10c-7 12-25 17-50 17-25-1-45-7-47-16Z" fill="#a56668" />
+<g transform="translate(64 68) rotate(-5) scale(0.75 0.75) translate(0 0)"><path d="M-25 2c-4-20 8-35 25-35 19 0 29 20 25 36 10 13 9 27 0 38-8 9-40 9-50-2-9-10-9-24 0-37Z" fill="#ae7167" /><path d="M-16 2c5-5 9 0 16-1 6 0 10-3 16 2 10 14 7 30-1 36-6 8-23 8-31 0-8-9-8-26 0-37Z" fill="#e7c7ad" /><ellipse cx="-19" cy="-1" rx="5.7" ry="7.5" fill="#e1a585" transform="rotate(-14 -19 -1)" /><ellipse cx="19" cy="-1" rx="6" ry="7.25" fill="#e1a585" transform="rotate(17 19 -1)" /><circle cx="-10" cy="-13" r="3.4" fill="#654e5a" /><circle cx="10" cy="-13" r="3.45" fill="#654e5a" /><path d="M-7-9c5-5 9-5 14 0l-7 7Z" fill="#d2a18b" /></g>
+<path d="M26 50c4-16 21-29 40-29 19 0 34 11 43 24 4 9-5 18-13 15-7-2-14-9-17-15-9-7-22-4-30 1-2 8-9 15-17 17-8-1-11-8-6-13Z" fill="#d39378" />
+<ellipse cx="64" cy="94" rx="14" ry="7" fill="#d3a883" />
+<circle cx="57" cy="94" r="2.1" fill="#b78571" />
+<circle cx="64" cy="96" r="2.15" fill="#b78571" />
+<circle cx="71" cy="94" r="2.1" fill="#b78571" />
+</svg>

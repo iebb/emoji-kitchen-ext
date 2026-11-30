@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Chess pawn × Penguin</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="103" rx="44" ry="13" fill="#3b566b" />
+<path d="M28 85c2-14 16-21 23-33h25c5 17 19 20 23 33-1 15-15 17-35 17-18 0-33-5-36-17z" fill="#57798d" />
+<ellipse cx="63" cy="85" rx="36" ry="10" fill="#759cac" />
+<rect x="45" y="49" width="37" height="11" rx="4" fill="#517286" />
+<g transform="translate(66 52) rotate(-5) scale(0.67 0.67)"><path d="M-31-24c0-11 9-22 24-22 16-1 27 9 28 24 1 4 1 8 5 13l-38 16-15-15z" fill="#557c8c" /><path d="M-25-9c4-10 10-13 18-12 9 0 18 3 22 13-5 15-33 21-40-1z" fill="#eff4e7" /><ellipse cx="7" cy="-16" rx="9" ry="11" fill="#ffd272" transform="rotate(-15 7 -16)" /><path d="M-29-31c-9 0-15 3-23 8l22-1 8-4z" fill="#9cafb1" /><path d="M-29-24l-19 4 25-4z" fill="#557c8c" /><circle cx="-16" cy="-30" r="3.8" fill="#283942" /></g>
+<path d="M51 69c9 2 17 2 24-1l9 17c-14 9-32 11-44 0z" fill="#a2bfc0" />
+<path d="M43 104q20 5 41-1" fill="none" stroke="#7299a7" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

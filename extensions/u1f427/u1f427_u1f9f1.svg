@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Penguin × Brick</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M9 55 20 45h88l12 10v47l-11 10H21L9 102z" fill="#bf8069" />
+<path d="M13 61h103m-104 19h106m-106 18h106M42 46v15m48-16v16M33 61v18m61-18v19M53 80v18m40-17v17" fill="none" stroke="#e6ae93" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M35 78c1-14 12-24 29-24 19 0 29 9 29 23v34H35z" fill="#96665e" />
+<g transform="translate(67 93) rotate(-7) scale(0.68 0.68)"><path d="M-31-24c0-11 9-22 24-22 16-1 27 9 28 24 1 4 1 8 5 13l-38 16-15-15z" fill="#936547" /><path d="M-25-9c4-10 10-13 18-12 9 0 18 3 22 13-5 15-33 21-40-1z" fill="#fff2c8" /><ellipse cx="7" cy="-16" rx="9" ry="11" fill="#efbc65" transform="rotate(-15 7 -16)" /><path d="M-29-31c-9 0-15 3-23 8l22-1 8-4z" fill="#c4956a" /><path d="M-29-24l-19 4 25-4z" fill="#936547" /><circle cx="-16" cy="-30" r="3.8" fill="#4f342e" /></g>
+<path d="M36 103h54" fill="none" stroke="#a96d5d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

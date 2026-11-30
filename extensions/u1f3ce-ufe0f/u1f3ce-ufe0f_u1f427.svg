@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Racing car × Penguin</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#cfbea0" />
+<rect x="14" y="81" width="17" height="28" rx="6" fill="#403e4a" />
+<rect x="99" y="81" width="17" height="28" rx="6" fill="#403e4a" />
+<path d="M12 68h105l3 15-10 6H16L9 82z" fill="#a75063" />
+<path d="M26 101c0-28 17-43 37-43 24 0 38 16 37 43z" fill="#984f64" />
+<g transform="translate(65 72) rotate(10) scale(0.55 0.55)"><path d="M-14 26c-8 4-12 10-5 14h17c5-3 5-8 2-12zm30 2c10 3 15 8 9 12H10l-4-10z" fill="#b4b6bd" /><path d="M-28-17c-14 20-9 49 7 55 8 4 27 3 37 2 16-3 23-26 15-44-6-12-25-14-33-17z" fill="#484a50" /><path d="M-31-24c0-11 9-22 24-22 16-1 27 9 28 24 1 4 1 8 5 13l-38 16-15-15z" fill="#484a50" /><path d="M-19-14c11-9 20-7 31 2 7 9 9 31 1 47-7 10-24 9-32-2-7-10-8-29 0-47z" fill="#fff6de" /><path d="M-20-12c8-7 18-8 29-4-3 10-7 14-13 17-5 2-13 1-20-2z" fill="#f5b84f" /><ellipse cx="13" cy="-18" rx="9" ry="11.5" fill="#f5b84f" transform="rotate(-15 13 -18)" /><path d="M-29-31c-9 0-15 3-23 8l22-1 8-4z" fill="#b4b6bd" /><path d="M-29-24l-19 4 25-4z" fill="#484a50" /><circle cx="-16" cy="-30" r="3.8" fill="#282a32" /><path d="M18-13c12 5 22 14 24 25 1 5-2 8-8 6-11-1-16-13-19-17z" fill="#62656c" /></g>
+<path d="M68 90q11-13 23-11" fill="none" stroke="#737980" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M21 98c11-10 25-14 40-15l4 23 10-22c14 1 25 6 33 14l-4 11H26z" fill="#de726d" />
+<circle cx="33" cy="103" r="4.5" fill="#f1c37d" />
+<circle cx="97" cy="102" r="4.4" fill="#f1c37d" />
+<path d="M11 53l13 -5m-10 13l9.49 -3.5999999999999996" fill="none" stroke="#dcb596" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

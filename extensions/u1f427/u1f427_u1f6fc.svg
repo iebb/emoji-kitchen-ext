@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Penguin × Roller skate</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="49" ry="7" fill="#d5c39f" />
+<path d="M15 79c20-4 41 1 44-22l7-17 29 8 4 42c13 5 13 16 6 21H25c-13-1-15-14-10-32z" fill="#a280b0" />
+<path d="M16 91c16 6 31 5 60-2 12-3 21-4 29-1l6 11c-26-1-60 8-91 3z" fill="#7f6b94" />
+<g transform="translate(66 64) rotate(-19) scale(0.6 0.6)"><path d="M-31-24c0-11 9-22 24-22 16-1 27 9 28 24 1 4 1 8 5 13l-38 16-15-15z" fill="#55566c" /><path d="M-25-9c4-10 10-13 18-12 9 0 18 3 22 13-5 15-33 21-40-1z" fill="#e2dced" /><ellipse cx="7" cy="-16" rx="9" ry="11" fill="#d9ae87" transform="rotate(-15 7 -16)" /><path d="M-29-31c-9 0-15 3-23 8l22-1 8-4z" fill="#b5a4b7" /><path d="M-29-24l-19 4 25-4z" fill="#55566c" /><circle cx="-16" cy="-30" r="3.8" fill="#34334c" /></g>
+<path d="m64 62 20 6m-21 1 20 6m-23 0 19 7" fill="none" stroke="#ddc6d4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="32" cy="109" r="8" fill="#886285" />
+<circle cx="32" cy="109" r="4.16" fill="#dfb0a3" />
+<circle cx="32" cy="109" r="1.48" fill="#886285" />
+<circle cx="89" cy="109" r="8" fill="#886285" />
+<circle cx="89" cy="109" r="4.16" fill="#dfb0a3" />
+<circle cx="89" cy="109" r="1.48" fill="#886285" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Cat face × Bagel</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="44" ry="5" fill="#e1c89e" />
+<ellipse cx="65" cy="74" rx="43" ry="32" fill="#a4774c" transform="rotate(-11 65 74)" />
+<ellipse cx="64" cy="70" rx="41" ry="29" fill="#d19e62" transform="rotate(-11 64 70)" />
+<ellipse cx="67" cy="74" rx="12" ry="8" fill="#946447" transform="rotate(-8 67 74)" />
+<ellipse cx="69" cy="76" rx="9" ry="4.8" fill="#e1c9a0" transform="rotate(-8 69 76)" />
+<g transform="translate(65 64) rotate(-5) scale(0.62 0.62) translate(-64 -70)"><path style="fill:#613e33;" d="M96.09,66.37c-0.34,5.51-3.76,8.54-7.65,8.54s-7.04-3.88-7.04-8.66c0-4.78,3.28-8.71,7.65-8.47 C94.12,58.07,96.37,61.87,96.09,66.37z" /><path style="fill:#613e33;" d="M46,65.81c0.78,5.61-1.58,9.03-5.49,9.82c-3.91,0.79-7.26-1.84-8.23-6.64 c-0.98-4.81,0.9-9.32,5.34-9.97C42.77,58.27,45.36,61.22,46,65.81z" /></g>
+<g transform="translate(65 71) rotate(-6) scale(0.56 0.56) translate(-64 -70)"><g><g><path style="fill:none;stroke:#a87553;stroke-width:3;stroke-linecap:round;stroke-miterlimit:10;" d="M6.7,71.03 c0.34,0.41,4.41,0.35,14.36,5.07" /><path style="fill:none;stroke:#a87553;stroke-width:3;stroke-linecap:round;stroke-miterlimit:10;" d="M2.9,82.86 c0,0,6.42-2.24,17.46-0.28" /><path style="fill:none;stroke:#a87553;stroke-width:3;stroke-linecap:round;stroke-miterlimit:10;" d="M8.81,92.29 c0,0,2.74-1.38,12.67-2.25" /></g><g><path style="fill:none;stroke:#a87553;stroke-width:3;stroke-linecap:round;stroke-miterlimit:10;" d="M120.87,67.51 c0,0-3.41,0.33-13.94,6.34" /><path style="fill:none;stroke:#a87553;stroke-width:3;stroke-linecap:round;stroke-miterlimit:10;" d="M122.42,78.49 c0,0-5.09-0.36-16.05,1.97" /><path style="fill:none;stroke:#a87553;stroke-width:3;stroke-linecap:round;stroke-miterlimit:10;" d="M120.45,89.05 c0,0-4.83-1.71-14.78-2.25" /></g></g></g>
+<g transform="translate(65 65) rotate(-5) scale(0.48 0.48) translate(-64 -70)"><path style="fill:#c8854b;" d="M54.12,45.02c1.13,0.96,3.42,0.82,4.75-0.72c1.61-1.87,3.29-8.17,2.24-17.91 c-4.67,0.17-9.09,0.84-13.21,1.97C51.23,33.82,52.03,43.24,54.12,45.02z" /><path style="fill:#c8854b;" d="M73.88,45.02c-1.13,0.96-3.42,0.82-4.75-0.72c-1.61-1.87-3.29-8.17-2.24-17.91 c4.67,0.17,9.09,0.84,13.21,1.97C76.77,33.82,75.97,43.24,73.88,45.02z" /></g>
+<path d="M31 63l5-1m5 18 4 1m32-32 3 2m18 8 4 0m-40 35h6" fill="none" stroke="#efce94" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

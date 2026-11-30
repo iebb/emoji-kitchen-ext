@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Penguin × Taxi</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#d8c6a0" />
+<path d="M11 93c3-12 11-17 24-21 14-15 29-22 46-22 16 0 23 8 32 20 8 8 9 19 4 28l-13 8H27z" fill="#e1ae56" />
+<path d="M43 70c9-12 26-15 44-12l10 12z" fill="#a2c6c5" />
+<rect x="60" y="43" width="22" height="8" rx="3" fill="#f1c66e" />
+<g transform="translate(72 68) rotate(8) scale(0.35 0.35)"><path d="M-31-24c0-11 9-22 24-22 16-1 27 9 28 24 1 4 1 8 5 13l-38 16-15-15z" fill="#484a50" /><path d="M-25-9c4-10 10-13 18-12 9 0 18 3 22 13-5 15-33 21-40-1z" fill="#fff6de" /><ellipse cx="7" cy="-16" rx="9" ry="11" fill="#f5b84f" transform="rotate(-15 7 -16)" /><path d="M-29-31c-9 0-15 3-23 8l22-1 8-4z" fill="#b4b6bd" /><path d="M-29-24l-19 4 25-4z" fill="#484a50" /><circle cx="-16" cy="-30" r="3.8" fill="#282a32" /></g>
+<path d="M48 87h7v4h-7zm7-4h8v4h-8zm8 4h7v4h-7zm7-4h7v4h-7zm7 4h7v4h-7z" fill="#8b784f" />
+<circle cx="32" cy="102" r="10" fill="#454a52" />
+<circle cx="32" cy="102" r="5.2" fill="#b2c3bf" />
+<circle cx="32" cy="102" r="1.85" fill="#454a52" />
+<circle cx="100" cy="102" r="11" fill="#454a52" />
+<circle cx="100" cy="102" r="5.720000000000001" fill="#b2c3bf" />
+<circle cx="100" cy="102" r="2.035" fill="#454a52" />
+</svg>
