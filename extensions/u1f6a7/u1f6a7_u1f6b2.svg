@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Construction × Bicycle</title>
+<desc>Bicycle built around striped construction trestle. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M11 109h107" stroke="#a9c4c2" stroke-width="3" stroke-linecap="round" />
+<circle cx="30" cy="81" r="22" fill="#67798a" />
+<circle cx="30" cy="81" r="10.12" fill="#b2c6c7" />
+<circle cx="98" cy="82" r="22" fill="#67798a" />
+<circle cx="98" cy="82" r="10.12" fill="#b2c6c7" />
+<g stroke="#dce1d5" stroke-width="1.3"><path d="M30 60v42M9 81h42M98 61v42M77 82h42M15 66l30 30m-30 0 30-30m38 1 30 30m-30 0 30-30" /></g>
+<path d="m29 81 18-29 15 30-33-1 47-30H47m15 31 14-31 22 31m-22-31 14-25 12-1" fill="none" stroke="#cc9460" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M45 48h36v14H45z" fill="#d8895b" />
+<path d="m45 62 5-14h6l-5 14zm10 0 5-14h6l-5 14zm11 0 5-14h6l-5 14z" fill="#f6d994" />
+<path d="m46 60-5 14m35-13 5 16" stroke="#c78c61" stroke-width="2.7" />
+<path d="M42 45h13m32-17 17-3m-46 64 13 1" stroke="#7e7977" stroke-width="3.1" stroke-linecap="round" />
+<path d="M62 36v-9m-3 6h6m-45 7-7-3" stroke="#dcb16e" stroke-width="2.4" fill="none" stroke-linecap="round" />
+</svg>

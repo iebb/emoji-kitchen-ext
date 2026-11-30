@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Rainbow × Diya Lamp</title>
+<desc>Rainbow arch starts and ends inside a steaming clay lamp. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<g transform="translate(0 1) scale(1)"><path d="M22 75h86c0 24-16 38-43 38-26 0-43-14-43-38z" fill="#a35d46" /><path d="M24 82q31 18 81 0c-5 10-17 21-41 22-22 1-33-8-40-22z" fill="#cc754d" /><ellipse cx="65" cy="76" rx="43" ry="13.5" fill="#e69f55" /><ellipse cx="65" cy="76" rx="34" ry="8" fill="#a7714c" /><ellipse cx="64" cy="77" rx="26" ry="5" fill="#ffd080" /><g fill="#8cad72"><circle cx="28" cy="81" r="2.2" /><circle cx="41" cy="86" r="2.2" /><circle cx="55" cy="88" r="2.2" /><circle cx="71" cy="88" r="2.2" /><circle cx="85" cy="86" r="2.2" /><circle cx="100" cy="81" r="2.2" /></g></g>
+<path d="M23 76c1-29 16-53 43-53 25 0 42 19 43 49" stroke="#e87b6f" stroke-width="7" fill="none" stroke-linecap="round" />
+<path d="M31 77c1-25 13-46 34-46 23 0 37 17 36 42" stroke="#efaa68" stroke-width="6.5" fill="none" stroke-linecap="round" />
+<path d="M39 78c0-20 11-39 26-39 19 0 29 16 28 36" stroke="#ecc36b" stroke-width="6.5" fill="none" stroke-linecap="round" />
+<path d="M46 78c0-17 8-31 19-31 15 0 21 13 21 30" stroke="#9bb77c" stroke-width="6.5" fill="none" stroke-linecap="round" />
+<path d="M53 79q0-24 12-24 15 0 14 24" stroke="#73b7cb" stroke-width="6.4" fill="none" stroke-linecap="round" />
+<path d="M64 79c-5-5-1-11 3-16 6 5 8 13 2 17z" fill="#ffdd8a" />
+<path d="M27 86q34 9 71-3" stroke="#ffcd82" stroke-width="2.5" fill="none" stroke-linecap="round" />
+<path d="M14 57l-6-2m101 1 8-2m-52-39v-6" stroke="#efbd79" stroke-width="2.7" stroke-linecap="round" />
+</svg>

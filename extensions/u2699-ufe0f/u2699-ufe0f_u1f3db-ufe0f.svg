@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Gear × Classical Building</title>
+<desc>Clockwork temple pediment supported by one gear arch. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M11 104h105l5 12H6z" fill="#76939f" />
+<path d="M15 99h99v9H15z" fill="#c5d8dd" />
+<path d="M19 48 64 14l47 34z" fill="#7498aa" />
+<path d="M28 45 64 21l37 24z" fill="#bad5de" />
+<path d="M14 47h99v9H14z" fill="#a3bdc9" />
+<path d="M22 55h83v46H22z" fill="#7796a3" />
+<path d="M25 58h10v43h-10z" fill="#bed3dd" />
+<path d="M28 62v36" stroke="#94aebb" stroke-width="2.3" />
+<path d="M24 58h12m-12 43h12" stroke="#a2bac6" stroke-width="3" stroke-linecap="square" />
+<path d="M93 58h10v43h-10z" fill="#bed3dd" />
+<path d="M96 62v36" stroke="#94aebb" stroke-width="2.3" />
+<path d="M92 58h12m-12 43h12" stroke="#a2bac6" stroke-width="3" stroke-linecap="square" />
+<path d="M64.00 54.00 68.54 48.36 72.96 49.42 74.44 56.51 77.52 58.39 84.51 56.49 87.46 59.95 84.49 66.56 85.87 69.89 92.64 72.46 93.00 77.00 86.72 80.60 85.87 84.11 89.84 90.17 87.46 94.05 80.26 93.26 77.52 95.61 77.17 102.84 72.96 104.58 67.60 99.72 64.00 100.00 59.46 105.64 55.04 104.58 53.56 97.49 50.48 95.61 43.49 97.51 40.54 94.05 43.51 87.44 42.13 84.11 35.36 81.54 35.00 77.00 41.28 73.40 42.13 69.89 38.16 63.83 40.54 59.95 47.74 60.74 50.48 58.39 50.83 51.16 55.04 49.42 60.40 54.28z" fill="#729ba9" />
+<circle cx="64" cy="77" r="16" fill="#d5e8e4" />
+<circle cx="64" cy="77" r="10" fill="#5f8292" />
+<path d="M88 48l8 6m-1-7 5 4" stroke="#dfa85c" stroke-width="2.6" stroke-linecap="round" />
+</svg>

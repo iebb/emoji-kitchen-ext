@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Classical Building × Castle</title>
+<desc>Classical facade is gate of a european castle. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M8 111h111v8H8z" fill="#8a9698" />
+<path d="M17 48h20v64H17zm74 0h20v64H91z" fill="#b2a698" />
+<path d="M12 50l15-28 16 28zm73 0 16-27 15 27z" fill="#c46251" />
+<path d="M25 63h7v12h-7zm73 0h7v12h-7z" fill="#747273" />
+<path d="M37 53h54v59H37z" fill="#a69c8f" />
+<path d="M31 61 63 37l35 24z" fill="#7f9ca7" />
+<path d="M39 60l25-17 26 17z" fill="#c7dae2" />
+<path d="M38 62h53v7H38zm0 34h53v8H38z" fill="#90aab6" />
+<path d="M41 68h6v31h-6z" fill="#bed3dd" />
+<path d="M42 72v24" stroke="#94aebb" stroke-width="2.3" />
+<path d="M40 68h8m-8 31h8" stroke="#a2bac6" stroke-width="3" stroke-linecap="square" />
+<path d="M52 68h6v31h-6z" fill="#bed3dd" />
+<path d="M53 72v24" stroke="#94aebb" stroke-width="2.3" />
+<path d="M51 68h8m-8 31h8" stroke="#a2bac6" stroke-width="3" stroke-linecap="square" />
+<path d="M71 68h6v31h-6z" fill="#bed3dd" />
+<path d="M72 72v24" stroke="#94aebb" stroke-width="2.3" />
+<path d="M70 68h8m-8 31h8" stroke="#a2bac6" stroke-width="3" stroke-linecap="square" />
+<path d="M82 68h6v31h-6z" fill="#bed3dd" />
+<path d="M83 72v24" stroke="#94aebb" stroke-width="2.3" />
+<path d="M81 68h8m-8 31h8" stroke="#a2bac6" stroke-width="3" stroke-linecap="square" />
+<path d="M61 99V73q3-4 7 0v26z" fill="#675e5a" />
+<path d="M15 110h99" stroke="#d6c5b1" stroke-width="2.3" />
+<path d="m26 25 11-3-1 7-10 1m74-6 11-3-1 7-10 1" fill="#e78864" />
+</svg>

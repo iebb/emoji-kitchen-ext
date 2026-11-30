@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Carousel Horse × Circus Tent</title>
+<desc>Big top forms roof of carousel horse ride. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M20 103q44-14 89 0v10c-9 11-78 11-89 0z" fill="#b9817c" />
+<ellipse cx="64" cy="102" rx="45" ry="11" fill="#edb392" />
+<path d="M37 42v61m55-61v61m-31-64v63" stroke="#dfb678" stroke-width="3.7" stroke-linecap="round" />
+<g transform="translate(40 43) scale(0.87)"><path d="M19 12l-8 8-8 2q-4 6 1 9l13 3 6-5 1 10-7 6-9 1-2 7 12 1 9-8 8-1 6-5 7 5-3 8h8l4-11-5-9 5-6 9 2 3-4-11-4-8 3-14-4-6-10z" fill="#f0e9df" stroke="#a9a4aa" stroke-width="1.8" /><path d="M21 11c6-5 12 0 15 8l8 8-10 1-10-6zM44 26l-7 12-14-3 1-10z" fill="#b371bc" /><path d="M25 27l15 2-4 7-12-2z" fill="#74bbca" /><circle cx="18" cy="22" r="2.2" fill="#765e6d" /><path d="M5 29q8 4 12-3" stroke="#d584a4" stroke-width="1.7" fill="none" stroke-linecap="round" /></g>
+<path d="M10 52c11-18 30-26 45-45 4 0 8-3 13 1 12 13 36 26 50 42-26 9-79 10-108 2z" fill="#c76568" />
+<path d="M12 48c13-16 32-25 43-41 9-3 11-1 13 0 14 13 36 25 48 41-24 11-77 11-104 0z" fill="#e88775" />
+<path d="M55 8 26 53l17 3L61 7zm13 0 35 46-17 3L64 7z" fill="#f8daaf" />
+<path d="M13 51c25 13 80 12 103-1" fill="none" stroke="#b96971" stroke-width="3.6" stroke-linecap="round" />
+<path d="M64 9l13-2-1 7-12 1" fill="#f0b365" />
+<path d="M31 105h14m36-2 13-1" stroke="#f1cb9b" stroke-width="2.2" stroke-linecap="round" />
+</svg>

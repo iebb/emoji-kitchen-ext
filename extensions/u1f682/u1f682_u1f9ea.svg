@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Locomotive × Test Tube</title>
+<desc>Locomotive boiler becomes test tube. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M9 112h110" stroke="#6b838f" stroke-width="4.1" stroke-linecap="round" />
+<g transform="translate(0 0)"><path d="M78 43h33v57H78z" fill="#d76751" /><path d="M74 36h41v8H74z" fill="#549b88" /><path d="M87 49h15v20H87z" fill="#f2e9c4" /><path d="M70 90h45v11H70z" fill="#7c6258" /></g>
+<path d="M19 92h66v11H19z" fill="#5a7e70" />
+<path d="M16 63h65v30H29c-12 0-18-7-18-15 0-6 2-12 5-15z" fill="#6db5bf" stroke="#5b919f" stroke-width="2.6" />
+<path d="M19 69h60v20H28c-9-1-14-5-13-10 0-4 2-7 4-10z" fill="#9bd4cf" />
+<path d="M22 77c18 2 27-8 46-3l12 2v12H28q-11-2-9-10z" fill="#70bc9e" />
+<path d="M73 61h9v34h-9z" fill="#a9d6d6" />
+<path d="M45 60l-5-14q-1-4 4-6h12q6 0 5 6l-4 14z" fill="#597782" />
+<path d="M49 39q-5-5 1-9m7 9q3-6 10-8" stroke="#9ac9c5" stroke-width="2.7" fill="none" stroke-linecap="round" />
+<g fill="#d2eee1"><circle cx="35" cy="78" r="3" /><circle cx="47" cy="80" r="2.3" /><circle cx="60" cy="74" r="2.8" /></g>
+<circle cx="28" cy="102" r="10" fill="#b96452" stroke="#735c5d" stroke-width="2.2" />
+<path d="M28 97v10m-5-5h10" stroke="#f2c173" stroke-width="2.2" stroke-linecap="round" />
+<circle cx="58" cy="102" r="11" fill="#b96452" stroke="#735c5d" stroke-width="2.2" />
+<path d="M58 97v10m-5-5h10" stroke="#f2c173" stroke-width="2.2" stroke-linecap="round" />
+<circle cx="99" cy="102" r="12" fill="#b96452" stroke="#735c5d" stroke-width="2.2" />
+<path d="M99 97v10m-5-5h10" stroke="#f2c173" stroke-width="2.2" stroke-linecap="round" />
+</svg>

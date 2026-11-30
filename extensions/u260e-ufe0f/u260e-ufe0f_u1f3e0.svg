@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Telephone × House</title>
+<desc>Rotary dial telephone turns into a house with roof receiver. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M14 100l9-50 38-29 45 28 10 51z" fill="#ba5b54" />
+<path d="M21 91l7-38 35-27 39 29 9 36z" fill="#d77160" />
+<path d="M18 48c9-16 26-29 45-30 19-2 38 6 50 19l1 10-15 6-12-12c-14-6-29-6-45 1L32 56l-16-3z" fill="#a54a4b" />
+<path d="M18 45c6-17 25-29 46-30 21-1 39 6 50 18l0 8-16 7-12-11c-13-7-30-6-45 1L31 51z" fill="#ed7965" />
+<path d="M33 61h17v18H33zm45 0h17v17H78z" fill="#83aeba" stroke="#6e8997" stroke-width="2.1" />
+<circle cx="64" cy="80" r="19" fill="#bd675a" />
+<circle cx="64" cy="80" r="15.7" fill="#f4ddbe" />
+<circle cx="64" cy="80" r="6.2" fill="#ddab82" />
+<g fill="#b97b69"><circle cx="64" cy="69" r="2" /><circle cx="75" cy="77" r="2" /><circle cx="72" cy="88" r="2" /><circle cx="58" cy="90" r="2" /><circle cx="53" cy="77" r="2" /></g>
+<path d="M16 101h98v12H16z" fill="#a65553" />
+<path d="M23 103h82" stroke="#de8870" stroke-width="2.8" />
+</svg>

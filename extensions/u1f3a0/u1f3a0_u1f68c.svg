@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Carousel Horse × Bus</title>
+<desc>City bus seats rock like carnival horses. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M11 87V54q0-18 18-18h73q13 0 17 14l3 38v12H11z" fill="#ae916e" />
+<path d="M11 86V53q1-17 17-17h74q12 0 16 13l3 33z" fill="#e7b67f" />
+<path d="M17 50h92l7 26H17z" fill="#7ba9b8" stroke="#608895" stroke-width="2.1" />
+<path d="M36 49v28m34-27v26m28-26v27" stroke="#dab9a2" stroke-width="2.8" />
+<path d="M30 43v24m35-20v21" stroke="#e9c376" stroke-width="2.1" stroke-linecap="round" />
+<g transform="translate(18 49) scale(0.35)"><path d="M19 12l-8 8-8 2q-4 6 1 9l13 3 6-5 1 10-7 6-9 1-2 7 12 1 9-8 8-1 6-5 7 5-3 8h8l4-11-5-9 5-6 9 2 3-4-11-4-8 3-14-4-6-10z" fill="#f0e9df" stroke="#a9a4aa" stroke-width="1.8" /><path d="M21 11c6-5 12 0 15 8l8 8-10 1-10-6zM44 26l-7 12-14-3 1-10z" fill="#b371bc" /><path d="M25 27l15 2-4 7-12-2z" fill="#74bbca" /><circle cx="18" cy="22" r="2.2" fill="#765e6d" /><path d="M5 29q8 4 12-3" stroke="#d584a4" stroke-width="1.7" fill="none" stroke-linecap="round" /></g>
+<g transform="translate(49 49) scale(0.36)"><path d="M19 12l-8 8-8 2q-4 6 1 9l13 3 6-5 1 10-7 6-9 1-2 7 12 1 9-8 8-1 6-5 7 5-3 8h8l4-11-5-9 5-6 9 2 3-4-11-4-8 3-14-4-6-10z" fill="#f0e9df" stroke="#a9a4aa" stroke-width="1.8" /><path d="M21 11c6-5 12 0 15 8l8 8-10 1-10-6zM44 26l-7 12-14-3 1-10z" fill="#b371bc" /><path d="M25 27l15 2-4 7-12-2z" fill="#74bbca" /><circle cx="18" cy="22" r="2.2" fill="#765e6d" /><path d="M5 29q8 4 12-3" stroke="#d584a4" stroke-width="1.7" fill="none" stroke-linecap="round" /></g>
+<path d="M76 69h17m11 10h16m-104 8h40" stroke="#f5d097" stroke-width="4" stroke-linecap="round" />
+<circle cx="35" cy="99" r="12" fill="#55717e" />
+<circle cx="35" cy="99" r="5.52" fill="#abc5c9" />
+<circle cx="98" cy="99" r="12" fill="#55717e" />
+<circle cx="98" cy="99" r="5.52" fill="#abc5c9" />
+<path d="M21 27l-9 5m96-6 8 6m-4-12 7 4" stroke="#d5ad77" stroke-width="2.6" stroke-linecap="round" />
+</svg>

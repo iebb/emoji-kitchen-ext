@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Mountain × Folding Hand Fan</title>
+<desc>Fan folds outward to form crag ridges. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M8 57c7-12 21-24 36-31l20-14 18 12 13 2 23 19-11 19-43 46z" fill="#a37154" />
+<path d="M11 55c11-15 24-24 36-29l17-16 20 12 10 2 25 20-9 18-46 45z" fill="#749e9b" />
+<path d="M11 55 64 107 33 35z" fill="#8ab199" />
+<path d="M33 35l31 72-5-80z" fill="#659592" />
+<path d="M59 27l5 80 20-85z" fill="#a0b59b" />
+<path d="M84 22l-20 85 41-68z" fill="#7fa58f" />
+<path d="M105 39l-41 68 46-45 9-18z" fill="#5f918f" />
+<path d="M61 107 17 64m47 43 44-44m-44 44-5-80m5 80-31-72m31 72 20-85" stroke="#dfab72" stroke-width="2.6" stroke-linecap="round" fill="none" />
+<path d="M52 25l12-15 18 11-10 2-7-2-6 7z" fill="#c4d4bd" />
+<circle cx="64" cy="106" r="4.1" fill="#ad7653" />
+<path d="M12 87l10 5m80 4 9-5" stroke="#b5cbbf" stroke-width="2.8" stroke-linecap="round" />
+</svg>

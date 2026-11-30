@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Canoe × Basket</title>
+<desc>Wicker woven boat and matching paddle. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<defs><clipPath id="woven-hull"><path d="M10 61c27 10 78 10 108-2-5 20-20 31-53 37C41 98 17 89 10 61z" /></clipPath></defs>
+<path d="M13 87c19 10 54 12 80 5l21-9c6 4 7 11 4 15-28 19-89 16-106 3-4-3-3-12 1-14z" fill="#90c4c9" />
+<path d="M12 63c10-7 34-13 64-12l42 7c-21 21-83 27-106 5z" fill="#bc865e" />
+<ellipse cx="68" cy="59" rx="41" ry="8" fill="#a07056" />
+<path d="M39 59c-4-15 5-31 15-26 3 2 6 10 9 20m17 4c7-17 16-19 19-10" fill="none" stroke="#e3ad73" stroke-width="5" stroke-linecap="round" />
+<path d="M10 61c27 10 78 10 108-2-5 20-20 31-53 37C41 98 17 89 10 61z" fill="#d89c68" />
+<g clip-path="url(#woven-hull)"><path d="M17 67l-2.7 30 M29 67l-2.0 30 M41 67l-1.3 30 M53 67l-0.7 30 M65 67l0.0 30 M77 67l0.7 30 M89 67l1.3 30 M101 67l2.0 30 M113 67l2.7 30" stroke="#a77555" stroke-width="2.2" /><path d="M5 73q54 12 118-6M8 79q51 13 111-7M11 86q52 13 105-7M18 91q44 13 95-7" fill="none" stroke="#f8c886" stroke-width="2.4" /></g>
+<path d="M11 65q61 17 112-8" stroke="#fdd296" stroke-width="3.1" fill="none" stroke-linecap="round" />
+<path d="M61 84 96 35" stroke="#a77558" stroke-width="4.3" stroke-linecap="round" />
+<path d="M63 81c-4-5-10-2-16 7l-9 13c-2 5 2 8 6 6 7-4 17-15 19-26z" fill="#e4aa71" />
+<path d="m98 99 11-3m-69 9 10 3" stroke="#cde7dd" stroke-width="2.6" stroke-linecap="round" />
+</svg>

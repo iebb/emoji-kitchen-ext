@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Roller Coaster × Bicycle</title>
+<desc>Bike wheels run under roller coaster loop. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M11 112c12-26 33-48 55-52 24-5 44 13 53 50" fill="none" stroke="#92b4bd" stroke-width="5.2" stroke-linecap="round" />
+<path d="M23 96v17m14-33v33m15-43v43m17-45v45m17-38v38m16-29v29" fill="none" stroke="#a0bcc2" stroke-width="2.8" />
+<path d="M12 103C25 74 49 56 65 55 90 51 111 68 121 99" fill="none" stroke="#d58071" stroke-width="5.7" stroke-linecap="round" />
+<g transform="translate(1 -10) rotate(-15 66 61)"><g fill="#f2ecdc" stroke="#6e8e9c" stroke-width="3"><circle cx="40" cy="60" r="14" /><circle cx="82" cy="60" r="14" /></g><path d="m40 60 12-22 11 22H40l25-22H52m11 22 6-22 13 22m-13-22 6-14h11" fill="none" stroke="#769caa" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" /><path d="M49 33h10" stroke="#566776" stroke-width="3.1" stroke-linecap="round" /></g>
+<path d="M13 68q9-8 19-9m-13 10 8-2m71-14 8 4" fill="none" stroke="#c89779" stroke-width="2.8" stroke-linecap="round" />
+</svg>

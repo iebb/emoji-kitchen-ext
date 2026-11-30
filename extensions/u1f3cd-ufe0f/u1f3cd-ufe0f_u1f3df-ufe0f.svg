@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Motorcycle × Stadium</title>
+<desc>Motorbike takes the inner curve of a stadium track. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M10 77v17q5 18 51 22c32 1 54-11 58-24V77z" fill="#81949c" />
+<ellipse cx="65" cy="74" rx="55" ry="31" fill="#ba6a64" />
+<ellipse cx="65" cy="74" rx="48" ry="25" fill="#e9957e" />
+<ellipse cx="65" cy="74" rx="39" ry="18" fill="#87b079" />
+<path d="M18 76c10 21 82 26 94 0" stroke="#f3d1b2" stroke-width="2.6" stroke-dasharray="5 4" fill="none" />
+<path d="M24 98v8m14-4v9m14-6v9m15-9v9m15-10v9m15-11v8m12-11v6" stroke="#a9bcc0" stroke-width="2.6" />
+<circle cx="38" cy="73" r="13" fill="#576777" />
+<circle cx="38" cy="73" r="5.98" fill="#aac3bd" />
+<circle cx="81" cy="73" r="12.6" fill="#576777" />
+<circle cx="81" cy="73" r="5.80" fill="#aac3bd" />
+<path d="M38 73l18-19 14 6 11 13m-42 3 20-2 8-23m-9-2 14-4 6-10h9" fill="none" stroke="#6995a2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34 53h20l9-5 14 4 11 9-14 4-20-7-12 4z" fill="#e97967" />
+<path d="M47 58h14l-3 8h-9z" fill="#eec687" />
+<path d="M93 42l12 2m-4-7 10 2m-78 5h-8" stroke="#e3b477" stroke-width="2.6" stroke-linecap="round" />
+</svg>

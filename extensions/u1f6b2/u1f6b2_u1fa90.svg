@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bicycle × Ringed Planet</title>
+<desc>Planet ring paired with a bike orbit. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M12 87c6-20 46-43 80-48 19-3 29 0 27 6-6 18-68 53-100 53-7 0-9-4-7-11z" stroke="#82b8c6" stroke-width="5.5" fill="none" />
+<circle cx="43" cy="77" r="24" fill="#e7b77d" stroke="#8da9aa" stroke-width="2.4" />
+<path d="M23 66c16-2 30 8 42 11l-2 6c-15 0-28-10-43-10zm2 17c12 0 22 9 31 12l-11 4c-9-4-16-10-20-16z" fill="#daa36c" />
+<circle cx="96" cy="73" r="19" fill="#d3e7df" stroke="#7699aa" stroke-width="3.7" />
+<path d="M96 56v34m-17-17h34m-29-12 24 24m-24 0 24-24" fill="none" stroke="#a4bfc3" stroke-width="1.5" />
+<path d="m43 77 10-26 14 25-24 1 43-30H53m14 29 17-29 12 26m-12-26 5-20 13-2" fill="none" stroke="#6c98ac" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M48 44h13m27-18 16-2m-41 57h10" stroke="#526c80" stroke-width="3" stroke-linecap="round" />
+<path d="M13 87c-4 16 31 7 52-4 21-11 43-25 51-37" fill="none" stroke="#b4dfe2" stroke-width="5.5" stroke-linecap="round" />
+<path d="m29 26 2 5 5 1-5 2-2 5-1-5-6-2 6-1z" fill="#e9b976" />
+</svg>

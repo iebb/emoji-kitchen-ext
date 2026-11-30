@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hourglass Done × Sunset</title>
+<desc>Sunset spills from hourglass into mirrored high rise buildings beneath. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M25 15h79c1 22-5 36-23 49 17 14 23 27 23 48H24c0-20 7-34 24-48C30 51 24 37 25 15z" fill="#7ba8ac" />
+<path d="M29 16h70c1 19-7 34-24 45-5 4-6 8 0 12 18 12 24 25 24 37H28c2-14 7-27 24-39 6-4 5-6 0-10C35 48 28 35 29 16z" fill="#c3ebdf" />
+<path d="M29 29h70C94 44 86 53 75 61q-9 9-12 4-22-13-34-36z" fill="#edab7c" />
+<path d="M30 32h67c-4 12-16 23-31 31-15-8-29-19-36-31z" fill="#efb780" />
+<path d="M39 44c11-11 37-11 49 0-5 10-18 17-24 20-10-4-19-10-25-20z" fill="#e99579" />
+<path d="M54 51a11 11 0 0 1 22 0l-12 11z" fill="#f6d779" />
+<path d="M37 106v-7h10V90h8v10h8V81h8v16h8V93h10v13z" fill="#8f7a91" />
+<path d="M65 67v17" stroke="#edb576" stroke-width="2.4" stroke-dasharray="2 3" stroke-linecap="round" />
+<path d="M25 15V8h79v7c0 5-79 5-79 0zm-1 97h80v8c-1 4-79 4-80 0z" fill="#b0866e" />
+<path d="M29 8q35-6 72 0m-66 25q0 14 12 20m45 40 4 10" fill="none" stroke="#e7d9af" stroke-width="2.5" stroke-linecap="round" />
+</svg>

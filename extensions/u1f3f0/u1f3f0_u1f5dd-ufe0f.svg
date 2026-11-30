@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Castle × Old Key</title>
+<desc>Old key bit forms castle gate and shaft enters its keyway. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M7 112h113v7H7z" fill="#78828b" />
+<path d="M17 52h19v62H17zm75 0h20v62H92z" fill="#a4998e" />
+<path d="M39 38h49v75H39z" fill="#b9aa96" />
+<path d="M11 54l16-23 15 23zm75 0 16-24 16 24zM36 39 64 11l29 28z" fill="#ba5546" />
+<path d="M21 58h11v30H21zm75 0h11v30H96z" fill="#cdb9a1" />
+<path d="M62 31l12-2-1 8-11 1m40-9 12-2-2 8h-10M26 32l12-3-2 8-10 1" fill="#e77b5b" />
+<path d="M45 112V81q0-20 19-20 20 0 20 20v31z" fill="#6f635b" />
+<path d="M50 111V82q0-17 14-17 15 0 15 17v29z" fill="#836c5e" />
+<path d="M59 79a6 6 0 1 1 9 5l4 13H57l4-13z" fill="#493e3a" />
+<path d="m72 86 39 20 8-6-2-5-5 3-4-2 2-4-5-2-2 4-29-14z" fill="#78a0ad" />
+<path d="M70 84l40 20" stroke="#acc4c9" stroke-width="2.4" stroke-linecap="round" />
+<path d="M64 68c7-5 15 0 16 7 1 6-5 11-11 10-8-1-10-11-5-17zm3 4c-3 3-2 9 3 9 4 0 7-3 6-6-1-4-5-5-9-3z" fill="#a9bcc2" fill-rule="evenodd" />
+</svg>

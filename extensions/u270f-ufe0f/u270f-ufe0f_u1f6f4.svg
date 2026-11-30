@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pencil × Kick Scooter</title>
+<desc>Yellow pencil takes place of scooter deck and draws its own path. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M16 106c25-9 57 2 94-10" fill="none" stroke="#7b8b94" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="35" cy="87" r="14" fill="#55717e" />
+<circle cx="35" cy="87" r="6.44" fill="#abc5c9" />
+<circle cx="96" cy="87" r="14" fill="#55717e" />
+<circle cx="96" cy="87" r="6.44" fill="#abc5c9" />
+<path d="M96 87 87 30m3-3h18m-20 0H75" stroke="#5a91b2" stroke-width="5.4" fill="none" stroke-linecap="round" />
+<path d="M32 84h63l-9-9" stroke="#619bb9" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(64 77) rotate(180) scale(0.65)"><path d="M-34-7h69V7h-69z" fill="#e5ab60" /><path d="M-34-7h69v6h-69z" fill="#f6cd77" /><path d="M-51 0l17-7V7z" fill="#f2d6a3" /><path d="m-51 0 7-3v6z" fill="#5f6474" /><path d="M33-7h7V7h-7z" fill="#8fb8c5" /><path d="M40-7h8q5 0 5 7t-5 7h-8z" fill="#e69080" /></g>
+<path d="M24 57h15m-20 8h11m74-19 9-5" stroke="#a4c0c3" stroke-width="2.7" stroke-linecap="round" />
+<path d="m107 79 5 6-5 8m-67-6h8" stroke="#e4bf75" stroke-width="2.5" stroke-linecap="round" fill="none" />
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Trumpet × Tokyo Tower</title>
+<desc>Red lattice tower terminates in a flared trumpet. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M22 115h87" stroke="#cbb9a4" stroke-width="3.8" stroke-linecap="round" />
+<g transform="translate(4 18) scale(0.91)"><path d="M57 20h12l8 38 29 39H91L72 72H54L36 97H20l31-40z" fill="#db5644" /><path d="M63 8v14m-8 42 21 2m-20 1 14-13m-24 21-11 13m46-13 11 13" stroke="#d95444" stroke-width="3" fill="none" stroke-linecap="round" /><path d="M57 28h14v8H57zm-4 15h21v9H53zm-4 13h32v6H49z" fill="#f5c6b0" /></g>
+<path d="M58 52c-6-21-3-32 7-37 11-6 19 1 22 9l14-4 3 8-24 7c-4 0-7-4-7-7-1-5-5-6-7-2-3 5 0 12 4 22z" fill="#cd8e49" />
+<path d="M60 48c-5-17-3-26 6-31 9-4 14 2 16 7 2 5 8 3 15 0" fill="none" stroke="#f3bf62" stroke-width="4" stroke-linecap="round" />
+<path d="m94 22 13-9c6-4 13-1 14 6 2 7-4 12-11 10l-14-1z" fill="#e8b151" />
+<ellipse cx="113" cy="20" rx="5.3" ry="7.4" transform="rotate(67 113 20)" fill="#986442" />
+<path d="M72 42h9m-9-6h7m-7 12h9" stroke="#aa7855" stroke-width="2" stroke-linecap="round" />
+<path d="M106 37l6 3m-1-5 8 1m-11-27 3-4" stroke="#efb873" stroke-width="2.6" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Racing Car × Megaphone</title>
+<desc>Racing car body amplifies its exhaust into a megaphone. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M8 102c19 5 53 6 110-2" fill="none" stroke="#b8ccca" stroke-width="3.1" stroke-linecap="round" />
+<path d="M18 75c12-17 24-21 43-22l16-14 21 1 7 18 14 8v23H17z" fill="#bf665c" />
+<path d="M18 74c12-15 23-19 43-20l16-15 19 1 8 18 15 7v17H17z" fill="#e88068" />
+<path d="M77 44h15l7 15H64z" fill="#9bc8d0" stroke="#819ca0" stroke-width="1.8" />
+<path d="M44 55l18 2-7 23-37-3q-6-2-7-10c0-6 6-13 14-11z" fill="#d59a63" />
+<path d="M25 56l35 2-7 20-36-3z" fill="#eca875" />
+<ellipse cx="15" cy="66" rx="5.5" ry="10" transform="rotate(-9 15 66)" fill="#6b8d94" />
+<path d="M11 61q5-4 8 1" fill="none" stroke="#b2d5d1" stroke-width="2" stroke-linecap="round" />
+<path d="M64 76h32l-14 7H57z" fill="#f2c580" />
+<circle cx="42" cy="89" r="12" fill="#55717e" />
+<circle cx="42" cy="89" r="5.52" fill="#abc5c9" />
+<circle cx="96" cy="89" r="12" fill="#55717e" />
+<circle cx="96" cy="89" r="5.52" fill="#abc5c9" />
+<path d="M5 48l9 2m-6-9 9 4m-7 48 11-2" stroke="#bdcacc" stroke-width="2.6" fill="none" stroke-linecap="round" />
+</svg>

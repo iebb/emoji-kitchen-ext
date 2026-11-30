@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sunrise Over Mountains × Shovel</title>
+<desc>Shovel face contains drawn sunrise over hills. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<defs><clipPath id="shovel-face"><path d="M34 47l54 15-10 24c-6 18-31 25-53 22-9-18-3-43 9-61z" /></clipPath></defs>
+<path d="m69 58 26-31 5 4-24 31z" fill="#a37a5b" />
+<path d="m94 25 4-13q4-7 11-3l10 8q5 4 1 10l-11 7z" fill="none" stroke="#759eab" stroke-width="4.3" stroke-linejoin="round" />
+<path d="M33 44l59 17-11 26c-6 19-36 27-57 22-11-18-5-45 9-65z" fill="#618a9c" />
+<path d="M34 47l54 15-10 24c-6 18-31 25-53 22-9-18-3-43 9-61z" fill="#ddb17c" />
+<g clip-path="url(#shovel-face)"><path d="M18 58h76v40H18z" fill="#e8a977" /><path d="M46 76a15 15 0 0 1 29 0z" fill="#f8d77e" /><path d="M20 92l24-22 11 13 10-11 18 13v24H20z" fill="#ab7f79" /><path d="M20 100l29-15 15 6 14-5-1 24H20z" fill="#8a7577" /><path d="M61 58v-7m11 9 6-5m-30 7-6-5" fill="none" stroke="#f7ce7d" stroke-width="2.7" stroke-linecap="round" /></g>
+<path d="m29 58 52 16M24 101q18 9 39-2" fill="none" stroke="#95b5bb" stroke-width="2.5" stroke-linecap="round" />
+</svg>
