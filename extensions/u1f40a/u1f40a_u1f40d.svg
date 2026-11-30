@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Crocodile × Snake</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="66" cy="106" rx="48" ry="8" fill="#c2d0ac" />
+<path d="M18 64c6-8 13-14 21-15 7-19 20-29 34-27 13 2 19 13 18 25-1 9-7 16-13 24 10-6 20-10 29-5 9 6 15 16 10 24-7 15-28 21-49 15-9-2-15-9-13-16 2-8 8-13 12-19 4-6 3-11-2-13-6-1-11 5-18 8-12 5-21 2-29-1Z" fill="#7e9b70" />
+<path d="M77 23c2-8 7-10 10-4l2 7c8-1 15 7 13 14-3 12-20 20-23 28 0-10 8-21 7-26 0-8-4-14-9-19Z" fill="#648962" />
+<path d="M15 58c12-5 23-4 31 4l-10 16c-11 3-20-4-31-3 2-6 6-13 10-17Z" fill="#a7bb80" />
+<path d="M5 71c10-4 18 0 32 1l5 7c-13-1-28 2-37-8Z" fill="#668968" />
+<path d="M9 73l3 5 4-4m5 1 3 5 4-4" fill="#e5dcb0" />
+<g transform="translate(39 95) rotate(-10) scale(0.6 0.6) translate(-62 -63)"><path style="fill:#354134;" d="M42.88,15.21C40.31,17,37.81,16.55,37,15.05c-0.6-1.12-0.77-3.24,1.6-5.03 c2.09-1.58,4.77-1.1,5.75,0.26C45.17,11.43,44.83,13.86,42.88,15.21z" /><path style="fill:#354134;" d="M54.91,26.87c-3.07,1.8-5.56,0.87-6.62-0.76c-0.86-1.33-0.66-4.53,1.83-5.97 c2.58-1.5,5.44-0.96,6.54,0.83C57.58,22.47,57.25,25.5,54.91,26.87z" /></g>
+<path d="M70 66c5-9 9-17 9-25 4 8 2 17-3 27-4 8-13 15-12 22 2 8 15 10 26 7 11-3 14-9 13-13 9 6 6 14-1 18-13 8-34 8-44-1-8-7-2-22 12-35Z" fill="#bac592" />
+<path d="M80 91l2 8m-16-11 4 6m19-6 4 6M13 94l-6 5" fill="none" stroke="#d4d4a0" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

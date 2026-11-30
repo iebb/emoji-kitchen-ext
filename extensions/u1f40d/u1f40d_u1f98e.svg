@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Snake × Lizard</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="108" rx="49" ry="8" fill="#c2d2ac" />
+<path d="M42 42c-4-16 7-30 22-32 15-2 29 8 29 22 0 12-12 23-21 31-6 7-13 17-6 23 7 6 17 1 21-8-3-10 6-19 16-15 11 5 18 18 11 29-8 12-25 15-42 14-20 0-33-9-31-24 2-13 12-18 21-27-7 3-16-5-20-13Z" fill="#85aa7d" />
+<path d="M55 54c4 0 11-6 15-9-3 11-11 17-11 27-2 12 7 20 19 22 15 2 25-6 26-18 7 12 3 23-10 26-16 6-32 2-41-8-8-9-7-21 2-40Z" fill="#b9c98f" />
+<path d="M55 58l-11 8-13-3-7 7m14-8-1 8m17 10-11 11-11 1m45-42 11 8 9-7m-6 9 9 2m-18 24 12 6 17-3" fill="none" stroke="#719c72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(67 65) rotate(-8) scale(0.69 0.69) translate(-62 -63)"><path style="fill:#354134;" d="M42.88,15.21C40.31,17,37.81,16.55,37,15.05c-0.6-1.12-0.77-3.24,1.6-5.03 c2.09-1.58,4.77-1.1,5.75,0.26C45.17,11.43,44.83,13.86,42.88,15.21z" /><path style="fill:#354134;" d="M54.91,26.87c-3.07,1.8-5.56,0.87-6.62-0.76c-0.86-1.33-0.66-4.53,1.83-5.97 c2.58-1.5,5.44-0.96,6.54,0.83C57.58,22.47,57.25,25.5,54.91,26.87z" /></g>
+<g transform="translate(72 64) rotate(-15) scale(0.49 0.49) translate(-62 -63)"><path style="fill:#ca8e76;" d="M25,30.07l4.32,4.69c0.21-0.29-4.72,4.71-9.29,8.07c-3.06,2.25-12.48,7.07-12.98,6.59 c-0.63-0.61,2.28-2.53,3.87-3.94c1.21-1.07,4.22-3.78,4.22-3.78s-3.71,0.4-5.49,0.4s-6.33,0.14-5.91-0.7 c0.33-0.66,6.88-1.7,9.34-2.7C20.49,35.7,25,30.07,25,30.07z" /></g>
+<circle cx="73" cy="56" r="3.6" fill="#c1cf93" />
+<circle cx="61" cy="65" r="2.75" fill="#c1cf93" />
+<circle cx="62" cy="77" r="3" fill="#ccd59b" />
+<circle cx="86" cy="94" r="2.8" fill="#c3d294" />
+</svg>
