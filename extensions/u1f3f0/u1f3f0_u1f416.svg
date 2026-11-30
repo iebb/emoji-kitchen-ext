@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Castle × Pig</title>
+<desc>A pink-gray pig sculpture is the castle's main stone gate while two tiled towers rise from its shoulders. Pig face retains geometry from the pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M11 111h108v7H11z" fill="#8e9ba0" />
+<path d="M16 54h19v59H16zm80 0h17v59H96z" fill="#a6a29b" />
+<path d="M10 56l15-26 16 26zm80 0 14-26 16 26z" fill="#bd6253" />
+<path d="M35 106V65q11-18 30-18 23 0 31 16v43z" fill="#b5a99f" />
+<path d="M35 51l29-34 32 34z" fill="#b6705c" />
+<path d="M37 61c13-9 38-10 51 4 8 8 13 24 7 33-7 12-48 15-62 4-12-10-8-31 4-41z" fill="#cbb5a9" />
+<path transform="translate(52 78) rotate(3) scale(0.81) translate(-38 -64)" d="M7 46c-3-6 4-16 12-20 7-5 14-1 14 5-1 4-4 8-5 13-5 8-16 9-21 2z" fill="#cbb5a9" />
+<g transform="translate(52 78) rotate(3) scale(0.81 0.81) translate(-38 -64)"><path style="fill:#E6508F;" d="M62.82,43.58c-0.75-1.63-4.58,0-5.54,2.44c-1.22,3.1,0,6.1,1.78,9.48c1.22,2.31,6.76,9.48,13.14,7.98 c7.42-1.75,5.35-13.33,5.07-14.64c-0.28-1.31-1.17-3.06-2.72-2.82c-1.78,0.28-0.93,3.24-0.84,5.44c0.09,2.44,0.19,6.57-2.72,7.23 c-3.11,0.7-5.31-1.34-7.04-4.13c-1.69-2.72-3.66-4.79-3.1-7.32C61.2,45.68,63.38,44.8,62.82,43.58z" /><path style="fill:#E6508F;" d="M24.81,40.48c-1.42-0.55-3.1,1.6-4.69,2.91s-4.5,3-5.63,1.6c-1.17-1.47,2.52-5.32,4.69-9.01 c1.88-3.19,3.64-6.85,6.1-7.04c3.66-0.28,0.81-1.92-1.88-1.41c-1.97,0.38-4.69,2.16-6.19,5.16S8.57,43.3,10.92,46.77 c2.7,4,8.63,2.16,11.26,0C24.81,44.61,26.5,41.14,24.81,40.48z" /><path style="fill:#FF7D86;" d="M29.5,69.2c-5.16-0.94-13.38,0.5-13.98,6.29c-0.47,4.5,2.44,9.95,11.92,12.01 c9.48,2.06,14.17-1.5,14.64-6.57C42.55,75.87,37.2,70.61,29.5,69.2z" /><path style="fill:#2D2D2B;" d="M26.22,77.27c0.2,2.27-0.42,3.91-1.78,4.04c-1.36,0.12-3.27-1.48-3.47-3.75 c-0.2-2.27,0.4-4.13,2.16-4.13C24.49,73.43,26.01,75,26.22,77.27z" /><ellipse transform="matrix(0.0941 -0.9956 0.9956 0.0941 -49.2991 103.738)" style="fill:#2D2D2B;" cx="32.35" cy="78.96" rx="3.94" ry="2.62" /><ellipse transform="matrix(0.0985 -0.9951 0.9951 0.0985 -18.4459 112.1081)" style="fill:#2D2D2B;" cx="52.65" cy="66.23" rx="4.83" ry="4.1" /><ellipse transform="matrix(0.0985 -0.9951 0.9951 0.0985 -39.304 76.996)" style="fill:#2D2D2B;" cx="22.84" cy="60.19" rx="4.78" ry="4.23" /></g>
+<path d="M62 109V92q8-7 15 0v17z" fill="#8d7669" />
+<path d="M20 68h8v9h-8zm79 0h8v9h-8z" fill="#877c73" />
+<path d="m24 30 9-3v7l-9 2m79-6 12-3-2 7-10 2" fill="#ea8d68" />
+<path d="M75 66h10m-13 9h14m-17 28h15" stroke="#af9787" stroke-width="2.4" stroke-linecap="round" />
+</svg>

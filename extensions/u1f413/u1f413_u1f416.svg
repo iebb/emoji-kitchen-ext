@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Rooster × Pig</title>
+<desc>Unofficial Emoji Kitchen-style illustration based on 2D Noto Emoji. Copyright 2013 Google, Inc., licensed under Apache License 2.0. Artwork sources: https://github.com/googlefonts/noto-emoji/blob/99701e07d3d1fe1bdbcdb14964547f0fd592966f/2D/svg/emoji_u1f416.svg; https://github.com/googlefonts/noto-emoji/blob/99701e07d3d1fe1bdbcdb14964547f0fd592966f/2D/svg/emoji_u1f413.svg.</desc>
+<defs />
+<ellipse cx="64" cy="112" rx="51" ry="7" fill="#eadfbf" />
+<path fill="#2b643f" d="M77 69c3-23 15-37 31-35 14 1 18 18 13 29-3 6-6 7-8 4 4-9 1-17-4-20 2 12-5 20-12 24 2 8-3 13-11 16z" />
+<path fill="#4e8147" d="M79 76c6-17 14-30 28-33-13 12-12 24-13 38z" />
+<path fill="#b74332" d="M23 44c-6-5-5-11 1-13-3-10 1-17 7-16 6 2 7 6 7 11 3-4 8-4 10 0 4 6 0 12-5 17z" />
+<path fill="#e6ac67" d="M36 37c15-6 28 3 31 16 13-1 27 7 33 17 11 19-3 34-25 36-21 3-36-4-47-12-15-10-23-26-14-39 4-8 15-12 22-18z" />
+<path fill="#bd7756" d="M61 67c6-10 20-11 29-3 7 7 7 16-3 21-11 7-21 4-27-1-6-4-6-11 1-17z" />
+<path d="M47 100l-1 11-7 2m20-12 4 10 7 1" fill="none" stroke="#f0b149" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="#e96457" d="M22 80c-1 9 7 15 14 12 7-2 9-9 4-11z" />
+<g transform="translate(6 0) scale(.84 .94)"><path d="M62.82,43.58c-0.75-1.63-4.58,0-5.54,2.44c-1.22,3.1,0,6.1,1.78,9.48c1.22,2.31,6.76,9.48,13.14,7.98 c7.42-1.75,5.35-13.33,5.07-14.64c-0.28-1.31-1.17-3.06-2.72-2.82c-1.78,0.28-0.93,3.24-0.84,5.44c0.09,2.44,0.19,6.57-2.72,7.23 c-3.11,0.7-5.31-1.34-7.04-4.13c-1.69-2.72-3.66-4.79-3.1-7.32C61.2,45.68,63.38,44.8,62.82,43.58z" fill="#ce5077" /><path d="M29.5,69.2c-5.16-0.94-13.38,0.5-13.98,6.29c-0.47,4.5,2.44,9.95,11.92,12.01 c9.48,2.06,14.17-1.5,14.64-6.57C42.55,75.87,37.2,70.61,29.5,69.2z" fill="#f79093" /><path d="M26.22,77.27c0.2,2.27-0.42,3.91-1.78,4.04c-1.36,0.12-3.27-1.48-3.47-3.75 c-0.2-2.27,0.4-4.13,2.16-4.13C24.49,73.43,26.01,75,26.22,77.27z" fill="#2d2d2b" /><ellipse transform="matrix(0.0941 -0.9956 0.9956 0.0941 -49.2991 103.738)" cx="32.35" cy="78.96" rx="3.94" ry="2.62" fill="#2d2d2b" /><ellipse transform="matrix(0.0985 -0.9951 0.9951 0.0985 -18.4459 112.1081)" cx="52.65" cy="66.23" rx="4.83" ry="4.1" fill="#2d2d2b" /><ellipse transform="matrix(0.0985 -0.9951 0.9951 0.0985 -39.304 76.996)" cx="22.84" cy="60.19" rx="4.78" ry="4.23" fill="#2d2d2b" /><g transform="translate(9 13)"><path d="M24.81,40.48c-1.42-0.55-3.1,1.6-4.69,2.91s-4.5,3-5.63,1.6c-1.17-1.47,2.52-5.32,4.69-9.01 c1.88-3.19,3.64-6.85,6.1-7.04c3.66-0.28,0.81-1.92-1.88-1.41c-1.97,0.38-4.69,2.16-6.19,5.16S8.57,43.3,10.92,46.77 c2.7,4,8.63,2.16,11.26,0C24.81,44.61,26.5,41.14,24.81,40.48z" fill="#ce5077" /></g></g>
+<path d="M16 30l-7-3m8-3-4-6" fill="none" stroke="#d7aa63" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

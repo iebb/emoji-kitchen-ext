@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Full Moon Face × Pig</title>
+<desc>The full moon is a golden pig with the original folded ears interrupting its bright round edge. Pig face retains geometry from the pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M22 30c4-14 15-17 23-9 8-7 20-10 31-9 27 3 40 22 41 49 1 25-10 49-34 54-26 9-50-2-62-23-10-18-13-42 1-62z" fill="#e8b56d" />
+<path d="M24 30c4-13 13-16 21-8 8-7 20-10 32-8 24 3 37 22 38 46 1 27-13 47-34 52-25 8-47-1-58-22-10-17-12-42 1-60z" fill="#f8d38b" />
+<path d="M25 34c9-8 28-13 43-9 20 6 28 18 25 36-4 25-32 42-58 33C14 86 12 53 25 34z" fill="#ffd3a7" />
+<g transform="translate(54 63) rotate(4) scale(1.12 1.12) translate(-38 -64)"><path style="fill:#E6508F;" d="M62.82,43.58c-0.75-1.63-4.58,0-5.54,2.44c-1.22,3.1,0,6.1,1.78,9.48c1.22,2.31,6.76,9.48,13.14,7.98 c7.42-1.75,5.35-13.33,5.07-14.64c-0.28-1.31-1.17-3.06-2.72-2.82c-1.78,0.28-0.93,3.24-0.84,5.44c0.09,2.44,0.19,6.57-2.72,7.23 c-3.11,0.7-5.31-1.34-7.04-4.13c-1.69-2.72-3.66-4.79-3.1-7.32C61.2,45.68,63.38,44.8,62.82,43.58z" /><path style="fill:#E6508F;" d="M24.81,40.48c-1.42-0.55-3.1,1.6-4.69,2.91s-4.5,3-5.63,1.6c-1.17-1.47,2.52-5.32,4.69-9.01 c1.88-3.19,3.64-6.85,6.1-7.04c3.66-0.28,0.81-1.92-1.88-1.41c-1.97,0.38-4.69,2.16-6.19,5.16S8.57,43.3,10.92,46.77 c2.7,4,8.63,2.16,11.26,0C24.81,44.61,26.5,41.14,24.81,40.48z" /><path style="fill:#FF7D86;" d="M29.5,69.2c-5.16-0.94-13.38,0.5-13.98,6.29c-0.47,4.5,2.44,9.95,11.92,12.01 c9.48,2.06,14.17-1.5,14.64-6.57C42.55,75.87,37.2,70.61,29.5,69.2z" /><path style="fill:#2D2D2B;" d="M26.22,77.27c0.2,2.27-0.42,3.91-1.78,4.04c-1.36,0.12-3.27-1.48-3.47-3.75 c-0.2-2.27,0.4-4.13,2.16-4.13C24.49,73.43,26.01,75,26.22,77.27z" /><ellipse transform="matrix(0.0941 -0.9956 0.9956 0.0941 -49.2991 103.738)" style="fill:#2D2D2B;" cx="32.35" cy="78.96" rx="3.94" ry="2.62" /><ellipse transform="matrix(0.0985 -0.9951 0.9951 0.0985 -18.4459 112.1081)" style="fill:#2D2D2B;" cx="52.65" cy="66.23" rx="4.83" ry="4.1" /><ellipse transform="matrix(0.0985 -0.9951 0.9951 0.0985 -39.304 76.996)" style="fill:#2D2D2B;" cx="22.84" cy="60.19" rx="4.78" ry="4.23" /></g>
+<ellipse cx="94" cy="35" rx="7" ry="4.5" fill="#ecbc75" />
+<ellipse cx="105" cy="70" rx="5" ry="7" fill="#eec382" />
+<ellipse cx="70" cy="98" rx="8" ry="4" fill="#eec382" />
+<path d="M90 49q11 2 13 9m-7 22q-1 10-12 16" stroke="#fae5a2" stroke-width="2.8" stroke-linecap="round" fill="none" />
+<path d="M18 102q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#f8c872" />
+</svg>
