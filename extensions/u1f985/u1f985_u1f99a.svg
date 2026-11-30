@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Eagle × Peacock</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M56 82C38 81 17 68 6 37c25 6 47 18 59 38-3-22 10-40 35-57l21-8c-6 23-20 35-34 49l31-9c-7 18-26 32-54 40Z" fill="#776358" />
+<path d="M11 42c20 5 29 12 42 27-7-5-11-4-13-1-16-8-22-13-29-26Zm105-28c-8 19-20 32-36 41 6-12 12-22 19-28Z" fill="#a68865" />
+<g transform="translate(102 29) rotate(35) scale(0.7 0.7) translate(-1 1)"><path d="M-5-2c0-4 4-8 7-8 4 1 7 5 7 9 0 5-4 7-9 7-3-1-5-4-5-8Z" fill="#ddbb89" /><path d="M-2 0c0-3 2-6 5-6 2 1 4 3 3 5 0 3-2 4-4 4-2 0-4-1-4-3Z" fill="#906464" /></g>
+<g transform="translate(93 53) rotate(53) scale(0.66 0.66) translate(-1 1)"><path d="M-5-2c0-4 4-8 7-8 4 1 7 5 7 9 0 5-4 7-9 7-3-1-5-4-5-8Z" fill="#ddbb89" /><path d="M-2 0c0-3 2-6 5-6 2 1 4 3 3 5 0 3-2 4-4 4-2 0-4-1-4-3Z" fill="#906464" /></g>
+<g transform="translate(110 59) rotate(62) scale(0.59 0.59) translate(-1 1)"><path d="M-5-2c0-4 4-8 7-8 4 1 7 5 7 9 0 5-4 7-9 7-3-1-5-4-5-8Z" fill="#ddbb89" /><path d="M-2 0c0-3 2-6 5-6 2 1 4 3 3 5 0 3-2 4-4 4-2 0-4-1-4-3Z" fill="#906464" /></g>
+<g transform="translate(24 52) rotate(-54) scale(0.54 0.54) translate(-1 1)"><path d="M-5-2c0-4 4-8 7-8 4 1 7 5 7 9 0 5-4 7-9 7-3-1-5-4-5-8Z" fill="#ddbb89" /><path d="M-2 0c0-3 2-6 5-6 2 1 4 3 3 5 0 3-2 4-4 4-2 0-4-1-4-3Z" fill="#906464" /></g>
+<g transform="translate(40 64) rotate(-55) scale(0.58 0.58) translate(-1 1)"><path d="M-5-2c0-4 4-8 7-8 4 1 7 5 7 9 0 5-4 7-9 7-3-1-5-4-5-8Z" fill="#ddbb89" /><path d="M-2 0c0-3 2-6 5-6 2 1 4 3 3 5 0 3-2 4-4 4-2 0-4-1-4-3Z" fill="#906464" /></g>
+<path d="M37 68c2-15 15-24 28-20 14 4 21 18 17 31l14 17c-14 13-38 16-56 4-8-7-9-19-3-32Z" fill="#d9d7b7" />
+<path d="M38 64c-11-5-19 3-19 10 0 3 3 7 9 8-1-4 0-9 5-10l12-4Z" fill="#d2a564" />
+<ellipse cx="51" cy="65" rx="5.903999999999999" ry="5.576" fill="#ece5b9" />
+<ellipse cx="50.58" cy="65" rx="3.1569999999999996" ry="3.526" fill="#544a46" />
+<circle cx="50.1" cy="64.3" r="0.9839999999999999" fill="#ece5b9" />
+<g transform="translate(62 54) rotate(7) scale(0.65 0.65) translate(0 0)"><path d="M0 3l-2-13m3 11 5-12m-4 14 11-8" fill="none" stroke="#897061" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-2" cy="-10" r="2.1" fill="#897061" /><circle cx="6" cy="-11" r="2.15" fill="#897061" /><circle cx="13" cy="-5" r="2.1" fill="#897061" /></g>
+<path d="M66 81c11 3 20 7 30 15-10 11-22 13-36 11Z" fill="#846d5d" />
+</svg>

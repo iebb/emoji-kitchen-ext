@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Construction × Cockroach</title>
+<desc>A copper cockroach grips a striped road barrier with one set of legs curved around its top edge. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="none" stroke="#9b9593" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" d="M28 89l-5 23m81-23 3 22" />
+<path fill="#e6bb76" d="M14 68l99-1 2 20-100 5z" />
+<path fill="#756b72" d="M17 69l16-1-12 22-7 1zm25-1 16-1-14 22H31zm25-1h15L69 88H55zm23 0h15L94 87H80zm23 7v13l-13 0z" />
+<g transform="translate(64 57) rotate(-65) scale(0.62 0.62) translate(-64 -64)"><path fill="none" stroke="#986657" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" d="M48 54l-15-7-7 9m21 7-17 7-4 10m26-6-10 13" /><path fill="none" stroke="#986657" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" d="M81 53l13-9 10 5m-21 13 15 8 4 14m-21-13 14 20 2 13" /><path fill="#d8a677" d="M44 48c12-7 28-7 40 1 14 15 12 39-9 61-5 5-11 7-16 3-14-11-28-32-27-46 0-8 4-15 12-19z" /><path fill="#b98a65" d="M67 49c14 1 25 13 24 26-1 13-9 27-20 36-3 4-8 4-11 1l4-16z" /><path fill="none" stroke="#986657" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" d="M62 54c-2 14 0 36 3 53m-25-32q6 9 11 13m27-14-6 15" /><path fill="none" stroke="#edc48c" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M56 62C49 71 54 86 58 96m17-36c10 8 5 24-2 36" /><g transform="translate(64 41) rotate(0) scale(1 1) translate(-64 -41)"><path fill="none" stroke="#b98a65" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M55 31C51 15 29 6 12 26 8 32 10 37 16 40" /><path fill="none" stroke="#b98a65" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" d="M69 31C71 9 87 7 101 17l12 3" /><path fill="#986657" d="M51 29c9-9 23-9 29 3 4 9-2 16-8 19-8 2-23-2-24-12z" /><path fill="#b98a65" d="M43 42c4-10 15-15 25-14 12 2 19 8 20 16l-7 12-17 7-17-7z" /><path fill="#d8a677" d="M47 40q14-15 30-6l6 8-18 8-19-5z" /><circle cx="56" cy="34" r="2.3" fill="#74555b" /><circle cx="72" cy="33" r="2.1" fill="#74555b" /></g></g>
+<circle cx="20" cy="63" r="4.8" fill="#e4977d" />
+<circle cx="108" cy="60" r="4.8" fill="#e4977d" />
+<circle cx="19" cy="61" r="2.3" fill="#f5cf92" />
+<circle cx="107" cy="58" r="2.3" fill="#f5cf92" />
+<path fill="#ebc680" d="M108 27q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>

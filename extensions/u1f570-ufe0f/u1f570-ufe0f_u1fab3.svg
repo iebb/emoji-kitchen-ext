@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Mantelpiece Clock × Cockroach</title>
+<desc>The round face of a wood mantel clock is set into a cockroach’s folded shell and framed by curled antennae. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="#936e66" d="M21 96h85l9 14v9H13v-8z" />
+<path fill="#c39578" d="M22 96h84l9 13H14z" />
+<path fill="#b58670" d="M25 96c2-27 18-44 36-48 27-7 45 21 42 48z" />
+<g transform="translate(64 65) rotate(0) scale(0.87 0.87) translate(-64 -64)"><path fill="none" stroke="#9a7166" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" d="M48 54l-18 4-10 10m25-4-20 13" /><path fill="none" stroke="#9a7166" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" d="M81 53l16 3 11 10m-25-5 22 15" /><path fill="#c99a7b" d="M42 51c11-13 35-11 45 0 13 14 7 40-2 51-16 13-29 14-43 0-12-14-13-43 0-51z" /><path fill="#b18670" d="M67 49c14 1 25 13 24 26-1 13-9 27-20 36-3 4-8 4-11 1l4-16z" /><path fill="none" stroke="#e9bd92" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M44 73q3 15 13 24m25-26q-1 15-10 25" /><g transform="translate(64 41) rotate(0) scale(1 1) translate(-64 -41)"><path fill="none" stroke="#b18670" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M55 31C51 15 29 6 12 26 8 32 10 37 16 40" /><path fill="none" stroke="#b18670" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" d="M69 31C71 9 87 7 101 17l12 3" /><path fill="#9a7166" d="M51 29c9-9 23-9 29 3 4 9-2 16-8 19-8 2-23-2-24-12z" /><path fill="#b18670" d="M43 42c4-10 15-15 25-14 12 2 19 8 20 16l-7 12-17 7-17-7z" /><path fill="#c99a7b" d="M47 40q14-15 30-6l6 8-18 8-19-5z" /><circle cx="56" cy="34" r="2.3" fill="#76555a" /><circle cx="72" cy="33" r="2.1" fill="#76555a" /></g></g>
+<ellipse cx="64" cy="81" rx="26" ry="24" fill="#987468" />
+<ellipse cx="64" cy="80" rx="22" ry="21" fill="#f3d4a0" />
+<path fill="none" stroke="#87716c" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" d="M64 65v15l11 4-7 6" />
+<circle cx="64" cy="80" r="3.2" fill="#807072" />
+<circle cx="64" cy="62" r="1.5" fill="#ab8b77" />
+<circle cx="83" cy="80" r="1.5" fill="#ab8b77" />
+<circle cx="64" cy="98" r="1.5" fill="#ab8b77" />
+<circle cx="46" cy="80" r="1.5" fill="#ab8b77" />
+<path fill="none" stroke="#dfb38d" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M22 111h21m43 0h21" />
+<path fill="#ebc680" d="M108 26q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>
