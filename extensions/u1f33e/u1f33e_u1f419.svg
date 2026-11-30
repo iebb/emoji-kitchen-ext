@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sheaf of rice × Octopus</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="113" rx="49" ry="7" fill="#e6d4a7" />
+<path d="M49 103c6-23 27-42 37-67 3-10 7-14 14-21m-22 51c-1-17-8-28-20-37m16 47c16-14 28-14 43-19" fill="none" stroke="#ae9b5d" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="98" cy="21" rx="8" ry="4" fill="#e7bb66" transform="rotate(-46 98 21)" />
+<ellipse cx="102" cy="35" rx="9" ry="4" fill="#e9c26e" transform="rotate(-26 102 35)" />
+<ellipse cx="64" cy="36" rx="9" ry="4.2" fill="#eac575" transform="rotate(43 64 36)" />
+<ellipse cx="83" cy="40" rx="9" ry="4" fill="#e0b369" transform="rotate(-38 83 40)" />
+<ellipse cx="101" cy="55" rx="8" ry="4" fill="#dcac68" transform="rotate(-22 101 55)" />
+<ellipse cx="108" cy="67" rx="8" ry="4" fill="#eac371" transform="rotate(-18 108 67)" />
+<g transform="translate(55 79) rotate(-28) scale(0.63 0.63) translate(-64 -65)"><path d="M58 73C28 76 17 92 9 82c-6-7-10 1-4 9 12 15 26 4 50-2zm17 0c13 5 22 25 38 16 6-5 11 0 4 7-13 13-33 5-47-7z" fill="#c1884e" /><path d="M51 82C32 88 30 111 12 105c-4-1-5 4 1 9 17 10 36-8 49-18-3 16 8 21 20 21 7 0 6-6 0-7-8-6-5-13-2-20z" fill="#e8ac5b" /><circle cx="14" cy="91" r="1.8" fill="#edc37e" /><circle cx="22" cy="93" r="1.8" fill="#edc37e" /><circle cx="34" cy="88" r="1.8" fill="#edc37e" /><circle cx="93" cy="94" r="1.8" fill="#edc37e" /><circle cx="103" cy="97" r="1.8" fill="#edc37e" /><circle cx="112" cy="94" r="1.8" fill="#edc37e" /><circle cx="22" cy="113" r="1.8" fill="#edc37e" /><circle cx="34" cy="109" r="1.8" fill="#edc37e" /><circle cx="43" cy="104" r="1.8" fill="#edc37e" /><circle cx="68" cy="104" r="1.8" fill="#edc37e" /><circle cx="72" cy="112" r="1.8" fill="#edc37e" /><path d="M33 61c0-20 13-36 31-36 20 0 33 16 32 34-1 16-13 27-31 28-19 0-32-9-32-26z" fill="#e8ac5b" /><path d="M33 60c10 17 48 22 62 3-3 13-14 23-31 24-19 0-28-9-31-27z" fill="#c1884e" /><circle cx="54" cy="64" r="3.8" fill="#59402d" /><circle cx="74" cy="64" r="3.8" fill="#59402d" /><circle cx="64" cy="76" r="6.6" fill="#f6e0af" /><circle cx="64" cy="76" r="3.9" fill="#59402d" /></g>
+</svg>

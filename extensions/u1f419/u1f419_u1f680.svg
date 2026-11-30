@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Octopus × Rocket</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M18 111c3-19 12-31 31-42l12 17c-13 14-29 26-45 31z" fill="#db8267" />
+<path d="M27 105c4-13 13-21 22-24l4 6c-7 11-20 19-26 18z" fill="#f4c878" />
+<path d="M46 69c12-29 36-49 60-52 9 0 13 6 8 15-10 28-27 46-54 56-9 2-15-7-14-19z" fill="#86b4c3" />
+<path d="M84 22c11-5 23-7 31-4 4 8-1 19-7 27z" fill="#6490a5" />
+<path d="m45 62-16 7-11 13 28-6m13 11 5 17 22-16 7-12z" fill="#b67486" />
+<circle cx="79" cy="57" r="12" fill="#598299" />
+<circle cx="79" cy="57" r="8" fill="#c0d8d7" />
+<g transform="translate(77 54) rotate(-44) scale(0.37 0.37) translate(-64 -65)"><path d="M58 73C28 76 17 92 9 82c-6-7-10 1-4 9 12 15 26 4 50-2zm17 0c13 5 22 25 38 16 6-5 11 0 4 7-13 13-33 5-47-7z" fill="#488ba7" /><path d="M51 82C32 88 30 111 12 105c-4-1-5 4 1 9 17 10 36-8 49-18-3 16 8 21 20 21 7 0 6-6 0-7-8-6-5-13-2-20z" fill="#76b6cc" /><circle cx="14" cy="91" r="1.8" fill="#9bcbd4" /><circle cx="22" cy="93" r="1.8" fill="#9bcbd4" /><circle cx="34" cy="88" r="1.8" fill="#9bcbd4" /><circle cx="93" cy="94" r="1.8" fill="#9bcbd4" /><circle cx="103" cy="97" r="1.8" fill="#9bcbd4" /><circle cx="112" cy="94" r="1.8" fill="#9bcbd4" /><circle cx="22" cy="113" r="1.8" fill="#9bcbd4" /><circle cx="34" cy="109" r="1.8" fill="#9bcbd4" /><circle cx="43" cy="104" r="1.8" fill="#9bcbd4" /><circle cx="68" cy="104" r="1.8" fill="#9bcbd4" /><circle cx="72" cy="112" r="1.8" fill="#9bcbd4" /><path d="M33 61c0-20 13-36 31-36 20 0 33 16 32 34-1 16-13 27-31 28-19 0-32-9-32-26z" fill="#76b6cc" /><path d="M33 60c10 17 48 22 62 3-3 13-14 23-31 24-19 0-28-9-31-27z" fill="#488ba7" /><circle cx="54" cy="64" r="3.8" fill="#364b58" /><circle cx="74" cy="64" r="3.8" fill="#364b58" /><circle cx="64" cy="76" r="6.6" fill="#d4e9db" /><circle cx="64" cy="76" r="3.9" fill="#364b58" /></g>
+<path d="M12 67l-7 4m108 15 10-4" fill="none" stroke="#c5d9d2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

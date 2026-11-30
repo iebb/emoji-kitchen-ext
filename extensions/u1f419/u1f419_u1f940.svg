@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Octopus × Wilted flower</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#e2c9ac" />
+<path d="M39 108q13-28 22-38c10-10 9-24 14-35" fill="none" stroke="#889863" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 90c14-17 32-20 44-16-7 10-19 21-44 16z" fill="#a3ad6d" />
+<path d="M49 44c-5-2-8-14-10-24 13-4 23 1 27 9 9-10 21-12 29-3 5 10-4 25-18 30-13 7-24-2-28-12z" fill="#a76773" />
+<g transform="translate(73 54) rotate(12) scale(0.57 0.57) translate(-64 -65)"><path d="M58 76C31 88 10 66 14 56c1-5-2-9-6-2-14 25 25 48 48 36zm13-2c28 12 48-5 46-24 0-5 4-4 6 5 3 22-16 45-42 39z" fill="#a66477" /><path d="M50 81c-10 18-23 23-36 19 6 19 31 15 45-3-5 11-4 19 3 22 8 3 14-8 13-18 11 10 27 10 39 2 3-3 4-6 0-7-10 4-18-1-25-15z" fill="#c6898c" /><circle cx="11" cy="66" r="1.8" fill="#daa0a0" /><circle cx="16" cy="76" r="1.8" fill="#daa0a0" /><circle cx="23" cy="81" r="1.8" fill="#daa0a0" /><circle cx="104" cy="75" r="1.8" fill="#daa0a0" /><circle cx="112" cy="67" r="1.8" fill="#daa0a0" /><circle cx="117" cy="58" r="1.8" fill="#daa0a0" /><circle cx="29" cy="108" r="1.8" fill="#daa0a0" /><circle cx="37" cy="105" r="1.8" fill="#daa0a0" /><circle cx="60" cy="104" r="1.8" fill="#daa0a0" /><circle cx="68" cy="111" r="1.8" fill="#daa0a0" /><circle cx="87" cy="103" r="1.8" fill="#daa0a0" /><circle cx="97" cy="105" r="1.8" fill="#daa0a0" /><path d="M33 61c0-20 13-36 31-36 20 0 33 16 32 34-1 16-13 27-31 28-19 0-32-9-32-26z" fill="#c6898c" /><path d="M33 60c10 17 48 22 62 3-3 13-14 23-31 24-19 0-28-9-31-27z" fill="#a66477" /><circle cx="54" cy="64" r="3.8" fill="#523244" /><circle cx="74" cy="64" r="3.8" fill="#523244" /><circle cx="64" cy="76" r="6.6" fill="#ecc1ab" /><circle cx="64" cy="76" r="3.9" fill="#523244" /></g>
+<ellipse cx="29" cy="101" rx="9" ry="5" fill="#cea68c" transform="rotate(-17 29 101)" />
+<ellipse cx="103" cy="102" rx="8" ry="4" fill="#c89a8e" transform="rotate(9 103 102)" />
+</svg>

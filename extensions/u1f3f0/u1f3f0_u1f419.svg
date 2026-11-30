@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Castle × Octopus</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="49" ry="7" fill="#cecfaa" />
+<path d="M17 102V49l15-14 15 14v12h10V37l17-18 16 18v23h8V49l11-11 12 12v50c-20 17-82 17-104 2z" fill="#b6aaa0" />
+<path d="m16 49 16-17 17 17zm38-11 20-23 18 23zm42 13 13-16 14 16z" fill="#ba7479" />
+<path d="M53 108V86c0-11 7-18 18-18 12 0 18 8 18 18v22z" fill="#8f7672" />
+<rect x="67" y="47" width="13" height="14" rx="4" fill="#e1bd78" />
+<g transform="translate(69 83) rotate(-13) scale(0.58 0.58) translate(-64 -65)"><path d="M53 74C23 83 16 64 19 38 20 30 14 25 13 34 6 64 14 87 34 87l16 2z M75 77c23 9 39-16 34-36-1-6 3-10 6-3 13 26-6 50-28 54L77 93z" fill="#c1884e" /><path d="M54 80c-7 25-31 24-40 11 4 19 26 25 43 6-2 10 0 18 6 20 7 2 8-6 9-19 15 15 32 12 39-2-14 8-27 7-36-14z" fill="#e8ac5b" /><circle cx="14" cy="48" r="1.8" fill="#edc37e" /><circle cx="15" cy="58" r="1.8" fill="#edc37e" /><circle cx="19" cy="69" r="1.8" fill="#edc37e" /><circle cx="25" cy="77" r="1.8" fill="#edc37e" /><circle cx="110" cy="50" r="1.8" fill="#edc37e" /><circle cx="110" cy="60" r="1.8" fill="#edc37e" /><circle cx="106" cy="71" r="1.8" fill="#edc37e" /><circle cx="99" cy="80" r="1.8" fill="#edc37e" /><circle cx="27" cy="103" r="1.8" fill="#edc37e" /><circle cx="36" cy="105" r="1.8" fill="#edc37e" /><circle cx="54" cy="101" r="1.8" fill="#edc37e" /><circle cx="71" cy="103" r="1.8" fill="#edc37e" /><circle cx="91" cy="107" r="1.8" fill="#edc37e" /><circle cx="102" cy="104" r="1.8" fill="#edc37e" /><path d="M33 61c0-20 13-36 31-36 20 0 33 16 32 34-1 16-13 27-31 28-19 0-32-9-32-26z" fill="#e8ac5b" /><path d="M33 60c10 17 48 22 62 3-3 13-14 23-31 24-19 0-28-9-31-27z" fill="#c1884e" /><circle cx="54" cy="64" r="3.8" fill="#59402d" /><circle cx="74" cy="64" r="3.8" fill="#59402d" /><circle cx="64" cy="76" r="6.6" fill="#f6e0af" /><circle cx="64" cy="76" r="3.9" fill="#59402d" /></g>
+<path d="M29 66h12m48-3h15" fill="none" stroke="#d8c7af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
