@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Old Key × Old Key</title>
+<desc>Two old steel keys are threaded through each other’s bows like a chain. Based on the 2D Noto Emoji reference, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<!-- The two bow contours cross twice. The dark leading edges sit over opposite overlaps. -->
+<path d="M60 53 105 92q4 4 0 7l-4 1-46-38z" fill="#527988" />
+<path d="M59 54 104 92l-3 3-46-36z" fill="#9bb6bf" />
+<path d="m88 83-7 8 3 3 4-3 4 3-2 4 4 3 7-8z" fill="#638994" />
+<path d="M71 30c8 10 3 24-7 30l-19 8c-11 3-22-1-26-12-5-12 0-23 11-28l19-8c8-3 17 1 22 10zm-8 5c-2-6-8-8-13-6l-17 7c-7 3-10 9-7 16 2 6 10 8 16 6l16-7c6-2 8-9 5-16z" fill="#4f7584" fill-rule="evenodd" />
+<path d="M70 28c6 9 3 20-6 25l-19 9c-11 4-22 0-26-10-4-10 0-23 10-28l19-8c9-4 17 1 22 12zm-8 3c-2-6-7-7-12-5l-17 7c-7 3-10 8-7 14 2 6 8 8 14 6l17-7c6-2 8-8 5-15z" fill="#98b0bb" fill-rule="evenodd" />
+<path d="M60 61 18 101q-3 2-6-1-4-4 0-8l41-39z" fill="#47798b" />
+<path d="M55 53 58 58l-43 41-3-4z" fill="#b4c7cb" />
+<path d="m40 79-9-8-3 3 3 5-3 2-3-2-4 4 10 8z" fill="#5c8796" />
+<path d="M53 48c-1-12 7-22 20-23l14-1c13 0 23 7 23 20 1 13-8 23-21 24l-14 1c-13 0-21-8-22-21zm9-1c0 8 5 12 12 12l15-1c7-1 12-6 11-13 0-8-5-13-13-12l-13 1c-7 0-12 6-12 13z" fill="#50818f" fill-rule="evenodd" />
+<path d="M54 43c0-11 7-19 18-20l14-1c12-1 21 6 22 17 0 12-8 21-20 23l-13 1c-12 1-20-7-21-20zm8 0c0 7 5 12 12 12l13-1c7-1 12-6 11-13 0-7-5-12-12-11l-13 1c-7 0-11 5-11 12z" fill="#9dbac5" fill-rule="evenodd" />
+<path d="M63 31c-1-2-3-4-6-5-3-2-7-2-10 0l-5-7 7-3c8-2 15 3 19 9z" fill="#abbfc6" />
+<path d="m47 61 6-4m-38 39 23-22m70-44c5 4 7 8 7 13m-1-4 3-3" stroke-linecap="round" fill="none" stroke="#c9d8d9" stroke-width="2.5" />
+</svg>

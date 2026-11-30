@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Couch and Lamp × Couch and Lamp</title>
+<desc>A pair of blue couches meet in a conversation nook under two gold lamps. Based on the 2D Noto Emoji reference, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M15 83c0-20 15-37 36-37h28c20 0 37 14 37 35s-19 35-51 35c-31 0-50-13-50-33z" fill="#f5dda4" opacity=".65" />
+<path d="M28 27v39m72-39v41" stroke="#a76c42" stroke-width="3.2" stroke-linecap="round" />
+<path d="m16 28 4-15c1-5 17-5 19 0l4 15c-5 5-22 5-27 0zm71 2 4-16c2-6 17-6 19 0l4 16c-5 4-22 4-27 0z" fill="#eeb82d" />
+<path d="m17 26 4-14c2-4 16-4 17 0l3 14c-5 3-19 4-24 0zm71 2 4-14c2-5 16-5 17 0l3 14c-5 3-19 4-24 0z" fill="#ffcf44" />
+<ellipse cx="29.5" cy="28" rx="10" ry="2" fill="#ffe791" />
+<ellipse cx="101" cy="30" rx="10" ry="2" fill="#ffe791" />
+<path d="m21 94-2 8m31-4-2 9m29-8 2 8m28-16 2 8" stroke="#a66341" stroke-width="3.6" stroke-linecap="round" />
+<path d="M18 59c6-3 15 3 24 8l14 8c8 5 9 15 4 21l-7 7c-3 3-11 3-18-1L15 91C5 85 5 74 10 67z" fill="#114d83" />
+<path d="M20 53c4-3 9-3 14 0l21 13c5 3 7 8 7 14l-5 10-11 4-30-14c-6-3-7-10-5-15z" fill="#2a96d0" />
+<path d="M19 72c5-3 9 5 14 7l18 9-5 9L16 83c-4-2-3-9 3-11z" fill="#65c0de" />
+<path d="m30 59 1 14m16-4v11m-40-3c6-1 9 3 11 9m40 12c4-5 5-8 3-11" fill="none" stroke="#1d79b8" stroke-width="3.3" stroke-linecap="round" />
+<path d="M73 76 99 61c7-4 14-4 19 2 5 7 6 17-3 24l-19 11c-9 5-18 11-24 4l-5-6c-5-6-2-15 6-20z" fill="#11528a" />
+<path d="m72 71 24-14c8-4 15-5 20 1 4 5 4 11 1 15L82 94 71 92l-6-10c-1-5 3-8 7-11z" fill="#379fd5" />
+<path d="m76 89 21-12c7-3 11-8 15-7 5 1 5 5 0 9L83 97z" fill="#69c5e3" />
+<path d="m85 67 2 12m14-21 2 13m-32 27c-5-4-5-9-2-13m49-15c-6 1-9 4-11 9" fill="none" stroke="#237db6" stroke-width="3.3" stroke-linecap="round" />
+<ellipse cx="63" cy="94" rx="12" ry="6" fill="#e5a86a" />
+<ellipse cx="63" cy="92" rx="12" ry="5" fill="#ffcf8c" />
+<path d="m63 88 0 3m-2 2h4" fill="none" stroke="#ef7548" stroke-width="1.7" stroke-linecap="round" />
+</svg>

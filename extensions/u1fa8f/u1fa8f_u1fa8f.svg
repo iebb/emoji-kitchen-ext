@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Shovel × Shovel</title>
+<desc>Two shovels toss earth toward each other to make one mound. Based on the 2D Noto Emoji reference, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<ellipse cx="65" cy="109" rx="49" ry="8" fill="#dfc7a9" />
+<path d="M26 105c10-9 13-18 25-20 8-2 13 4 18 0 10-5 18 2 24 6 6 4 7 11 11 14-12 7-67 9-78 0z" fill="#b57f59" />
+<path d="M29 104c8-6 11-16 23-18 8-1 12 3 19 0 8-3 15 2 19 6-5 12-39 18-61 12z" fill="#d8a777" />
+<g transform="translate(38 63) rotate(-31) scale(0.9)"><path d="M-3-39h6v54h-6z" fill="#a26849" /><path d="M-3-39h2v54h-2z" fill="#c08257" /><path d="M-12-44q-1-6 4-7H8q5 0 4 7l-4 12H-8z" fill="none" stroke="#487f90" stroke-width="4.8" stroke-linejoin="round" /><path d="M-11-49h22" stroke="#a76948" stroke-width="4.8" stroke-linecap="round" /><path d="M-13 8H13v14c0 13-8 21-13 25-6-4-13-12-13-25z" fill="#4c8496" /><path d="M-11 12h20v10c0 8-4 15-9 21-6-5-11-12-11-21z" fill="#80b3c2" /><path d="M-14 8H14M0 10v17" stroke="#326d7d" stroke-width="3" stroke-linecap="round" /></g>
+<g transform="translate(89 62) rotate(32) scale(0.89)"><path d="M-3-39h6v54h-6z" fill="#a26849" /><path d="M-3-39h2v54h-2z" fill="#c08257" /><path d="M-12-44q-1-6 4-7H8q5 0 4 7l-4 12H-8z" fill="none" stroke="#487f90" stroke-width="4.8" stroke-linejoin="round" /><path d="M-11-49h22" stroke="#a76948" stroke-width="4.8" stroke-linecap="round" /><path d="M-13 8H13v14c0 13-8 21-13 25-6-4-13-12-13-25z" fill="#4c8496" /><path d="M-11 12h20v10c0 8-4 15-9 21-6-5-11-12-11-21z" fill="#80b3c2" /><path d="M-14 8H14M0 10v17" stroke="#326d7d" stroke-width="3" stroke-linecap="round" /></g>
+<path d="M47 77q-8-10-4-17 8 6 14 7c2 3-4 12-10 10zm35-3q4-8 9-12c4 8 1 15-4 17z" fill="#bd8258" />
+<path d="m55 51 6-4 4 5-4 4zm14-1 4-5 6 1 1 5-6 3zM51 94l6-3 4 3-6 3zm24 5 5-2 6 4-8 2z" fill="#e6b88b" />
+<path d="M39 46q-4-10-11-9m65 8q5-9 12-11" fill="none" stroke="#d5a179" stroke-width="2.8" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bubbles × Bubbles</title>
+<desc>Two large soap bubbles fuse in the middle while four smaller bubbles drift away. Based on the 2D Noto Emoji reference, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M19 57c0-22 15-40 37-40 14 0 25 8 30 20 16-1 27 13 27 28 0 21-16 33-33 33-10 0-17-4-23-11-22 1-38-11-38-30z" fill="#49bacf" />
+<path d="M22 56c0-21 14-36 34-36 14 0 24 8 28 20 16-1 26 12 26 26 0 17-15 29-30 29-10 0-15-5-22-12-22 4-36-11-36-27z" fill="#b2e8ec" />
+<path d="M84 41c4 19-5 36-25 42-12 2-28-2-33-10 13 15 26 16 35 13 16-5 25-21 23-45z" fill="#7acedc" />
+<path d="M82 41c3 15-7 35-20 40m-1-51c-4-3-9-5-16-3-9 3-17 12-18 20m43-11 3 4m28 22c4 8-1 17-9 22" fill="none" stroke="#f3fbf8" stroke-width="3.5" stroke-linecap="round" />
+<g transform="translate(96 24) scale(0.8700)"><circle r="10" fill="#58bdcd" /><circle cx="-.4" cy="-.65" r="8.55" fill="#c9eef0" /><path d="M-6 2q-1-6 4-7m4-1 1 .7M5 3q-1 3-4 3" fill="none" stroke="#f4fcf8" stroke-width="1.7" stroke-linecap="round" /></g>
+<g transform="translate(109 40) scale(0.6500)"><circle r="10" fill="#46b6cd" /><circle cx="-.4" cy="-.65" r="8.55" fill="#b5e9ee" /><path d="M-6 2q-1-6 4-7m4-1 1 .7M5 3q-1 3-4 3" fill="none" stroke="#f4fcf8" stroke-width="1.7" stroke-linecap="round" /></g>
+<g transform="translate(33 96) scale(0.8100)"><circle r="10" fill="#46b6cd" /><circle cx="-.4" cy="-.65" r="8.55" fill="#b5e9ee" /><path d="M-6 2q-1-6 4-7m4-1 1 .7M5 3q-1 3-4 3" fill="none" stroke="#f4fcf8" stroke-width="1.7" stroke-linecap="round" /></g>
+<g transform="translate(47 107) scale(0.5200)"><circle r="10" fill="#58bdcd" /><circle cx="-.4" cy="-.65" r="8.55" fill="#c9eef0" /><path d="M-6 2q-1-6 4-7m4-1 1 .7M5 3q-1 3-4 3" fill="none" stroke="#f4fcf8" stroke-width="1.7" stroke-linecap="round" /></g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534" role="img" aria-labelledby="title">
+<title id="title">Pancakes × Pancakes</title>
+<desc>A wobbling pat of butter sends one syrup trail from the tall stack to the short stack. Unofficial Emoji Kitchen-style artwork informed by 2D Noto Emoji, Copyright 2013 Google, Inc., under the Apache License 2.0.</desc>
+<ellipse cx="65" cy="105" rx="56" ry="13" fill="#cfd6cc" />
+<ellipse cx="65" cy="102" rx="53" ry="9" fill="#edf0df" />
+<g transform="translate(88 55) rotate(6) scale(0.89)"><ellipse cy="26" rx="29" ry="10.5" fill="#d68031" /><ellipse cy="23" rx="28" ry="8.5" fill="#f6b857" /><ellipse cy="18" rx="29" ry="10.5" fill="#d68031" /><ellipse cy="15" rx="28" ry="8.5" fill="#f6b857" /><ellipse cy="10" rx="29" ry="10.5" fill="#d68031" /><ellipse cy="7" rx="28" ry="8.5" fill="#f6b857" /><ellipse cy="2" rx="29" ry="10.5" fill="#d68031" /><ellipse cy="-1" rx="28" ry="8.5" fill="#f6b857" /><ellipse cy="-2" rx="27.5" ry="9" fill="#e99b42" /><path d="M-21 -3c0-3 13-7 25-6 17 2 20 10 12 10-11 0-11 8-21 4-7-3-11-5-16-8z" fill="#ad642e" /><path d="M-10 -4q3-3 7-3" fill="none" stroke="#ffd27a" stroke-width="2" stroke-linecap="round" /></g>
+<g transform="translate(41 78) rotate(-8) scale(0.96)"><ellipse cy="26" rx="29" ry="10.5" fill="#d68031" /><ellipse cy="23" rx="28" ry="8.5" fill="#f6b857" /><ellipse cy="18" rx="29" ry="10.5" fill="#d68031" /><ellipse cy="15" rx="28" ry="8.5" fill="#f6b857" /><ellipse cy="10" rx="29" ry="10.5" fill="#d68031" /><ellipse cy="7" rx="28" ry="8.5" fill="#f6b857" /><ellipse cy="6" rx="27.5" ry="9" fill="#e99b42" /><path d="M-21 5c0-3 13-7 25-6 17 2 20 10 12 10-11 0-11 8-21 4-7-3-11-5-16-8z" fill="#ad642e" /><path d="M-10 4q3-3 7-3" fill="none" stroke="#ffd27a" stroke-width="2" stroke-linecap="round" /></g>
+<path d="M80 47c0-7 14-7 18 2 2 5-7 9-16 10-8 2-12 7-12 12l2 11c0 6-7 6-8 1l-2-10c-3-13 15-16 18-26z" fill="#af6a30" />
+<path d="m76 38 15-3 5 12-14 5-8-3z" fill="#f6bf54" />
+<path d="m76 38 15-3 4 6-15 4z" fill="#ffe895" />
+<path d="M52 38c-4-5-3-9 0-13m50-5 7-3" fill="none" stroke="#ded8bf" stroke-width="3.3" stroke-linecap="round" />
+</svg>

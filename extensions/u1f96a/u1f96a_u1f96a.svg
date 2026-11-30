@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img">
+<title>Sandwich × Sandwich</title>
+<desc>Drawn from Google Noto Emoji. Copyright 2013 Google Inc. Apache License 2.0.</desc>
+<path fill="#9eb2a0" d="M6 101c8-10 27-14 54-14 31-1 57 3 62 11 3 7-22 14-55 16-32 0-65-3-61-13z" />
+<path fill="#d5e0cc" d="M10 98c8-7 34-11 57-11 29 0 46 4 53 10-4 5-26 11-53 12-27 1-51-2-57-11z" />
+<g transform="translate(53 37) rotate(10 35 35) scale(.82)"><path fill="#b07636" d="M1 27l46-18 26 34c2 3 0 6-3 7L24 69 0 37z" /><path fill="#ffcf85" d="M3 25l45-18 27 33-49 20z" /><path fill="#f57462" d="m3 23 49-19 26 33-4 4L26 59z" /><path fill="#77ab45" d="M0 21 45 1c5 0 7 5 11 5 6-1 4 6 9 8 6 2 5 6 8 6 7 0 4 7 6 10 4 2 2 7-2 8L26 55z" /><path fill="#ffd158" d="M7 20 48 3l24 28-46 17z" /><path fill="#b07636" d="M2 15 44-3l32 32v8L27 51 3 23z" /><path fill="#eab255" d="M2 14 42-4c2-1 4-1 6 1l28 31-49 19Z" /><path fill="#f8d587" d="M9 14 44-1l22 26-38 15z" /></g>
+<g transform="translate(13 48) rotate(-12 35 35) scale(.95)"><path fill="#bc7332" d="M1 27l46-18 26 34c2 3 0 6-3 7L24 69 0 37z" /><path fill="#ffcf85" d="M3 25l45-18 27 33-49 20z" /><path fill="#f57462" d="m3 23 49-19 26 33-4 4L26 59z" /><path fill="#77ab45" d="M0 21 45 1c5 0 7 5 11 5 6-1 4 6 9 8 6 2 5 6 8 6 7 0 4 7 6 10 4 2 2 7-2 8L26 55z" /><path fill="#ffd158" d="M7 20 48 3l24 28-46 17z" /><path fill="#bc7332" d="M2 15 44-3l32 32v8L27 51 3 23z" /><path fill="#eda751" d="M2 14 42-4c2-1 4-1 6 1l28 31-49 19Z" /><path fill="#f8d587" d="M9 14 44-1l22 26-38 15z" /></g>
+<path d="M62 62 72 29" fill="none" stroke="#966638" stroke-width="2.6" stroke-linecap="round" />
+<circle cx="73" cy="28" r="4.6" fill="#88a84b" />
+<ellipse cx="71.9" cy="27" rx="1.35" ry="1.25" fill="#fbd683" />
+</svg>

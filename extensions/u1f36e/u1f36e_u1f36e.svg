@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534" role="img" aria-labelledby="title">
+<title id="title">Custard × Custard</title>
+<desc>A tall flan and a small flan share a continuous caramel puddle on one plate. Unofficial Emoji Kitchen-style artwork informed by 2D Noto Emoji, Copyright 2013 Google, Inc., under the Apache License 2.0.</desc>
+<ellipse cx="64" cy="88" rx="58" ry="24" fill="#cbd4d1" />
+<ellipse cx="64" cy="85" rx="57" ry="21" fill="#f0f3ec" />
+<path d="M30 84c-13 4-19 7-14 12 8 10 37 12 56 8 17-3 28-6 38-15 10-11-31-6-47-7z" fill="#d48431" />
+<path d="M24 94c11 4 36 5 48 3m35-9-5 5" fill="none" stroke="#eeaa49" stroke-width="3.4" stroke-linecap="round" />
+<g transform="translate(80 62) scale(0.99)"><path d="M-27-20h54l8 32c2 12-14 19-35 19-19 0-37-7-35-19z" fill="#b56c25" /><path d="M-26-23h52l7 29c1 11-14 17-33 17-20 0-33-6-32-17z" fill="#fac866" /><path d="M-25-18c2-6 7-6 10-4l-6 31c-4 5-9 2-8-4z" fill="#ffdd86" /><ellipse cy="-20" rx="26" ry="11" fill="#be6821" /><ellipse cy="-23" rx="25" ry="8.5" fill="#e68b24" /><path d="M16-24c5 1 6 3 4 5" fill="none" stroke="#ffd581" stroke-width="2.5" stroke-linecap="round" /></g>
+<g transform="translate(44 76) scale(0.74)"><path d="M-27-20h54l8 32c2 12-14 19-35 19-19 0-37-7-35-19z" fill="#d68927" /><path d="M-26-23h52l7 29c1 11-14 17-33 17-20 0-33-6-32-17z" fill="#fac866" /><path d="M-25-18c2-6 7-6 10-4l-6 31c-4 5-9 2-8-4z" fill="#ffdd86" /><ellipse cy="-20" rx="26" ry="11" fill="#be6821" /><ellipse cy="-23" rx="25" ry="8.5" fill="#e68b24" /><path d="M16-24c5 1 6 3 4 5" fill="none" stroke="#ffd581" stroke-width="2.5" stroke-linecap="round" /></g>
+<path d="M50 90c8 3 16 2 24-1" fill="none" stroke="#ffd379" stroke-width="3" stroke-linecap="round" />
+</svg>
