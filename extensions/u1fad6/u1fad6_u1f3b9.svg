@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" aria-labelledby="title" viewBox="0 0 128 128">
+  <title>Teapot × Musical Keyboard</title>
+  <desc>
+    Unofficial Emoji Kitchen-style illustration. Colors and shape references from 2D Noto Emoji, Copyright 2013 Google, Inc., Apache License 2.0.
+  </desc>
+  <path fill="#cc3f27" d="M95 58c6-19 23-20 27-4s-10 30-28 33l-1-8c13-5 23-14 21-22-2-6-9-4-13 5z"/>
+  <path fill="#ee5a46" d="M96 55c6-17 21-18 25-3 1 5 1 11-2 16 4-14-6-22-13-15-4 3-6 7-7 12zM35 70c-11-2-15-28-25-28-5 0-7 4-4 6 8 4 3 25 14 36 5 5 12 6 17 3z"/>
+  <path fill="#cc3f27" d="M35 75c-8 3-17-5-23-18 0 13 5 28 19 31l8-4z"/>
+  <path fill="#ee5a46" d="M35 53c-1-13 10-23 25-25-3-9 5-14 10-9 3 2 3 7 1 9 16 1 27 9 30 23l-9 10-47 2z"/>
+  <path fill="#ffa726" d="M37 49c17 6 44 5 63-1l2 5c-17 8-49 9-65 2z"/>
+  <path fill="#cc3f27" d="M32 57c20 4 48 4 69-4 8 13 5 33-6 45-8 9-17 12-32 12-14 0-25-4-31-13-9-11-8-28 0-40"/>
+  <path fill="#ee5a46" d="M34 57c18 3 45 4 67-4 6 11 5 24-1 33-12 14-53 17-69 5-6-10-5-24 3-34"/>
+  <path fill="#2d3037" d="M31 69c19 8 53 6 73-4v19c-10 14-54 18-72 5-2-5-2-14-1-20"/>
+  <path fill="#fff8ec" d="M32 73c19 7 53 6 70-4l-1 14c-10 12-52 16-68 6z"/>
+  <path fill="none" stroke="#b59383" stroke-width="1.5" d="M42 76v16m14-14v17m14-18v17m13-19v16m11-20v16"/>
+  <path fill="#2d3037" d="m38 74 7 2v10l-7-2zm13 3 7 1v10l-7-1zm13 1 7-1v10l-7 1zm16-2 7-1v10l-7 1zm11-3 6-3v9l-6 3z"/>
+  <path fill="none" stroke="#658b9e" stroke-linecap="round" stroke-width="3" d="M114 24v13m0-13 6-2"/>
+  <ellipse cx="111" cy="37" fill="#658b9e" rx="4.5" ry="3" transform="rotate(-18 111 37)"/>
+</svg>

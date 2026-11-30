@@ -12,6 +12,8 @@ Each base has a grid of every extension mashup that uses it. [Pig grid](previews
 | 🐖 + 🌰 Pig × Chestnut | <img width="80" alt="Pig with a chestnut shell and pointed tip" src="extensions/u1f416/u1f416_u1f330.png"> | [SVG](extensions/u1f416/u1f416_u1f330.svg) |
 | 🐖 + ☕ Pig × Hot Beverage | <img width="80" alt="A ceramic pig filled with coffee" src="extensions/u1f416/u1f416_u2615.png"> | [SVG](extensions/u1f416/u1f416_u2615.svg) |
 | 🐖 + 🛹 Pig × Skateboard | <img width="80" alt="A pig riding a skateboard" src="extensions/u1f416/u1f416_u1f6f9.png"> | [SVG](extensions/u1f416/u1f416_u1f6f9.svg) |
+| 🐖 + 🐧 Pig × Penguin | <img width="80" alt="A pig-snouted penguin sliding on its belly" src="extensions/u1f416/u1f416_u1f427.png"> | [SVG](extensions/u1f416/u1f416_u1f427.svg) |
+| 🐖 + 🐸 Pig × Frog | <img width="80" alt="A crouching lime-green frog with a pink pig snout" src="extensions/u1f416/u1f416_u1f438.png"> | [SVG](extensions/u1f416/u1f416_u1f438.svg) |
 | 🐈‍⬛ + 🌙 Black Cat × Crescent Moon | <img width="80" alt="A black cat asleep on a crescent moon" src="extensions/u1f408-u200d-u2b1b/u1f408-u200d-u2b1b_u1f319.png"> | [SVG](extensions/u1f408-u200d-u2b1b/u1f408-u200d-u2b1b_u1f319.svg) |
 | 🐈‍⬛ + 🍣 Black Cat × Sushi | <img width="80" alt="A black cat with a salmon maki roll for a body" src="extensions/u1f408-u200d-u2b1b/u1f408-u200d-u2b1b_u1f363.png"> | [SVG](extensions/u1f408-u200d-u2b1b/u1f408-u200d-u2b1b_u1f363.svg) |
 | 🐈‍⬛ + 🧶 Black Cat × Yarn | <img width="80" alt="A black cat clutching a pink ball of yarn" src="extensions/u1f408-u200d-u2b1b/u1f408-u200d-u2b1b_u1f9f6.png"> | [SVG](extensions/u1f408-u200d-u2b1b/u1f408-u200d-u2b1b_u1f9f6.svg) |
@@ -25,6 +27,23 @@ Each base has a grid of every extension mashup that uses it. [Pig grid](previews
 - `previews/<base>.png` shows all extension mashups for that base, including pairs where it appears second in the filename.
 
 The Emoji Kitchen metadata snapshot through April 29, 2026 lists no pair containing U+1F416 or U+1F408 U+200D U+2B1B. [Coverage metadata](https://github.com/xsalazar/emoji-kitchen-backend/blob/248eb9c8478f547fe1458ebd646c8a0113f81fbf/app/metadata.json)
+
+## Pair coverage and number stacks
+
+The eligible grid has 673 bases from the original Emoji Kitchen roster and the animal gallery. It excludes standalone anatomy, hand gestures, multi-person emoji, country flags, and symbols outside the original roster. The pinned roster has no color or identity flags. The coverage tool counts a pair in either order, includes self-pairs, and reports official pairs whose images are missing from the local archive. [Grid manifest](data/grid-bases.json) · [Original roster](https://emojikitchen.dev/)
+
+Each of the 328 eligible animals, food and drink emoji, and objects has a gallery section with stacks of 1 through 10. Each stack contains that many copies of the 2D Noto artwork. For example, [ten pigs](extensions/u1f416/u1f416_u1f51f.png) are stored as `u1f416_u1f51f.png` with a matching SVG.
+
+Use these commands to count completed pairs, list gaps, and validate the stack exports.
+
+```sh
+python scripts/grid.py stats
+python scripts/grid.py gaps > missing-pairs.jsonl
+python -m pip install Pillow resvg-py==0.5.0 pyoxipng==9.1.1
+python scripts/number_stacks.py --verify
+```
+
+Run `python scripts/number_previews.py` after adding extension artwork to rebuild the numbered galleries. Preview rendering uses Pillow and the regular and bold Noto Sans fonts.
 
 ## Artwork credits
 

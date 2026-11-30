@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="534" height="534" viewBox="0 0 128 128">
+<title>Magnet × 4</title>
+<!-- Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0. Source: https://github.com/googlefonts/noto-emoji/tree/99701e07d3d1fe1bdbcdb14964547f0fd592966f/2D/svg/emoji_u1f9f2.svg -->
+<defs><g id="number-stack-art"><svg version="1.1" id="Layer_1_copy" viewBox="0 0 128 128" style="enable-background:new 0 0 128 128;" xml:space="preserve" width="128" height="128"><g><path style="fill:#C62828;" d="M67.76,93.24c-17.11,0-30.86-6.73-30.86-22.95c0-16.22,13.65-22.55,30.86-22.55h26.29V16.97H67.76 c-30.02,0-55.17,15.08-61.54,40.54H4.65v12.97c0,33.24,28.29,53.51,63.11,53.51h26.29V93.24H67.76z" /><rect x="94.05" y="93.24" style="fill:#82AEC0;" width="29.3" height="30.76" /><rect x="94.05" y="16.97" style="fill:#82AEC0;" width="29.3" height="30.76" /><path style="fill:#F44336;" d="M67.76,80.26c-17.11,0-30.86-6.73-30.86-22.95c0-16.22,13.65-22.55,30.86-22.55h26.29V4H67.76 C32.94,4,4.65,24.28,4.65,57.51c0,33.24,28.29,53.51,63.11,53.51h26.29V80.26H67.76z" /><rect x="94.05" y="80.26" style="fill:#E0E0E0;" width="29.3" height="30.76" /><rect x="94.05" y="4" style="fill:#E0E0E0;" width="29.3" height="30.76" /></g></svg></g></defs>
+<use xlink:href="#number-stack-art" transform="translate(9.462218 9.942630) scale(0.444551)" />
+<use xlink:href="#number-stack-art" transform="translate(66.172075 9.942630) scale(0.444551)" />
+<use xlink:href="#number-stack-art" transform="translate(4.925430 61.154875) scale(0.444551)" />
+<use xlink:href="#number-stack-art" transform="translate(61.635286 61.154875) scale(0.444551)" />
+</svg>
