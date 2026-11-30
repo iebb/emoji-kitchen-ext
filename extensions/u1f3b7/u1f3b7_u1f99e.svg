@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Saxophone × Lobster</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M22 50c0-11 13-26 25-21 13 6 10 19 5 27-2 11 1 18 0 29-2 9 3 13 10 10 14-5 19-20 24-41l10-29 12-11c5-3 14 0 15 6l-6 9c-7-1-10 2-11 10L95 84c-3 21-16 32-33 33-24 3-40-8-36-26 2-12 4-20 8-27Z" fill="#c89057" />
+<path d="M21 46c-2-13 7-24 17-23 13 0 22 7 19 18-3 10-18 13-33 11Z" fill="#e7b46d" />
+<ellipse cx="36" cy="33" rx="12.2" ry="5.05" fill="#9d744b" transform="rotate(-14 36 33)" />
+<g transform="translate(65 86) rotate(-69) scale(0.73 0.73) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#e4b064" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#d18b4f" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#e6b466" /></g>
+<g transform="translate(84 89) rotate(65) scale(-0.6 0.6) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#e4b064" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#d18b4f" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#e6b466" /></g>
+<path d="M63 76c2-12 15-13 24-8 10 4 13 15 7 20-7 8-22 6-30-2-3-5-2-7-1-10Z" fill="#e1b16a" />
+<g transform="translate(77 75) rotate(11) scale(0.84 0.84) translate(-64 -55)"><ellipse transform="matrix(0.9114 -0.4115 0.4115 0.9114 -16.1574 33.2374)" style="fill:#674d42;" cx="69.11" cy="54.14" rx="2.43" ry="2.46" /><ellipse transform="matrix(0.4301 -0.9028 0.9028 0.4301 -14.3747 84.6299)" style="fill:#674d42;" cx="59.85" cy="53.7" rx="2.6" ry="2.32" /></g>
+<path d="M95 48l10 4m-14 8 10 4m-14 7 10 6" fill="none" stroke="#f0cb82" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M104 54V40l11-4" fill="none" stroke="#aeb894" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="101" cy="54" rx="4" ry="2.55" fill="#aeb894" transform="rotate(-21 101 54)" />
+</svg>

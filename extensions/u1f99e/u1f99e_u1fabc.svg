@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lobster × Jellyfish</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M37 75c-7 15-3 23 5 30 7 4 8 8 5 14m9-41c-5 15-2 22 12 30m6-28c7 14 9 23 1 32m15-32c13 13 23 18 29 12" fill="none" stroke="#88acba" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(37 77) rotate(-126) scale(0.57 0.57) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#8db9bf" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#649ba9" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#84b2b9" /></g>
+<g transform="translate(96 76) rotate(129) scale(-0.57 0.57) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#8db9bf" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#649ba9" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#84b2b9" /></g>
+<path d="M18 55c3-23 25-41 43-42 24-2 48 12 55 27 7 18 5 31-9 37-11 3-22 1-31 6-11 5-22 4-30-4-18 5-32-6-28-24Z" fill="#89b7c5" />
+<path d="M23 44c11-13 28-25 43-24 20-1 35 9 45 22-12 7-25 7-39 1-15-7-29-1-49 1Z" fill="#aed0ce" />
+<g transform="translate(64 62) rotate(1) scale(1.05 1.05) translate(-64 -55)"><ellipse transform="matrix(0.9114 -0.4115 0.4115 0.9114 -16.1574 33.2374)" style="fill:#3a5770;" cx="69.11" cy="54.14" rx="2.43" ry="2.46" /><ellipse transform="matrix(0.4301 -0.9028 0.9028 0.4301 -14.3747 84.6299)" style="fill:#3a5770;" cx="59.85" cy="53.7" rx="2.6" ry="2.32" /></g>
+<ellipse cx="34" cy="32" rx="3.0" ry="1.8599999999999999" fill="#c8dcd1" transform="rotate(7 34 32)" />
+<ellipse cx="49" cy="25" rx="2.75" ry="1.705" fill="#c8dcd1" transform="rotate(-15 49 25)" />
+<ellipse cx="99" cy="41" rx="2.5" ry="1.55" fill="#c8dcd1" transform="rotate(15 99 41)" />
+<circle cx="9" cy="64" r="2.5" fill="#a9c8c1" />
+<circle cx="117" cy="24" r="2.59" fill="#a9c8c1" />
+</svg>

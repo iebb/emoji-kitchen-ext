@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bus × Lobster</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="49" ry="7" fill="#d9c8a4" />
+<rect x="9" y="39" width="109" height="60" rx="13" fill="#dd9966" />
+<rect x="18" y="47" width="94" height="28" rx="6" fill="#9fc7c5" />
+<path d="M20 60h89v12H20z" fill="#85b4b9" />
+<g transform="translate(74 63) rotate(88) scale(0.45 0.45)"><path d="M-11-27c-5-8-6-22-20-24-6-1-10 4-9 9m51 15c4-7 2-20 13-27 5-3 10-1 12 4" fill="none" stroke="#b9453c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-21 7c-6-14 2-33 12-37 4-2 13-2 19 1 16 6 18 26 10 38-12 13-34 11-41-2z" fill="#e95d47" /><path d="M-14-22c-6 8-7 21 0 23 3 1 1-16 8-22 2-3-5-6-8-1z" fill="#f59559" /><circle cx="-8" cy="-23" r="3.3" fill="#302c2b" /><circle cx="8" cy="-24" r="3.4" fill="#302c2b" /><path d="M-5-13q4 3 8 0" fill="none" stroke="#8e4539" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(100 66) rotate(85) scale(0.44 0.44)"><path d="M5 5C3-4 5-6 7-10C9-10 1-11-2-17-6-25-4-36 0-39 3-41 7-28 9-24 13-32 13-42 11-49 16-54 28-36 28-22 30-8 22-1 15 0l-4 11z" fill="#e95d47" /><path d="M17-39c6 7 9 16 8 24-1 5-6 8-9 5-3-3 2-7 2-12 1-7-1-13-1-17z" fill="#f59559" /><path d="M6-1q5 2 10-1" fill="none" stroke="#b9453c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M45 48v27m41-28v28" fill="none" stroke="#d8b685" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M10 80c35 5 83 5 108-3v18c0 5-4 6-7 6H21c-8 0-10-4-11-8z" fill="#d4845d" />
+<circle cx="33" cy="100" r="11" fill="#454a52" />
+<circle cx="33" cy="100" r="5.720000000000001" fill="#b2c3bf" />
+<circle cx="33" cy="100" r="2.035" fill="#454a52" />
+<circle cx="99" cy="100" r="11" fill="#454a52" />
+<circle cx="99" cy="100" r="5.720000000000001" fill="#b2c3bf" />
+<circle cx="99" cy="100" r="2.035" fill="#454a52" />
+<rect x="13" y="87" width="10" height="5" rx="2" fill="#f8d18a" />
+</svg>

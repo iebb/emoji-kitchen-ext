@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ant × Lobster</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M57 75l-13 15-5 15m20-21 4 13-7 13m25-26 10 14 13 1m-23-26 20 8 10 17m-65-45-17 5-11 17" fill="none" stroke="#677b85" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="93" cy="71" rx="28" ry="22" fill="#596e7a" transform="rotate(16 93 71)" />
+<path d="M85 50c11 4 20 11 23 20 3 9 0 13-4 19l5 0c7-8 7-19 3-27-4-8-16-13-27-12Z" fill="#819491" />
+<ellipse cx="63" cy="70" rx="14" ry="14" fill="#85958e" transform="rotate(11 63 70)" />
+<g transform="translate(40 71) rotate(-68) scale(0.59 0.59) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#88999b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#597181" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#748f95" /></g>
+<path d="M22 61c3-14 16-23 28-16 11 6 17 17 11 28-6 11-23 16-35 5-4-5-6-11-4-17Z" fill="#8e9a91" />
+<g transform="translate(37 58) rotate(-8) scale(0.94 0.94) translate(-64 -55)"><ellipse transform="matrix(0.9114 -0.4115 0.4115 0.9114 -16.1574 33.2374)" style="fill:#344b60;" cx="69.11" cy="54.14" rx="2.43" ry="2.46" /><ellipse transform="matrix(0.4301 -0.9028 0.9028 0.4301 -14.3747 84.6299)" style="fill:#344b60;" cx="59.85" cy="53.7" rx="2.6" ry="2.32" /></g>
+<path d="M27 50c-8-7-13-10-20-6m32 2c1-11-6-19-13-20" fill="none" stroke="#627a84" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lobster × Maracas</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M35 75l-10 29c-2 8 9 12 14 5l15-25Z" fill="#b48561" />
+<path d="M87 77l17 31c6 7 14 5 14-1 0-6-7-23-14-33Z" fill="#b38164" />
+<path d="M20 56c2-19 16-33 34-31 19 2 26 16 23 30-3 17-22 29-39 27-15 0-21-14-18-26Z" fill="#d98d77" />
+<path d="M74 54c3-13 12-23 23-22 12 2 23 15 21 26-1 16-14 29-29 28-15-1-18-19-15-32Z" fill="#d8ab6c" />
+<g transform="translate(51 52) rotate(-44) scale(0.52 0.52) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#dc775d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#cb544d" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#e57e50" /></g>
+<g transform="translate(95 62) rotate(55) scale(-0.48 0.48) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#e4b064" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#d18b4f" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#e6b466" /></g>
+<g transform="translate(49 60) rotate(-13) scale(0.84 0.84) translate(-64 -55)"><ellipse transform="matrix(0.9114 -0.4115 0.4115 0.9114 -16.1574 33.2374)" style="fill:#583e48;" cx="69.11" cy="54.14" rx="2.43" ry="2.46" /><ellipse transform="matrix(0.4301 -0.9028 0.9028 0.4301 -14.3747 84.6299)" style="fill:#583e48;" cx="59.85" cy="53.7" rx="2.6" ry="2.32" /></g>
+<g transform="translate(96 64) rotate(12) scale(0.66 0.66) translate(-64 -55)"><ellipse transform="matrix(0.9114 -0.4115 0.4115 0.9114 -16.1574 33.2374)" style="fill:#674d42;" cx="69.11" cy="54.14" rx="2.43" ry="2.46" /><ellipse transform="matrix(0.4301 -0.9028 0.9028 0.4301 -14.3747 84.6299)" style="fill:#674d42;" cx="59.85" cy="53.7" rx="2.6" ry="2.32" /></g>
+<path d="M15 72l-9 4m1 9 12-4m92-50 8-5" fill="none" stroke="#d2bd8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

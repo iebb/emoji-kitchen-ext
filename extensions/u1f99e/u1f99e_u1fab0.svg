@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lobster × Fly</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M55 67c-11-10-15-25-9-38 5-11 18-12 24-3 8 13 2 26-15 41Z" fill="#b0cac3" />
+<path d="M62 68c8-20 20-35 35-38 13-2 20 8 13 19-7 13-22 17-48 19Z" fill="#94b7ba" />
+<path d="M57 59c2-11 0-23-5-30m14 32c11-9 24-13 33-21" fill="none" stroke="#c3d5ca" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M54 80 41 96l-2 12m22-22-1 18 9 7m12-24 14 11 10-2m-13-16 17 4 9 6" fill="none" stroke="#6b7d87" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 71c8-15 28-19 43-13 17 7 24 19 20 32-5 16-25 20-44 12-12-8-20-18-19-31Z" fill="#63717c" />
+<path d="M21 65c4-12 19-20 32-13 13 8 10 21 2 31-9 8-24 4-31-4-3-3-6-8-3-14Z" fill="#828d8c" />
+<ellipse cx="29" cy="64" rx="6.0" ry="7.1" fill="#9a6c7a" transform="rotate(15 29 64)" />
+<ellipse cx="46" cy="62" rx="6.4" ry="7.2" fill="#a27680" transform="rotate(-12 46 62)" />
+<g transform="translate(46 79) rotate(-91) scale(0.53 0.53) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#88999b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#597181" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#748f95" /></g>
+</svg>

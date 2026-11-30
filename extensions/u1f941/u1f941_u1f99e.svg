@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Drum × Lobster</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M24 65c0-12 19-20 43-20 22 0 41 8 42 21l-4 29c-3 15-17 24-40 25-21 0-36-9-38-23Z" fill="#a76960" />
+<path d="M25 76c18 11 62 14 84 2l-4 17c-9 21-50 26-75 6Z" fill="#c77e67" />
+<path d="M36 78l9 32m11-27 5 32m13-31-5 31m18-32-9 32m19-36-7 33" fill="none" stroke="#eac195" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="66" cy="66" rx="42.5" ry="17.5" fill="#83aba6" />
+<ellipse cx="66" cy="63" rx="38.5" ry="12.5" fill="#e9c996" />
+<g transform="translate(51 65) rotate(-60) scale(0.58 0.58) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#dc775d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#cb544d" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#e57e50" /></g>
+<g transform="translate(80 68) rotate(58) scale(-0.58 0.58) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#dc775d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#cb544d" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#e57e50" /></g>
+<path d="M52 55c5-10 19-15 29-8 12 6 13 17 1 25-9 5-23 1-30-6-1-4-3-7 0-11Z" fill="#d68669" />
+<g transform="translate(67 55) rotate(-10) scale(0.8 0.8) translate(-64 -55)"><ellipse transform="matrix(0.9114 -0.4115 0.4115 0.9114 -16.1574 33.2374)" style="fill:#583e48;" cx="69.11" cy="54.14" rx="2.43" ry="2.46" /><ellipse transform="matrix(0.4301 -0.9028 0.9028 0.4301 -14.3747 84.6299)" style="fill:#583e48;" cx="59.85" cy="53.7" rx="2.6" ry="2.32" /></g>
+<path d="M22 29l25 45m33-2 28-40" fill="none" stroke="#a57b60" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

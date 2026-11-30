@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Snail × Lobster</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M44 71c-4-24 19-44 42-44 25 1 40 17 37 37-3 28-35 43-58 35-13-4-19-17-21-28Z" fill="#b58a6a" />
+<path d="M67 42c11-13 35-10 45 5 10 17-4 36-23 36-12 1-24-5-24-16-1-10 8-17 18-15 7 2 8 6 5 12-3 3-7 0-7-4-4 5-1 10 4 13 11 2 23-10 20-20-3-10-20-15-38-11Z" fill="#daa579" />
+<g transform="translate(42 85) rotate(-56) scale(0.6 0.6) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#dc775d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#cb544d" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#e57e50" /></g>
+<path d="M25 72c4-21 13-30 26-25 12 5 11 21 15 30 10 13 32 9 46 8 9 11-1 17-15 20-26 6-60 9-77-5-11-9-7-21 5-28Z" fill="#d58c6f" />
+<path d="M17 91c20 10 43 13 69 8 12-3 21-6 30-5-8 12-54 19-80 15-10-2-17-8-19-18Z" fill="#ba725f" />
+<g transform="translate(40 67) rotate(-10) scale(0.86 0.86) translate(-64 -55)"><ellipse transform="matrix(0.9114 -0.4115 0.4115 0.9114 -16.1574 33.2374)" style="fill:#583e48;" cx="69.11" cy="54.14" rx="2.43" ry="2.46" /><ellipse transform="matrix(0.4301 -0.9028 0.9028 0.4301 -14.3747 84.6299)" style="fill:#583e48;" cx="59.85" cy="53.7" rx="2.6" ry="2.32" /></g>
+<path d="M29 60c-7-9-10-18-10-24m24 17c2-10 8-13 11-18" fill="none" stroke="#b9795c" stroke-width="2.95" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

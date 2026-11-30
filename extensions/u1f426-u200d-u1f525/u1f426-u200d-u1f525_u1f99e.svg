@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Phoenix × Lobster</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M53 84C35 82 13 65 9 50c-4-15 0-27 7-35 1 17 8 25 20 31-4-14 1-26 10-33 3 17 9 24 20 33 8-16 19-25 27-35 8 9 5 23 0 33 13-10 19-16 24-23 7 19 4 38-10 53-13 17-32 13-54 10Z" fill="#cb6c55" />
+<path d="M17 46c10 19 23 23 43 22-11 14-32 5-44-7Zm94-4c-5 16-16 26-33 28 7-14 20-20 33-28Z" fill="#eda16b" />
+<g transform="translate(49 86) rotate(-52) scale(0.84 0.84) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#dc775d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#cb544d" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#e57e50" /></g>
+<g transform="translate(79 84) rotate(53) scale(-0.79 0.79) translate(0 0)"><path d="M0 0l1-8 3-4" fill="none" stroke="#dc775d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2-9c-12-4-18-15-16-29 2-10 8-18 14-18 4 3-2 12-2 23 1 5 6 7 8 4 3-4 0-13 4-17 6 1 10 15 8 24-2 8-9 15-16 13Z" fill="#cb544d" /><path d="M-12-28c-2-7 1-18 4-22-1 14-3 21 5 28-5 1-8-1-9-6Z" fill="#e57e50" /></g>
+<path d="M41 80c4-16 16-25 30-20 15 5 22 17 20 29-4 16-20 22-36 17-10-3-19-18-14-26Z" fill="#dc9561" />
+<g transform="translate(65 71) rotate(-4) scale(1.01 1.01) translate(-64 -55)"><ellipse transform="matrix(0.9114 -0.4115 0.4115 0.9114 -16.1574 33.2374)" style="fill:#583e48;" cx="69.11" cy="54.14" rx="2.43" ry="2.46" /><ellipse transform="matrix(0.4301 -0.9028 0.9028 0.4301 -14.3747 84.6299)" style="fill:#583e48;" cx="59.85" cy="53.7" rx="2.6" ry="2.32" /></g>
+<path d="M58 79l8-4 9 4-9 7Z" fill="#bb7354" />
+<path d="M48 112c2-7 7-11 12-13l5 11 13-12c6 14-12 21-30 14Z" fill="#ebb477" />
+</svg>
