@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534" role="img" aria-labelledby="title">
+<title id="title">Rice Ball × Rice Ball</title>
+<desc>Two rice balls huddle together, holding the ends of their shared nori scarf. Unofficial Emoji Kitchen-style artwork informed by 2D Noto Emoji, Copyright 2013 Google, Inc., under the Apache License 2.0.</desc>
+<path fill="#c9c8bc" d="M47 25c6-7 13-5 20 4l26 29c9 11 11 25 5 33-10 12-58 14-76 5-12-6-14-16-8-27 5-10 23-33 33-44z" />
+<path fill="#fbfbf4" d="M49 28c4-6 10-4 16 3l25 28c11 13 11 23 4 29-12 10-56 12-72 4-8-5-10-11-5-21 5-9 23-32 32-43z" />
+<path fill="#d7d6cd" d="M57 38c6-2 15-1 17 2-3 4-11 5-16 3-3-1-4-3-1-5zm-20 8c4-4 11-4 12-1 1 3-5 7-9 8-4 0-5-3-3-7zM26 66c4-3 10-2 10 2 0 3-6 5-9 4-3 0-4-3-1-6z" />
+<path fill="#bdbdb0" d="M80 33c6-9 14-7 22 3l18 25c5 8 6 21 1 29-9 13-37 13-54 9-13-3-20-12-17-23 3-11 20-33 30-43z" />
+<path fill="#f8f8ef" d="M82 35c6-7 12-5 18 3l18 25c4 8 6 17 1 24-9 12-36 13-50 9-11-3-18-11-14-21 3-10 18-30 27-40z" />
+<g fill="#dadbd1"><ellipse cx="87" cy="46" rx="2.8" ry="4.3" transform="rotate(58 87 46)" /><ellipse cx="103" cy="52" rx="2.8" ry="4.3" transform="rotate(-38 103 52)" /><ellipse cx="113" cy="74" rx="2.8" ry="4.3" transform="rotate(-20 113 74)" /><ellipse cx="70" cy="65" rx="2.8" ry="4.3" transform="rotate(36 70 65)" /></g>
+<path fill="#3a413b" d="M17 83c22-3 42-2 60 2 15 2 27-1 40-5l1 10c-16 9-34 10-47 7l3 13-10-1-5-12c-16-1-34 2-41-1z" />
+<path fill="#5f695c" d="M20 85c20-3 39-1 54 2 17 4 31-1 42-4l1 3c-19 7-29 8-42 6-21-3-43-3-54 0z" />
+<path d="M36 72q3 4 6 0m10-2q3 4 6 0m23 7q3 4 6 0m10-3q3 4 6 0" fill="none" stroke="#3a413b" stroke-width="2.5" stroke-linecap="round" />
+</svg>

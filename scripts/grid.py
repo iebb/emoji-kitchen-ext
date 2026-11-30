@@ -249,6 +249,27 @@ def base_index(bases):
     return {normalize(sequence(row['slug'])): row for row in bases}
 
 
+def subgroup_pair(bases, left, right):
+    return tuple(sorted((bases[left]['subgroup'], bases[right]['subgroup'])))
+
+
+def uncovered_grid_pairs(bases, grid_official, extensions, base=None):
+    """Yield missing pairs with their original-catalog omission status."""
+    selected = check_base(base, bases)
+    official_cells = {subgroup_pair(bases, left, right) for left, right in grid_official}
+    occupied = grid_official | extensions
+    keys = sorted(bases)
+    pairs = (
+        combinations_with_replacement(keys, 2)
+        if selected is None
+        else (pair_key(selected, partner) for partner in keys)
+    )
+    for left, right in pairs:
+        if (left, right) not in occupied:
+            omitted = subgroup_pair(bases, left, right) not in official_cells
+            yield left, right, omitted
+
+
 def summarize(manifest):
     bases = base_index(manifest['bases'])
     archive = archive_pairs()
@@ -259,6 +280,9 @@ def summarize(manifest):
     grid_extensions = grid_scope(extensions, bases)
     occupied = grid_official | grid_extensions
     targets = len(bases) * (len(bases) + 1) // 2
+    omitted = sum(
+        omitted for _, _, omitted in uncovered_grid_pairs(bases, grid_official, grid_extensions)
+    )
     stack_targets = {key for key, _ in stack_records(manifest)}
     stack_official = stack_targets & official
     stack_extensions = stack_targets & extensions
@@ -278,7 +302,8 @@ def summarize(manifest):
             'official_without_mirrored_asset': len(grid_scope(catalog_only, bases)),
             'extensions': len(grid_extensions),
             'covered': len(occupied),
-            'missing': targets - len(occupied),
+            'omitted': omitted,
+            'missing': targets - len(occupied) - omitted,
             'incomplete_extensions': len(grid_scope(partial, bases) - occupied),
         },
         'number_stacks': {
@@ -312,23 +337,24 @@ def asset_path(left, right):
     return filename, f'extensions/{left}/{filename}'
 
 
-def gap_records(manifest, base=None):
+def gap_records(manifest, base=None, *, omissions=False):
     bases = base_index(manifest['bases'])
-    selected = check_base(base, bases)
     extensions, _ = extension_pairs()
-    occupied = official_pairs(manifest) | extensions
-    keys = sorted(bases)
-    pairs = (
-        combinations_with_replacement(keys, 2)
-        if selected is None
-        else (pair_key(selected, partner) for partner in keys)
-    )
-    for left, right in pairs:
-        if (left, right) in occupied:
+    official = grid_scope(official_pairs(manifest), bases)
+    for left, right, omitted in uncovered_grid_pairs(bases, official, extensions, base):
+        if omitted != omissions:
             continue
-        a, b = bases[left]['slug'], bases[right]['slug']
+        first, second = bases[left], bases[right]
+        a, b = first['slug'], second['slug']
         filename, path = asset_path(a, b)
-        yield {'left': a, 'right': b, 'filename': filename, 'path': path}
+        record = {'left': a, 'right': b, 'filename': filename, 'path': path}
+        if omitted:
+            record.update(
+                left_subgroup=first['subgroup'],
+                right_subgroup=second['subgroup'],
+                reason='No original Emoji Kitchen pairing connects these subgroups in the pinned catalog or archive.',
+            )
+        yield record
 
 
 def stack_records(manifest, base=None):
@@ -394,9 +420,13 @@ def main():
     build.add_argument('--noto-tree', type=Path, required=True, help='recursive Git tree JSON for the pinned Noto commit')
     build.add_argument('--animal-gallery', type=Path, default=ROOT / 'ANIMALS.md')
     subcommands.add_parser('stats', help='show grid and stack coverage, including original pairs known only to the pinned index')
-    gaps = subcommands.add_parser('gaps', help='list missing unordered grid pairs as JSON Lines')
-    gaps.add_argument('--base', help='limit results to pairs involving this codepoint slug')
-    gaps.add_argument('--limit', type=non_negative, help='maximum records')
+    for name, help_text in (
+        ('gaps', 'list pairs still needing artwork as JSON Lines'),
+        ('omissions', 'list omitted pairs and their reasons as JSON Lines'),
+    ):
+        command = subcommands.add_parser(name, help=help_text)
+        command.add_argument('--base', help='limit results to pairs involving this codepoint slug')
+        command.add_argument('--limit', type=non_negative, help='maximum records')
     stacks = subcommands.add_parser('stacks', help='list number-stack targets as JSON Lines')
     stacks.add_argument('--base', help='limit results to this stack subject slug')
     stacks.add_argument('--limit', type=non_negative, help='maximum records')
@@ -413,8 +443,8 @@ def main():
             raise ValueError('unsupported roster manifest version')
         if args.command == 'stats':
             print(json.dumps(summarize(manifest), ensure_ascii=False, indent=2))
-        elif args.command == 'gaps':
-            write_records(gap_records(manifest, args.base), args.limit)
+        elif args.command in {'gaps', 'omissions'}:
+            write_records(gap_records(manifest, args.base, omissions=args.command == 'omissions'), args.limit)
         else:
             write_records(selected_stacks(manifest, args.base, args.missing_only), args.limit)
     except (OSError, ValueError, KeyError) as error:

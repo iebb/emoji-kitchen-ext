@@ -32,18 +32,23 @@ The Emoji Kitchen metadata snapshot through April 29, 2026 lists no pair contain
 
 The eligible grid has 673 bases from the original Emoji Kitchen roster and the animal gallery. It excludes standalone anatomy, hand gestures, multi-person emoji, country flags, and symbols outside the original roster. The pinned roster has no color or identity flags. The coverage tool counts a pair in either order, includes self-pairs, and reports official pairs whose images are missing from the local archive. [Grid manifest](data/grid-bases.json) · [Original roster](https://emojikitchen.dev/)
 
+The artwork queue omits unfilled pairs whose Unicode subgroup combination has zero original pairings in the pinned catalog and archive. Coverage reports these omissions separately from pairs that still need artwork.
+
 Each of the 328 eligible animals, food and drink emoji, and objects has a gallery section with stacks of 1 through 10. Each stack contains that many copies of the 2D Noto artwork. For example, [ten pigs](extensions/u1f416/u1f416_u1f51f.png) are stored as `u1f416_u1f51f.png` with a matching SVG.
 
-Use these commands to count completed pairs, list gaps, and validate the stack exports.
+Use these commands to count completed pairs, inspect omissions and gaps, and validate the stack exports.
 
 ```sh
 python scripts/grid.py stats
 python scripts/grid.py gaps > missing-pairs.jsonl
+python scripts/grid.py omissions
 python -m pip install Pillow resvg-py==0.5.0 pyoxipng==9.1.1
 python scripts/number_stacks.py --verify
 ```
 
 Run `python scripts/number_previews.py` after adding extension artwork to rebuild the numbered galleries. Preview rendering uses Pillow and the regular and bold Noto Sans fonts.
+
+Use `python scripts/import_mashups.py --dry-run path/to/svg-drafts` to validate newly drawn SVGs and their rendered PNGs. Drop `--dry-run` to install the validated batch under the canonical pair filenames.
 
 ## Artwork credits
 

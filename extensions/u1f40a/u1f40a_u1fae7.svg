@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Crocodile × Bubbles</title>
+<desc>Unofficial artwork adapted from 2D Noto Emoji, Copyright 2013 Google, Inc., under Apache License 2.0.</desc>
+<path d="M11 100c-8-8 20-14 46-15 31-1 57 1 62 10 8 12-26 20-58 20-22 0-42-5-50-15z" fill="#a9e1e9" />
+<path d="M52 96c-1-10 7-6 16-8 7-2 8-10 18-9 15 0 10 15 11 17z" fill="#647c35" />
+<path d="M90 97c15-11 12-26 22-33 2-2 4 1 3 4-2 7 0 22-7 29z" fill="#748c3b" />
+<path d="M26 82c2-10 12-18 21-18 9 0 11 10 17 15 10 8 14 19 5 23-11 6-40-1-51-7-5-4-4-12 1-14z" fill="#78913c" />
+<path d="M13 87c1-5 10-10 19-6 6 3 11 8 16 9 5 0 9 5 4 8-7 3-21-2-32-1-6 0-9-5-7-10z" fill="#a3b34a" />
+<circle cx="44" cy="74" r="3.5" fill="#302f31" />
+<circle cx="21" cy="88" r="2.1" fill="#536726" />
+<path d="M20 94c8 5 17 0 23 3" fill="none" stroke="#43522a" stroke-width="1.8" stroke-linecap="round" />
+<path fill="none" stroke="#e7f9f7" stroke-width="3" stroke-linecap="round" d="M8 102c15 4 24 3 33 2m42 2c13 0 23-3 28-6" />
+<g transform="translate(30 68) scale(0.26)"><circle r="19" fill="#c1eef2" stroke="#53c1d4" stroke-width="2.6" /><path d="M-10-7q2-5 8-6" fill="none" stroke="#f4ffff" stroke-width="4" stroke-linecap="round" /></g>
+<g transform="translate(19 50) scale(0.45)"><circle r="19" fill="#c1eef2" stroke="#53c1d4" stroke-width="2.6" /><path d="M-10-7q2-5 8-6" fill="none" stroke="#f4ffff" stroke-width="4" stroke-linecap="round" /></g>
+<g transform="translate(49 35) scale(1.0)"><circle r="19" fill="#c1eef2" stroke="#53c1d4" stroke-width="2.6" /><path d="M-10-7q2-5 8-6" fill="none" stroke="#f4ffff" stroke-width="4" stroke-linecap="round" /></g>
+<g transform="translate(82 24) scale(0.5)"><circle r="19" fill="#c1eef2" stroke="#53c1d4" stroke-width="2.6" /><path d="M-10-7q2-5 8-6" fill="none" stroke="#f4ffff" stroke-width="4" stroke-linecap="round" /></g>
+</svg>

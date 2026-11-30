@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534" role="img" aria-labelledby="title">
+<title id="title">Lollipop × Lollipop</title>
+<desc>Two bright lollipops twirl like a sugar pinwheel with their handles tied together. Unofficial Emoji Kitchen-style artwork informed by 2D Noto Emoji, Copyright 2013 Google, Inc., under the Apache License 2.0.</desc>
+<path d="M38 60l54 54m0-55-56 57" fill="none" stroke="#d99448" stroke-width="7" stroke-linecap="round" />
+<path d="M38 58l54 54m0-56-56 57" fill="none" stroke="#f8d584" stroke-width="4.8" stroke-linecap="round" />
+<g transform="translate(128 -5) scale(-.97 .97)"><circle cx="39" cy="45" r="30" fill="#d92b8d" /><circle cx="39" cy="44" r="27" fill="#ffb7e2" /><circle cx="39" cy="44" r="22" fill="#fdf976" /><path d="M39 44c-2-5 5-9 9-5 6 8-2 17-12 14-15-5-10-22 1-25 17-4 33 13 25 29" fill="none" stroke="#2ec9ed" stroke-width="6.8" stroke-linecap="round" /><path d="M36 57c12 6 24-3 23-15-1-13-17-21-29-14C10 39 21 63 34 66" fill="none" stroke="#ff6ab2" stroke-width="5.5" stroke-linecap="round" /><path d="M20 37c1-5 3-6 7-9" fill="none" stroke="#fffaf1" stroke-width="3.6" stroke-linecap="round" /></g>
+<circle cx="39" cy="45" r="30" fill="#d92b8d" />
+<circle cx="39" cy="44" r="27" fill="#ffb7e2" />
+<circle cx="39" cy="44" r="22" fill="#fdf976" />
+<path d="M39 44c-2-5 5-9 9-5 6 8-2 17-12 14-15-5-10-22 1-25 17-4 33 13 25 29" fill="none" stroke="#2ec9ed" stroke-width="6.8" stroke-linecap="round" />
+<path d="M36 57c12 6 24-3 23-15-1-13-17-21-29-14C10 39 21 63 34 66" fill="none" stroke="#ff6ab2" stroke-width="5.5" stroke-linecap="round" />
+<path d="M20 37c1-5 3-6 7-9" fill="none" stroke="#fffaf1" stroke-width="3.6" stroke-linecap="round" />
+<path d="M60 90c3-1 5-3 7-6m-4 9c5-1 8-5 9-8m-7 11c5-2 9-5 10-9" fill="none" stroke="#f05ca3" stroke-width="3.3" stroke-linecap="round" />
+<path d="M28 109l-6 2m78 2 6-4M64 14c0 3 1 5 5 6-4 1-5 2-5 6-1-4-2-5-6-6 4-1 5-3 6-6z" fill="#f4b64e" stroke="#f4b64e" stroke-width="2" stroke-linecap="round" />
+</svg>
