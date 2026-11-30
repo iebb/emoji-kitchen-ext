@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Robot × Rhinoceros</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="49" ry="4.5" fill="#dccdaf" />
+<path d="M64 29V18l9-10" fill="none" stroke="#77908d" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="74" cy="9" rx="5" ry="5" fill="#d58479" />
+<path d="M16 39h18v39H16q-5-1-5-6V46q0-7 5-7Zm78 0h21q6 0 6 7v26q0 6-6 6H94Z" fill="#70888c" />
+<path d="M30 33q0-7 8-7h53q8 0 8 8v53q0 8-8 9H39q-9 0-9-9Z" fill="#718b8e" />
+<path d="M34 33q0-5 6-5h48q8 0 8 7v49q0 7-6 7H40q-6 0-6-6Z" fill="#9eb5ad" />
+<ellipse cx="47" cy="52" rx="7" ry="7" fill="#4d6371" />
+<ellipse cx="81" cy="52" rx="7" ry="7" fill="#4d6371" />
+<ellipse cx="46" cy="51" rx="3.4" ry="3.25" fill="#dde3af" />
+<ellipse cx="80" cy="51" rx="3.5" ry="3.25" fill="#dde3af" />
+<path d="M43 70q0-5 5-6h37q6 0 6 5v17q-1 6-7 6H49q-6 0-6-7Z" fill="#6f8e91" />
+<path d="M46 71q0-5 5-5h32q5 0 5 4v15q0 5-5 5H51q-5 0-5-4Z" fill="#93a9a4" />
+<g transform="translate(66 67) rotate(-9) scale(0.91 0.91) translate(0 0)"><path d="M-11 5c6-6 11-18 13-31 8 9 11 21 7 31-3 6-16 7-20 0Z" fill="#e7e1b2" /><path d="M3-23c6 7 8 20 5 27-2 4-8 5-9 2 7-8 5-22 4-29Z" fill="#b8d6bd" /></g>
+<path d="M49 74h7m19 0h8m-26 9h20m-13-3v7m7-7v7m-46-41v19m85-18v19" fill="none" stroke="#6c888c" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

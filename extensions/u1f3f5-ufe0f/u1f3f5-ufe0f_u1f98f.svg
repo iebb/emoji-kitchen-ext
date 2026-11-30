@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Rosette × Rhinoceros</title>
+<desc>An orange rosette folds around the rhino’s cheeks. Two curling green tails match the turn of its horn. Inspired by Google Emoji Kitchen and adapted from Noto Emoji 2D artwork. Copyright 2013 Google, Inc. Licensed under Apache 2.0.</desc>
+<path d="M45 79l-16 38 20-6 12 8 3-33zm32-1 25 37-21-5-9 11-8-34z" fill="#86a36c" />
+<path d="M42 103l8-11m28 3 10 14" fill="none" stroke="#b5c886" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(64 56) rotate(0) scale(0.96) translate(-64 -56)"><path d="M64 15q-15 0-18 13l6 12 12 7 14-9 3-12q-4-11-17-11z" fill="#efb662" /></g>
+<g transform="translate(64 56) rotate(36) scale(0.96) translate(-64 -56)"><path d="M64 15q-15 0-18 13l6 12 12 7 14-9 3-12q-4-11-17-11z" fill="#d38b54" /></g>
+<g transform="translate(64 56) rotate(72) scale(0.96) translate(-64 -56)"><path d="M64 15q-15 0-18 13l6 12 12 7 14-9 3-12q-4-11-17-11z" fill="#ebaf64" /></g>
+<g transform="translate(64 56) rotate(108) scale(0.96) translate(-64 -56)"><path d="M64 15q-15 0-18 13l6 12 12 7 14-9 3-12q-4-11-17-11z" fill="#d78351" /></g>
+<g transform="translate(64 56) rotate(144) scale(0.96) translate(-64 -56)"><path d="M64 15q-15 0-18 13l6 12 12 7 14-9 3-12q-4-11-17-11z" fill="#e8a85c" /></g>
+<g transform="translate(64 56) rotate(180) scale(0.96) translate(-64 -56)"><path d="M64 15q-15 0-18 13l6 12 12 7 14-9 3-12q-4-11-17-11z" fill="#d08854" /></g>
+<g transform="translate(64 56) rotate(216) scale(0.96) translate(-64 -56)"><path d="M64 15q-15 0-18 13l6 12 12 7 14-9 3-12q-4-11-17-11z" fill="#ecaf65" /></g>
+<g transform="translate(64 56) rotate(252) scale(0.96) translate(-64 -56)"><path d="M64 15q-15 0-18 13l6 12 12 7 14-9 3-12q-4-11-17-11z" fill="#d38852" /></g>
+<g transform="translate(64 56) rotate(288) scale(0.96) translate(-64 -56)"><path d="M64 15q-15 0-18 13l6 12 12 7 14-9 3-12q-4-11-17-11z" fill="#edb363" /></g>
+<g transform="translate(64 56) rotate(324) scale(0.96) translate(-64 -56)"><path d="M64 15q-15 0-18 13l6 12 12 7 14-9 3-12q-4-11-17-11z" fill="#d48a55" /></g>
+<ellipse cx="64" cy="58" rx="36" ry="33" fill="#b77750" />
+<ellipse cx="64" cy="57" rx="31" ry="29" fill="#e3a263" />
+<g transform="translate(64 59) rotate(-5) scale(0.55) translate(-64 -64)"><path d="M36 42q-18 2-23-14-3-7 4-8 12-1 24 12z" fill="#a68759" /><path d="M86 32q13-10 26-10 8 2 2 10-8 13-23 11z" fill="#a68759" /><path d="M31 36q-11-1-13-10 5-4 17 6zm61 0 15-9q5 0 2 5-6 7-15 7z" fill="#c2a477" /><path d="M33 40q13-21 31-20 23 0 33 22l8 28q5 15-4 27-8 13-37 14-30 0-39-16-6-14 0-30z" fill="#d3ae78" /><path d="M36 51q2 9-1 17m58-17q-1 9 2 15m-47-34q10-6 24-4" fill="none" stroke="#a68759" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="45" cy="55" rx="4.9" ry="6" fill="#5a493d" /><ellipse cx="83" cy="55" rx="4.8" ry="6" fill="#5a493d" /><path d="M33 69q15-12 31-11 18 0 31 12 9 8 6 19-5 15-37 16-29 0-35-14-4-12 4-22z" fill="#c2a477" /><g transform="translate(64 64) rotate(0) scale(1) translate(-64 -64)"><ellipse cx="44" cy="79" rx="4.1" ry="3.0" fill="#a68759" /><ellipse cx="84" cy="79" rx="4.1" ry="3.0" fill="#a68759" /><path d="M36 87q8 5 15 1m28 1q7 3 15-3" fill="none" stroke="#a68759" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M50 73q10-14 15-37 3-6 6 0 2 23-4 37-9 7-17 0z" fill="#efd9a9" /></g>
+</svg>

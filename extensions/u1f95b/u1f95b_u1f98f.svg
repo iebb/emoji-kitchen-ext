@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Glass of milk × Rhinoceros</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="47" ry="4.45" fill="#ddd0b5" />
+<path d="M27 51h76l-7 47q-3 9-31 10-25 0-30-8Z" fill="#92b2a6" />
+<path d="M29 51q0-6 9-7h53q10 0 10 7l-5 45q-2 7-32 8-28 0-29-7Z" fill="#c5ceb1" />
+<path d="M37 63q13 3 29 1l30-5-5 35q-2 5-26 6-24 0-28-6Z" fill="#f3e6bc" />
+<ellipse cx="65" cy="52" rx="37" ry="9" fill="#a1b8a9" />
+<ellipse cx="65" cy="51" rx="32" ry="5" fill="#eee4c0" />
+<ellipse cx="42" cy="34" rx="12" ry="10" fill="#f6e6c2" transform="rotate(-25 42 34)" />
+<ellipse cx="85" cy="34" rx="11" ry="9" fill="#f6e8c4" transform="rotate(25 85 34)" />
+<ellipse cx="42" cy="34" rx="6" ry="5" fill="#f0cab8" transform="rotate(-25 42 34)" />
+<ellipse cx="85" cy="34" rx="6" ry="5" fill="#f0cab8" transform="rotate(25 85 34)" />
+<path d="M36 49c4-13 15-18 28-18s24 5 31 18c-6 9-19 11-31 11-14 0-27-2-28-11Z" fill="#f4e8c4" />
+<g transform="translate(65 70) rotate(1) scale(0.63 0.63) translate(0 0)"><ellipse cx="-18" cy="-11" rx="3.8" ry="5.054" fill="#68563d" transform="rotate(-6 -18 -11)" /><ellipse cx="18" cy="-11" rx="3.8" ry="5.054" fill="#68563d" transform="rotate(6 18 -11)" /><ellipse cx="-19.2" cy="-13" rx="1.2" ry="1.2" fill="#f6e7b9" /><ellipse cx="16.8" cy="-13" rx="1.2" ry="1.2" fill="#f6e7b9" /><g transform="translate(0 0) rotate(0) scale(0.88 0.88) translate(0 0)"><g transform="translate(0 0) rotate(-4) scale(1 1) translate(0 0)"><path d="M-22 9c-1-12 9-19 23-18 16 0 25 8 24 18-1 11-11 18-24 18-12 0-21-8-23-18Z" fill="#b4a175" /><path d="M-21 8c0-9 11-16 22-16 15 1 23 8 23 16-2 9-12 13-24 13-11 0-21-5-21-13Z" fill="#e1d0a8" /><ellipse cx="-10" cy="7" rx="3.4" ry="2.25" fill="#68563d" transform="rotate(12 -10 7)" /><ellipse cx="11" cy="7" rx="3.4" ry="2.25" fill="#68563d" transform="rotate(-12 11 7)" /><path d="M-8 14q8 7 17 0" fill="none" stroke="#68563d" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(1 -4) rotate(-16) scale(0.63 0.63) translate(0 0)"><path d="M-11 5c6-6 11-18 13-31 8 9 11 21 7 31-3 6-16 7-20 0Z" fill="#f6e7b9" /><path d="M3-23c6 7 8 20 5 27-2 4-8 5-9 2 7-8 5-22 4-29Z" fill="#e8d9b4" /></g></g>
+<path d="M39 65l3 16m47 18 2-11" fill="none" stroke="#f7eccf" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="24" cy="37" rx="2.7" ry="2.7" fill="#eaddb4" />
+<ellipse cx="110" cy="30" rx="3" ry="3" fill="#ede1ba" />
+</svg>

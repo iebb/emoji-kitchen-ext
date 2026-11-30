@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Strawberry × Rhinoceros</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="48" ry="4.5" fill="#e7c5a5" />
+<g transform="translate(65 57) rotate(-6) scale(1.02 1.02) translate(0 0)"><g transform="translate(-28 -11) rotate(-13) scale(1 1) translate(0 0)"><path d="M-11 3c-7-10-6-21 0-21 5-1 13 6 16 14 3 9-3 14-9 12Z" fill="#df735d" /><path d="M-10-1c-5-7-4-12 0-13 4 0 9 6 11 12-1 4-6 6-11 1Z" fill="#ad4c49" /></g><g transform="translate(28 -11) rotate(13) scale(-1 1) translate(0 0)"><path d="M-11 3c-7-10-6-21 0-21 5-1 13 6 16 14 3 9-3 14-9 12Z" fill="#df735d" /><path d="M-10-1c-5-7-4-12 0-13 4 0 9 6 11 12-1 4-6 6-11 1Z" fill="#ad4c49" /></g></g>
+<path d="M22 63c2-21 20-32 44-32 28 0 45 11 46 31 0 15-16 33-32 44-9 7-17 6-27 0-16-10-32-25-31-43Z" fill="#bd5549" />
+<path d="M24 61c3-19 20-30 42-30 26 0 46 12 46 30-2 16-17 28-31 38-9 7-22 4-32-2-16-10-28-24-25-36Z" fill="#e76a54" />
+<path d="M50 38q-1-9-14-13 13-4 26 1 0-11 5-17l9 1q-3 10 0 16 12-5 28-2-6 9-19 12l-9 9-11-7-13 8Z" fill="#89a450" />
+<g transform="translate(67 66) rotate(-3) scale(0.77 0.77) translate(0 0)"><ellipse cx="-18" cy="-11" rx="3.8" ry="5.054" fill="#714547" transform="rotate(-6 -18 -11)" /><ellipse cx="18" cy="-11" rx="3.8" ry="5.054" fill="#714547" transform="rotate(6 18 -11)" /><ellipse cx="-19.2" cy="-13" rx="1.2" ry="1.2" fill="#f0bb96" /><ellipse cx="16.8" cy="-13" rx="1.2" ry="1.2" fill="#f0bb96" /><g transform="translate(0 0) rotate(0) scale(0.88 0.88) translate(0 0)"><g transform="translate(0 0) rotate(-4) scale(1 1) translate(0 0)"><path d="M-22 9c-1-12 9-19 23-18 16 0 25 8 24 18-1 11-11 18-24 18-12 0-21-8-23-18Z" fill="#ad4c49" /><path d="M-21 8c0-9 11-16 22-16 15 1 23 8 23 16-2 9-12 13-24 13-11 0-21-5-21-13Z" fill="#df735d" /><ellipse cx="-10" cy="7" rx="3.4" ry="2.25" fill="#714547" transform="rotate(12 -10 7)" /><ellipse cx="11" cy="7" rx="3.4" ry="2.25" fill="#714547" transform="rotate(-12 11 7)" /><path d="M-8 14q8 7 17 0" fill="none" stroke="#714547" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(1 -4) rotate(-16) scale(0.63 0.63) translate(0 0)"><path d="M-11 5c6-6 11-18 13-31 8 9 11 21 7 31-3 6-16 7-20 0Z" fill="#f0bb96" /><path d="M3-23c6 7 8 20 5 27-2 4-8 5-9 2 7-8 5-22 4-29Z" fill="#ee9e80" /></g></g>
+<ellipse cx="36" cy="59" rx="2" ry="2" fill="#f6d49b" />
+<ellipse cx="45" cy="83" rx="2.4" ry="2.4" fill="#f6d49b" />
+<ellipse cx="53" cy="93" rx="2.2" ry="2.2" fill="#f6d49b" />
+<ellipse cx="85" cy="87" rx="2" ry="2" fill="#f6d49b" />
+<ellipse cx="99" cy="66" rx="2.3" ry="2.3" fill="#f6d49b" />
+<ellipse cx="84" cy="48" rx="2" ry="2" fill="#f6d49b" />
+</svg>

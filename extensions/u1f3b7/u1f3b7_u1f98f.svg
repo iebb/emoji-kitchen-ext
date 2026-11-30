@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Saxophone × Rhinoceros</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M57 54q9 4 7 14-8 20 5 29 14 6 23-12-20 0-20-11 9-17 29-16 19 0 14 18-5 36-32 44-21 6-34-11-7-10-4-27l7-25Z" fill="#b78048" />
+<path d="M59 57q7 3 3 13-5 20 7 28 16 7 25-15-20 2-19-8 8-17 27-17 14 1 10 17-7 30-26 40-21 9-34-7-7-13-1-34l5-16Z" fill="#ebbb60" />
+<ellipse cx="96" cy="68" rx="14.7" ry="7.4" fill="#a47149" transform="rotate(-12 96 68)" />
+<path d="M50 80q-4 11 5 24" fill="none" stroke="#f9da87" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="49" cy="83" r="2.25" fill="#a07452" />
+<circle cx="51" cy="93" r="2.25" fill="#a07452" />
+<circle cx="57" cy="103" r="2.25" fill="#a07452" />
+<g transform="translate(53 56) rotate(-21) scale(0.67 0.67) translate(0 0)"><path d="M-8-24q-10-15-15-9-5 5 4 16m15-5q5-15 10-13 6 3 1 14" fill="#ac7f54" /><path d="M-30 1q7-13 16-21 9-8 22-5 19 1 26 15 7 13-5 24-10 11-24 9-11 1-19 7-13 7-25 1-8-6-5-13 2-6 14-17Z" fill="#ddb26b" /><path d="M-35 12q-11-5-14-15-2-8 1-12 5 10 12 15 7 5 9 6-3 5-8 6Z" fill="#ac7f54" /><path d="M-26 2q-6-3-5-13 4 5 10 8 1 4-5 5Z" fill="#e4bb79" /><ellipse cx="-12" cy="-2" rx="3.9" ry="4.9" fill="#655042" transform="rotate(10 -12 -2)" /><ellipse cx="-32" cy="21" rx="2.5" ry="3.5" fill="#655042" transform="rotate(37 -32 21)" /><path d="M-34 29q8 1 13-3M17-5q0 11-8 17m13-14q-2 8-6 11" fill="none" stroke="#ac7f54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M24 53q5-5 14-2l9 12-7 5-10-6Z" fill="#e8b44f" />
+<path d="M73 65q16-7 28-2" fill="none" stroke="#f5d687" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(107 38) rotate(18) scale(0.7 0.7) translate(0 0)"><path d="M-1 5v-13l7 2" fill="none" stroke="#c5966f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#c5966f" transform="rotate(-18 -3 5)" /></g>
+</svg>

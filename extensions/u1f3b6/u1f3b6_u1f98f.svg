@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Musical notes × Rhinoceros</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 88V42l55-13v51" fill="none" stroke="#75668e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M42 35 97 20v15L42 50Z" fill="#a592b1" />
+<ellipse cx="30" cy="91" rx="17" ry="12" fill="#9d83a5" transform="rotate(-23 30 91)" />
+<ellipse cx="86" cy="83" rx="16" ry="11" fill="#9d83a5" transform="rotate(-19 86 83)" />
+<g transform="translate(67 62) rotate(14) scale(-0.67 0.67) translate(0 0)"><path d="M-8-24q-10-15-15-9-5 5 4 16m15-5q5-15 10-13 6 3 1 14" fill="#836da0" /><path d="M-30 1q7-13 16-21 9-8 22-5 19 1 26 15 7 13-5 24-10 11-24 9-11 1-19 7-13 7-25 1-8-6-5-13 2-6 14-17Z" fill="#b2a0c2" /><path d="M-35 12q-11-5-14-15-2-8 1-12 5 10 12 15 7 5 9 6-3 5-8 6Z" fill="#836da0" /><path d="M-26 2q-6-3-5-13 4 5 10 8 1 4-5 5Z" fill="#bcaad0" /><ellipse cx="-12" cy="-2" rx="3.9" ry="4.9" fill="#524863" transform="rotate(10 -12 -2)" /><ellipse cx="-32" cy="21" rx="2.5" ry="3.5" fill="#524863" transform="rotate(37 -32 21)" /><path d="M-34 29q8 1 13-3M17-5q0 11-8 17m13-14q-2 8-6 11" fill="none" stroke="#836da0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(20 49) rotate(-25) scale(0.72 0.72) translate(0 0)"><path d="M-1 5v-13l7 2" fill="none" stroke="#bc8da2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#bc8da2" transform="rotate(-18 -3 5)" /></g>
+<g transform="translate(109 52) rotate(16) scale(0.83 0.83) translate(0 0)"><path d="M-1 5v-13l7 2" fill="none" stroke="#bc8da2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#bc8da2" transform="rotate(-18 -3 5)" /></g>
+</svg>

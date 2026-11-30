@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sake × Rhinoceros</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="47" ry="4.5" fill="#d4d0b5" />
+<path fill="#91a6a0" d="M40 49c1 14-3 17-10 29-6 11 0 24 6 28 13 3 33 2 43-2 7-12 3-24-4-32-7-8-10-14-9-23Z" />
+<path fill="#bdcdbc" d="M42 50c0 13-3 18-9 28-5 11-2 21 5 24 11 3 26 2 36-3 4-11-3-21-9-31-5-7-7-12-7-18Z" />
+<ellipse cx="53" cy="49" rx="14" ry="5.9" fill="#abc0b1" />
+<ellipse cx="53" cy="48" rx="9" ry="3.2" fill="#708d88" />
+<g transform="translate(54 83) rotate(-3) scale(0.45 0.45) translate(0 0)"><ellipse cx="-18" cy="-11" rx="3.8" ry="5.054" fill="#41646c" transform="rotate(-6 -18 -11)" /><ellipse cx="18" cy="-11" rx="3.8" ry="5.054" fill="#41646c" transform="rotate(6 18 -11)" /><ellipse cx="-19.2" cy="-13" rx="1.2" ry="1.2" fill="#d0dcbf" /><ellipse cx="16.8" cy="-13" rx="1.2" ry="1.2" fill="#d0dcbf" /><g transform="translate(0 0) rotate(0) scale(0.88 0.88) translate(0 0)"><g transform="translate(0 0) rotate(-4) scale(1 1) translate(0 0)"><path d="M-22 9c-1-12 9-19 23-18 16 0 25 8 24 18-1 11-11 18-24 18-12 0-21-8-23-18Z" fill="#638e98" /><path d="M-21 8c0-9 11-16 22-16 15 1 23 8 23 16-2 9-12 13-24 13-11 0-21-5-21-13Z" fill="#8cbbb9" /><ellipse cx="-10" cy="7" rx="3.4" ry="2.25" fill="#41646c" transform="rotate(12 -10 7)" /><ellipse cx="11" cy="7" rx="3.4" ry="2.25" fill="#41646c" transform="rotate(-12 11 7)" /><path d="M-8 14q8 7 17 0" fill="none" stroke="#41646c" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(1 -4) rotate(-16) scale(0.63 0.63) translate(0 0)"><path d="M-11 5c6-6 11-18 13-31 8 9 11 21 7 31-3 6-16 7-20 0Z" fill="#d0dcbf" /><path d="M3-23c6 7 8 20 5 27-2 4-8 5-9 2 7-8 5-22 4-29Z" fill="#adccc1" /></g></g>
+<path fill="#9eac9e" d="M79 89h34c-1 14-9 22-17 22-8 0-16-6-17-22Z" />
+<ellipse cx="96" cy="90" rx="17" ry="5.6" fill="#d1dabd" />
+<ellipse cx="96" cy="89" rx="12" ry="3.5" fill="#e2dfb8" />
+</svg>

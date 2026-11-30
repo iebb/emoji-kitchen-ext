@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bell × Rhinoceros</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M57 24q-2-11 7-13 8-2 10 8v8" fill="none" stroke="#9b7559" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M32 75q6-8 6-26 1-16 15-22 16-8 31 4 9 8 9 26 0 15 11 24l2 11H24l1-11Z" fill="#bb864d" />
+<path d="M34 73q7-12 6-23 1-16 13-22 14-7 28 3 10 9 10 23-1 15 12 27-15 6-39 6-20-2-39-6Z" fill="#e5b75d" />
+<ellipse cx="65" cy="91" rx="39" ry="12" fill="#a8754a" />
+<ellipse cx="66" cy="91" rx="30" ry="8" fill="#d4a054" />
+<ellipse cx="65" cy="99" rx="8.7" ry="9.4" fill="#a57650" />
+<g transform="translate(67 66) rotate(-10) scale(0.53 0.53) translate(0 0)"><path d="M-8-24q-10-15-15-9-5 5 4 16m15-5q5-15 10-13 6 3 1 14" fill="#ac7f54" /><path d="M-30 1q7-13 16-21 9-8 22-5 19 1 26 15 7 13-5 24-10 11-24 9-11 1-19 7-13 7-25 1-8-6-5-13 2-6 14-17Z" fill="#ddb26b" /><path d="M-35 12q-11-5-14-15-2-8 1-12 5 10 12 15 7 5 9 6-3 5-8 6Z" fill="#ac7f54" /><path d="M-26 2q-6-3-5-13 4 5 10 8 1 4-5 5Z" fill="#e4bb79" /><ellipse cx="-12" cy="-2" rx="3.9" ry="4.9" fill="#655042" transform="rotate(10 -12 -2)" /><ellipse cx="-32" cy="21" rx="2.5" ry="3.5" fill="#655042" transform="rotate(37 -32 21)" /><path d="M-34 29q8 1 13-3M17-5q0 11-8 17m13-14q-2 8-6 11" fill="none" stroke="#ac7f54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M29 43q-10 5-12 14m88-12q9 5 11 14" fill="none" stroke="#e0b983" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

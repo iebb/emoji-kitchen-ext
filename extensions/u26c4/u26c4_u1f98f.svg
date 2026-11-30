@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Snowman without snow × Rhinoceros</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="49" ry="7" fill="#c4dad2" />
+<circle cx="65" cy="83" r="31" fill="#e8eee1" />
+<circle cx="60" cy="56" r="30" fill="#eff0df" />
+<g transform="translate(60 54) rotate(-12) scale(0.65 0.65)"><path d="M-10-18q-10-18-6-21c6-4 13 9 16 15l6-1c1-12 7-17 11-13 5 6 0 15-2 20z" fill="#91b1be" /><path d="M-46 21c-3-9 9-14 16-20 9-8 16-19 26-25 11-7 26-9 37-1 12 8 11 19 4 29-5 8-17 14-27 16-9 1-16 10-27 12-12 2-26-1-29-11z" fill="#dbe9e4" /><path d="M19-22c11 12 6 27-2 35-8 9-21 13-27 9 13-2 24-15 27-25 3-7 2-15 2-19z" fill="#91b1be" /><path d="M-37 25q15 2 26-6" fill="none" stroke="#91b1be" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-33" cy="19" rx="2.5" ry="3.8" fill="#4c606c" transform="rotate(32 -33 19)" /><ellipse cx="-11" cy="0" rx="4.4" ry="4.8" fill="#4c606c" transform="rotate(-10 -11 0)" /><path d="M-38 16c-13-9-17-22-11-39 2-5 4-4 5 0 1 12 8 20 17 25z" fill="#91b1be" /><path d="M-44-22q2 15 11 20l-4 7c-7-6-10-19-7-27z" fill="#eff4e5" /><path d="M-31 2c-7-10-6-23-1-26 3 7 8 13 13 17z" fill="#eff4e5" /></g>
+<path d="M30 69q30 15 64 1l1 11q-28 13-59 0z" fill="#ae768e" />
+<path d="m70 77 11 4 7 23-12 2z" fill="#bd8194" />
+<circle cx="59" cy="92" r="3" fill="#7b949d" />
+<circle cx="62" cy="101" r="3" fill="#7b949d" />
+<path d="M112 58q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#a8c5c6" />
+</svg>

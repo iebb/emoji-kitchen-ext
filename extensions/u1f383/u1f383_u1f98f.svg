@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Jack-o-lantern × Rhinoceros</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="113" rx="49" ry="7" fill="#e0c9a5" />
+<path d="M72 39c0-13 6-19 14-21" fill="none" stroke="#739561" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M75 42q15-18 28-5-4 9-20 10z" fill="#9db26b" />
+<ellipse cx="56" cy="75" rx="29" ry="32" fill="#d68151" transform="rotate(-10 56 75)" />
+<ellipse cx="88" cy="76" rx="29" ry="31" fill="#d17d4b" transform="rotate(12 88 76)" />
+<ellipse cx="73" cy="78" rx="29" ry="33" fill="#eaa65e" transform="rotate(9 73 78)" />
+<path d="M61 90q-2 11-5 20m27-21q1 17 5 21" fill="#be7048" />
+<g transform="translate(51 73) rotate(-9) scale(0.67 0.67)"><path d="M-10-18q-10-18-6-21c6-4 13 9 16 15l6-1c1-12 7-17 11-13 5 6 0 15-2 20z" fill="#c97747" /><path d="M-46 21c-3-9 9-14 16-20 9-8 16-19 26-25 11-7 26-9 37-1 12 8 11 19 4 29-5 8-17 14-27 16-9 1-16 10-27 12-12 2-26-1-29-11z" fill="#eaa05d" /><path d="M19-22c11 12 6 27-2 35-8 9-21 13-27 9 13-2 24-15 27-25 3-7 2-15 2-19z" fill="#c97747" /><path d="M-37 25q15 2 26-6" fill="none" stroke="#c97747" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-33" cy="19" rx="2.5" ry="3.8" fill="#6b4938" transform="rotate(32 -33 19)" /><ellipse cx="-11" cy="0" rx="4.4" ry="4.8" fill="#6b4938" transform="rotate(-10 -11 0)" /><path d="M-38 16c-13-9-17-22-11-39 2-5 4-4 5 0 1 12 8 20 17 25z" fill="#c97747" /><path d="M-44-22q2 15 11 20l-4 7c-7-6-10-19-7-27z" fill="#f2bc74" /><path d="M-31 2c-7-10-6-23-1-26 3 7 8 13 13 17z" fill="#f2bc74" /></g>
+<path d="m36 73 5-8 5 10zm-8 7q10 7 24 3-4 10-15 10-7-1-9-13z" fill="#825239" />
+<path d="M108 20q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5z" fill="#e8b27b" />
+</svg>

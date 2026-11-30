@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Rhinoceros × Stethoscope</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M44 26c-15 1-24 10-24 22 0 14 13 31 29 32 16 0 30-16 32-32 2-12-4-18-12-19" fill="none" stroke="#7589a0" stroke-width="5.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 80c0 23 16 34 34 33 15 0 23-14 16-24" fill="none" stroke="#696181" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M24 54q5 15 18 23m12-1q17-7 23-24" fill="none" stroke="#a9b9c4" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="99" cy="82" rx="13.2" ry="12" fill="#7392a3" transform="rotate(11 99 82)" />
+<ellipse cx="99" cy="80" rx="8" ry="7.55" fill="#c9d8d8" transform="rotate(-3 99 80)" />
+<path d="M36 24h9q4 2 4 5 0 4-5 4l-8-1q-4-3 0-8Zm31 1h9q4 0 4 4-1 4-6 4l-7-2q-3-2 0-6Z" fill="#b1c0cf" />
+<g transform="translate(59 60) rotate(-11) scale(0.62 0.62) translate(0 0)"><path d="M-8-24q-10-15-15-9-5 5 4 16m15-5q5-15 10-13 6 3 1 14" fill="#688fa2" /><path d="M-30 1q7-13 16-21 9-8 22-5 19 1 26 15 7 13-5 24-10 11-24 9-11 1-19 7-13 7-25 1-8-6-5-13 2-6 14-17Z" fill="#9dbfc7" /><path d="M-35 12q-11-5-14-15-2-8 1-12 5 10 12 15 7 5 9 6-3 5-8 6Z" fill="#688fa2" /><path d="M-26 2q-6-3-5-13 4 5 10 8 1 4-5 5Z" fill="#aecad0" /><ellipse cx="-12" cy="-2" rx="3.9" ry="4.9" fill="#405563" transform="rotate(10 -12 -2)" /><ellipse cx="-32" cy="21" rx="2.5" ry="3.5" fill="#405563" transform="rotate(37 -32 21)" /><path d="M-34 29q8 1 13-3M17-5q0 11-8 17m13-14q-2 8-6 11" fill="none" stroke="#688fa2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(73 72) rotate(-29) scale(0.39 0.39) translate(0 0)"><path d="M-11 11q-4-4-2-11 1-8 6-11 7-5 14 0 6 5 4 18-5 8-22 4Z" fill="#9dbfc7" /><path d="M-8 10q1-7 5-6 4 0 5 6 2-5 6-5 5 1 4 5-7 5-20 0Z" fill="#c7d9da" /></g>
+</svg>
