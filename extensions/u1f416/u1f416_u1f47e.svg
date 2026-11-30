@@ -2,17 +2,15 @@
   <title>Pig × Alien Monster</title>
 <!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
   <g transform="matrix(.94 0 0 .94 3.84 3.84)">
-    <path fill="#8b54c0" d="M16 33h10V20h12v12h11v-9h31v9h10V20h12v13h10v13h8v30h-9v14h-9v15H85V89h-9v10H60V89h-9v16H34V91h-9V77H11V47h5Z"/>
-    <path fill="#c185eb" d="M20 46h18V34h16v-6h22v8h16v11h18v27h-10v10H81v8h-9v-8H51v8H41v-9H30V73H19Z"/>
-    <rect width="9" height="14" x="28" y="29" fill="#e6b0f4" rx="0"/>
-    <rect width="9" height="15" x="92" y="28" fill="#e6b0f4" rx="0"/>
-    <rect width="14" height="13" x="36" y="51" fill="#4c306e" rx="0"/>
-    <rect width="14" height="13" x="77" y="51" fill="#4c306e" rx="0"/>
-    <path fill="#eb8cc2" d="M49 70h29v6h6v10H43V76h6Z"/>
-    <rect width="7" height="6" x="51" y="77" fill="#604072" rx="0"/>
-    <rect width="7" height="6" x="69" y="77" fill="#604072" rx="0"/>
-    <rect width="7" height="7" x="9" y="17" fill="#bd90df" rx="0"/>
-    <rect width="6" height="6" x="111" y="27" fill="#e6b0f4" rx="0"/>
-    <rect width="8" height="8" x="105" y="16" fill="#bd90df" rx="0"/>
+    <path fill="#9157ba" d="M17 61h8V48h9v-9h13v7h12v-6h11v-6h25v6h12v9h8v11h8v21h-9v10h-8v13H91V91H71v15H54V91H39v13H24V91h-9V81H7V68h10Zm91-26h8V24h8v19h-8v4h-8Z"/>
+    <path fill="#c783ef" d="M24 63h8V52h8v-7h6v7h18v-7h15v-6h17v6h9v8h6v9h9v18h-12v8H95v10h-3V86H67v14H55V86H35v13h-7V87H18v-9h-6v-8h12Z"/>
+    <path fill="#f392cf" d="M32 51h7v-8h7v8h-7v6h-7Zm31 3h8v9h10v-7h7v15H68v-6h-5Z"/>
+    <rect width="7" height="7" x="30" y="64" fill="#442b59" rx="0"/>
+    <rect width="7" height="7" x="52" y="70" fill="#442b59" rx="0"/>
+    <path fill="#ee95c9" d="M23 75h18v3h5v10H23v-3h-4v-7h4Z"/>
+    <rect width="4" height="6" x="25" y="78" fill="#55315f" rx="0"/>
+    <rect width="4" height="6" x="34" y="79" fill="#55315f" rx="0"/>
+    <rect width="7" height="6" x="11" y="32" fill="#db9ddd" rx="0"/>
+    <rect width="7" height="6" x="95" y="18" fill="#d38ae4" rx="0"/>
   </g>
 </svg>

@@ -19,9 +19,13 @@
     <ellipse cx="82" cy="72" fill="#fff2d2" rx="18" ry="13"/>
     <path fill="none" stroke="#fff2d2" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.6" d="M46 76q17-9 46-11M57 80l-5 16m20-16-3 14m16-13 2 12m9-17 4 13"/>
     <path fill="none" stroke="#604c61" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" d="M75 63v15m7-16 1 16m8-16 1 14"/>
-    <ellipse cx="34" cy="70" fill="#54455b" rx="3.5" ry="4.4"/>
-    <ellipse cx="45" cy="70" fill="#54455b" rx="3.4" ry="4.1"/>
-    <ellipse cx="40" cy="78" fill="#5a4b62" rx="2.4" ry="2.7"/>
+    <g transform="matrix(.34 0 0 .34 24.72 48.58)">
+      <path fill="#d7969b" d="M29.5 69.2c-5.16-.94-13.38.5-13.98 6.29-.47 4.5 2.44 9.95 11.92 12.01s14.17-1.5 14.64-6.57c.47-5.06-4.88-10.32-12.58-11.73"/>
+      <path fill="#54455b" d="M26.22 77.27c.2 2.27-.42 3.91-1.78 4.04-1.36.12-3.27-1.48-3.47-3.75s.4-4.13 2.16-4.13c1.36 0 2.88 1.57 3.09 3.84"/>
+      <ellipse cx="32.35" cy="78.96" fill="#54455b" rx="3.94" ry="2.62" transform="rotate(-84.6 32.353 78.958)"/>
+      <ellipse cx="52.65" cy="66.23" fill="#54455b" rx="4.83" ry="4.1" transform="rotate(-84.347 52.654 66.235)"/>
+      <ellipse cx="22.84" cy="60.19" fill="#54455b" rx="4.78" ry="4.23" transform="rotate(-84.347 22.845 60.191)"/>
+    </g>
     <path fill="none" stroke="#e7ae57" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="m19 47-6-7m102 11 7-6M20 91l-9 5"/>
   </g>
 </svg>

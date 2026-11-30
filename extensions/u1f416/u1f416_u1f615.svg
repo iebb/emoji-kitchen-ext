@@ -1,31 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
   <title>Pig × Confused Face</title>
 <!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
-  <defs>
-    <clipPath id="a">
-      <path fill="#fff" d="M30 47c5-21 30-33 55-27 20 5 31 22 31 42 0 27-17 46-43 47-24 2-46-7-51-24-5-18-1-34 8-38"/>
-    </clipPath>
-  </defs>
-  <path fill="#f7a38d" d="M32.907 52.7C22.57 42.023 11.634 32.427 6.474 36.634c-5.4 3.368 7.105 21.608 14.916 26.644Zm47.9-13.735c1.785-15.972 7.415-31.228 14.502-28.713 8.168 3.114 5.307 24.852 1.352 33.261Z"/>
-  <path fill="#f56c87" d="M11.522 41.553q3.732 9.843 12.142 13.797l1.557-4.084q-7.087-2.515-13.699-9.713m84.874-24.337q.37 10.806-3.584 19.216l-4.325-2.398q5.036-7.81 7.909-16.818"/>
-  <g clip-path="url(#a)" transform="rotate(-16 94.836 35.615)scale(.8742)">
-    <path fill="#ffd2b1" d="M30 47c5-21 30-33 55-27 20 5 31 22 31 42 0 27-17 46-43 47-24 2-46-7-51-24-5-18-1-34 8-38"/>
-    <path fill="#f7a38d" d="M41 84c19 21 46 20 66-1-10 20-30 28-50 25-12-2-21-9-25-22 3-5 5-5 9-2"/>
-    <path fill="#ffe5ce" d="M58 31q22-9 40 6-5 5-16 1-13-6-23-2-7 2-1-5"/>
+  <g transform="matrix(.94 0 0 .94 3.84 3.84)">
+    <g transform="rotate(-14 7.98 45.61)scale(1.18)">
+      <path fill="#ffd2b1" d="M45.97 24.86C59 20 75 20 85 32c8 10 9 27 5 39s-9 21-19 26c-11 4-29 8-47.24.43C-1.61 86.1 4.3 62.02 10.5 54.98s5.49-8.45 5.49-8.45-6.19 1.55-3.8-3.38 8.59-13.09 9.71-13.8c1.13-.7 4.79-1.83 6.76-.56s1.97 3.1 1.97 3.1 3.24-2.11 15.34-7.03"/>
+      <path fill="none" stroke="#6a444d" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M32.934 91.754 47.1 87.246"/>
+      <path fill="#e6508f" d="M62.82 43.58c-.75-1.63-4.58 0-5.54 2.44-1.22 3.1 0 6.1 1.78 9.48 1.22 2.31 6.76 9.48 13.14 7.98 7.42-1.75 5.35-13.33 5.07-14.64s-1.17-3.06-2.72-2.82c-1.78.28-.93 3.24-.84 5.44.09 2.44.19 6.57-2.72 7.23-3.11.7-5.31-1.34-7.04-4.13-1.69-2.72-3.66-4.79-3.1-7.32.35-1.56 2.53-2.44 1.97-3.66m-38.01-3.1c-1.42-.55-3.1 1.6-4.69 2.91s-4.5 3-5.63 1.6c-1.17-1.47 2.52-5.32 4.69-9.01 1.88-3.19 3.64-6.85 6.1-7.04 3.66-.28.81-1.92-1.88-1.41-1.97.38-4.69 2.16-6.19 5.16S8.57 43.3 10.92 46.77c2.7 4 8.63 2.16 11.26 0s4.32-5.63 2.63-6.29"/>
+      <path fill="#ff7d86" d="M29.5 69.2c-5.16-.94-13.38.5-13.98 6.29-.47 4.5 2.44 9.95 11.92 12.01s14.17-1.5 14.64-6.57c.47-5.06-4.88-10.32-12.58-11.73"/>
+      <path fill="#2d2d2b" d="M26.22 77.27c.2 2.27-.42 3.91-1.78 4.04-1.36.12-3.27-1.48-3.47-3.75s.4-4.13 2.16-4.13c1.36 0 2.88 1.57 3.09 3.84"/>
+      <ellipse cx="32.35" cy="78.96" fill="#2d2d2b" rx="3.94" ry="2.62" transform="rotate(-84.6 32.353 78.958)"/>
+      <ellipse cx="22.84" cy="60.19" fill="#2d2d2b" rx="4.78" ry="4.23" transform="rotate(-84.347 22.845 60.191)"/>
+      <ellipse cx="52.65" cy="66.23" fill="#fff4e6" rx="6.9" ry="7"/>
+      <ellipse cx="52.85" cy="66.68" fill="#2d2d2b" rx="4.1" ry="5"/>
+      <ellipse cx="51.6" cy="65.23" fill="#fffaf2" rx="1.2" ry="1.42"/>
+      <path fill="none" stroke="#ad666e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" d="M47 55q5-6 12-2"/>
+    </g>
+    <path fill="none" stroke="#d895a7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.65" d="M105 35q-2-7 6-9c7-1 9 5 5 8s-7 4-7 8"/>
+    <ellipse cx="108.6" cy="47" fill="#d895a7" rx="1.45" ry="1.65"/>
   </g>
-  <g transform="rotate(-16 238.255 -139.948)scale(.8742)">
-    <ellipse fill="#fff6ee" rx="9.9" ry="10.7"/>
-    <ellipse cx="1" fill="#352729" rx="6.2" ry="7.4"/>
-    <ellipse cx=".1" cy="-2.2" fill="#fff5e5" rx="1.8" ry="2.2"/>
-  </g>
-  <ellipse fill="#352729" rx="4.5" ry="5.6" transform="rotate(164 33.218 31.58)scale(.8742 -.8742)"/>
-  <path fill="none" stroke="#945b58" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.623" d="M76.846 41.01q-7.329-3.355-10.084 2.892"/>
-  <path fill="none" stroke="#543640" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.737" d="M51.863 93.656q5.14-6.833 12.726-10.211"/>
-  <g transform="rotate(-25 200.72 -70.078)scale(.80426)">
-    <path fill="#f56c87" d="M-17 0c0-6 6-10 16-10s17 3 18 9c1 7-6 12-16 12S-16 8-17 0"/>
-    <path fill="#ff9ead" d="M-12-4C-7-7 1-8 8-5c1 2-6 1-8 1-6 0-14 3-12 0"/>
-    <ellipse cx="-6" cy="1" fill="#492c32" rx="2.8" ry="4.8"/>
-    <ellipse cx="5" cy="1" fill="#492c32" rx="2.6" ry="4.8"/>
-  </g>
-  <path fill="none" stroke="#ed8a9e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.399" d="m102.99 42.62.209-3.131m4.406 2.245 1.677-2.383m.152 4.24 3.686.028"/>
 </svg>

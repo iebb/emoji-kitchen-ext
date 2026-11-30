@@ -2,25 +2,21 @@
 <!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
   <title>Pig × Woozy Face</title>
   <g transform="rotate(12 -46.086 110.658)scale(.82)">
-    <path fill="#edc0c9" d="M24 44c6-4 12-12 21-17 11-9 30-6 46-3 20 8 26 24 27 37 4 21-10 40-27 48-20 8-40 2-60 0-18-2-28-13-25-32 1-15 6-25 18-33"/>
-    <path fill="#d991aa" d="M6 78c5 20 24 25 41 27 18 1 38 4 65-15-5 11-13 15-24 19-22 5-35 2-58 0-16-2-27-13-24-31"/>
-    <path fill="#edc0c9" d="M24 40q-11-2-16 6-3 14 11 20 13-6 18-16Z"/>
-    <path fill="#da87a5" d="M13 45q3 8 11 14l10-8q-3-4-7-6Z"/>
-    <path fill="#edc0c9" d="M100 36q11-2 16 6 3 14-11 20-13-6-18-16Z"/>
-    <path fill="#da87a5" d="M111 41q-3 8-11 14l-10-8q3-4 7-6Z"/>
-    <g transform="rotate(4 -866.724 632.361)scale(.95)">
+    <path fill="#edc0c9" d="M66.486 19.843C81.08 14.4 99 14.4 110.2 27.84c8.96 11.2 10.08 30.24 5.6 43.68s-10.08 23.52-21.28 29.12c-12.32 4.48-32.48 8.96-52.909.482-28.414-12.69-21.795-39.66-14.851-47.544s6.149-9.464 6.149-9.464-6.933 1.736-4.256-3.786 9.62-14.66 10.875-15.456c1.266-.784 5.365-2.05 7.571-.627 2.207 1.422 2.207 3.472 2.207 3.472s3.628-2.363 17.18-7.874"/>
+    <path fill="#e6508f" d="M85.358 40.81c-.84-1.826-5.13 0-6.204 2.732-1.367 3.472 0 6.832 1.993 10.618 1.367 2.587 7.571 10.618 14.717 8.938 8.31-1.96 5.992-14.93 5.678-16.397-.313-1.467-1.31-3.427-3.046-3.159-1.994.314-1.042 3.63-.94 6.093.1 2.733.212 7.359-3.047 8.098-3.483.784-5.947-1.501-7.885-4.626-1.893-3.046-4.1-5.365-3.472-8.198.392-1.747 2.834-2.733 2.206-4.1m-42.571-3.471c-1.59-.616-3.472 1.792-5.253 3.259s-5.04 3.36-6.305 1.792c-1.31-1.647 2.822-5.959 5.253-10.091 2.105-3.573 4.076-7.672 6.832-7.885 4.099-.314.907-2.15-2.106-1.58-2.206.426-5.253 2.42-6.933 5.78s-9.677 11.883-7.045 15.77c3.024 4.48 9.666 2.419 12.612 0s4.838-6.306 2.945-7.045"/>
+    <g transform="rotate(4 -830.39 610.747)scale(.95)">
       <ellipse fill="#fff8ec" rx="6.3" ry="7" transform="rotate(8 0 0)"/>
       <ellipse cx=".28" cy="-3" fill="#38292b" rx="3.5" ry="3.8" transform="rotate(8 .28 -3)"/>
     </g>
-    <path fill="none" stroke="#38292b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M78.106 64.432q5.33 3.549 9.962-.872"/>
-    <path fill="none" stroke="#38292b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M34 51q9-1 15-6"/>
-    <path fill="none" stroke="#38292b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" d="M76 46q7 5 15 6"/>
-    <g transform="translate(62 76)">
-      <path fill="#e78da7" d="M-18 1q0-12 18-12c12 0 18 5 18 12 0 8-8 12-18 12-11 0-18-5-18-12"/>
-      <ellipse cx="-6.1" cy=".1" fill="#38292b" rx="3.1" ry="5.6" transform="rotate(9 -6.1 .1)"/>
-      <ellipse cx="6.2" cy=".3" fill="#38292b" rx="3" ry="5.5" transform="rotate(-9 6.2 .3)"/>
+    <path fill="none" stroke="#38292b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M69.08 67.61q5.33 3.549 9.963-.872"/>
+    <path fill="none" stroke="#38292b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M32.58 51q9-1 15-6"/>
+    <path fill="none" stroke="#38292b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" d="M66.974 50q7 5 15 6"/>
+    <g transform="translate(15 -8)scale(1.12)">
+      <path fill="#e78da7" d="M29.5 69.2c-5.16-.94-13.38.5-13.98 6.29-.47 4.5 2.44 9.95 11.92 12.01s14.17-1.5 14.64-6.57c.47-5.06-4.88-10.32-12.58-11.73"/>
+      <path fill="#2d2d2b" d="M26.22 77.27c.2 2.27-.42 3.91-1.78 4.04-1.36.12-3.27-1.48-3.47-3.75s.4-4.13 2.16-4.13c1.36 0 2.88 1.57 3.09 3.84"/>
+      <ellipse cx="32.35" cy="78.96" fill="#2d2d2b" rx="3.94" ry="2.62" transform="rotate(-84.6 32.353 78.958)"/>
     </g>
-    <path fill="none" stroke="#792f44" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.104" d="M48.32 94.28q5.7-9.12 10.26-1.14Q62 99.98 67.7 92q3.42-4.56 7.98 2.28"/>
+    <path fill="none" stroke="#792f44" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.104" d="M39.32 93.28q5.7-9.12 10.26-1.14Q53 98.98 58.7 91q3.42-4.56 7.98 2.28"/>
     <ellipse cx="99" cy="81" fill="#e199b0" rx="8" ry="6" transform="rotate(-9 99 81)"/>
     <ellipse cx="26" cy="80" fill="#eca5aa" rx="8" ry="6" transform="rotate(11 26 80)"/>
   </g>
