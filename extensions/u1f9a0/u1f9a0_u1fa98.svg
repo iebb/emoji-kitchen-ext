@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Microbe × Long drum</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M26 40c10-16 61-18 77 1-5 24-14 40-28 48l6 14c5 11-32 17-35 4l6-19c-12-9-21-24-26-48z" fill="#cf985c" />
+<path d="M32 51c10 15 31 21 62 1-4 17-12 30-20 35l7 16c4 9-18 14-31 9 10-4 17-9 18-16l-4-12C51 83 40 69 32 51z" fill="#ae7850" />
+<ellipse cx="65" cy="40" rx="37" ry="14" fill="#e8b77d" />
+<ellipse cx="65" cy="37" rx="33" ry="11" fill="#f4e6bc" />
+<path d="M34 48l17 36m-6-33 13 32m1-30 5 31m8-30-2 30m14-31-5 29m15-34L81 80" fill="none" stroke="#866050" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(65 37) rotate(-12) scale(0.56 0.56) translate(-63 -57)"><path d="M11 37c9-13 27-18 43-11 12 6 17 15 27 21 11 8 24 6 31 16 9 12 2 26-10 29-18 5-28-2-39-11-10-8-21-8-32-12-15-6-26-16-20-32z" fill="#b5985f" /><path d="M14 40c9-14 28-16 41-8 12 6 14 14 25 20 12 7 27 7 31 17 4 9-3 18-12 21-11 2-24-8-34-13-15-9-29-6-40-15-8-7-14-14-11-22z" fill="#dfc58c" /><ellipse cx="38" cy="45" rx="13" ry="9" fill="#f8df96" transform="rotate(25 38 45)" /><ellipse cx="65" cy="59" rx="3.6" ry="3.6" fill="#af935e" /><ellipse cx="70" cy="69" rx="3" ry="3" fill="#af935e" /><ellipse cx="82" cy="64" rx="4.2" ry="4.2" fill="#af935e" /><ellipse cx="87" cy="77" rx="3.8" ry="3.8" fill="#af935e" /><ellipse cx="99" cy="71" rx="3.8" ry="3.8" fill="#af935e" /><path d="M18 34l-4-9m6 39-6 6m38-41 4-8m19 27 6-7m21 16 6-7m7 22 9-1m-17 17 6 7m-25-4-4 11m-20-21-5 9" fill="none" stroke="#b5985f" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M108 48l12-5m-10 14 11-1" fill="none" stroke="#daaf81" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sake × Microbe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="44" ry="5" fill="#d4d0b5" />
+<path d="M43 50l-5 -5M71 67l5 -3M74 101l5 4M37 70l-6 -3" fill="none" stroke="#83aaa2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M61 49l2 -6M79 84l7 1M33 85l-7 1" fill="none" stroke="#a9c3b1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="#90a6a1" d="M40 49c1 14-3 18-10 29-6 11 0 24 6 28 13 3 33 2 43-2 7-12 3-24-4-32-7-8-10-14-9-23Z" />
+<path fill="#becdbb" d="M42 50c0 14-3 18-9 28-5 11-2 21 5 24 11 3 26 2 36-3 4-11-3-20-9-31-5-7-7-12-7-18Z" />
+<ellipse cx="53" cy="49" rx="14" ry="5.9" fill="#aac0b1" />
+<ellipse cx="53" cy="48" rx="9" ry="3.2" fill="#6e8c87" />
+<ellipse cx="48" cy="68" rx="7.5" ry="5.1" fill="#d5dbb3" transform="rotate(-25 48 68)" />
+<ellipse cx="57" cy="75" rx="4.3" ry="4.7" fill="#8ba49b" transform="rotate(-18 57 75)" />
+<ellipse cx="64" cy="86" rx="4.1" ry="4.7" fill="#8ba49b" transform="rotate(12 64 86)" />
+<ellipse cx="46" cy="87" rx="4" ry="4.6" fill="#8ba49b" transform="rotate(-17 46 87)" />
+<ellipse cx="57" cy="96" rx="4" ry="4.3" fill="#8ba49b" transform="rotate(17 57 96)" />
+<path fill="#9eaa9c" d="M79 89h34c-1 14-9 22-17 22-8 0-16-6-17-22Z" />
+<ellipse cx="96" cy="90" rx="17" ry="5.6" fill="#d0d8bc" />
+<ellipse cx="96" cy="89" rx="12" ry="3.5" fill="#e2dfb8" />
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dragon face × Microbe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M31 44C17 31 15 21 22 9c3 13 9 20 17 23zm56-13c10-6 15-14 17-24 8 13 6 28-10 40z" fill="#eab765" />
+<path d="M23 57l-10-8 15-1-6-11 15 4 6-16 12 8 9-13 12 12 14-7 2 15 15-3-6 12 14-1-9 13 6 14-17-3c-8 18-20 27-32 30-17-3-32-14-36-28l-15 2z" fill="#51a876" />
+<path d="M35 63c7-17 19-17 29-12 11-10 26-8 35 6-4 22-18 36-36 39-17-1-27-16-28-33z" fill="#8ac680" />
+<ellipse cx="47" cy="58" rx="10" ry="8" fill="#e6cb71" transform="rotate(-24 47 58)" />
+<ellipse cx="80" cy="57" rx="10" ry="8" fill="#eacb77" transform="rotate(23 80 57)" />
+<ellipse cx="48" cy="58" rx="3.1" ry="3.1" fill="#526448" />
+<ellipse cx="80" cy="57" rx="3.1" ry="3.1" fill="#526448" />
+<ellipse cx="58" cy="69" rx="2.9" ry="2.9" fill="#588c5f" />
+<ellipse cx="67" cy="66" rx="3.5" ry="3.5" fill="#588c5f" />
+<ellipse cx="73" cy="72" rx="2.9" ry="2.9" fill="#588c5f" />
+<ellipse cx="62" cy="76" rx="3.1" ry="3.1" fill="#588c5f" />
+<path d="M43 79c13 7 32 8 43-2-4 15-13 20-26 18-10-3-15-8-17-16z" fill="#4d7d62" />
+<path d="M50 81l6 10 4-7zm30-1-6 10-5-7z" fill="#f6f0c7" />
+<path d="M35 74c-13 4-23 12-16 21 4 5 9 5 14 2m62-23c14 4 21 14 14 23-4 6-10 4-14 0M37 51l-6-12m56 11 9-12m-36 10-4-11m12 11 5-11" fill="none" stroke="#8ab76f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

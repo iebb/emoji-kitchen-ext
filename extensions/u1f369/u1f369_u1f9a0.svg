@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Doughnut × Microbe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="44" ry="5" fill="#e2caae" />
+<path d="M30 60l-6 -4M58 42l0 -7M98 54l7 -4M103 84l7 4M67 101l0 7M29 84l-7 3" fill="none" stroke="#a06c81" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 48l-5 -5M79 46l4 -6M105 69l8 0M87 96l4 6M45 98l-5 5" fill="none" stroke="#ca8ea5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="65" cy="74" rx="45" ry="33" fill="#a9734d" transform="rotate(-12 65 74)" />
+<ellipse cx="65" cy="71" rx="44" ry="30" fill="#d49669" transform="rotate(-12 65 71)" />
+<path fill="#d995ac" d="M22 70c3-17 20-32 47-31 20 0 37 10 40 23 4 13-5 12-9 17-3 6-8 7-15 5-9-3-11 3-17 8-6 6-14-4-20-3-12 4-24-6-26-19Z" />
+<ellipse cx="65" cy="69" rx="13" ry="9.5" fill="#a0725b" transform="rotate(-12 65 69)" />
+<ellipse cx="66" cy="71" rx="9" ry="5" fill="#e2c9ae" transform="rotate(-12 66 71)" />
+<ellipse cx="46" cy="61" rx="8" ry="5" fill="#ecb1b5" transform="rotate(-26 46 61)" />
+<ellipse cx="79" cy="56" rx="4.6" ry="5.1" fill="#b37490" transform="rotate(-25 79 56)" />
+<ellipse cx="90" cy="66" rx="4.9" ry="5.3" fill="#b37490" transform="rotate(17 90 66)" />
+<ellipse cx="85" cy="77" rx="4.5" ry="4.9" fill="#b37490" transform="rotate(-20 85 77)" />
+<ellipse cx="46" cy="79" rx="4.3" ry="4.7" fill="#b37490" transform="rotate(-15 46 79)" />
+</svg>

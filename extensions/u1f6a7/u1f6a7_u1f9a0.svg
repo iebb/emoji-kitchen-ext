@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Construction × Microbe</title>
+<desc>A bright microbe climbs a striped roadwork barrier, its lower bristles hooked around the black-and-yellow edge. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="none" stroke="#989491" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" d="M27 89l-3 22m79-22 3 21" />
+<path fill="#e4ba76" d="M14 68l100-2 1 22-100 5z" />
+<path fill="#756b71" d="M17 69l16-1-12 23h-7zm26-1 15-1-13 24H31zm25-1h15L70 90H56zm24-1h15L94 89H81zm23 8v14l-13 0z" />
+<g transform="translate(65 58) rotate(-51) scale(0.61 0.61) translate(-64 -64)"><path fill="none" stroke="#6e986b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M43 22l-5-13m19 10 0-13m10 15 8-11m5 26 14-8m-17 36 15-3m-6 16 13-2m-4 18 14 3m-16 8 11 7m-48 5-3 12m-7-13-8 8m3-39-11-1m7-11-14-3m9-17-13-5m9-9-16-5m20-9-8-14" /><path fill="none" stroke="#8fb076" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" d="M50 19l-2-12m13 12 4-14m12 22 11-7m-4 33 13-3m-14 19 12-3m1 17 13-2m-13 29 10 7m-29-1 4 10m-18-10-1 13m-23-22-10 7m8-25-13 4m6-22-14-1m8-16-13-2m8-9-14-3m11-12-10-9" /><path fill="#6e986b" d="M33 25c9-13 33-15 44-3 9 9 8 17 3 29-4 11-1 15 8 22 13 11 13 28 3 37-10 9-29 10-43 1-13-8-13-20-11-32 2-10-6-17-9-27-4-11 0-22 5-27z" /><path fill="#a6c57f" d="M37 29c11-12 27-11 36 0 6 9 3 15 0 25-3 12 1 20 10 26 11 8 12 19 4 26-9 7-22 7-34 0-11-6-11-18-9-28 1-11-7-18-10-29-3-8-1-14 3-20z" /><path fill="none" stroke="#c8d198" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M43 25q13-8 22-2m14 61q9 12 0 20" /><g transform="translate(52 39) rotate(-12) scale(1 1) translate(-52 -39)"><ellipse cx="52" cy="39" rx="16" ry="13" fill="#e9c574" /><path fill="#c8d198" d="M41 37q7-9 17-7-11 4-12 13z" /></g><ellipse cx="66" cy="60" rx="4.6" ry="4.5" fill="#6e986b" /><ellipse cx="59" cy="74" rx="5.7" ry="5.4" fill="#6e986b" /><ellipse cx="76" cy="89" rx="5.4" ry="7" fill="#6e986b" /><ellipse cx="62" cy="98" rx="5.4" ry="4.6" fill="#6e986b" /><ellipse cx="49" cy="58" rx="3.3" ry="3.8" fill="#6e986b" /><path fill="none" stroke="#80a36f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M65 98l-7 11m13-8 3 7" /></g>
+<circle cx="20" cy="62" r="4.8" fill="#e69b80" />
+<circle cx="108" cy="59" r="4.8" fill="#e69b80" />
+<circle cx="20" cy="60" r="2.2" fill="#f6ce93" />
+<circle cx="108" cy="57" r="2.2" fill="#f6ce93" />
+<path fill="#efc585" d="M107 28q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>

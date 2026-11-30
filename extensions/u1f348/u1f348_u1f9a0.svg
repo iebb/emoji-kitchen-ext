@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Melon × Microbe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="44" ry="5" fill="#d9d1a4" />
+<path d="M30 57l-7 -3M53 42l-1 -8M98 51l7 -6M109 82l7 3M76 101l1 8M29 76l-7 2" fill="none" stroke="#71934f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 46l-4 -7M76 40l3 -7M107 67l8 -2M96 96l5 6M49 99l-5 5" fill="none" stroke="#b4c374" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<defs><clipPath id="rind"><ellipse cx="66" cy="72" rx="41" ry="31" transform="rotate(-13 66 72)" /></clipPath></defs>
+<ellipse cx="66" cy="73" rx="44" ry="32" fill="#73954f" transform="rotate(-13 66 73)" />
+<ellipse cx="66" cy="70" rx="41" ry="29" fill="#a6b565" transform="rotate(-13 66 70)" />
+<g clip-path="url(#rind)"><path d="M19 55l56 54m-38-67 56 59m-41-66 55 53m-33-51 41 39M110 44l-57 56m35-62-59 55m41-56-46 46" fill="none" stroke="#c4ca7f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="49" cy="59" rx="10" ry="7" fill="#d1d38a" transform="rotate(-23 49 59)" />
+<ellipse cx="68" cy="55" rx="4.5" ry="5" fill="#79954e" transform="rotate(-22 68 55)" />
+<ellipse cx="79" cy="67" rx="4.8" ry="5.6" fill="#79954e" transform="rotate(-28 79 67)" />
+<ellipse cx="91" cy="77" rx="4.2" ry="4.9" fill="#79954e" transform="rotate(21 91 77)" />
+<ellipse cx="66" cy="79" rx="4.2" ry="4.8" fill="#79954e" transform="rotate(-28 66 79)" />
+<ellipse cx="80" cy="89" rx="4.3" ry="5.1" fill="#79954e" transform="rotate(11 80 89)" />
+<path d="M55 44q0-10-7-18" fill="none" stroke="#889b62" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Microbe × Banjo</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M19 73c11-17 30-20 44-10l32-42 12 8-32 45c8 12 3 27-11 35-15 9-31 5-43-8-10-9-9-17-2-28z" fill="#aa7d63" />
+<path d="M17 80c8-17 24-21 37-17 19 7 26 27 18 40-10 14-29 15-45 6-10-6-14-19-10-29z" fill="#d9b186" />
+<ellipse cx="43" cy="88" rx="25" ry="22" fill="#f0dfae" transform="rotate(12 43 88)" />
+<g transform="translate(44 92) rotate(-26) scale(0.51 0.51) translate(-63 -57)"><path d="M11 37c9-13 27-18 43-11 12 6 17 15 27 21 11 8 24 6 31 16 9 12 2 26-10 29-18 5-28-2-39-11-10-8-21-8-32-12-15-6-26-16-20-32z" fill="#ad9868" /><path d="M14 40c9-14 28-16 41-8 12 6 14 14 25 20 12 7 27 7 31 17 4 9-3 18-12 21-11 2-24-8-34-13-15-9-29-6-40-15-8-7-14-14-11-22z" fill="#d7c990" /><ellipse cx="38" cy="45" rx="13" ry="9" fill="#efe09e" transform="rotate(25 38 45)" /><ellipse cx="65" cy="59" rx="3.6" ry="3.6" fill="#a99866" /><ellipse cx="70" cy="69" rx="3" ry="3" fill="#a99866" /><ellipse cx="82" cy="64" rx="4.2" ry="4.2" fill="#a99866" /><ellipse cx="87" cy="77" rx="3.8" ry="3.8" fill="#a99866" /><ellipse cx="99" cy="71" rx="3.8" ry="3.8" fill="#a99866" /><path d="M18 34l-4-9m6 39-6 6m38-41 4-8m19 27 6-7m21 16 6-7m7 22 9-1m-17 17 6 7m-25-4-4 11m-20-21-5 9" fill="none" stroke="#ad9868" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M56 75l41-52 8 5-41 52z" fill="#96715c" />
+<path d="M33 101l67-73m-64 74 65-73m-65 70 65-70" fill="none" stroke="#ba926e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="25" cy="78" rx="2.5" ry="2.5" fill="#aa895f" />
+<ellipse cx="23" cy="89" rx="2.3" ry="2.3" fill="#a6825d" />
+<path d="M100 66q4 -1 5 -5 1 4 5 5q-4 1 -5 5-1 -4 -5 -5z" fill="#dcbf98" />
+</svg>

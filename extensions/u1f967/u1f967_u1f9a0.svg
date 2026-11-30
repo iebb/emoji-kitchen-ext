@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pie × Microbe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="44" ry="5" fill="#e0c8a0" />
+<path d="M26 60l-7 -3M58 46l-2 -7M96 49l5 -6M110 77l8 2M76 104l1 6M30 91l-7 4" fill="none" stroke="#a98150" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40 48l-4 -6M77 47l2 -6M107 61l7 -3M103 92l6 5M50 103l-4 5" fill="none" stroke="#d1a46b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="#a4774c" d="M21 72h90l-4 13c-4 13-25 21-44 21-21 0-37-10-42-24Z" />
+<ellipse cx="66" cy="71" rx="45" ry="25" fill="#b98755" />
+<ellipse cx="65" cy="68" rx="40" ry="21" fill="#d3a168" />
+<path d="M31 62l28 22m-15-32 41 33m-22-37 38 29m2-11-37 18m30-29-43 26m28-32-42 25" fill="none" stroke="#ecc081" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="45" cy="63" rx="8.4" ry="5.1" fill="#e5af6e" transform="rotate(-19 45 63)" />
+<ellipse cx="67" cy="59" rx="4.2" ry="4.6" fill="#ab7d53" transform="rotate(-16 67 59)" />
+<ellipse cx="82" cy="58" rx="4.6" ry="4.8" fill="#ab7d53" transform="rotate(19 82 58)" />
+<ellipse cx="91" cy="70" rx="4.3" ry="4.6" fill="#ab7d53" transform="rotate(-19 91 70)" />
+<ellipse cx="54" cy="77" rx="4.5" ry="4.4" fill="#ab7d53" transform="rotate(16 54 77)" />
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sandwich × Microbe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="44" ry="5" fill="#e0caa7" />
+<path d="M25 59l-8 -5M64 40l0 -6M99 42l6 -4M114 76l7 0M76 104l1 6M25 85l-7 2" fill="none" stroke="#a77b55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M42 46l-5 -6M82 28l5 -5M111 55l7 -3M105 92l7 4M51 100l-3 5" fill="none" stroke="#ca9c63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="#b28658" d="M20 76l48-21 46 15v19l-44 18-49-16Z" />
+<path fill="#d8ae74" d="m20 76 48-20 46 14-44 22Z" />
+<path fill="#83995f" d="M20 70c18-4 31-13 49-17l46 15-1 12-12 1-10 6H79l-11 7-14-4-10 1-15-8Z" />
+<path fill="#bc7959" d="m24 70 45-19 40 14v7L68 89 24 76Z" />
+<path fill="#d29f63" d="M21 60c12-11 27-23 39-20 3-10 9-14 17-13 9 0 12 6 14 9 12 4 19 10 25 19v11L70 83 21 69Z" />
+<path fill="#e0b67b" d="M21 59c13-12 28-20 39-19 3-10 9-14 17-13 9 0 12 6 14 9 11 4 19 10 24 19-9 11-29 14-45 20Z" />
+<ellipse cx="50" cy="52" rx="10" ry="6" fill="#edc98c" transform="rotate(-24 50 52)" />
+<ellipse cx="71" cy="43" rx="4.6" ry="4.7" fill="#bc8f5b" transform="rotate(-24 71 43)" />
+<ellipse cx="85" cy="46" rx="4.7" ry="4.9" fill="#bc8f5b" transform="rotate(18 85 46)" />
+<ellipse cx="98" cy="54" rx="4.6" ry="5.1" fill="#bc8f5b" transform="rotate(-19 98 54)" />
+<ellipse cx="71" cy="62" rx="4.7" ry="4.4" fill="#bc8f5b" transform="rotate(-14 71 62)" />
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lollipop × Microbe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="44" ry="5" fill="#e1c8ab" />
+<path d="M63 74l8 35" fill="none" stroke="#c5a47b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 55l-6 -5M65 40l1 -7M93 57l7 -2M85 85l6 5M36 72l-6 3" fill="none" stroke="#ad7396" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 42l-3 -6M83 45l4 -5M94 72l7 3M50 85l-4 6" fill="none" stroke="#d79caf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="65" cy="65" rx="32" ry="26" fill="#bd7699" transform="rotate(-9 65 65)" />
+<ellipse cx="64" cy="62" rx="29" ry="23" fill="#db92ae" transform="rotate(-9 64 62)" />
+<path d="M46 65c-1-11 12-17 24-12 8 4 15 13 8 21-6 8-21 4-19-4 2-5 8-7 11-3 3 2-1 6-4 4" fill="none" stroke="#f4c7a6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="45" cy="67" rx="3.5" ry="4.3" fill="#a56b8d" transform="rotate(-20 45 67)" />
+<ellipse cx="81" cy="63" rx="3.6" ry="4.6" fill="#a56b8d" transform="rotate(19 81 63)" />
+<ellipse cx="81" cy="77" rx="3.6" ry="4.1" fill="#a56b8d" transform="rotate(-23 81 77)" />
+<ellipse cx="53" cy="77" rx="4" ry="4.1" fill="#a56b8d" transform="rotate(14 53 77)" />
+</svg>
