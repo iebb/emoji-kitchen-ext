@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Elephant × Alien</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="45" ry="4.5" fill="#d5cfaf" />
+<g transform="translate(64 58) rotate(0) scale(0.9 0.9) translate(0 0)"><g transform="translate(-29 0) rotate(0) scale(1 1) translate(0 0)"><path d="M-14-16c-8 1-11 10-9 21 1 12 13 21 22 17 9-4 13-17 9-26-4-10-12-14-22-12Z" fill="#abc986" /><path d="M-14-10c-5 1-6 7-4 15 2 7 9 13 14 10 6-3 8-11 6-17-3-7-8-10-16-8Z" fill="#a5c48c" /></g><g transform="translate(29 0) rotate(0) scale(-1 1) translate(0 0)"><path d="M-14-16c-8 1-11 10-9 21 1 12 13 21 22 17 9-4 13-17 9-26-4-10-12-14-22-12Z" fill="#abc986" /><path d="M-14-10c-5 1-6 7-4 15 2 7 9 13 14 10 6-3 8-11 6-17-3-7-8-10-16-8Z" fill="#a5c48c" /></g></g>
+<path d="M27 58c-3-22 11-42 36-44 22-1 38 14 40 38 2 17-9 41-29 50-23 3-42-18-47-44Z" fill="#90b483" />
+<path d="M30 57c-1-23 13-43 33-43 19-1 37 14 39 38 0 15-15 34-33 41-19 1-33-13-39-36Z" fill="#b3cb8f" />
+<ellipse cx="47" cy="51" rx="10" ry="13" fill="#426263" transform="rotate(-29 47 51)" />
+<ellipse cx="81" cy="50" rx="9" ry="13" fill="#426263" transform="rotate(21 81 50)" />
+<ellipse cx="44" cy="47" rx="3" ry="4" fill="#d7dfb1" transform="rotate(-27 44 47)" />
+<ellipse cx="78" cy="46" rx="3" ry="4" fill="#d7dfb1" transform="rotate(21 78 46)" />
+<path d="M65 66q-7 14-9 24 6 11 13 2" fill="none" stroke="#729581" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65 66q-7 14-9 24 6 11 13 2" fill="none" stroke="#abc986" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(68 93) rotate(28) scale(0.65 0.65) translate(0 0)"><ellipse cx="0" cy="0" rx="7.4" ry="5" fill="#729581" /><ellipse cx="-2.2" cy="0.35" rx="1.3" ry="1.2" fill="#3f6571" /><ellipse cx="2" cy="0.3" rx="1.3" ry="1.1" fill="#3f6571" /></g>
+<path d="M22 22q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="#d7d89d" />
+<path d="M107 22q1 3 4 4q-3 1 -4 4q-1 -3 -4 -4q3 -1 4 -4Z" fill="#d6dbab" />
+</svg>

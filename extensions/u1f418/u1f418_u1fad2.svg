@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Elephant × Olive</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="48" ry="4.5" fill="#d7cfa9" />
+<path d="M25 77c-4-18 9-37 27-47 22-13 48-9 57 8 10 19-7 44-28 56-24 12-52 1-56-17Z" fill="#6f8f48" />
+<path d="M26 72c-4-15 10-32 28-42 22-11 45-7 55 7 6 19-13 40-33 48-21 9-46 4-50-13Z" fill="#9bad60" />
+<path d="M69 32q13-17 32-17-3 12-22 19Z" fill="#729b55" />
+<path d="M42 64l6-8 6-2 4-9 9 2 8-7 7 5 10-1 2 9 7 4-4 8 2 6-10 2-6 9-10-1-10 4-7-7-7 0Z" fill="#78964f" />
+<path d="M48 64c4-8 14-14 24-13 11-4 18 3 19 12 1 11-10 18-23 18-10 0-13-6-20-17Z" fill="#a7bc69" />
+<g transform="translate(68 67) rotate(-12) scale(0.64 0.64) translate(0 0)"><ellipse cx="-14" cy="-9" rx="4.5" ry="5.625" fill="#456344" /><ellipse cx="14" cy="-9" rx="4.5" ry="5.625" fill="#456344" /><ellipse cx="-15.7" cy="-11" rx="1.45" ry="1.45" fill="#dfd6a0" /><ellipse cx="12.3" cy="-11" rx="1.45" ry="1.45" fill="#dfd6a0" /></g>
+<ellipse cx="67" cy="70" rx="12.3" ry="7.4" fill="#638447" transform="rotate(-13 67 70)" />
+<ellipse cx="67" cy="70" rx="8.3" ry="4.6" fill="#d38363" transform="rotate(-13 67 70)" />
+<path d="M53 79q8 3 12 0m12-5q4 1 9-4M33 61q4-8 9-11" fill="none" stroke="#627e46" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

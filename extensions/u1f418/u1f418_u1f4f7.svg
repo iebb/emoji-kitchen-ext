@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Elephant × Camera</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M18 52q4-10 16-10h11l8-10h22l9 10h21q10 0 11 10l5 38q0 13-14 15H25q-15 0-15-14l1-24q0-10 7-15Z" fill="#60748d" />
+<path d="M14 54q17-10 54-8 31-1 48 7l5 24q-7 17-35 19H17Z" fill="#91aeba" />
+<ellipse cx="65" cy="71" rx="24" ry="23" fill="#48637d" />
+<ellipse cx="65" cy="71" rx="19" ry="18.3" fill="#779aa9" />
+<ellipse cx="65" cy="71" rx="14" ry="13.5" fill="#5b8296" />
+<g transform="translate(65 69) rotate(-15) scale(0.49 0.49) translate(0 0)"><path d="M-28 5q-7-11-4-25 3-14 17-17 14-4 23 7 17-1 27 11 8 12 3 24-4 12-17 15-9 2-19-3-8 7-20 0-6-3-10-12Z" fill="#a1c0cb" /><path d="M4-26q6-11 16-9 11 2 17 14 4 8 1 16-3 7-9 8-4 9-11 9-4 5-9 4-7-1-5-13l1-12-3-8Z" fill="#7ca6b9" /><path d="M3-14q5 10 3 21" fill="none" stroke="#668c9f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><path d="M-30-1q-1 9-4 17-1 7-1 15 0 11 7 16 10 7 20-1 5-6 1-11-3-4-6-1-1 5-4 6-5 2-6-4-1-7 3-17l5-15Z" fill="#a1c0cb" /><circle cx="-13" cy="-3" r="3.65" fill="#354b60" /><path d="M-28 9q-5-4-10-4 0 7 7 10l7 1Zm14 7q-2-4-5 0-4 7-1 8 5 1 7-4Z" fill="#efdfb2" /></g>
+<path d="M22 55h16v11H22Z" fill="#cdbda5" />
+<circle cx="105" cy="55" r="4.4" fill="#eac479" />
+<g transform="translate(106 47) rotate(33) scale(0.45 0.45) translate(0 0)"><path d="M-12 7q-6-10-3-19 2-5 8-5 6-1 10 4 4 4 9 6 4 5-1 9-7 0-11-3 0 8-10 8Z" fill="#a1c0cb" /><path d="M2-12q2 4 7 6" fill="none" stroke="#668c9f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(110 33) rotate(-12) scale(0.62 0.62) translate(0 0)"><path d="M0 -8l5-6m-1 14 11-4m-12 10 9 3" fill="none" stroke="#deb679" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

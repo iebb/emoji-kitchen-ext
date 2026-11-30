@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sake × Elephant</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="47" ry="4.5" fill="#d4d0b5" />
+<path fill="#91a6a0" d="M40 49c1 14-3 17-10 29-6 11 0 24 6 28 13 3 33 2 43-2 7-12 3-24-4-32-7-8-10-14-9-23Z" />
+<path fill="#bdcdbc" d="M42 50c0 13-3 18-9 28-5 11-2 21 5 24 11 3 26 2 36-3 4-11-3-21-9-31-5-7-7-12-7-18Z" />
+<ellipse cx="53" cy="49" rx="14" ry="5.9" fill="#abc0b1" />
+<ellipse cx="53" cy="48" rx="9" ry="3.2" fill="#708d88" />
+<g transform="translate(54 83) rotate(-3) scale(0.45 0.45) translate(0 0)"><ellipse cx="-14" cy="-9" rx="4.5" ry="5.625" fill="#3d6066" /><ellipse cx="14" cy="-9" rx="4.5" ry="5.625" fill="#3d6066" /><ellipse cx="-15.7" cy="-11" rx="1.45" ry="1.45" fill="#d1dabe" /><ellipse cx="12.3" cy="-11" rx="1.45" ry="1.45" fill="#d1dabe" /><path d="M4 8q10 13 21 2" fill="none" stroke="#3d6066" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-12 7q-4 8-10 7 0 5 4 5 6-1 9-9Z" fill="#d1dabe" /><path d="M-5 0q-3 13 1 18 6 7 10 0" fill="none" stroke="#638e96" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" /><path d="M-5 0q-3 13 1 18 6 7 10 0" fill="none" stroke="#90bcb4" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(6 18) rotate(12) scale(0.48 0.48) translate(0 0)"><ellipse cx="0" cy="0" rx="7.4" ry="5" fill="#638e96" /><ellipse cx="-2.2" cy="0.35" rx="1.3" ry="1.2" fill="#3d6066" /><ellipse cx="2" cy="0.3" rx="1.3" ry="1.1" fill="#3d6066" /></g></g>
+<path fill="#9eac9e" d="M79 89h34c-1 14-9 22-17 22-8 0-16-6-17-22Z" />
+<ellipse cx="96" cy="90" rx="17" ry="5.6" fill="#d1dabd" />
+<ellipse cx="96" cy="89" rx="12" ry="3.5" fill="#e2dfb8" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Elephant × Mantelpiece clock</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M12 101c7-9 10-26 16-43 10-23 40-31 65-14 16 12 19 39 26 57v12H12z" fill="#9c6b4f" />
+<path d="M30 65c14-17 46-19 66 1l7 34H28z" fill="#be865f" />
+<g transform="translate(62 75) rotate(5) scale(1 1)"><circle cx="0" cy="0" r="30" fill="#996749" /><circle cx="0" cy="0" r="27" fill="#f0d49b" /><path d="M0 -16.74V0l11.88 6.75" fill="none" stroke="#996749" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="0" r="2.7" fill="#996749" /></g>
+<g transform="translate(63 71) rotate(-12) scale(0.48 0.48)"><path d="M-33-26c5-16 26-21 41-14 14-6 32 1 34 18 4 18-11 40-27 42-11 3-15-9-22-9-11 0-14 10-24 7-13-5-11-19-11-32 0-6 4-9 9-12z" fill="#ab876d" /><path d="M-29-29c8-12 24-14 37-10 12-7 31-1 34 15 3 12-5 27-19 33-4 2-6 9-12 7-6-3-5-12-6-20-2 2-1 13-6 17-7 7-18 3-23 2-7-1-13-8-14-18-2-13 2-20 9-26z" fill="#ddb788" /><path d="M-26 7c-5 1-10 0-16-6-2-2-4-1-3 2 3 6 9 12 14 10 4-1 6-4 5-6z" fill="#fff0bd" /><circle cx="-15" cy="-6" r="3.9" fill="#443738" /><ellipse cx="-12" cy="4" rx="5.1" ry="3.0" fill="#e28d72" transform="rotate(18 -12 4)" /><path d="M-28 9c-8 8-16 9-22 4-7-7-4-16 0-24 2-5-3-8-5-5-11 14-12 31-2 40 11 9 28 0 39-9z" fill="#ddb788" /><path d="M-22 12c1-5 5-7 8-6 6 2 3 9-4 13-5 3-8 0-4-7z" fill="#fff0bd" /></g>
+<path d="M27 93c17 9 55 13 76-4v15H25z" fill="#9c6b4f" />
+<g transform="translate(50 98) rotate(0) scale(0.36 0.36)"><path d="M-10-4c3-7 17-8 22-1 4 6 2 12-4 13-5 1-12 2-16-1-4-3-4-8-2-11z" fill="#ddb788" /><path d="M-4 3l-1 4m8-5 0 5" fill="none" stroke="#ab876d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(76 99) rotate(0) scale(0.36 0.36)"><path d="M-10-4c3-7 17-8 22-1 4 6 2 12-4 13-5 1-12 2-16-1-4-3-4-8-2-11z" fill="#ddb788" /><path d="M-4 3l-1 4m8-5 0 5" fill="none" stroke="#ab876d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="12" y="104" width="107" height="8" rx="3" fill="#80583e" />
+<path d="M97 44q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5z" fill="#f1c995" />
+</svg>

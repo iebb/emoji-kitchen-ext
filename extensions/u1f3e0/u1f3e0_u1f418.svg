@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">House × Elephant</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="49" ry="7" fill="#c4bb92" />
+<path d="m14 51 49-38 51 37-8 9-8-6v54H25V55l-7 3z" fill="#bd826b" />
+<path d="M29 54 63 26l35 27v54H29z" fill="#e3bf8e" />
+<rect x="50" y="65" width="31" height="42" rx="12" fill="#8f8270" />
+<g transform="translate(64 81) rotate(-13) scale(0.44 0.44)"><path d="M-33-26c5-16 26-21 41-14 14-6 32 1 34 18 4 18-11 40-27 42-11 3-15-9-22-9-11 0-14 10-24 7-13-5-11-19-11-32 0-6 4-9 9-12z" fill="#758d99" /><path d="M-29-29c8-12 24-14 37-10 12-7 31-1 34 15 3 12-5 27-19 33-4 2-6 9-12 7-6-3-5-12-6-20-2 2-1 13-6 17-7 7-18 3-23 2-7-1-13-8-14-18-2-13 2-20 9-26z" fill="#a4b7c0" /><path d="M-26 7c-5 1-10 0-16-6-2-2-4-1-3 2 3 6 9 12 14 10 4-1 6-4 5-6z" fill="#ffe4a7" /><circle cx="-15" cy="-6" r="3.9" fill="#26323a" /><ellipse cx="-12" cy="4" rx="5.1" ry="3.0" fill="#ecaaa9" transform="rotate(18 -12 4)" /><path d="M-28 9c-8 8-16 9-22 4-7-7-4-16 0-24 2-5-3-8-5-5-11 14-12 31-2 40 11 9 28 0 39-9z" fill="#a4b7c0" /><path d="M-22 12c1-5 5-7 8-6 6 2 3 9-4 13-5 3-8 0-4-7z" fill="#ffe4a7" /></g>
+<path d="M16 105q44-6 95 0v8H16z" fill="#a5ad79" />
+<path d="M105 19q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#edc589" />
+</svg>

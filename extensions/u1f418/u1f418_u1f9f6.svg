@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Elephant × Yarn</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="113" rx="49" ry="7" fill="#d3c9a6" />
+<circle cx="66" cy="69" r="40" fill="#9ebb83" />
+<path d="M30 56q37-15 65 3m-61 20q32 27 61 4m-8-43q23 19 20 36m-61-41q-11 14-11 23" fill="none" stroke="#75996b" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(62 60) rotate(-14) scale(-0.59 0.59)"><path d="M-33-26c5-16 26-21 41-14 14-6 32 1 34 18 4 18-11 40-27 42-11 3-15-9-22-9-11 0-14 10-24 7-13-5-11-19-11-32 0-6 4-9 9-12z" fill="#789967" /><path d="M-29-29c8-12 24-14 37-10 12-7 31-1 34 15 3 12-5 27-19 33-4 2-6 9-12 7-6-3-5-12-6-20-2 2-1 13-6 17-7 7-18 3-23 2-7-1-13-8-14-18-2-13 2-20 9-26z" fill="#a5bb82" /><path d="M-26 7c-5 1-10 0-16-6-2-2-4-1-3 2 3 6 9 12 14 10 4-1 6-4 5-6z" fill="#fce7a7" /><circle cx="-15" cy="-6" r="3.9" fill="#3b553b" /><ellipse cx="-12" cy="4" rx="5.1" ry="3.0" fill="#dfae72" transform="rotate(18 -12 4)" /><path d="M-28 9c-8 8-16 9-22 4-7-7-4-16 0-24 2-5-3-8-5-5-11 14-12 31-2 40 11 9 28 0 39-9z" fill="#a5bb82" /><path d="M-22 12c1-5 5-7 8-6 6 2 3 9-4 13-5 3-8 0-4-7z" fill="#fce7a7" /></g>
+<path d="M28 76q34 14 71-4l4 10q-34 26-70 6z" fill="#709765" />
+<g transform="translate(49 85) rotate(-10) scale(0.43 0.43)"><path d="M-10-4c3-7 17-8 22-1 4 6 2 12-4 13-5 1-12 2-16-1-4-3-4-8-2-11z" fill="#a5bb82" /><path d="M-4 3l-1 4m8-5 0 5" fill="none" stroke="#789967" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M75 67q16 5 12 13" fill="none" stroke="#a5bb82" stroke-width="7.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M42 98q29 0 54-10m3 8c19 4 22 18 7 24-9 1-19-4-16-10" fill="none" stroke="#ced491" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

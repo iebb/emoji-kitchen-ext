@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Snowman without snow × Elephant</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="110" rx="49" ry="7" fill="#c4dcd5" />
+<circle cx="64" cy="84" r="33" fill="#edf1df" />
+<circle cx="62" cy="57" r="29" fill="#f4f2df" />
+<g transform="translate(62 55) rotate(-14) scale(0.55 0.55)"><path d="M-33-26c5-16 26-21 41-14 14-6 32 1 34 18 4 18-11 40-27 42-11 3-15-9-22-9-11 0-14 10-24 7-13-5-11-19-11-32 0-6 4-9 9-12z" fill="#91b5c8" /><path d="M-29-29c8-12 24-14 37-10 12-7 31-1 34 15 3 12-5 27-19 33-4 2-6 9-12 7-6-3-5-12-6-20-2 2-1 13-6 17-7 7-18 3-23 2-7-1-13-8-14-18-2-13 2-20 9-26z" fill="#e7efe9" /><path d="M-26 7c-5 1-10 0-16-6-2-2-4-1-3 2 3 6 9 12 14 10 4-1 6-4 5-6z" fill="#fff7cd" /><circle cx="-15" cy="-6" r="3.9" fill="#475765" /><ellipse cx="-12" cy="4" rx="5.1" ry="3.0" fill="#e9af9c" transform="rotate(18 -12 4)" /><path d="M-29 8c-9 10-12 24-8 34 3 8 10 13 17 10 6-3 4-10 0-9-4 0-2 3-6 0-6-5-2-20 6-30z" fill="#e7efe9" /><path d="M-22 12c1-5 5-7 8-6 6 2 3 9-4 13-5 3-8 0-4-7z" fill="#fff7cd" /></g>
+<path d="M29 66q34 19 68-1l-1 10q-25 15-65 0z" fill="#ba7488" />
+<path d="m69 75 12 2 4 28-10-2z" fill="#cc8796" />
+<circle cx="56" cy="90" r="3" fill="#69858b" />
+<circle cx="62" cy="99" r="3.5" fill="#69858b" />
+<path d="M110 57q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5z" fill="#b6d2cf" />
+</svg>
