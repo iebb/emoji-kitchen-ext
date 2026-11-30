@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Black cat × Waffle</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<defs><clipPath id="waffle-outline"><path d="M9 76c1-8 12-16 26-20l-3-21c0-6 4-8 8-4l14 13c9-3 16-3 23-3l13-16c4-5 8-3 9 3l3 22c11 5 19 16 18 26-1 17-22 30-52 36-26 5-53-6-59-22-1-4-1-9 0-14z" /></clipPath></defs>
+<path d="M9 85c11-21 30-36 54-39 24-4 50 3 56 24 8 21-14 42-48 48-27 6-53-7-61-22z" fill="#b87638" />
+<path d="M9 76c1-8 12-16 26-20l-3-21c0-6 4-8 8-4l14 13c9-3 16-3 23-3l13-16c4-5 8-3 9 3l3 22c11 5 19 16 18 26-1 17-22 30-52 36-26 5-53-6-59-22-1-4-1-9 0-14z" fill="#edb662" />
+<g clip-path="url(#waffle-outline)" stroke="#bf8c43" stroke-width="5" opacity=".57"><path d="M13 54l53 64m-39-81 67 76m-48-86 66 71m-30-71 48 54M-1 100l96-71m-80 89 102-78m-74 79 83-59" /></g>
+<path d="M56 44l14-4 7 7-5 10-15 1-6-8z" fill="#fff1a1" />
+<circle cx="75" cy="68" r="4.2" fill="#5f4638" />
+<path d="M45 77l8 1-5 5-6-2zm-5 1-13-4m12 8-13 1m40-1 12 5m-12-1 9 6" fill="none" stroke="#6b5140" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

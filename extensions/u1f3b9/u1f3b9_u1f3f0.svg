@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Musical Keyboard × Castle</title>
+<desc>The castle gate is a musical keyboard and the side towers act as pipes. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M8 105h112v11H8z" fill="#6a7480" />
+<path d="M14 47h23v64H14zm77 0h22v64H91z" fill="#a9a99b" />
+<path d="M41 32h47v79H41z" fill="#b7a99a" />
+<path d="M10 49l16-23 15 23zm78 0 14-23 16 23z" fill="#ba493c" />
+<path d="M38 34l26-27 27 27z" fill="#aa4539" />
+<path d="M19 52h12v42H19zm77 0h12v42H96z" fill="#d9c4ac" />
+<path d="M52 43h23v36H52z" fill="#d7c1a9" />
+<path d="M60 51q4-8 8 0v9h-8zm-38 8q4-6 7 0v11h-7zm77 0q4-6 8 0v11h-8z" fill="#53636b" />
+<path d="M29 76h70v27H29z" fill="#69828d" />
+<rect x="32.00" y="79" width="6.75" height="22" rx="1" fill="#fcfaf1" />
+<rect x="40.25" y="79" width="6.75" height="22" rx="1" fill="#fcfaf1" />
+<rect x="48.50" y="79" width="6.75" height="22" rx="1" fill="#fcfaf1" />
+<rect x="56.75" y="79" width="6.75" height="22" rx="1" fill="#fcfaf1" />
+<rect x="65.00" y="79" width="6.75" height="22" rx="1" fill="#fcfaf1" />
+<rect x="73.25" y="79" width="6.75" height="22" rx="1" fill="#fcfaf1" />
+<rect x="81.50" y="79" width="6.75" height="22" rx="1" fill="#fcfaf1" />
+<rect x="89.75" y="79" width="6.75" height="22" rx="1" fill="#fcfaf1" />
+<rect x="38.35" y="79" width="3.14" height="11.22" rx="1" fill="#29404a" />
+<rect x="46.60" y="79" width="3.14" height="11.22" rx="1" fill="#29404a" />
+<rect x="63.10" y="79" width="3.14" height="11.22" rx="1" fill="#29404a" />
+<rect x="71.35" y="79" width="3.14" height="11.22" rx="1" fill="#29404a" />
+<rect x="79.60" y="79" width="3.14" height="11.22" rx="1" fill="#29404a" />
+<path d="m63 10 12-3-1 8-11 1M26 23l11-3-1 7-10 1m76-6 11-3-1 7-10 1" fill="#ed694c" />
+<path d="M12 108h104" stroke="#d9c8b0" stroke-width="2.3" />
+</svg>

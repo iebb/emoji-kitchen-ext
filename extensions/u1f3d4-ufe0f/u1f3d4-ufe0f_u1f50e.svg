@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Snow-Capped Mountain × Magnifying Glass Tilted Right</title>
+<desc>The glass lens enlarges an icy ridge, revealing its little blue crevasses. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<defs><clipPath id="view"><circle cx="71" cy="52" r="36" /></clipPath></defs>
+<path d="M8 100 34 68l12 7 18-43 22 34 13-7 20 41z" fill="#75a8be" />
+<path d="m34 68 12 7 18-43 22 34-15-4-9 5-8-3-8 17z" fill="#eef9f8" />
+<path d="M8 100 34 68l-5 22 20 10z" fill="#86b29a" />
+<path d="M92 81l22 20H95L82 89z" fill="#547c86" />
+<path d="m46 77-24 33q-4 7 3 10 5 3 8-2l23-33z" fill="#354d58" />
+<path d="m45 82-20 33q-1 2 2 2l25-31z" fill="#537584" />
+<circle cx="71" cy="52" r="40" fill="#536b77" />
+<circle cx="71" cy="52" r="36" fill="#c8ebef" />
+<g clip-path="url(#view)"><path d="M29 90 65 21l17 29 7-9 26 52z" fill="#91c4d8" /><path d="M65 21 82 50l7-9 26 52-30-9-9-17-12 5-3-30z" fill="#759dbc" /><path d="m65 21 16 27 7-7 8 17-12-4-10 7-8-7-14 10-9-3z" fill="#f5fbf9" /><path d="m62 48 4 15m7-5 7 8 7-3m-34 9-6 11" stroke="#aad6e6" stroke-width="2.5" stroke-linejoin="round" fill="none" /></g>
+<circle cx="71" cy="52" r="36" stroke="#84a8b1" stroke-width="2.6" fill="none" />
+<path d="M47 34q10-14 25-14m21 11 4 5" stroke="#f0fffc" stroke-width="3.1" stroke-linecap="round" fill="none" />
+</svg>

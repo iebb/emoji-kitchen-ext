@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Castle × Mantelpiece Clock</title>
+<desc>The castle’s tall keep is a wooden mantel clock with two flanking clockwork turrets. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M10 103v13h108v-13h-10V48H87v55H40V48H19v55z" fill="#926248" />
+<path d="M14 98h102v11H14z" fill="#ba875a" />
+<path d="M37 104V51c0-24 9-35 27-35s29 11 29 35v53z" fill="#8e6048" />
+<path d="M43 100V51c0-20 7-30 21-30 15 0 23 10 23 30v49z" fill="#bb8b5a" />
+<path d="M12 50l17-26 16 26zm72 0 15-26 16 26z" fill="#be5946" />
+<path d="M42 31 64 8l23 23-8 1c-7-7-23-7-30 0z" fill="#a44e3e" />
+<circle cx="65" cy="62" r="22" fill="#6d6252" />
+<circle cx="65" cy="62" r="18.5" fill="#f7dfb1" />
+<path d="M65 48v3m0 23v3m14-15h-3m-22 0h-3m14 0-7-7m7 7 9-5" stroke="#695f54" stroke-width="2.1" fill="none" stroke-linecap="round" />
+<path d="M25 62q4-6 8 0v12h-8zm71 0q4-6 8 0v12h-8z" fill="#6f5b53" />
+<path d="M53 101V91q11-11 23 0v10z" fill="#8e674f" />
+<path d="M28 25l11-3-1 7-10 1m72-5 11-3-1 7-10 1" fill="#ed7b5b" />
+<path d="M18 107h92" stroke="#e0b579" stroke-width="2.5" stroke-linecap="round" />
+</svg>

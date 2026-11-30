@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ferris Wheel × Rocket</title>
+<desc>The rocket takes the place of a ferris-wheel car and its looping exhaust drives the wheel along its rim. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="m31 112 32-68 33 68z" fill="#8e8ac4" />
+<path d="m41 109 22-49 26 49" fill="none" stroke="#b6afe0" stroke-width="5" />
+<circle cx="63" cy="54" r="40" fill="none" stroke="#89aeb8" stroke-width="6" />
+<path d="M63 17v74M26 55h74M37 29l52 52m-51 0 51-52" fill="none" stroke="#91b1bf" stroke-width="2.6" />
+<circle cx="63" cy="54" r="7.4" fill="#9c82c2" />
+<circle cx="63" cy="54" r="3.2" fill="#e0cce7" />
+<path d="M56 14h14v11q-7 6-14 0zM18 48h15v11q-8 5-15 0zM55 83h15v11q-8 5-15 0z" fill="#f2bd68" stroke="#c99557" stroke-width="1.4" />
+<path d="M30 25h14v10q-7 6-14 0zm60 50h14v12q-7 5-14 0z" fill="#e88275" stroke="#bd7b79" stroke-width="1.4" />
+<path d="M106 50c4 10 2 18-2 29M112 40q5 12 2 20" fill="none" stroke="#f6c58a" stroke-width="3.4" stroke-linecap="round" />
+<path d="M97 57c0 10-4 17-9 22 0-7-1-11 2-16z" fill="#f1a656" />
+<path d="M90 48c0-10 8-20 21-24 3 13 0 26-8 34L94 62z" fill="#7eb4d1" />
+<path d="M96 44c2-8 8-15 14-20 3 11 1 20-4 29z" fill="#e4efed" />
+<path d="M92 50l-6-6-5 10 12 6m11-3 6 5 3-13" fill="#d56a63" />
+<circle cx="103" cy="39" r="4.4" fill="#4c7c99" stroke="#d4e5e2" stroke-width="1.4" />
+<path d="M29 111h71v6H29z" fill="#8270b6" />
+</svg>

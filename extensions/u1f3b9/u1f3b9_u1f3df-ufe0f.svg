@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Musical Keyboard × Stadium</title>
+<desc>The stadium’s front ring is playable piano keys, with the field inside the instrument. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M8 74q2-16 55-18 55 1 57 18v17c0 16-25 27-56 27-31 0-56-11-56-27z" fill="#71818c" />
+<ellipse cx="64" cy="66" rx="55" ry="36" fill="#b6524a" />
+<ellipse cx="64" cy="64" rx="48" ry="30" fill="#e46e58" />
+<ellipse cx="64" cy="74" rx="35" ry="16" fill="#87bc72" />
+<path d="M45 72h38v12H45zm19 0v11" stroke="#f1f6db" stroke-width="1.7" fill="none" />
+<path d="M17 66c6 11 25 18 47 18 22 0 39-7 48-19v22c0 10-22 22-48 22-27 0-48-11-48-21z" fill="#3e5866" />
+<g transform="translate(17 85) skewX(-1)"><rect x="0.00" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="7.83" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="15.67" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="23.50" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="31.33" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="39.17" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="47.00" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="54.83" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="62.67" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="70.50" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="78.33" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="86.17" y="0" width="6.33" height="17" rx="1" fill="#fcfaf1" /><rect x="6.03" y="0" width="2.98" height="8.67" rx="1" fill="#29404a" /><rect x="13.87" y="0" width="2.98" height="8.67" rx="1" fill="#29404a" /><rect x="29.53" y="0" width="2.98" height="8.67" rx="1" fill="#29404a" /><rect x="37.36" y="0" width="2.98" height="8.67" rx="1" fill="#29404a" /><rect x="45.20" y="0" width="2.98" height="8.67" rx="1" fill="#29404a" /><rect x="60.86" y="0" width="2.98" height="8.67" rx="1" fill="#29404a" /><rect x="68.70" y="0" width="2.98" height="8.67" rx="1" fill="#29404a" /><rect x="84.36" y="0" width="2.98" height="8.67" rx="1" fill="#29404a" /></g>
+<path d="M47 30v-13h34v13" stroke="#536775" stroke-width="4" fill="#d5e2d6" />
+<path d="m30 21 10 4-10 5zm66 0-10 4 10 5z" fill="#48a3c7" />
+<path d="M28 50l5-3m7-2 6-2m8-3 5 0m16 1 6 1m7 3 6 2" stroke="#f2a28c" stroke-width="2.8" fill="none" stroke-linecap="round" />
+</svg>

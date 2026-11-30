@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Trumpet × Locomotive</title>
+<desc>The locomotive’s boiler is a trumpet, using the flared bell as its cowcatcher. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M10 110h107" stroke="#748690" stroke-width="4" stroke-linecap="round" />
+<path d="M17 93h96v12H17z" fill="#55766e" />
+<path d="M80 43h30v52H80z" fill="#d86550" />
+<path d="M76 36h38v8H76z" fill="#438c7d" />
+<path d="M88 51h14v19H88z" fill="#f5e6ae" />
+<path d="M39 54c12 2 25 7 44 6v23c-21 0-33-1-44 4-8 4-15 11-24 11-10 0-12-24-7-44 2-8 6-12 11-9z" fill="#cb9144" />
+<path d="M39 50c15 5 25 7 44 6v23c-20 0-30-1-42 5-8 5-15 9-24 10-10 0-13-24-7-42 2-7 6-12 11-8z" fill="#edb64f" />
+<path d="M16 49c-6 4-10 23-7 34 3 13 11 10 15 6 9-11 12-25 8-35-3-8-9-9-16-5z" fill="#f9d672" />
+<path d="M16 55c-4 4-7 17-5 25 1 8 7 10 11 6 7-7 11-18 9-26-3-7-7-8-15-5z" fill="#a87345" />
+<path d="M45 55v19m11-18v20m11-19v18m-26-21 8 1m4 0 8 1m4 0h7" stroke="#bd8645" stroke-width="2.8" fill="none" stroke-linecap="round" />
+<path d="M51 44 47 32q-1-5 4-5h9q5 0 4 5l-4 12z" fill="#57737e" />
+<path d="M50 22c5-11 11-11 20-10 4-5 10-5 15-3 7-2 13 2 14 6-5 9-34 10-49 7z" fill="#c4d7d5" />
+<g fill="#bb6457" stroke="#705a58" stroke-width="2.2"><circle cx="42" cy="101" r="11" /><circle cx="69" cy="101" r="11" /><circle cx="97" cy="100" r="12" /></g>
+<path d="M42 96v11m-5-6h10m22-5v11m-5-6h10m23-6v12m-5-6h10" stroke="#f1c96f" stroke-width="2.1" stroke-linecap="round" />
+</svg>

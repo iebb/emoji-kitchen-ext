@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Roller Skate × Drum</title>
+<desc>The skate’s two rolling wheels are little red drums with teal rims and taut skins. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M16 104h96" stroke="#ba8b64" stroke-width="5" stroke-linecap="round" />
+<path d="M16 94c1-8 7-14 13-17l4-39c1-8 34-8 35 1l5 27c19 3 37 7 44 20 2 4 0 11-6 13-18 4-86 6-95-5z" fill="#3f8ec8" />
+<path d="M30 65l2-27c4-10 33-6 36 2l8 33z" fill="#5fb5d6" />
+<path d="M36 38h36v9H36q-8-3 0-9zm0 12h36v8H36q-8-3 0-8z" fill="#3091c5" />
+<path d="M29 82c11-3 31 10 54 10 15 0 25-4 31-1l2-7c-11-6-25-1-42-3-17-2-34-13-44-8z" fill="#ed9c5a" />
+<path d="M73 62l-12-5m16 11-13-5m17 12-13-5" stroke="#f1d477" stroke-width="3.2" fill="none" stroke-linecap="round" />
+<g fill="#db7158" stroke="#4a9fab" stroke-width="2.8"><circle cx="34" cy="102" r="14" /><circle cx="91" cy="102" r="14" /></g>
+<g fill="none" stroke="#fff0ba" stroke-width="2"><circle cx="34" cy="102" r="10.3" /><circle cx="91" cy="102" r="10.3" /></g>
+<path d="M34 96v12m57-12v12" stroke="#a64c48" stroke-width="2.8" stroke-linecap="round" />
+<path d="M18 53H9m12 7H6m24-39q4-5 8-5" stroke="#93bac3" stroke-width="2.5" fill="none" stroke-linecap="round" />
+</svg>

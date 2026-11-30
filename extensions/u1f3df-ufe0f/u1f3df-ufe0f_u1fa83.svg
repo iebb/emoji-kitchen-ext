@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Stadium × Boomerang</title>
+<desc>A boomerang is the stadium’s opening rim and launches along the running track. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M13 71c4-30 24-48 46-43 11 3 20 15 24 16 8 1 20-13 31-5 14 10 9 37-1 49-12 15-32 28-65 26-19-2-39-15-35-43z" fill="#799098" />
+<path d="M13 68c4-32 24-52 46-45 12 4 20 16 24 16 10 0 21-13 32-5 10 7 8 29-1 40-13 16-31 26-60 26C33 100 10 91 13 68z" fill="#a37450" />
+<path d="M16 67c2-29 21-46 41-40 13 4 22 20 28 19 9-1 17-14 27-9 8 4 7 23 0 31-14 16-32 24-57 24-20 0-41-6-39-25z" fill="#e1a15f" />
+<path d="M26 66c3-21 16-33 29-29 13 4 21 21 28 21 10 0 16-12 24-9 4 2 2 11-4 15-15 13-30 18-50 18-12 0-28-6-27-16z" fill="#8bbe77" />
+<path d="M36 66q6-16 17-15c12 3 22 18 31 16 6-1 12-4 15-7m-74 15c14 13 56 13 75-3" stroke="#f6e6ba" stroke-width="2.8" fill="none" stroke-linecap="round" />
+<path d="M19 85v10m13-2v11m15-8v12m16-13v12m15-15v12m15-16v9m13-18v9" stroke="#bccaad" stroke-width="3.5" stroke-linecap="round" />
+<path d="M28 24c-9-3-17-1-21 7m15-15 8-2" stroke="#adcad0" stroke-width="3.2" fill="none" stroke-linecap="round" />
+</svg>

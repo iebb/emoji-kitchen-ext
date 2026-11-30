@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Camera × Bus</title>
+<desc>The city bus is a camera on wheels, with its lens built into the blue windshield. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M8 47h29v33H8z" fill="#dcd8cb" stroke="#9abcc6" stroke-width="2" transform="rotate(-12 22 58)" />
+<path d="M11 49h21v14H11z" fill="#9dccde" transform="rotate(-12 22 58)" />
+<path d="M11 67h20" stroke="#bfd5da" stroke-width="2.8" transform="rotate(-12 22 58)" />
+<path d="M20 45q1-10 10-14h71q12 0 16 13l5 44q0 8-8 9H28q-7 0-8-8z" fill="#b89361" />
+<path d="M20 44c1-6 6-12 11-12h68c9 0 15 4 17 14l6 34H20z" fill="#f1bb73" />
+<path d="M30 43h21v25H30zm27 0h18v25H57z" fill="#87bed0" stroke="#5e808c" stroke-width="2.1" />
+<path d="M26 76h30m-22 8h17" stroke="#ffd394" stroke-width="3.5" stroke-linecap="round" />
+<circle cx="97" cy="57" r="22" fill="#425d6d" />
+<circle cx="97" cy="57" r="17.5" fill="#78b1c4" />
+<circle cx="97" cy="57" r="11" fill="#47778f" />
+<path d="M87 56q2-8 9-9" stroke="#cbe9e8" stroke-width="2.5" fill="none" stroke-linecap="round" />
+<path d="M84 30l3-7h16l4 7z" fill="#c5c3b3" />
+<g fill="#49575e"><circle cx="39" cy="93" r="12" /><circle cx="99" cy="92" r="12" /></g>
+<g fill="#adbfc3"><circle cx="39" cy="93" r="5.5" /><circle cx="99" cy="92" r="5.5" /></g>
+<path d="M115 85h6" stroke="#ee9064" stroke-width="4" stroke-linecap="round" />
+</svg>

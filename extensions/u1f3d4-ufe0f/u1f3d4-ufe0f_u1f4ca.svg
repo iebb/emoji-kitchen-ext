@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Snow-Capped Mountain × Bar Chart</title>
+<desc>The three bars of an elevation chart rise into distinct snow-covered peaks. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<rect x="10" y="15" width="109" height="105" rx="4" fill="#7d9ba8" />
+<path d="M14 19h101v96H14z" fill="#edf3e9" />
+<path d="M15 39h99m-99 17h99m-99 18h99m-99 19h99" fill="none" stroke="#ccdcd8" stroke-width="2.3" />
+<path d="M27 105V70l12-14 13 14v35z" fill="#80b87a" />
+<path d="M53 105V54l14-22 15 22v51z" fill="#e48372" />
+<path d="M84 105V43l14-28 14 28v62z" fill="#63a4c4" />
+<path d="m27 70 12-14 13 14-8-3-6 4-4-5-3 5zm26-16 14-22 15 22-10-3-5 5-4-6-6 4zm31-11 14-28 14 28-7-3-4 4-5-6-6 5z" fill="#f9fbef" />
+<path d="M14 29v77h101m-95-67h-5m5 21h-5m5 20h-5m5 21h-5" stroke="#809eaa" stroke-width="2.9" stroke-linecap="round" fill="none" />
+<path d="M31 86h17m-17 8h17m10-11h20m-20 10h20m10-26h20m-20 10h20" stroke="#c9e2da" stroke-width="1.7" opacity=".65" />
+</svg>

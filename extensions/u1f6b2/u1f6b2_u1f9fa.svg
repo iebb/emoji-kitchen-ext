@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bicycle × Basket</title>
+<desc>The bicycle’s wicker basket becomes a shallow front cargo bed welded to its blue frame. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M11 104h105" stroke="#bfcfcc" stroke-width="3" stroke-linecap="round" />
+<g fill="#f0efe4" stroke="#6d8795" stroke-width="3.8"><circle cx="33" cy="80" r="22" /><circle cx="97" cy="80" r="22" /></g>
+<path d="M33 59v42M13 80h40M18 65l30 30m0-30L18 95m79-36v42m-20-21h40M82 65l30 30m0-30L82 95" fill="none" stroke="#a7b9bc" stroke-width="1.5" />
+<path d="m33 80 14-30 14 29-28 1 41-30H47m14 29 13-29 23 30m-23-30 11-21 14-3" fill="none" stroke="#6596a5" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 46h17m31-18 14-3m-46 60 13 3" stroke="#566779" stroke-width="3.5" stroke-linecap="round" />
+<path d="M75 51h36l-4 18q-12 7-28 0z" fill="#aa744f" />
+<path d="M75 47h39l-4 18q-13 8-31 0z" fill="#eeb074" />
+<path d="M74 47q5-12 19-12 16 0 22 12-6 11-41 0z" fill="#c47f51" />
+<path d="M78 47q5-8 15-8 12 0 17 8-7 5-32 0z" fill="#9f6649" />
+<path d="M84 42q-4-22 4-20 5 1 8 18m4 0c0-18 17-17 11-2" stroke="#d99a62" stroke-width="3.2" fill="none" stroke-linecap="round" />
+<path d="M75 47c6 7 33 7 39 0v5c-12 7-33 6-39 0z" fill="#f6c789" />
+<path d="m82 54 1 11m10-11v14m10-14-1 13m-21-10 26 1m-25 4 24 1" fill="none" stroke="#b98561" stroke-width="1.4" />
+<path d="M9 53h14m-9 6h7" fill="none" stroke="#94bbc1" stroke-width="2.7" stroke-linecap="round" />
+</svg>

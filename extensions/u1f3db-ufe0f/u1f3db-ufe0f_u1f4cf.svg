@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Classical Building × Straight Ruler</title>
+<desc>A blue steel ruler doubles as the classical building’s measured architrave. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M13 109h103l7 10H6z" fill="#91aebb" />
+<path d="M20 100h91v10H20z" fill="#c0d6dc" />
+<path d="M21 52h86v50H21z" fill="#6c8794" />
+<path d="M17 45 64 13l47 32z" fill="#7898ac" />
+<path d="M24 43 64 19l40 24z" fill="#c1d9e5" />
+<path d="M30 42l34-19 35 19z" fill="#adc4d3" />
+<path d="M17 68h94" stroke="#d3e3e7" stroke-width="11" />
+<path d="M26 65h12v37H26zm22 0h12v37H48zm22 0h12v37H70zm22 0h12v37H92z" fill="#c0d4d8" />
+<path d="M31 72h2v26h-2zm22 0h2v26h-2zm22 0h2v26h-2zm22 0h2v26h-2z" fill="#a1bbc7" />
+<rect x="10" y="45" width="108" height="18" rx="2" fill="#85b4bf" stroke="#658b9f" stroke-width="2.5" />
+<path d="M12 60h104" stroke="#b7d8dc" stroke-width="2.8" />
+<path d="M20 46v8 M28 46v4.5 M36 46v8 M44 46v4.5 M52 46v8 M60 46v4.5 M68 46v8 M76 46v4.5 M84 46v8 M92 46v4.5 M100 46v8 M108 46v4.5" stroke="#527886" stroke-width="1.7" stroke-linecap="round" />
+</svg>

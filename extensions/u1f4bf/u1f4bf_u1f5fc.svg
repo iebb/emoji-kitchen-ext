@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Optical Disk × Tokyo Tower</title>
+<desc>Tokyo Tower’s red feet slot into a rotating optical disc while the laser traces the data ring. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<ellipse cx="64" cy="96" rx="57" ry="24" fill="#6694a4" />
+<ellipse cx="64" cy="92" rx="56" ry="24" fill="#9dd0d6" />
+<path d="m64 92 43-17c7 4 12 9 13 14l-56 3zm0 0-44 16c5 3 13 6 23 6zm0 0-9-23c12 0 23 0 32 3z" fill="#c9e3d3" />
+<path d="m64 92 54 7c-4 7-17 12-29 14zm0 0-52-10c3-5 10-8 18-10z" fill="#e4cfd3" />
+<ellipse cx="64" cy="91" rx="14.5" ry="7" fill="#6eabbb" />
+<ellipse cx="64" cy="91" rx="7.5" ry="3.4" fill="#f8faf1" />
+<path d="M58 19h12l8 48 24 27H87L72 77H56L41 94H26l24-27z" fill="#d85646" />
+<path d="M63 10v13m-9 38 22 9m-21-2 16-14m-21 17-14 13m43-12 13 11" stroke="#de604a" stroke-width="3.1" fill="none" stroke-linecap="round" />
+<path d="M58 27h13v10H58zm-6 20h23v9H52zm-5 15h35v6H47z" fill="#f6c0ae" />
+<path d="M96 77 84 89m18-13 4-8" stroke="#ee8256" stroke-width="2.1" fill="none" stroke-linecap="round" />
+</svg>

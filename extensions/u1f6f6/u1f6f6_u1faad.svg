@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Canoe × Folding Hand Fan</title>
+<desc>A red folding fan opens into the canoe’s broad wind-catching sail. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M6 96c24-11 44 9 67 3 14-4 31-8 47-2-11 14-28 16-47 18-32 3-54-12-67-19z" fill="#90c9ce" />
+<path d="M12 83c21 11 68 13 102-4 1 11-17 24-34 30-22 3-42 1-55-7-5-4-9-10-13-19z" fill="#a55d3c" />
+<path d="M16 86c20 8 67 12 95-5-8 12-24 19-43 20-21 2-40-4-52-15z" fill="#ce8a50" />
+<path d="M64 93V39" fill="none" stroke="#995636" stroke-width="4" stroke-linecap="round" />
+<path d="M17 59c8-23 25-40 49-43 22-3 41 9 49 20L64 84z" fill="#e34f40" />
+<path d="M17 59c8-23 25-40 49-43 22-3 41 9 49 20L64 84z" fill="#e84e47" />
+<path d="m25 43 39 41-22-54 22 54-2-68 2 68 21-65-21 65 38-57-38 57" fill="none" stroke="#b7393f" stroke-width="2.8" stroke-linejoin="round" />
+<path d="M27 41c15-14 39-26 64-18m-68 25 2-3" stroke="#fa8d70" stroke-width="2.8" stroke-linecap="round" fill="none" />
+<path d="M64 84 17 59m47 25 51-48m-51 48L62 18m2 66L42 30m22 54 20-60" fill="none" stroke="#f6be7e" stroke-width="1.7" stroke-linecap="round" />
+<ellipse cx="64" cy="84" rx="5" ry="4" fill="#ba7650" />
+<path d="M32 92c8 4 21 6 35 5" stroke="#f3c187" stroke-width="2.3" fill="none" stroke-linecap="round" />
+</svg>

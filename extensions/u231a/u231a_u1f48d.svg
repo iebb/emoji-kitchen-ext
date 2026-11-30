@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Watch × Ring</title>
+<desc>A faceted engagement ring houses a watch dial inside its band. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M36 75c0-23 13-37 28-37 17 0 29 15 29 37 0 22-11 38-29 38-17 0-28-15-28-38zm12 0c0 16 6 26 16 26 11 0 17-10 17-26 0-15-6-26-17-26-9 0-16 11-16 26z" fill="#8aaab5" fill-rule="evenodd" />
+<path d="M44 48 56 26h17l13 22-22 8z" fill="#64b6d6" />
+<path d="M44 48l12-22 8 30zm42 0L73 26l-9 30z" fill="#9bdbef" />
+<path d="M56 26h17l-9 14z" fill="#ddf4f3" />
+<circle cx="64" cy="76" r="25" fill="#738f9a" />
+<circle cx="64" cy="76" r="21" fill="#fbf2dd" />
+<path d="M65 60v3m0 28v3m15-18h-3m-26 0h-3m17 0V66m-1 10 9 5" fill="none" stroke="#57798a" stroke-width="2.4" stroke-linecap="round" />
+<circle cx="64" cy="76" r="2.3" fill="#6d777d" />
+<path d="M84 71h9v8h-9z" fill="#7899a6" />
+<path d="M51 98q13 12 25 1" fill="none" stroke="#c3dce1" stroke-width="2.8" stroke-linecap="round" />
+<path d="m101 26 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#ffc66a" />
+</svg>

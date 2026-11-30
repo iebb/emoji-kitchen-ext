@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Taxi × Accordion</title>
+<desc>The yellow taxi’s center concertina stretches like an accordion as it turns. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M11 104h108" stroke="#bcceca" stroke-width="3" stroke-linecap="round" />
+<path d="M7 66 15 52l16-4 13-19h35l13 19 16 6 12 18v21H8z" fill="#e6a953" />
+<path d="M8 65l7-13 16-4 13-19h35l13 19 16 6 12 18v12H8z" fill="#f7ca63" />
+<path d="M45 35h29l11 14H35z" fill="#a8d0d9" stroke="#828f90" stroke-width="1.8" />
+<path d="M60 34v17" stroke="#8b9b9b" stroke-width="2.1" />
+<path d="M53 29v-6q10-6 19 0v6z" fill="#ecb759" />
+<path d="M35 57c18 5 40 7 57 2l1 28c-19 5-42 4-58 0z" fill="#db8960" />
+<path d="M38 61c17 7 35 7 51 1v19c-15 6-35 6-51 0z" fill="#f0bb82" />
+<path d="M44 62v25 M49 61v24 M54 60v23 M59 62v25 M64 61v24 M69 60v23 M74 62v25 M79 61v24 M84 60v23" stroke="#a77759" stroke-width="1.6" fill="none" />
+<path d="M14 65h12v4h-3v4H14zm8 8h9v5h-9m69-12h5v5h4v4h-9m9-11h9v5h-9" fill="#675850" />
+<path d="M111 76h9m-112 5h6" stroke="#f9e0a4" stroke-width="4" stroke-linecap="round" />
+<g fill="#555b64"><circle cx="29" cy="91" r="12" /><circle cx="99" cy="91" r="12" /></g>
+<g fill="#a9bcc3"><circle cx="29" cy="91" r="6" /><circle cx="99" cy="91" r="6" /></g>
+<path d="M22 32l-8 5m89 1 10 4m-3-7 6 2" stroke="#d5a673" stroke-width="2.6" fill="none" stroke-linecap="round" />
+</svg>

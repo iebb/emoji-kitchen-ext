@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Globe Showing Europe-Africa × Magnifying Glass Tilted Right</title>
+<desc>A handheld lens enlarges Europe and Africa while the globe beneath remains readable. Inspired by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<defs><clipPath id="whole"><circle cx="48" cy="71" r="40" /></clipPath><clipPath id="enlarge"><circle cx="80" cy="44" r="34" /></clipPath></defs>
+<circle cx="48" cy="71" r="43" fill="#3c92c7" />
+<circle cx="48" cy="71" r="40" fill="#5eb6db" />
+<g clip-path="url(#whole)" fill="#9acb7b"><path d="m32 34 7 4 10-1-1 13-8 10-11 3-3 10-8-5-5-15zm36 4c8 1 15 7 17 13l-2 7-10 4 7 8-8 11-5 2-2 12-8 8-7-4-2-12-8-3-8-11 8-11 15-4z" /><path d="m21 77 9 4 5 7-2 6 5 9-6 10-11-9-3-18zm57 14 7 3-4 10-6 4z" /></g>
+<path d="m62 68-12 18q-3 5 2 7 5 2 8-4l14-15z" fill="#638591" />
+<path d="m57 83-15 20" stroke="#3e5f6c" stroke-width="8" stroke-linecap="round" />
+<circle cx="80" cy="44" r="39" fill="#587782" />
+<circle cx="80" cy="44" r="34" fill="#92d0e5" />
+<g clip-path="url(#enlarge)" fill="#a8d391"><path d="M72 18l9 3 8-5 7 8 15-2 2 12-12 6 12 9-4 9-14-6-14 2-7-7-17-3 5-10-5-6zm12 38 11 3-3 8-7 7-5 13-10-9-2-13-9-6 2-9 14-1z" /><path d="m98 67 6-3 2 12-6 7-5-3z" /></g>
+<path d="M54 33c7-12 20-18 34-15m12 8 6 6" fill="none" stroke="#e7fbfd" stroke-width="3.1" stroke-linecap="round" />
+<circle cx="80" cy="44" r="34" fill="none" stroke="#a7c7c8" stroke-width="1.6" />
+</svg>
