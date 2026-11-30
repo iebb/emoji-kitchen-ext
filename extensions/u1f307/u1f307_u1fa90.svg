@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sunset × Ringed Planet</title>
+<desc>A ringed planet comes over a skyline-shaped horizon. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<circle cx="63" cy="63" r="54" fill="#b7899d" />
+<circle cx="63" cy="61" r="50" fill="#dfaa96" />
+<path d="M16 58h94l-4 24H20z" fill="#edbb86" />
+<circle cx="63" cy="54" r="28" fill="#edc078" />
+<path d="M37 48c13 7 39 8 53 2m-51 11c14 6 29 8 47 4" stroke="#d9a86c" stroke-width="3.1" fill="none" stroke-linecap="round" />
+<path d="M21 79c16-17 55-35 80-38 10-1 14 2 10 6-10 15-61 43-89 42q-9-1-1-10z" fill="none" stroke="#b4d4cc" stroke-width="5.1" />
+<path transform="translate(62 108) scale(0.88)" d="M-50 0v-14h9v-8h11v5h8v-19h11v15h7v-22h13v18h7v-8h11v15h8v-5h11v11h6V0z" fill="#827f9a" />
+<path d="M20 108q33 6 85 0" stroke="#e5b695" stroke-width="3.1" fill="none" stroke-linecap="round" />
+</svg>

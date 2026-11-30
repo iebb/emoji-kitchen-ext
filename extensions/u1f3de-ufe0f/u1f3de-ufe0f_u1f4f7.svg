@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">National Park × Camera</title>
+<desc>Forest pines and mountain peaks appear through a camera lens. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<defs><clipPath id="forest-lens"><circle cx="68" cy="67" r="36.5" /></clipPath></defs>
+<path d="M12 39h34l8-12h23l8 12h29v57q0 12-12 12H25q-13 0-13-11z" fill="#5e8291" />
+<path d="M16 40h30l9-11h21l9 11h25v30H16z" fill="#a5c0c0" />
+<circle cx="68" cy="69" r="41" fill="#688b99" />
+<circle cx="68" cy="67" r="36.5" fill="#bbdde0" />
+<g clip-path="url(#forest-lens)"><g transform="translate(29 13) scale(0.68)"><path d="M7 97l23-35 14 10 19-47 19 36 9-8 23 44z" fill="#789eac" /><path d="M7 97l23-35-4 22 13 13zM72 97l19-44 23 44z" fill="#8eb79c" /><path d="m63 25 19 36 9-8 7 16-8-2-7 8-11-8-11 7-8-7-9 5z" fill="#edf6f3" /><path d="m63 25 19 36 9-8 7 16-8-2-7 8-10-9z" fill="#c6e3e7" /></g><g transform="translate(54 78) scale(0.57)"><path d="M0 27V0" stroke="#aa815e" stroke-width="4.5" stroke-linecap="round" /><path d="m0-30-15 18h7L-21 4h8l-10 13h46L13 4h8L8-12h7z" fill="#81aa72" /><path d="M0-29-10-13h5L-18 4h6l-7 10H0z" fill="#a0bc82" /></g><g transform="translate(87 80) scale(0.49)"><path d="M0 27V0" stroke="#aa815e" stroke-width="4.5" stroke-linecap="round" /><path d="m0-30-15 18h7L-21 4h8l-10 13h46L13 4h8L8-12h7z" fill="#72a17a" /><path d="M0-29-10-13h5L-18 4h6l-7 10H0z" fill="#a0bc82" /></g><path d="M24 97q22-13 50-10l28-2v21H24z" fill="#76b5bd" /><path d="M48 103q12-8 31-9" stroke="#e1e9ca" stroke-width="2.5" fill="none" stroke-linecap="round" /></g>
+<path d="M39 53q13-19 30-19" stroke="#e9f5ec" stroke-width="2.8" fill="none" stroke-linecap="round" />
+<rect x="91" y="44" width="15" height="8" rx="2" fill="#e9cd8f" />
+</svg>

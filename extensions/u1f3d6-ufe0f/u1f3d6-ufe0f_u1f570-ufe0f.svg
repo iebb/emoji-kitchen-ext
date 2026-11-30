@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Beach with Umbrella × Mantelpiece Clock</title>
+<desc>Beach umbrella shadows run over a clock face as a sundial. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<ellipse cx="65" cy="101" rx="56" ry="17" fill="#82bdc9" />
+<path d="M17 104q44.8 17 76.16 5.44" fill="none" stroke="#cae7de" stroke-width="2.2" stroke-linecap="round" />
+<path d="M19 101q18-14 43-15 23 0 47 11-16 15-44 15-26 0-46-11z" fill="#ebbb79" />
+<path d="M46 92V72q0-21 19-21 18 0 18 21v23z" fill="#ab7a60" />
+<circle cx="66" cy="76" r="18" fill="#765e57" />
+<circle cx="66" cy="76" r="14.5" fill="#f5d69d" />
+<path d="M66 64v3m11 9h-3m-8 11v-3m-11-8h3m8 0 3-6m-3 6 8 4" stroke="#7f6e5d" stroke-width="1.9" fill="none" stroke-linecap="round" />
+<g transform="translate(65 45) scale(0.93)"><path d="M0 0v62" stroke="#ac7c65" stroke-width="4" stroke-linecap="round" /><path d="M-40 10c8-23 21-31 41-31 19 0 34 10 43 30-9-5-15-3-20 1-6-7-18-7-24 0-10-6-17-5-22 1-7-6-13-6-18-1z" fill="#7895be" /><path d="M0-21c-13 8-20 19-22 32 6-7 15-7 22-1 8-5 16-7 24 0-1-10-8-23-24-31z" fill="#e58479" /><path d="M0-21c0 10 0 21 0 31" stroke="#eab39e" stroke-width="2.3" /></g>
+<path d="M66 70v22" stroke="#9a836a" stroke-width="2.7" />
+<path d="M28 106q14 4 29 2m30-2 13-5" stroke="#f8d390" stroke-width="2.5" fill="none" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sun behind Cloud × Trumpet</title>
+<desc>Sun rays flow out of trumpet brass and turn into a round cloud. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M77.00 45.00l3.60 0.00M70.26 61.26l2.55 2.55M54.00 68.00l0.00 3.60M37.74 61.26l-2.55 2.55M31.00 45.00l-3.60 0.00M37.74 28.74l-2.55 -2.55M54.00 22.00l-0.00 -3.60M70.26 28.74l2.55 -2.55" stroke="#efb258" stroke-width="2.3" stroke-linecap="round" />
+<circle cx="54" cy="45" r="20" fill="#ffce69" />
+<g transform="translate(66 70) scale(1.03)"><path d="M-43 7q0-13 16-15c2-12 13-19 23-16 11-4 25 4 29 14 13-2 23 5 24 17 1 18-21 22-46 22-25 0-46-3-46-22z" fill="#adc5cc" /><path d="M-42 5q1-11 17-13c3-12 12-17 23-14 13-3 23 4 28 14 12-2 21 4 22 13-2 13-35 17-53 16-23 0-36-7-37-16z" fill="#d8e9eb" /></g>
+<path d="M20 90c16-11 25-22 36-33l12-9 8 6c-16 22-29 34-40 42l-12 10z" fill="#d99e5c" />
+<path d="M23 89c12-7 22-19 33-32l13-9 5 4c-15 20-29 34-39 42l-11 8z" fill="#edbf72" />
+<path d="M24 88 13 81c-10-2-10 4-8 11 2 7 6 17 12 17l10-8z" fill="#edbb72" />
+<ellipse cx="12" cy="95" rx="4.5" ry="9.4" transform="rotate(-21 12 95)" fill="#9c7756" />
+<path d="m44 73-8-7m16-2-7-7m12 1-6-7m19 3 9-4m-9 10 13-2" stroke="#be8b57" stroke-width="2.5" stroke-linecap="round" />
+</svg>

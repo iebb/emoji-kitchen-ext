@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Stadium × Megaphone</title>
+<desc>The megaphone's broad opening is a crowd-filled stadium. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M63 79q5 11 13 14l13-6-3-16z" fill="#72919e" />
+<path d="M87 57l29 11q8 5 4 10l-30 7-27-4z" fill="#b96762" />
+<path d="M78 49l37 15q8 2 7 9l-36 8-32-7z" fill="#e1826e" />
+<path d="M18 44c11-13 38-16 59-7 16 7 19 22 10 35-8 13-20 26-45 24-20-1-35-12-34-30 1-8 1-16 10-22z" fill="#678b99" />
+<ellipse cx="49" cy="63" rx="38" ry="28" fill="#f2b8a2" transform="rotate(-12 49 63)" />
+<ellipse cx="49" cy="61" rx="32" ry="23" fill="#cd7768" transform="rotate(-12 49 61)" />
+<ellipse cx="50" cy="65" rx="23" ry="14" fill="#86b781" />
+<path d="M41 60h18v10H41zm9 0v9" stroke="#f0f0cb" stroke-width="1.7" fill="none" />
+<path d="m27 54 5-4m5-2 5-2m6-1 6 0m5 0 6 2m-37 25 5 4m5 1 5 2m20-1 5-2" stroke="#efad8a" stroke-width="2.5" stroke-linecap="round" />
+<path d="M14 31l-7-8m15 6-4-10m70 74 8 6" stroke="#ebad73" stroke-width="2.5" stroke-linecap="round" />
+</svg>

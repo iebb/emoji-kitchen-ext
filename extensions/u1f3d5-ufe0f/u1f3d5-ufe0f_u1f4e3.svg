@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Camping × Megaphone</title>
+<desc>A megaphone cone becomes a tapered orange camping shelter. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<ellipse cx="65" cy="101" rx="53" ry="16" fill="#9cb589" />
+<path d="M43 93 66 42l37 28 19 22-30 13z" fill="#bf8a65" />
+<path d="M35 92 65 41l39 30 13 21-60 15z" fill="#efb875" />
+<path d="M48 89 67 51l20 29-16 22z" fill="#d49867" />
+<path d="M31 93c-11-1-16-11-12-24 5-17 16-30 26-28 9 2 12 12 9 27s-11 25-23 25z" fill="#c2816b" />
+<ellipse cx="36" cy="67" rx="15" ry="22" transform="rotate(18 36 67)" fill="#eda884" />
+<ellipse cx="36" cy="67" rx="10" ry="16" transform="rotate(18 36 67)" fill="#728d91" />
+<path d="m16 43-6-8m10 5-6-11m73 70 14-4" stroke="#ddaf79" stroke-width="2.7" stroke-linecap="round" />
+</svg>

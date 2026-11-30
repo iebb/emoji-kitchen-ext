@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Snowman Without Snow × Bicycle</title>
+<desc>A snowman's lower snowballs serve as front and rear bicycle wheels. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M11 110h107" stroke="#b4cfd1" stroke-width="3" stroke-linecap="round" />
+<g fill="#e2efec" stroke="#91b5c3" stroke-width="3.2"><circle cx="38" cy="85" r="22" /><circle cx="91" cy="85" r="22" /></g>
+<path d="M38 66v38M19 85h38m-33-14 29 29m-29 0 29-29m38-5v38m-18-19h36m-32-14 28 28m-28 0 28-28" stroke="#b5cdd3" stroke-width="1.5" />
+<path d="m38 85 13-29 14 29H38l38-30H51m14 30 11-30 15 30m-15-30 8-17h12" fill="none" stroke="#709fb0" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(62 41) scale(0.48)"><circle cy="21" r="27" fill="#a1c5cc" /><circle cy="19" r="24.6" fill="#e9f3ec" /><circle cy="-11" r="17.8" fill="#b4ced1" /><circle cy="-12" r="16.3" fill="#f0f4eb" /><path d="M-15-27h31v5h-31zm5-18h20v18h-20z" fill="#5e7280" /><path d="M-10-32h20v5h-20z" fill="#de9a79" /><circle cx="-5" cy="-13" r="2.1" fill="#627681" /><circle cx="5" cy="-13" r="2.1" fill="#627681" /><path d="M-16-1q16 7 33 0v6q-13 7-33 0z" fill="#cb8878" /><path d="m0-11 13 5-13 4z" fill="#eda65f" /><circle cy="18" r="2.5" fill="#8da6aa" /><circle cy="27" r="2.5" fill="#8da6aa" /></g>
+<path d="M49 51h10m27-14h12m-39 54h12" stroke="#647d91" stroke-width="2.7" stroke-linecap="round" />
+<path d="m17 57-7-3m8 10-8-1m98-12 6 4" stroke="#b8ced0" stroke-width="2.5" stroke-linecap="round" />
+</svg>

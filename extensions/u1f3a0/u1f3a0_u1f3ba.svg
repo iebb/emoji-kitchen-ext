@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Carousel Horse × Trumpet</title>
+<desc>The ride's pole moves through a long brass trumpet tube. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M15 112c12-12 88-13 99 0 2 6-96 8-99 0z" fill="#b98f8c" />
+<path d="M64 101V34q0-11 10-15l20-8 4 8-20 8q-5 3-5 10v64z" fill="#d49b55" />
+<path d="M68 97V36q0-10 8-13l20-8" stroke="#ffcf70" stroke-width="3.7" fill="none" stroke-linecap="round" />
+<path d="M96 12l9-6 9 7-8 13-10-7z" fill="#eab362" />
+<ellipse cx="109" cy="12" rx="4.5" ry="6" fill="#a77952" transform="rotate(-42 109 12)" />
+<g transform="translate(35 37) scale(1.0)"><path d="M19 12l-8 8-8 2q-4 6 1 9l13 3 6-5 1 10-7 6-9 1-2 7 12 1 9-8 8-1 6-5 7 5-3 8h8l4-11-5-9 5-6 9 2 3-4-11-4-8 3-14-4-6-10z" fill="#f0e9df" stroke="#a9a4aa" stroke-width="1.8" /><path d="M21 11c6-5 12 0 15 8l8 8-10 1-10-6zM44 26l-7 12-14-3 1-10z" fill="#b371bc" /><path d="M25 27l15 2-4 7-12-2z" fill="#74bbca" /><circle cx="18" cy="22" r="2.2" fill="#765e6d" /><path d="M5 29q8 4 12-3" stroke="#d584a4" stroke-width="1.7" fill="none" stroke-linecap="round" /></g>
+<path d="M38 75q-10 7-16 5m83-43 9-3" fill="none" stroke="#e4b874" stroke-width="2.6" stroke-linecap="round" />
+<path d="M58 104h24v7H58z" fill="#d4a971" />
+</svg>

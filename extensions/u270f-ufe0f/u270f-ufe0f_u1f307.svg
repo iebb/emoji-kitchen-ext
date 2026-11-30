@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pencil × Sunset</title>
+<desc>Graphite lines finish the blocky sunset sky. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M12 94V26q0-11 13-11h72q15 0 15 14v66q0 9-11 9H22q-10 0-10-10z" fill="#b78c9b" />
+<path d="M16 90V27q0-8 9-8h72q11 0 11 11v61q0 7-8 7H23q-7 0-7-8z" fill="#e9ac88" />
+<path d="M16 46h92v29H16z" fill="#f4c182" />
+<path d="M16 66h92v25H16z" fill="#e3a07c" />
+<circle cx="61" cy="57" r="15" fill="#fbe291" />
+<path transform="translate(62 96) scale(0.9)" d="M-50 0v-14h9v-8h11v5h8v-19h11v15h7v-22h13v18h7v-8h11v15h8v-5h11v11h6V0z" fill="#927d91" />
+<path d="M22 88h80m-74-8h44" stroke="#bc887e" stroke-width="1.7" fill="none" />
+<g transform="translate(89 86) rotate(-37) scale(0.72)"><path d="M-34-7h69V7h-69z" fill="#e5ab60" /><path d="M-34-7h69v6h-69z" fill="#f6cd77" /><path d="M-51 0l17-7V7z" fill="#f2d6a3" /><path d="m-51 0 7-3v6z" fill="#5f6474" /><path d="M33-7h7V7h-7z" fill="#8fb8c5" /><path d="M40-7h8q5 0 5 7t-5 7h-8z" fill="#e69080" /></g>
+<path d="m94 18 12-7m1 9 11-5" stroke="#e3b177" stroke-width="2.6" stroke-linecap="round" />
+</svg>

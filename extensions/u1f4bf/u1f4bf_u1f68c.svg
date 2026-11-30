@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Optical Disk × Bus</title>
+<desc>The flat bus rolls on two large iridescent optical discs. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M8 93V53q1-17 18-17h81q13 2 14 14v41z" fill="#b8936c" />
+<path d="M9 83V54q1-17 18-17h80q11 2 14 13v33z" fill="#efb97d" />
+<path d="M17 51h92l6 23H17z" fill="#85b8c9" stroke="#7297a4" stroke-width="2" />
+<path d="M37 51v25m25-25v24m25-24v26" stroke="#ddc59f" stroke-width="2.8" />
+<path d="M15 82h89m10 5h5" stroke="#f7d294" stroke-width="3.4" stroke-linecap="round" />
+<g transform="translate(33 94) scale(1.125)"><circle r="16" fill="#75a3af" /><circle r="14.4" fill="#a8d1d7" /><path d="M0 0l-13-6 4-5zm0 0l12-8 2 5zm0 0 9 11-5 2zm0 0-9 11-4-3z" fill="#e4d8d1" /><circle r="4.4" fill="#739ba5" /><circle r="2.5" fill="#f3f4e8" /></g>
+<g transform="translate(97 94) scale(1.125)"><circle r="16" fill="#75a3af" /><circle r="14.4" fill="#a8d1d7" /><path d="M0 0l-13-6 4-5zm0 0l12-8 2 5zm0 0 9 11-5 2zm0 0-9 11-4-3z" fill="#e4d8d1" /><circle r="4.4" fill="#739ba5" /><circle r="2.5" fill="#f3f4e8" /></g>
+<path d="m20 40-5-7m97 1 4-8m-1 11 7-3" stroke="#c99970" stroke-width="2.5" stroke-linecap="round" />
+</svg>

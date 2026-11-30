@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Milky Way × Optical Disk</title>
+<desc>The optical disc's data rings form the milky way's spiral. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<g transform="translate(64 65) scale(3.4375)"><circle r="16" fill="#75a3af" /><circle r="14.4" fill="#a8d1d7" /><path d="M0 0l-13-6 4-5zm0 0l12-8 2 5zm0 0 9 11-5 2zm0 0-9 11-4-3z" fill="#e4d8d1" /><circle r="4.4" fill="#739ba5" /><circle r="2.5" fill="#f3f4e8" /></g>
+<circle cx="64" cy="65" r="44" fill="#718bac" />
+<path d="M29 79C48 99 93 79 98 55c4-18-14-28-33-20-16 7-18 16-10 22 6 5 19 0 19-5" fill="none" stroke="#bb9bd0" stroke-width="11" stroke-linecap="round" />
+<path d="M27 79c16 18 49 9 63-7 11-14 11-32-4-35-9-2-27 3-28 12" fill="none" stroke="#e1b9dc" stroke-width="3.7" stroke-linecap="round" />
+<circle cx="64" cy="65" r="6.8" fill="#709ca9" />
+<circle cx="64" cy="65" r="4" fill="#f6f4e6" />
+<path d="M40 61q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5z" fill="#f8ca76" />
+<path d="M88 49q1 3 4 4q-3 1 -4 4q-1 -3 -4 -4q3 -1 4 -4z" fill="#f8ca76" />
+<path d="M55 84q1 2 3 3q-2 1 -3 3q-1 -2 -3 -3q2 -1 3 -3z" fill="#f8ca76" />
+<circle cx="73" cy="31" r="2" fill="#ffe0a5" />
+</svg>

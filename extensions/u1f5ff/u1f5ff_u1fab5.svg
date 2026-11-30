@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Moai × Wood</title>
+<desc>A moai face is half carved from an orange timber. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M12 105q18-13 81-7 18 1 23 6-5 9-52 11-39 0-52-10z" fill="#a5b396" />
+<path d="M22 102 16 34h83l7 64q-25 17-84 4z" fill="#9e735a" />
+<path d="M22 98 16 33h81l7 61q-29 16-82 4z" fill="#bc8d64" />
+<ellipse cx="57" cy="34" rx="41" ry="12" fill="#e0ae77" />
+<path d="M24 34c12-11 52-11 65-1-15 8-45 8-52 4 3-6 21-6 33-3" fill="none" stroke="#b6805f" stroke-width="2.1" stroke-linecap="round" />
+<path d="M30 52q5 21 2 40m9-37 4 25m42-32 7 42" stroke="#a97a5e" stroke-width="2.2" stroke-linecap="round" />
+<g transform="translate(73 71) scale(0.88)"><path d="M-21 37v-22l6-8 2-27 16-15 12 10 2 19 9 10-5 7v26z" fill="#ac7f62" /><path d="M-14 36V12l5-7 2-26 12-12 10 8-3 18-7 12-13 1 4 13-2 17z" fill="#cb996e" /><path d="m8-9 7 4 7 10-12 4-7-3z" fill="#cb996e" /><path d="M-9-11q8-4 15 0M0 17h13m-16 7 13 0" stroke="#718685" stroke-width="2.2" stroke-linecap="round" fill="none" /></g>
+<path d="m19 51-7 4m12 4-7 6m95-24 8-5m-6 13 6-1" stroke="#dcac7a" stroke-width="2.5" stroke-linecap="round" />
+</svg>

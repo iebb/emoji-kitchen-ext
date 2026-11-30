@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Circus Tent × Trumpet</title>
+<desc>A trumpet bell opens as the entrance of a striped circus tent. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<g transform="translate(4 1) scale(0.95)"><path d="M23 54h84v54c-15 10-71 11-84 0z" fill="#d99478" /><path d="M35 53h14v60H35zm46 0h13v61H81z" fill="#f3cf9e" /><path d="M9 55 57 15q7-6 13 1l48 38c-27 14-83 14-109 1z" fill="#b86462" /><path d="M12 51 57 15q7-5 13 0l46 36c-25 13-82 13-104 0z" fill="#df7d69" /><path d="m57 15-31 41 17 3 19-45zm13 0 33 41-17 3-21-45z" fill="#f8d7a4" /><path d="M61 16l14-4-1 7-12 3z" fill="#f6ba72" /></g>
+<path d="M45 109V82q7-19 23-19h36l5 16c-6 15-19 24-41 25z" fill="#c68d50" />
+<path d="M48 103V82q8-18 22-16h31l5 13c-6 13-17 21-37 23z" fill="#edb76a" />
+<ellipse cx="53" cy="87" rx="13" ry="17" fill="#f7c978" />
+<ellipse cx="52" cy="87" rx="9" ry="12.7" fill="#a1735c" />
+<path d="M78 66v-9m8 9v-11m8 11V54" stroke="#a47152" stroke-width="2.5" stroke-linecap="round" />
+<path d="m40 71-8-7m4 15-12-3m91 8 6 4" stroke="#e5ba77" stroke-width="2.6" stroke-linecap="round" />
+</svg>

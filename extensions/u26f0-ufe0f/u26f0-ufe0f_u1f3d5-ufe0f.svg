@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Mountain × Camping</title>
+<desc>A canvas tent unfolds from the mountain's face at the trail foot. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M9 107 28 75l11-6 19-38 26 23 12-7 24 59z" fill="#779b9b" />
+<path d="M10 106 28 75l-3 22 14 9zm64 0 22-59 24 59z" fill="#8db38e" />
+<path d="m58 32 25 22-15 1-8-8-10 5z" fill="#accac0" />
+<g transform="translate(15 37) scale(0.65)"><path d="M20 89 54 29l50 48 12 21-41 14z" fill="#bf8a58" /><path d="M17 90 54 29l25 78z" fill="#efb666" /><path d="m54 29 12 9 39 60-26 9z" fill="#e5a466" /><path d="M50 48 30 91l36 11z" fill="#a26e50" /><path d="M13 91q26 17 64 17l36-11" stroke="#f6cb87" stroke-width="2.6" fill="none" stroke-linecap="round" /></g>
+<g transform="translate(112 95) scale(0.38)"><path d="M0 27V0" stroke="#aa815e" stroke-width="4.5" stroke-linecap="round" /><path d="m0-30-15 18h7L-21 4h8l-10 13h46L13 4h8L8-12h7z" fill="#7da683" /><path d="M0-29-10-13h5L-18 4h6l-7 10H0z" fill="#a0bc82" /></g>
+<path d="M55 110q12-6 19-3 9 4 21 2" stroke="#d5c7a4" stroke-width="2.6" fill="none" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Camping × Camera</title>
+<desc>A campsite's camera lens doubles as its round tent opening. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M10 99c19-16 91-18 110 0 10 9-18 18-55 18-31 0-64-7-55-18z" fill="#9bb58a" />
+<g transform="translate(100 66) scale(0.67)"><path d="M0 27V0" stroke="#aa815e" stroke-width="4.5" stroke-linecap="round" /><path d="m0-30-15 18h7L-21 4h8l-10 13h46L13 4h8L8-12h7z" fill="#81aa72" /><path d="M0-29-10-13h5L-18 4h6l-7 10H0z" fill="#a0bc82" /></g>
+<g transform="translate(0 0) scale(1)"><path d="M20 89 54 29l50 48 12 21-41 14z" fill="#bf8a58" /><path d="M17 90 54 29l25 78z" fill="#efb666" /><path d="m54 29 12 9 39 60-26 9z" fill="#e5a466" /><path d="M50 48 30 91l36 11z" fill="#ad795b" /><path d="M13 91q26 17 64 17l36-11" stroke="#f6cb87" stroke-width="2.6" fill="none" stroke-linecap="round" /></g>
+<path d="M31 84q5-21 24-17l8-9h15l8 9h13v32H31z" fill="#967c6e" />
+<circle cx="61" cy="83" r="19.2" fill="#7197a4" />
+<circle cx="61" cy="83" r="15" fill="#98bdc1" />
+<circle cx="61" cy="83" r="10" fill="#5f8fa8" />
+<path d="M54 81q3-7 9-7M93 75h7" stroke="#c5e2dc" stroke-width="2.4" stroke-linecap="round" fill="none" />
+<path d="m34 53-7-6m2 12-10-5m88 35 8-4" stroke="#e0ba7d" stroke-width="2.5" stroke-linecap="round" />
+</svg>

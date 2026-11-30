@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Snowman Without Snow × Motorway</title>
+<desc>The lower snowball melts into an arcing motorway. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M11 110C37 87 88 113 110 93c10-10 2-20-20-25" fill="none" stroke="#8399a3" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M11 110C37 87 88 113 110 93c10-10 2-20-20-25" fill="none" stroke="#f7ebce" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5" />
+<path d="M37 90c-5-19 9-34 27-34 22 0 36 13 34 28-4 11-45 15-61 6z" fill="#dcebe7" />
+<path d="M36 90q24 16 71-2" fill="none" stroke="#b5d1d4" stroke-width="3" />
+<g transform="translate(54 54) scale(0.71)"><circle cy="21" r="27" fill="#a1c5cc" /><circle cy="19" r="24.6" fill="#e9f3ec" /><circle cy="-11" r="17.8" fill="#b4ced1" /><circle cy="-12" r="16.3" fill="#f0f4eb" /><path d="M-15-27h31v5h-31zm5-18h20v18h-20z" fill="#5e7280" /><path d="M-10-32h20v5h-20z" fill="#de9a79" /><circle cx="-5" cy="-13" r="2.1" fill="#627681" /><circle cx="5" cy="-13" r="2.1" fill="#627681" /><path d="M-16-1q16 7 33 0v6q-13 7-33 0z" fill="#cb8878" /><path d="m0-11 13 5-13 4z" fill="#eda65f" /><circle cy="18" r="2.5" fill="#8da6aa" /><circle cy="27" r="2.5" fill="#8da6aa" /></g>
+<path d="M57 83c16 3 23 0 36-9" stroke="#eef4e7" stroke-width="2.9" fill="none" stroke-linecap="round" />
+<path d="m110 53 7-7m-6 12 7-3m-88 8-7-4" stroke="#b3cbcc" stroke-width="2.5" stroke-linecap="round" />
+</svg>

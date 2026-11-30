@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Snowman Without Snow × Desert Island</title>
+<desc>A snowman's melting base is the sandy island under a palm. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<ellipse cx="65" cy="97" rx="54" ry="17" fill="#82bdc9" />
+<path d="M19 100q43.2 17 73.44 5.44" fill="none" stroke="#cae7de" stroke-width="2.2" stroke-linecap="round" />
+<path d="M25 95q9-13 35-15 21-2 43 10-18 15-45 15-23 0-33-10z" fill="#e8bb78" />
+<g transform="translate(90 61) scale(0.67)"><path d="M3 43Q13 22 7 0" stroke="#a47150" stroke-width="6" fill="none" stroke-linecap="round" /><path d="M8 2C-6-12-24-6-27 7-14 2-6 4 8 2zm0 0C8-17 29-19 41-8 25-8 15-2 8 2zm0 0C-4-11-4-24 9-29c5 12 3 21-1 31zm0 0C-2-5-19 6-17 17-4 11 1 7 8 2zm0 0C20-8 35-1 38 15 28 10 17 3 8 2z" fill="#6f9a5e" /><path d="M8 6Q3 2 5 0m7 8 3-6" stroke="#e7b776" stroke-width="2.5" fill="none" stroke-linecap="round" /></g>
+<g transform="translate(46 59) scale(0.76)"><circle cy="21" r="27" fill="#a1c5cc" /><circle cy="19" r="24.6" fill="#e9f3ec" /><circle cy="-11" r="17.8" fill="#b4ced1" /><circle cy="-12" r="16.3" fill="#f0f4eb" /><path d="M-15-27h31v5h-31zm5-18h20v18h-20z" fill="#5e7280" /><path d="M-10-32h20v5h-20z" fill="#de9a79" /><circle cx="-5" cy="-13" r="2.1" fill="#627681" /><circle cx="5" cy="-13" r="2.1" fill="#627681" /><path d="M-16-1q16 7 33 0v6q-13 7-33 0z" fill="#cb8878" /><path d="m0-11 13 5-13 4z" fill="#eda65f" /><circle cy="18" r="2.5" fill="#8da6aa" /><circle cy="27" r="2.5" fill="#8da6aa" /></g>
+<path d="M29 92c8-8 28-10 41-5 1 5-12 9-23 10-6 0-14-1-18-5z" fill="#cfe5e4" />
+<path d="M45 95l5 4m9-7 6 2m-25-5 6-2" stroke="#f2f5e8" stroke-width="2.5" stroke-linecap="round" />
+</svg>

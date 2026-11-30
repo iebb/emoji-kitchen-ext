@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Tractor × Broom</title>
+<desc>A rotating broom is mounted on the green tractor's front. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M10 111h108" stroke="#b4c5bd" stroke-width="3" stroke-linecap="round" />
+<g transform="translate(0 -3) scale(0.93)"><path d="M9 97c2-13 11-18 32-19l8-28h32l11 44-2 13H9z" fill="#5c946e" /><path d="M10 96c4-11 12-15 30-16l9-29h32l11 42z" fill="#86b775" /><path d="M44 50h42v-7H44z" fill="#54956d" /><path d="M52 56h24l8 20H46z" fill="#a9d4d4" stroke="#7ea59c" stroke-width="2" /><path d="M65 56v20m-42 1V62q0-6 8-6" stroke="#7f9da1" stroke-width="2.4" fill="none" stroke-linecap="round" /><circle cx="27" cy="103" r="11" fill="#596c74" /><circle cx="27" cy="103" r="5.06" fill="#e8b775" /><circle cx="67" cy="102" r="17" fill="#596c74" /><circle cx="67" cy="102" r="7.82" fill="#e8b775" /></g>
+<path d="M75 69h35v10H75z" fill="#8c9c87" />
+<path d="M103 53v29" stroke="#658a7e" stroke-width="5.5" stroke-linecap="round" />
+<path d="M92 77c-5 5-9 14-7 20 8 7 27 7 35-2 1-7-5-16-9-18z" fill="#d2a26f" />
+<path d="M91 85l-7 12m14-14-5 18m10-18v18m8-18 4 17" stroke="#f0c681" stroke-width="2.3" stroke-linecap="round" />
+<path d="m95 111 6 2m7-3 9-4m-33 3 6 2" stroke="#dbb97f" stroke-width="2.6" stroke-linecap="round" />
+</svg>

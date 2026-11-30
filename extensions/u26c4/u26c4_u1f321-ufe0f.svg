@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Snowman Without Snow × Thermometer</title>
+<desc>A snowman uses a red thermometer as its weather-testing nose. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<ellipse cx="63" cy="112" rx="49" ry="6" fill="#b7d3d4" />
+<g transform="translate(51 69) scale(1.0)"><circle cy="21" r="27" fill="#a1c5cc" /><circle cy="19" r="24.6" fill="#e9f3ec" /><circle cy="-11" r="17.8" fill="#b4ced1" /><circle cy="-12" r="16.3" fill="#f0f4eb" /><path d="M-15-27h31v5h-31zm5-18h20v18h-20z" fill="#5e7280" /><path d="M-10-32h20v5h-20z" fill="#de9a79" /><circle cx="-5" cy="-13" r="2.1" fill="#627681" /><circle cx="5" cy="-13" r="2.1" fill="#627681" /><path d="M-16-1q16 7 33 0v6q-13 7-33 0z" fill="#cb8878" /><circle cy="18" r="2.5" fill="#8da6aa" /><circle cy="27" r="2.5" fill="#8da6aa" /></g>
+<g transform="translate(85 64) scale(0.68) rotate(-87)"><path d="M-11-40q0-10 11-10t11 10v54q10 10 10 20c0 13-10 20-21 20-12 0-21-7-21-20 0-9 4-15 10-20z" fill="#7fb0bb" /><path d="M-6-40q0-5 6-5t6 5v58q9 8 9 16c0 9-7 14-15 14-9 0-15-5-15-14 0-7 3-12 9-16z" fill="#d9eee9" /><path d="M-2-25h5v48c8 5 9 13 4 19-6 6-17 1-17-7 0-5 3-9 8-11z" fill="#de806f" /><path d="M4-30h6m-6 10h6m-6 10h6m-6 10h6" stroke="#77929e" stroke-width="1.8" /></g>
+<path d="M39 69q11 5 23 1" stroke="#ca927e" stroke-width="2.1" fill="none" stroke-linecap="round" />
+<path d="M103 39l8-7m-1 13 9-5m-91-7-8-4" stroke="#bcd5d2" stroke-width="2.5" stroke-linecap="round" />
+</svg>

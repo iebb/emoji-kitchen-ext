@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Castle × Flute</title>
+<desc>Hollow flutes rise as the castle's flagstaff towers. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<g transform="translate(0 -1) scale(0.99)"><path d="M9 110h111v8H9z" fill="#83919a" /><path d="M15 53h22v62H15zm77 0h22v62H92z" fill="#acaa9e" /><path d="M10 56l16-27 17 27zm76 0 17-27 17 27z" fill="#b65347" /><path d="M38 42 64 15l27 27z" fill="#a94b43" /><path d="M39 40h50v74H39z" fill="#bdaca0" /><path d="M21 67h8v13h-8zm78 0h8v13h-8z" fill="#767a78" /><path d="M24 30l11-3v7l-11 2m77-6 11-3v7l-11 2" fill="#e97b60" /></g>
+<path d="M39 75h49v32H39zm11-9h29v14H50z" fill="#b69f8f" />
+<path d="M50 109V83q14-19 28 0v26z" fill="#7f6c61" />
+<path d="M18 45h19v65H18zm75 0h19v65H93z" fill="#d19b59" />
+<path d="M19 45h17v62H19zm75 0h17v63H94z" fill="#f0c57b" />
+<ellipse cx="27" cy="45" rx="10" ry="5.1" fill="#9a7956" />
+<ellipse cx="102" cy="45" rx="10" ry="5.1" fill="#9a7956" />
+<g fill="#806541"><circle cx="27" cy="62" r="2.6" /><circle cx="27" cy="75" r="2.6" /><circle cx="27" cy="88" r="2.6" /><circle cx="102" cy="62" r="2.6" /><circle cx="102" cy="75" r="2.6" /><circle cx="102" cy="88" r="2.6" /></g>
+<path d="M20 53h15m-15 43h15m59-43h15m-15 43h15" stroke="#ba8b55" stroke-width="2.5" />
+</svg>

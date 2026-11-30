@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hourglass Not Done × Tokyo Tower</title>
+<desc>Sand fills the narrowing red lattice of a tokyo tower timer. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M23 17h82c1 20-6 34-23 48 18 14 25 27 23 48H23c-1-22 7-36 24-48-16-14-25-26-24-48z" fill="#80b4c0" />
+<path d="M29 19h70c2 18-5 33-23 46 19 15 25 29 24 44H29c1-18 9-33 24-44-17-13-25-28-24-46z" fill="#c1e8e7" />
+<path d="M31 32h66c-5 12-17 28-30 32-14-3-28-16-36-32z" fill="#ebbe77" />
+<path d="M32 105q11-11 24-10 7-9 15 0 13 0 25 10z" fill="#e4ae6a" />
+<g transform="translate(37 27) scale(0.45)"><path d="M57 20h12l8 38 29 39H91L72 72H54L36 97H20l31-40z" fill="#db5644" /><path d="M63 8v14m-8 42 21 2m-20 1 14-13m-24 21-11 13m46-13 11 13" stroke="#d95444" stroke-width="3" fill="none" stroke-linecap="round" /><path d="M57 28h14v8H57zm-4 15h21v9H53zm-4 13h32v6H49z" fill="#f5c6b0" /></g>
+<path d="M67 70v24" stroke="#e4ad64" stroke-width="2.5" stroke-dasharray="2 3" stroke-linecap="round" />
+<path d="M23 18v-8h82v8c0 5-82 5-82 0zm0 93h82v9c-7 5-76 5-82 0z" fill="#bb8865" />
+<path d="M33 24q0 14 8 22m52 46 4 9" stroke="#eff9eb" stroke-width="2.6" fill="none" stroke-linecap="round" />
+</svg>

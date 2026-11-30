@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Roller Coaster × Kick Scooter</title>
+<desc>Roller coaster cars hang from the curved blue scooter's frame. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M9 108C24 81 40 66 63 66s45 17 56 42" fill="none" stroke="#9cb9c3" stroke-width="5.2" stroke-linecap="round" />
+<path d="M19 98v17m14-35v35m16-44v44m14-47v47m16-42v42m17-33v33m15-23v23" stroke="#98b5c0" stroke-width="2.5" />
+<path d="M8 104c14-28 33-45 53-45 23-1 43 14 59 45" stroke="#d28376" stroke-width="5.3" fill="none" stroke-linecap="round" />
+<g transform="rotate(-13 63 54)"><circle cx="42" cy="56" r="9" fill="#5e7f96" /><circle cx="42" cy="56" r="4.14" fill="#c4d8d6" /><circle cx="85" cy="55" r="9" fill="#5e7f96" /><circle cx="85" cy="55" r="4.14" fill="#c4d8d6" /><path d="M42 49h43l-6-32m1-3h13m-14 0H69" stroke="#5f9ebf" stroke-width="4.6" fill="none" stroke-linecap="round" /><path d="M37 50h14l-3 8h-9zm41-2h14l-3 8H79z" fill="#db9c73" /></g>
+<path d="m13 79 8-7m73-10 11 5" stroke="#dca673" stroke-width="2.7" stroke-linecap="round" />
+</svg>

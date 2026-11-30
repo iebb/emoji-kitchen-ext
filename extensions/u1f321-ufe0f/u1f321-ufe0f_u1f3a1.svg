@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Thermometer × Ferris Wheel</title>
+<desc>Cabins turn around the red bulb of a giant thermometer. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M45 109 64 53l20 56z" fill="#a397c5" />
+<path d="M17 60a47 47 0 0 1 94 0c0 26-22 42-47 42S17 85 17 60z" fill="#78acb8" />
+<circle cx="64" cy="58" r="42" fill="#c7e4e5" />
+<g transform="translate(64 58) scale(0.91)"><circle r="39" fill="none" stroke="#8eb2bc" stroke-width="5.3" /><path d="M-36 0h72M0-36v72m-26-26 51 51m-51-51 51 51m-53-9 54-54" fill="none" stroke="#9ebcc4" stroke-width="2.3" /><circle r="8.1" fill="#a18ac4" /><circle r="3.6" fill="#d7bfdd" /></g>
+<path d="M25 50h12v8q-6 5-12 0z" fill="#f1c46d" stroke="#b77c77" stroke-width="1.15" />
+<path d="M90.5 49h13v8q-6.5 5-13 0z" fill="#f1c46d" stroke="#b77c77" stroke-width="1.15" />
+<path d="M42 29h12v8q-6 5-12 0z" fill="#e97e70" stroke="#b77c77" stroke-width="1.15" />
+<path d="M57 25q0-8 7-8t7 8v31c6 5 9 10 8 16-1 8-7 13-15 13-9 0-16-6-16-14 0-6 4-11 9-16z" fill="#f9f4dd" stroke="#86b0b9" stroke-width="2.1" />
+<path d="M61 36h6v26c6 4 8 7 7 11-1 6-5 9-10 9s-10-4-10-10c0-4 3-7 7-10z" fill="#e58274" />
+<path d="M65 34h8m-7 8h7m-7 9h7" stroke="#7f9ea8" stroke-width="1.8" />
+<path d="M33 110h63v6H33z" fill="#907daf" />
+</svg>

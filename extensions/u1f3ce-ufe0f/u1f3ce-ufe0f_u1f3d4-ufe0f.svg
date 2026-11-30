@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Racing Car × Snow-Capped Mountain</title>
+<desc>A red race car sweeps around an ice-ridgeline slope. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<g transform="translate(0 -7) scale(1.02)"><path d="M7 97l23-35 14 10 19-47 19 36 9-8 23 44z" fill="#789eac" /><path d="M7 97l23-35-4 22 13 13zM72 97l19-44 23 44z" fill="#8eb79c" /><path d="m63 25 19 36 9-8 7 16-8-2-7 8-11-8-11 7-8-7-9 5z" fill="#edf6f3" /><path d="m63 25 19 36 9-8 7 16-8-2-7 8-10-9z" fill="#c6e3e7" /></g>
+<path d="M15 111c28-20 71-21 98-7" stroke="#8ba3aa" stroke-width="11" fill="none" stroke-linecap="round" />
+<path d="M15 111c28-20 71-21 98-7" stroke="#e4eddb" stroke-width="2" stroke-dasharray="5 5" fill="none" stroke-linecap="round" />
+<path d="M20 84l12-11 15-2 14-13h23l10 13 20 8v18H21z" fill="#d07468" />
+<path d="M21 83l10-10 16-1 14-14h22l10 13 20 7v11H21z" fill="#e88470" />
+<path d="M63 63h19l8 10H51z" fill="#a9cfd2" />
+<circle cx="40" cy="95" r="11.3" fill="#55717e" />
+<circle cx="40" cy="95" r="5.20" fill="#abc5c9" />
+<circle cx="93" cy="94" r="11.5" fill="#55717e" />
+<circle cx="93" cy="94" r="5.29" fill="#abc5c9" />
+<path d="M9 61h13m-7 7h15m52-17 10-3" stroke="#b6d3d2" stroke-width="2.6" stroke-linecap="round" />
+</svg>

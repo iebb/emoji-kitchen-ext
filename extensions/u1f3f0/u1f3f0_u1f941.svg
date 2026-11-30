@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Castle × Drum</title>
+<desc>Castle curtain walls are a round red marching drum. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M13 88h102v28H13z" fill="#83a2aa" />
+<g transform="translate(0 -2) scale(0.99)"><path d="M9 110h111v8H9z" fill="#83919a" /><path d="M15 53h22v62H15zm77 0h22v62H92z" fill="#acaa9e" /><path d="M10 56l16-27 17 27zm76 0 17-27 17 27z" fill="#b65347" /><path d="M38 42 64 15l27 27z" fill="#a94b43" /><path d="M21 67h8v13h-8zm78 0h8v13h-8z" fill="#767a78" /><path d="M24 30l11-3v7l-11 2m77-6 11-3v7l-11 2" fill="#e97b60" /></g>
+<g transform="translate(64 87) rotate(0) scale(1.07)"><path d="M-34-22h68L27 26q-27 17-54 0z" fill="#de7564" /><ellipse cy="-21" rx="35" ry="10" fill="#94b8bc" /><ellipse cy="-22" rx="30.5" ry="7.2" fill="#f7e5bb" /><path d="M-32-18q31 13 64 0m-61 46q29 12 56-1" fill="none" stroke="#70a9ac" stroke-width="4" /><path d="m-27-15 5 41m10-37 3 41m14-41-1 42m14-44-3 41m13-45-5 42" stroke="#dfc1a0" stroke-width="2.2" /></g>
+<path d="M31 59V45h8v7h8v-9h9v9h8v-7h8v7h8v-8h8v13z" fill="#a59c94" />
+<path d="M51 65q13-10 26 0v12H51z" fill="#826b64" />
+<path d="M17 94h12m70 0h13m-85 16h66" stroke="#acbec2" stroke-width="2" />
+</svg>

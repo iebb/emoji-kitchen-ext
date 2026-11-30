@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Racing Car × Straight Ruler</title>
+<desc>The ruler measures the race from a flat slotted side panel. Informed by the pinned 2D Noto Emoji artwork, Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path d="M8 105h111" stroke="#c5d1cc" stroke-width="3.1" stroke-linecap="round" />
+<path d="M11 66c13-10 27-11 44-13l16-14h25l10 17 14 11v23H10z" fill="#bc675c" />
+<path d="M12 65c10-10 26-10 43-13l16-14h25l10 17 14 11v15H11z" fill="#e77e67" />
+<path d="M73 44h18l10 13H59z" fill="#a0c8cd" stroke="#789fa5" stroke-width="1.8" />
+<rect x="16" y="66" width="98" height="13" rx="2" fill="#a9c8cf" />
+<path d="M24 66v7M31 66v4M38 66v7M45 66v4M52 66v7M59 66v4M66 66v7M73 66v4M80 66v7M87 66v4M94 66v7M101 66v4M108 66v7" stroke="#6e929c" stroke-width="1.8" />
+<circle cx="30" cy="90" r="12.4" fill="#55717e" />
+<circle cx="30" cy="90" r="5.70" fill="#abc5c9" />
+<circle cx="100" cy="90" r="12.8" fill="#55717e" />
+<circle cx="100" cy="90" r="5.89" fill="#abc5c9" />
+<path d="M8 47h14m-11 7h19m76-21 9 4" stroke="#b2c4c6" stroke-width="2.7" stroke-linecap="round" />
+</svg>
