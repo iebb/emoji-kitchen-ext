@@ -1,31 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
 <!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
   <title>Pig × Robot Face</title>
-  <g transform="matrix(.92 0 0 .92 5 5)">
-    <path fill="#92adbf" d="M70.52 93.98c0 1.5.44 5.26.44 6.76s.94 4.5 5.02 4.93c6.31.65 7.86-2.64 8.59-6.48.99-5.21.41-11.4.41-11.4z"/>
-    <path fill="#c6d8e5" d="M119.79 19.65c1.78-.38 4.13.19 4.22-1.6.11-2.16-2.63-3.57-5.91-2.63-3.27.93-4.32 3.75-4.32 3.75s-3.71-1.73-6.95.84c-3.66 2.91-3.94 9.01-3.94 9.01l5.16 4.97s.13-5.76.94-7.88c1.03-2.72 2.82-2.25 2.82-2.25s-1.97 5.44.75 8.73c3.26 3.94 10.51 2.25 9.48-4.41-.61-3.96-4.41-6.38-4.41-6.38s.82-1.87 2.16-2.15m-2.72 11.17c-2.99.34-2.06-4.88-1.5-6.38 2.44 1.03 3.94 6.09 1.5 6.38"/>
-    <path fill="#c6d8e5" d="M45.97 24.86c18.19-7.4 54.05-9.08 66.17 10.28 12.25 19.57 3.8 32.1 2.39 35.62-2.02 5.05-3.8 11.54-4.22 14.92-.5 3.97-1.13 14.22-1.55 16.33s-4.08 5.21-7.88 4.93-6.9-2.67-7.18-4.93c-.28-2.25.84-7.88-1.83-9.85s-10.7-.7-15.49 1.83-27.4 14.32-52.65 3.24C-1.61 86.1 4.3 62.02 10.5 54.98s5.49-8.45 5.49-8.45-6.19 1.55-3.8-3.38 8.59-13.09 9.71-13.8c1.13-.7 4.79-1.83 6.76-.56s1.97 3.1 1.97 3.1 3.24-2.11 15.34-7.03"/>
-    <path fill="#c6d8e5" d="M20.77 93.84s.28 9.85.42 12.25.47 6.29.84 8.17c.42 2.11 2.12 3.32 5.49 3.52 4.65.28 6.9-1.69 7.32-3.38s.84-16.89.84-16.89zM47.1 98.2s-.04 4.93.14 9.85c.14 3.8.14 8.17.56 9.29.7 1.87 4.08 2.96 7.04 3.1 3.24.15 5.42-1.48 6.76-2.82.7-.7.7-4.22.84-9.29.08-2.96.28-11.68.28-11.68z"/>
-    <path fill="#83a0b9" d="M62.82 43.58c-.75-1.63-4.58 0-5.54 2.44-1.22 3.1 0 6.1 1.78 9.48 1.22 2.31 6.76 9.48 13.14 7.98 7.42-1.75 5.35-13.33 5.07-14.64s-1.17-3.06-2.72-2.82c-1.78.28-.93 3.24-.84 5.44.09 2.44.19 6.57-2.72 7.23-3.11.7-5.31-1.34-7.04-4.13-1.69-2.72-3.66-4.79-3.1-7.32.35-1.56 2.53-2.44 1.97-3.66m-38.01-3.1c-1.42-.55-3.1 1.6-4.69 2.91s-4.5 3-5.63 1.6c-1.17-1.47 2.52-5.32 4.69-9.01 1.88-3.19 3.64-6.85 6.1-7.04 3.66-.28.81-1.92-1.88-1.41-1.97.38-4.69 2.16-6.19 5.16S8.57 43.3 10.92 46.77c2.7 4 8.63 2.16 11.26 0s4.32-5.63 2.63-6.29"/>
-    <path fill="#9dc0d8" d="M63 38q30-10 46 11l3 21q-16 6-38 0-7-16-11-32"/>
-    <path fill="none" stroke="#658aa7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m89 35 4 30m-23-2q15 6 38 0"/>
-    <circle cx="95" cy="48" r="5" fill="#537089"/>
-    <circle cx="95" cy="48" r="2.6" fill="#6ee4e7"/>
-    <g transform="matrix(.87 0 0 .87 22.8 59.9)">
-      <rect width="11.2" height="11" x="-5.6" y="-5.5" fill="#333d50" rx="2.4"/>
-      <rect width="5" height="6.5" x="-2.5" y="-3.1" fill="#73ebe9" rx="1.1"/>
-    </g>
-    <g transform="translate(52.6 65.8)">
-      <rect width="11.2" height="11" x="-5.6" y="-5.5" fill="#333d50" rx="2.4"/>
-      <rect width="5" height="6.5" x="-2.5" y="-3.1" fill="#73ebe9" rx="1.1"/>
-    </g>
-    <path fill="#8fb8c9" d="M29.5 69.2c-5.16-.94-13.38.5-13.98 6.29-.47 4.5 2.44 9.95 11.92 12.01s14.17-1.5 14.64-6.57c.47-5.06-4.88-10.32-12.58-11.73"/>
-    <path fill="#38292b" d="M26.22 77.27c.2 2.27-.42 3.91-1.78 4.04-1.36.12-3.27-1.48-3.47-3.75s.4-4.13 2.16-4.13c1.36 0 2.88 1.57 3.09 3.84"/>
-    <ellipse cx="32.35" cy="78.96" fill="#38292b" rx="3.94" ry="2.62" transform="rotate(-84.6 32.353 78.958)"/>
-    <path fill="#405269" d="m24 88 23 1-3 6-17-1Z"/>
-    <path fill="none" stroke="#beebef" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.15" d="m29 91 13 1"/>
-    <path fill="none" stroke="#657d9b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="m61 26 2-17"/>
-    <circle cx="63" cy="9" r="5.4" fill="#f68793"/>
-    <path fill="none" stroke="#779db7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m32 108-8-1m35 5h-8m55-16h-8"/>
+  <path fill="none" stroke="#809bab" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.075" d="M98 73.5c4.5 0 5.25-8.25 11.25-8.25 6.75 0 6 8.25.75 8.25-4.5-.75-3-9.75 3-12.75"/>
+  <path fill="#b5cbd6" stroke="#7693a6" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M23 45q3-11 15-14l56 6q14 4 18 18l-1 43q-4 9-15 10l-70-3q-14-3-14-17l-1-27q2-9 12-16"/>
+  <path fill="#9cb9c8" d="M71 36q26 0 37 13l1 40q-15 7-39 7Z"/>
+  <path fill="#a5c5d1" d="M20 72h45v22H22Z"/>
+  <path fill="#405268" d="M24 82q15-5 35 0l-2 10H24Z"/>
+  <path fill="none" stroke="#a9eef0" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M28 85h24m-22 4h20"/>
+  <g transform="matrix(.57 0 0 .57 39 69)">
+    <path fill="#e27c8c" d="M-18 1q0-12 18-12c12 0 18 5 18 12 0 8-8 12-18 12-11 0-18-5-18-12"/>
+    <ellipse cx="-6.1" cy=".1" fill="#38292b" rx="3.1" ry="5.6" transform="rotate(9 -6.1 .1)"/>
+    <ellipse cx="6.2" cy=".3" fill="#38292b" rx="3" ry="5.5" transform="rotate(-9 6.2 .3)"/>
   </g>
+  <g transform="translate(29 54)">
+    <rect width="10" height="12" x="-5" y="-6" fill="#394d61" rx="2"/>
+    <rect width="5" height="6" x="-2.5" y="-3" fill="#9eedee" rx="1"/>
+  </g>
+  <g transform="translate(51 55)">
+    <rect width="10" height="12" x="-5" y="-6" fill="#394d61" rx="2"/>
+    <rect width="5" height="6" x="-2.5" y="-3" fill="#9eedee" rx="1"/>
+  </g>
+  <g transform="translate(16 65)">
+    <ellipse fill="#8099ab" rx="2.6" ry="2.7"/>
+    <path fill="none" stroke="#dcecf0" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" d="M-1.2 0h2.4"/>
+  </g>
+  <g transform="translate(65 55)">
+    <ellipse fill="#8099ab" rx="2.6" ry="2.7"/>
+    <path fill="none" stroke="#dcecf0" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" d="M-1.2 0h2.4"/>
+  </g>
+  <g transform="translate(103 91)">
+    <ellipse fill="#8099ab" rx="2.6" ry="2.7"/>
+    <path fill="none" stroke="#dcecf0" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.05" d="M-1.2 0h2.4"/>
+  </g>
+  <path fill="#9bb9c8" stroke="#7e9aa9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14 54Q6 43 7 34q2-8 9-5l16 11Z"/>
+  <path fill="#8daabd" stroke="#668799" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M29 111h14v8H29Zm53 0h14v8H82Z"/>
+  <rect width="16" height="9" x="28" y="104" fill="#627e92" rx="4"/>
+  <rect width="16" height="9" x="81" y="104" fill="#627e92" rx="4"/>
+  <path fill="none" stroke="#718797" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="m74 35 3-23"/>
+  <circle cx="77" cy="12" r="6" fill="#e96b81"/>
+  <circle cx="76" cy="10" r="2" fill="#ffe3df"/>
+  <path fill="none" stroke="#61899f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" d="M84 69h17m-17 6h17m-17 6h17"/>
 </svg>
