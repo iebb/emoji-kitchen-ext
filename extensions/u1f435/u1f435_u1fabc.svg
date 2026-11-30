@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Monkey Face × Jellyfish</title>
+<desc>A jellyfish monkey drifts into the current, with the round face pattern suspended inside a broad bell and ribbons trailing below. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="none" stroke="#6ca5c8" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" d="M44 75q-9 13-7 26 1 12-9 14m28-39q-4 12 1 21 7 11 0 20m13-39q2 10 12 15 9 6 6 16m-6-32q6 8 18 4 11-4 16 4m-28-13q10-2 18-10" />
+<path fill="none" stroke="#a6d4dc" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" d="M48 75q-9 16-2 29m29-25q2 8 11 11m2-19q12 4 20-4" />
+<path fill="#81c7d2" d="M18 65q0-43 43-48 40-2 44 41 4 20-19 27-27 7-53-3-15-5-15-17z" />
+<path fill="#6bacca" d="M20 64q9 13 41 13 28 1 44-18 0 19-20 26-25 10-50-2-15-6-15-19z" />
+<path fill="none" stroke="#c8e7df" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" d="M31 50q7-18 22-21m8-1q8 0 13 3" />
+<g transform="translate(62 59) rotate(-6) scale(0.7020000000000001 0.624) translate(-64 -64)"><path fill="#71b7ca" d="M17 65c1-27 18-49 47-49 29 0 47 21 48 48 2 31-13 47-46 48-32 1-51-13-49-47z" /><path fill="#b2dfdc" d="M90.37 42.74c-9.75-8.91-18.56 2.24-26.68 2.49c-8.62 0.26-14.02-12.14-26.43-2.98 c-8.53 6.3-2.13 16.79-1.8 23.42c0.33 6.63-5.92 11.38-3.01 19.99c2.98 8.84 13.95 14.14 31.84 14.47 c13.92 0.26 25.52-5.3 29.61-13.15c5.07-9.73-1.25-14.36-1.44-20.77C92.25 58.48 99.32 50.91 90.37 42.74z" /><ellipse cx="44" cy="60" rx="5.2" ry="7" fill="#496983" /><ellipse cx="71" cy="59.5" rx="5.3" ry="7.1" fill="#496983" /><path fill="#496b84" d="M64.32 73.19c2.65-0.05 5.39-2.69 5.47-4.02c0.13-2.11-1.41-2.11-5.63-2.2 c-4.14-0.08-5.83-0.12-5.59 2.07C58.77 70.99 62.08 73.23 64.32 73.19z" /><path fill="#779abd" d="M63.53 76.32c-11.27-0.14-20.43 2.32-20.27 6.3c0.17 4.03 7.07 8.72 20.77 8.84 c13.09 0.11 20.27-4.92 20.49-9.11C84.68 79.36 81.59 76.54 63.53 76.32z" /></g>
+<path fill="none" stroke="#a4d4d8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M13 82q7 5 13 3m74 29q10-7 18-6" />
+<circle cx="19" cy="35" r="2.4" fill="#a8d2db" />
+<circle cx="104" cy="35" r="3.0" fill="#a8d2db" />
+<circle cx="111" cy="24" r="2.0" fill="#a8d2db" />
+<circle cx="17" cy="53" r="2" fill="#a8d2db" />
+</svg>

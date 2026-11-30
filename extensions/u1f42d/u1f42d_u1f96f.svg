@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Mouse face × Bagel</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="109" rx="48" ry="4.6" fill="#e0cbaa" />
+<g transform="translate(64 38) rotate(-6) scale(1.02 1.02) translate(0 0)"><ellipse cx="-35" cy="0" rx="11" ry="10.4" fill="#edb55e" transform="rotate(-21 -35 0)" /><ellipse cx="-35" cy="0.65" rx="6.9" ry="6.5" fill="#ffd388" transform="rotate(-19 -35 0.65)" /><ellipse cx="35" cy="0" rx="11" ry="10.4" fill="#edb55e" transform="rotate(21 35 0)" /><ellipse cx="35" cy="0.65" rx="6.9" ry="6.5" fill="#ffd388" transform="rotate(19 35 0.65)" /></g>
+<path fill="#bd8953" fill-rule="evenodd" d="M17 68c0-24 21-41 48-41 29 0 49 15 49 39 0 22-21 40-49 40-26 0-48-15-48-38Zm36-3c0 7 5 12 12 12s13-5 14-11c0-7-5-11-13-11-8 0-13 3-13 10Z" />
+<path fill="#dca762" fill-rule="evenodd" d="M18 66c1-21 20-38 47-39 23-1 44 11 48 30 3 20-17 37-48 38-28 0-45-13-47-29Zm36-2c-1 8 5 13 11 14 8 1 14-6 14-12 1-8-6-11-13-11-8 0-12 3-12 9Z" />
+<g transform="translate(65 56) rotate(-2) scale(0.64 0.64) translate(-64 -84)"><path d="M90.95,77.14c0.5,4.46-1.29,7.27-4.13,7.6 c-3.67,0.43-5.94-2.18-6.37-6.81c-0.36-3.81,1.8-6.86,4.65-7.15 C87.94,70.49,90.48,72.9,90.95,77.14z" fill="#654736" /><path d="M47.89,77.61c-0.01,4.4-1.92,6.96-4.89,6.96 c-4.19,0-6.2-2.95-6.11-7.5c0.07-3.74,2.74-6.32,5.7-6.3 C45.56,70.8,47.9,73.42,47.89,77.61z" fill="#654736" /></g>
+<path d="M27 70l14 3m-13 5h14m47-5 13-4m-12 9 12-1M55 81q5 4 10 3 7-1 12-5" fill="none" stroke="#b58355" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="m34 54 4-3m5-10 5-3m35 1 5 2m8 9 4 2m-9 33 4-2m-46 7 4 2" fill="none" stroke="#f4cc88" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
