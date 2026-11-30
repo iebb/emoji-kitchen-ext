@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Peace Symbol × Deer</title>
+<desc>The deer holds a peace emblem between its antlers above two small olive sprigs. Inspired by Google Emoji Kitchen and adapted from Noto Emoji 2D artwork. Copyright 2013 Google, Inc. Licensed under Apache 2.0.</desc>
+<ellipse cx="64" cy="113" rx="50" ry="5" fill="#d1d4b1" />
+<g transform="translate(64 79) rotate(-3) scale(0.65) translate(-64 -64)"><path d="M38 39Q27 31 19 16m13 15q-13 2-22-5m16-2-4-12m12 20 2-13" fill="none" stroke="#bda581" stroke-width="5.9" stroke-linecap="round" stroke-linejoin="round" /><path d="M87 39q13-8 23-25m-14 17q17 0 24-7m-18 0 4-13m-11 23-2-15" fill="none" stroke="#bda581" stroke-width="5.9" stroke-linecap="round" stroke-linejoin="round" /><path d="M44 52C24 53 13 39 14 31c12-6 30 1 37 11zm44-10c12-11 25-12 31-7 0 12-18 20-33 20z" fill="#bb9477" /><path d="M19 36q13-3 24 9l-4 3q-12-1-20-12zm72 12q6-12 22-11-4 7-17 13z" fill="#e3cbae" /><path d="M34 49q7-18 29-18 22 0 30 15 9 15-3 32-7 14-13 24-13 13-24 0L35 77q-8-14-1-28z" fill="#bb9477" /><path d="M43 70q9 1 20 12 11-11 22-13-2 15-10 29-12 15-24-2z" fill="#e3cbae" /><ellipse cx="46" cy="59" rx="5.2" ry="6.45" fill="#5e554a" /><ellipse cx="79" cy="59" rx="5.2" ry="6.35" fill="#5e554a" /><circle cx="44.7" cy="57.5" r="1.28" fill="#ecdebd" /><circle cx="77.7" cy="57.5" r="1.28" fill="#ecdebd" /><path d="M55 84q8-5 16 0l-3 7-5 2-6-3z" fill="#5e554a" /><path d="M63 91v6m-7 0q3 5 7 0 4 5 8 0" fill="none" stroke="#5e554a" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(64 52) rotate(0) scale(0.86) translate(-64 -64)"><ellipse cx="64" cy="52" rx="27" ry="27" fill="#729f8e" /><ellipse cx="64" cy="52" rx="22.5" ry="22.5" fill="#d9e3cc" /><path d="M64 29v45m0-21L48 67m16-14 16 14" fill="none" stroke="#729f8e" stroke-width="4.75" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M18 89q14 14 34 14m57-15q-15 14-33 14" fill="none" stroke="#91aa7d" stroke-width="3.45" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M23 96q3-12 14-11c3 7-1 10-14 11z" fill="#a1b582" />
+<path d="M36 102q3-12 14-11c3 7-1 10-14 11z" fill="#a1b582" />
+<g transform="translate(102 96) rotate(0) scale(1) scale(-1 1) translate(-23 -96)"><path d="M23 96q3-12 14-11c3 7-1 10-14 11z" fill="#a1b582" /></g>
+<g transform="translate(90 102) rotate(0) scale(1) scale(-1 1) translate(-36 -102)"><path d="M36 102q3-12 14-11c3 7-1 10-14 11z" fill="#a1b582" /></g>
+<path d="M101 45q4 -1 4 -4q1 4 4 4q-4 1 -4 4q-1 -4 -4 -4Z" fill="#c2c69e" />
+<path d="M19 41q4 -1 4 -4q1 4 4 4q-4 1 -4 4q-1 -4 -4 -4Z" fill="#ccd0a7" />
+</svg>
