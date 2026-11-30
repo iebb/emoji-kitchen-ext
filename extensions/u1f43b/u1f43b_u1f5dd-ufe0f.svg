@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bear × Old key</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M58 72 98 20l16 12-10 11-5-3-7 9 4 5-9 10-6-3-15 20Z" fill="#bc8f56" />
+<path d="M59 71 98 17l13 10-41 53Z" fill="#e9bd64" />
+<g transform="translate(49 85) rotate(-12) scale(0.65 0.65) translate(0 0)"><ellipse cx="-42" cy="-36" rx="17" ry="18" fill="#bb824f" transform="rotate(-32 -42 -36)" /><ellipse cx="42" cy="-36" rx="17" ry="18" fill="#bb824f" transform="rotate(32 42 -36)" /><ellipse cx="-42" cy="-37" rx="9.8" ry="9.5" fill="#e1aa71" transform="rotate(-29 -42 -37)" /><ellipse cx="42" cy="-37" rx="9.8" ry="9.5" fill="#e1aa71" transform="rotate(29 42 -37)" /></g>
+<path d="M16 88q-1-20 17-30 19-10 36 2 15 11 9 31-7 22-30 24-24 1-32-27Z" fill="#c29557" />
+<path d="M16 84q-1-19 17-27 20-10 36 2 14 12 8 31-7 19-30 20-23 0-31-26Z" fill="#efca6e" />
+<ellipse cx="49" cy="82" rx="22" ry="18" fill="#d0a356" transform="rotate(-21 49 82)" />
+<g transform="translate(45 81) rotate(-14) scale(0.61 0.61) translate(-64 -64)"><path style="fill:#f0be71;" d="M64.51,60.38c14.64,0,23.42,16.52,22.9,26.84c-0.47,9.39-5.82,17.18-23.84,17.08 c-18.02-0.09-22.59-8.36-22.9-17.18C40.39,79.24,46.02,60.38,64.51,60.38z" /><path style="fill:#624334;" d="M92.92,59.7c0.33,4.16-1.9,7.95-6.17,7.63c-4.12-0.32-7.13-3.66-7.13-7.84s2.22-7.14,5.56-7.6 C89.26,51.32,92.45,53.79,92.92,59.7z" /><path style="fill:#624334;" d="M74.55,76.99c-0.34,4.16-3.1,8.61-11.12,8.33c-6.73-0.24-9.9-4.72-10-8.89 c-0.14-5.89,3-8.06,10.61-8.17C72.72,68.15,75.02,71.27,74.55,76.99z" /><path style="fill:#624334;" d="M48.37,61.25c-0.43,4.15-4.33,7.06-7.98,6.17c-4.01-0.98-5.81-5.2-4.97-9.29 c0.75-3.66,3.96-6.51,7.6-6.1C46.82,52.45,48.91,56.02,48.37,61.25z" /><path style="fill:#624334;" d="M63.99,95.04c5.49,0,8.49-3.03,9.34-3.87s1.99-2.28,3.75-0.84c1.5,1.22,0.02,3.12-0.66,3.85 c-1.22,1.31-4.9,5.31-12.93,4.95c-7.88-0.35-10.91-3.92-11.76-4.76c-0.84-0.84-2.25-3-0.66-4.22c1.91-1.46,2.53,0.19,4.5,1.78 S58.78,95.04,63.99,95.04z" /></g>
+<path d="M23 79q1-9 10-14" fill="none" stroke="#ffe0a0" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

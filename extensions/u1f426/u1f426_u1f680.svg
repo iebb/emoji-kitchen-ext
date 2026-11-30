@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bird × Rocket</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M16 111c4-18 17-30 32-43l14 12c-13 23-27 29-46 31z" fill="#d97866" />
+<path d="M22 106c6-12 15-22 27-30l6 6c-10 12-23 19-33 24z" fill="#eeb877" />
+<path d="M46 69c9-27 35-45 59-48 13-1 15 7 11 17-11 22-30 41-55 50-10 4-19-7-15-19z" fill="#89b3c3" />
+<path d="M85 29c11-7 22-9 30-7 4 8 0 15-8 26z" fill="#668ca0" />
+<path d="m48 62-24 9-11 14 33-7m14 7 4 17 21-13 8-13z" fill="#b47c90" />
+<circle cx="80" cy="55" r="14" fill="#5f889b" />
+<circle cx="80" cy="55" r="11" fill="#c4dad8" />
+<g transform="translate(82 57) rotate(-20) scale(0.25 0.25)"><path d="M-34-9c-6-12 0-24 11-29 16-8 31 1 37 13l13 19-13 20-30 4z" fill="#88b7c9" /><path d="M-29-1c9 4 25 3 40-1l-4 8c-9 7-26 9-36-7z" fill="#c1d9da" /><path d="M-34-22c-4 2-11 6-12 9 2 4 11 4 16 0l1-5z" fill="#dfa870" /><circle cx="-22" cy="-24" r="3.8" fill="#40596a" /></g>
+<path d="M13 62l-7 4m10 4l-5.109999999999999 2.88" fill="none" stroke="#b8d2cd" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

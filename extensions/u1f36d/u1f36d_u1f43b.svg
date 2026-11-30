@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lollipop × Bear</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="44" ry="5" fill="#e2c9ad" />
+<path d="M66 74l7 35" fill="none" stroke="#c6a579" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="#bf7798" d="M37 61c-9-3-15-12-12-20 3-9 20-13 28 1l22 1c7-16 24-15 28-6 4 8-2 17-10 22 6 8 6 15 1 22-13 18-48 17-59-4-3-6-1-12 2-16Z" />
+<ellipse cx="35" cy="43" rx="7" ry="6" fill="#e6adbc" transform="rotate(-21 35 43)" />
+<ellipse cx="93" cy="41" rx="7.4" ry="6" fill="#eab0bf" transform="rotate(17 93 41)" />
+<ellipse cx="64" cy="63" rx="30" ry="24" fill="#dc92ae" transform="rotate(-9 64 63)" />
+<g transform="translate(64 65) rotate(-8) scale(0.54 0.54) translate(-64 -70)"><path d="M92.92,59.7c0.33,4.16-1.9,7.95-6.17,7.63c-4.12-0.32-7.13-3.66-7.13-7.84s2.22-7.14,5.56-7.6 C89.26,51.32,92.45,53.79,92.92,59.7z" fill="#784867" /><path d="M48.37,61.25c-0.43,4.15-4.33,7.06-7.98,6.17c-4.01-0.98-5.81-5.2-4.97-9.29 c0.75-3.66,3.96-6.51,7.6-6.1C46.82,52.45,48.91,56.02,48.37,61.25z" fill="#784867" /></g>
+<path d="M59 61c6-6 17 1 15 9-2 8-13 10-16 3-3-7 4-11 9-7 3 2 0 5-2 4" fill="none" stroke="#f3c7a8" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95 41l8-5m-5 14 10-2" fill="none" stroke="#d4a3a3" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

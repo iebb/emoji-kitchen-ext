@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hourglass not done × Bird</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M26 25h75c-3 15-15 31-29 41v3c14 8 25 22 30 42H27c3-19 14-32 28-42v-3C41 57 30 46 26 25z" fill="#bddbd9" />
+<path d="M30 26h69c-6 16-17 29-35 34-15-6-28-20-34-34zm10 78c10-8 35-11 48 0z" fill="#eac47d" />
+<g transform="translate(65 42) rotate(17) scale(0.45 0.45)"><path d="M-34-9c-6-12 0-24 11-29 16-8 31 1 37 13l13 19-13 20-30 4z" fill="#e8ad64" /><path d="M-29-1c9 4 25 3 40-1l-4 8c-9 7-26 9-36-7z" fill="#f5d495" /><path d="M-34-22c-4 2-11 6-12 9 2 4 11 4 16 0l1-5z" fill="#e29252" /><circle cx="-22" cy="-24" r="3.8" fill="#604738" /></g>
+<circle cx="65" cy="75" r="2.3" fill="#d6a663" />
+<circle cx="67" cy="86" r="2.5" fill="#eac77e" />
+<circle cx="70" cy="97" r="2.7" fill="#d7ae6d" />
+<rect x="20" y="16" width="89" height="11" rx="4" fill="#ac7a59" />
+<rect x="20" y="105" width="89" height="11" rx="4" fill="#ac7a59" />
+<path d="M35 34q4 12 14 18m38 29 6 12" fill="none" stroke="#e9efe0" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

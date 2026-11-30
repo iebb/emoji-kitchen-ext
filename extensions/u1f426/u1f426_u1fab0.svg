@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bird × Fly</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M41 82 23 96l-12 4m45-11-12 18-11 7m38-23v20l-9 3m19-29 16 14h14" fill="none" stroke="#535e74" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M32 73c-1-19 23-32 48-28 23 4 36 23 33 38-4 17-31 26-61 15-12-5-18-12-20-25z" fill="#6c7991" />
+<path d="M51 68c0-21 16-45 35-51 13-5 22 2 18 12-4 13-21 29-31 35zm15 7c18-14 39-17 52-10 10 9-9 18-26 19-10 1-21-4-26-9z" fill="#9fc1c5" />
+<g transform="translate(55 74) rotate(-10) scale(0.6 0.6)"><path d="M-34-9c-6-12 0-24 11-29 16-8 31 1 37 13l13 19-13 20-30 4z" fill="#657b90" /><path d="M-29-1c9 4 25 3 40-1l-4 8c-9 7-26 9-36-7z" fill="#a7b8be" /><path d="M-34-22c-4 2-11 6-12 9 2 4 11 4 16 0l1-5z" fill="#b69771" /><circle cx="-22" cy="-24" r="3.8" fill="#394555" /></g>
+<ellipse cx="32" cy="53" rx="6" ry="9" fill="#cb8a81" transform="rotate(8 32 53)" />
+<path d="M31 50q-7-9-14-11m20 8q1-11-5-16" fill="none" stroke="#718696" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bear × Camera</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M17 51q8-7 18-7h12l8-10h22l9 10h20q9 1 10 10l4 35q-1 13-13 16H23q-14-2-14-15l1-25q1-10 7-14Z" fill="#657a90" />
+<g transform="translate(70 74) rotate(-7) scale(0.78 0.78) translate(0 0)"><ellipse cx="-42" cy="-36" rx="17" ry="18" fill="#6790a6" transform="rotate(-32 -42 -36)" /><ellipse cx="42" cy="-36" rx="17" ry="18" fill="#6790a6" transform="rotate(32 42 -36)" /><ellipse cx="-42" cy="-37" rx="9.8" ry="9.5" fill="#a1b5be" transform="rotate(-29 -42 -37)" /><ellipse cx="42" cy="-37" rx="9.8" ry="9.5" fill="#a1b5be" transform="rotate(29 42 -37)" /></g>
+<path d="M15 51q18-5 56-5 27-4 44 9l4 24q-10 12-31 16H16Z" fill="#91acb7" />
+<ellipse cx="67" cy="72" rx="25" ry="23" fill="#4d687b" />
+<ellipse cx="67" cy="71" rx="18.7" ry="17.4" fill="#7298aa" />
+<ellipse cx="67" cy="71" rx="12" ry="12" fill="#5a8198" />
+<g transform="translate(66 72) rotate(-9) scale(0.53 0.53) translate(-64 -64)"><path style="fill:#e2af83;" d="M64.51,60.38c14.64,0,23.42,16.52,22.9,26.84c-0.47,9.39-5.82,17.18-23.84,17.08 c-18.02-0.09-22.59-8.36-22.9-17.18C40.39,79.24,46.02,60.38,64.51,60.38z" /><path style="fill:#334e5d;" d="M92.92,59.7c0.33,4.16-1.9,7.95-6.17,7.63c-4.12-0.32-7.13-3.66-7.13-7.84s2.22-7.14,5.56-7.6 C89.26,51.32,92.45,53.79,92.92,59.7z" /><path style="fill:#334e5d;" d="M74.55,76.99c-0.34,4.16-3.1,8.61-11.12,8.33c-6.73-0.24-9.9-4.72-10-8.89 c-0.14-5.89,3-8.06,10.61-8.17C72.72,68.15,75.02,71.27,74.55,76.99z" /><path style="fill:#334e5d;" d="M48.37,61.25c-0.43,4.15-4.33,7.06-7.98,6.17c-4.01-0.98-5.81-5.2-4.97-9.29 c0.75-3.66,3.96-6.51,7.6-6.1C46.82,52.45,48.91,56.02,48.37,61.25z" /><path style="fill:#334e5d;" d="M63.99,95.04c5.49,0,8.49-3.03,9.34-3.87s1.99-2.28,3.75-0.84c1.5,1.22,0.02,3.12-0.66,3.85 c-1.22,1.31-4.9,5.31-12.93,4.95c-7.88-0.35-10.91-3.92-11.76-4.76c-0.84-0.84-2.25-3-0.66-4.22c1.91-1.46,2.53,0.19,4.5,1.78 S58.78,95.04,63.99,95.04z" /></g>
+<path d="M20 54h17v11H20Z" fill="#d3c4a7" />
+<circle cx="105" cy="57" r="4.6" fill="#e7bd76" />
+<g transform="translate(106 44) rotate(-11) scale(0.64 0.64) translate(0 0)"><path d="M0-8l5-6m-2 13 10-5m-10 13 11 1" fill="none" stroke="#e1b775" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

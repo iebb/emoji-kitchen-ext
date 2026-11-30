@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bird × Empty Nest</title>
+<desc>A blue songbird rebuilds an empty nest while holding its first loose twig across the front of the bowl. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="#ad856c" d="M14 87q5-14 31-19 26-7 52 4 14 6 15 18-9 20-50 20-43 1-48-23z" />
+<ellipse cx="64" cy="85" rx="44" ry="14" fill="#806c60" />
+<g transform="translate(67 61) rotate(-7) scale(0.69 0.69) translate(-64 -64)"><path fill="#36b4e1" d="M31 22C18 22 12 35 13 48c2 21 5 39 15 48 9 9 20 11 40 9 16-1 27-7 34-17l16-5q10-4 6-8-10-7-27-4L76 76q-12-3-17-22C53 33 45 20 31 22z" /><path fill="#209ccf" d="M45 74q12-9 32-8 14-2 26 2-5 12-16 18-12 11-28 9Q46 91 45 74z" /><path fill="#026aa8" d="M45.41 73.71c-1.95 0.71 0.61 7.6 3.24 10.7c2.77 3.26 9.47 10.58 19.71 11.54 c6.95 0.66 10.04-1.31 11.68-3.1c1.22-1.33 2.53-2.87 3.43-3.57c1.31-1.03 2.63-0.14 4.88-1.78c1.62-1.18 1.97-3.14 2.82-3.85 c0.84-0.7 2.27-0.54 3-1.22c1.31-1.22 1.13-4.79 0.19-4.97s-1.03 2.53-1.97 2.91s-2.19 0.14-3.94 1.13 c-1.5 0.84-1.03 2.53-2.06 3.28s-2.91-0.28-5.44 1.13c-1.37 0.76-2.53 4.41-6.48 5.26c-4.9 1.05-12.25-2.52-15.77-5.07 C50.53 80.18 48.74 72.49 45.41 73.71z" /><ellipse cx="32.2" cy="43.6" rx="4" ry="4.3" fill="#292f35" /><path fill="#f97d23" d="M14.3 43.86c-1.69-0.28-6.01 4.32-6.85 5.44s-2.17 2.73-1.69 3.94c0.75 1.88 4.6 1.98 6.85 2.16 c2.35 0.19 6.85 0.56 7.6-0.84c0.75-1.41-0.84-4.97-2.16-7.13C16.83 45.42 16.06 44.16 14.3 43.86z" /><path fill="none" stroke="#917663" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" d="M17 52l-26 12m10-4-6-4" /></g>
+<path fill="#c39a77" d="M15 87q17 10 46 13 27 0 50-13-3 25-37 31-35 6-53-15z" />
+<path fill="none" stroke="#9a7a67" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" d="M22 96q29 15 70 8m-54 6 29 4m16-4 16-7" />
+<path fill="#edc781" d="M105 45q1 4 5 5q-4 2 -5 5q-1 -4 -5 -5q4 -2 5 -5z" />
+</svg>

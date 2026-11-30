@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bird × Orca</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="104" rx="54" ry="11" fill="#88c4cd" />
+<path d="M17 103q13 4 24 0m46 3 20-4" fill="none" stroke="#d6e9df" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M10 72c2-21 27-34 53-34 6-13 15-25 35-30-3 14-7 25-7 38 7 5 11 13 16 15l8-7 7 14c-5 10-15 22-24 20-16 17-59 21-78 3-8-8-11-11-10-19z" fill="#627785" />
+<path d="M15 79c13 14 35 19 58 10l18-8c-9 21-50 31-67 15z" fill="#e8e9d8" />
+<ellipse cx="61" cy="58" rx="15" ry="8" fill="#d9e3de" transform="rotate(-12 61 58)" />
+<g transform="translate(50 71) rotate(-7) scale(0.62 0.62)"><path d="M-34-9c-6-12 0-24 11-29 16-8 31 1 37 13l13 19-13 20-30 4z" fill="#637f91" /><path d="M-29-1c9 4 25 3 40-1l-4 8c-9 7-26 9-36-7z" fill="#bdcdd2" /><path d="M-34-22c-4 2-11 6-12 9 2 4 11 4 16 0l1-5z" fill="#dfa771" /><circle cx="-22" cy="-24" r="3.8" fill="#344653" /></g>
+<path d="M62 75c16-2 31 2 38 8-14 12-28 13-38-8z" fill="#536b7e" />
+<circle cx="108" cy="36" r="4" fill="#a5ced1" />
+</svg>

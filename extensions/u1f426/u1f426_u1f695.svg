@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bird × Taxi</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#d9c7a3" />
+<path d="M12 93c0-9 11-18 24-21 13-16 27-22 44-22 15 0 24 8 34 20 8 9 8 20 4 29l-12 6H28z" fill="#e0ae59" />
+<path d="M43 71c9-12 24-15 43-14l12 14z" fill="#a1c7c6" />
+<rect x="61" y="43" width="22" height="8" rx="3" fill="#f1c36d" />
+<g transform="translate(73 68) rotate(-5) scale(0.39 0.39)"><path d="M-34-9c-6-12 0-24 11-29 16-8 31 1 37 13l13 19-13 20-30 4z" fill="#e8ad64" /><path d="M-29-1c9 4 25 3 40-1l-4 8c-9 7-26 9-36-7z" fill="#f5d495" /><path d="M-34-22c-4 2-11 6-12 9 2 4 11 4 16 0l1-5z" fill="#e29252" /><circle cx="-22" cy="-24" r="3.8" fill="#604738" /></g>
+<path d="M49 87h7v4h-7zm7-4h8v4h-8zm8 4h7v4h-7zm7-4h7v4h-7zm7 4h7v4h-7z" fill="#907752" />
+<circle cx="33" cy="101" r="10" fill="#454a52" />
+<circle cx="33" cy="101" r="5.2" fill="#b2c3bf" />
+<circle cx="33" cy="101" r="1.85" fill="#454a52" />
+<circle cx="100" cy="102" r="11" fill="#454a52" />
+<circle cx="100" cy="102" r="5.720000000000001" fill="#b2c3bf" />
+<circle cx="100" cy="102" r="2.035" fill="#454a52" />
+</svg>

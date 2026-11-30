@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bird × Locomotive</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#dbc9a3" />
+<path d="M13 73h55V42h39v48H13z" fill="#c47560" />
+<rect x="66" y="36" width="44" height="12" rx="4" fill="#d99072" />
+<rect x="77" y="49" width="22" height="26" rx="4" fill="#edd290" />
+<rect x="20" y="49" width="14" height="23" rx="3" fill="#a9654f" />
+<rect x="18" y="42" width="19" height="9" rx="3" fill="#b46e56" />
+<g transform="translate(85 67) rotate(-7) scale(0.32 0.32)"><path d="M-34-9c-6-12 0-24 11-29 16-8 31 1 37 13l13 19-13 20-30 4z" fill="#e8ad64" /><path d="M-29-1c9 4 25 3 40-1l-4 8c-9 7-26 9-36-7z" fill="#f5d495" /><path d="M-34-22c-4 2-11 6-12 9 2 4 11 4 16 0l1-5z" fill="#e29252" /><circle cx="-22" cy="-24" r="3.8" fill="#604738" /></g>
+<path d="M15 83h98v14H13L5 108H5z" fill="#a25e54" />
+<circle cx="27" cy="101" r="11" fill="#454a52" />
+<circle cx="27" cy="101" r="5.720000000000001" fill="#b2c3bf" />
+<circle cx="27" cy="101" r="2.035" fill="#454a52" />
+<circle cx="63" cy="101" r="12" fill="#454a52" />
+<circle cx="63" cy="101" r="6.24" fill="#b2c3bf" />
+<circle cx="63" cy="101" r="2.2199999999999998" fill="#454a52" />
+<circle cx="97" cy="100" r="13" fill="#454a52" />
+<circle cx="97" cy="100" r="6.76" fill="#b2c3bf" />
+<circle cx="97" cy="100" r="2.405" fill="#454a52" />
+<path d="M27 101h69" fill="none" stroke="#daa678" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="31" cy="32" rx="10" ry="5" fill="#cbbcae" />
+<ellipse cx="46" cy="24" rx="12" ry="5.0" fill="#d6c9b2" />
+</svg>
