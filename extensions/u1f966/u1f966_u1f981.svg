@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Broccoli × Lion</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="51" ry="4.6" fill="#dacfa6" />
+<path d="M52 67h31l8 28c-1 9-15 14-31 10-9-2-13-8-11-14Z" fill="#86a267" />
+<path d="M19 66c-2-14 8-22 16-22-2-13 11-20 21-18 11-11 24-7 31 3 13-1 24 5 23 17 12 4 16 12 11 22-5 14-19 16-31 12-10 12-23 13-35 6-14 6-31-4-36-20Z" fill="#5a874d" />
+<path d="M22 64c-1-10 7-19 15-19 2-13 12-20 22-17 12-10 22-5 29 1 12-1 23 9 21 17 12 8 12 19 7 23-15 11-38 16-59 13-17-1-33-7-35-18Z" fill="#77a462" />
+<ellipse cx="37" cy="49" rx="7" ry="7" fill="#91b271" />
+<ellipse cx="49" cy="40" rx="8" ry="8" fill="#91b271" />
+<ellipse cx="66" cy="36" rx="8" ry="8" fill="#91b271" />
+<ellipse cx="84" cy="41" rx="8" ry="8" fill="#91b271" />
+<ellipse cx="98" cy="53" rx="7" ry="7" fill="#91b271" />
+<ellipse cx="96" cy="70" rx="7" ry="7" fill="#91b271" />
+<ellipse cx="78" cy="77" rx="7" ry="7" fill="#91b271" />
+<ellipse cx="51" cy="72" rx="7" ry="7" fill="#91b271" />
+<ellipse cx="39" cy="63" rx="7" ry="7" fill="#91b271" />
+<path d="M44 60c3-10 13-15 23-13 11-5 20 0 25 10 4 13-11 27-24 27-15-1-24-10-24-24Z" fill="#b5c781" />
+<g transform="translate(67 62) rotate(-1) scale(0.58 0.58) translate(-64 -61)"><path d="M64.51,57c-8.54-0.26-16.05,9.39-16.05,25.43c0,15.58,8.26,19.24,14.92,19.24 c8.45,0,16.42-5.54,15.49-20.65C78,67.04,73.61,57.28,64.51,57z" fill="#c8d28e" /><path d="M54.56,65.82c-0.84,0.84,0.75,5.44,2.16,7.79s5.44,6.19,7.7,6.1c2.25-0.09,6.48-4.79,7.79-8.26 c1.31-3.47,1.69-5.63,1.13-6.48s-7.23,0.19-9.76,0.19S55.41,64.98,54.56,65.82z" fill="#4b5e39" /><path d="M64.23,76.48c0,0-3.63,3.95-5.21,4.55c-2.21,0.84-5.63,0.12-5.73,1.48 c-0.09,1.41,2.11,2.89,5.63,2.42c3.89-0.52,5.35-2.91,5.35-2.91s2.21,3.14,6.48,3.33c4.27,0.19,5.26-2.53,4.08-2.91 c-1.6-0.51-2.6-0.41-5.02-1.17C67.89,80.65,64.23,76.48,64.23,76.48z" fill="#4b5e39" /><ellipse cx="48.8" cy="49" rx="4.55" ry="4.55" fill="#4b5e39" /><ellipse cx="79.1" cy="49.5" rx="4.4" ry="4.4" fill="#4b5e39" /></g>
+<path d="M62 89l4 9m13-10 2 8" fill="none" stroke="#648a55" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

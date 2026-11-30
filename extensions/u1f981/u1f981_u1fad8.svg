@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lion × Beans</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="50" ry="4.6" fill="#e1cbae" />
+<g transform="translate(65 51) rotate(-7) scale(0.86 0.86) translate(0 0)"><ellipse cx="-29" cy="0" rx="11.2" ry="10.9" fill="#bd865f" transform="rotate(-19 -29 0)" /><ellipse cx="-29" cy="0.3" rx="6.5" ry="6.9" fill="#ac704d" transform="rotate(-19 -29 0.3)" /><ellipse cx="29" cy="0" rx="11.2" ry="10.9" fill="#bd865f" transform="rotate(19 29 0)" /><ellipse cx="29" cy="0.3" rx="6.5" ry="6.9" fill="#ac704d" transform="rotate(19 29 0.3)" /></g>
+<path d="M21 75c0-15 11-27 26-30 16-4 25 9 39 6 12-2 25-12 33-5 9 8-1 30-12 42-11 13-30 17-47 16-21-2-39-13-39-29Z" fill="#a26a4d" />
+<path d="M22 73c1-16 11-24 25-28 17-4 28 9 39 6 14-4 27-11 32-5 5 7-3 22-12 31-13 13-33 21-50 19-20-2-34-13-34-23Z" fill="#c48b64" />
+<g transform="translate(63 70) rotate(-7) scale(0.67 0.67) translate(-64 -61)"><path d="M64.51,57c-8.54-0.26-16.05,9.39-16.05,25.43c0,15.58,8.26,19.24,14.92,19.24 c8.45,0,16.42-5.54,15.49-20.65C78,67.04,73.61,57.28,64.51,57z" fill="#dcab7e" /><path d="M54.56,65.82c-0.84,0.84,0.75,5.44,2.16,7.79s5.44,6.19,7.7,6.1c2.25-0.09,6.48-4.79,7.79-8.26 c1.31-3.47,1.69-5.63,1.13-6.48s-7.23,0.19-9.76,0.19S55.41,64.98,54.56,65.82z" fill="#573a32" /><path d="M64.23,76.48c0,0-3.63,3.95-5.21,4.55c-2.21,0.84-5.63,0.12-5.73,1.48 c-0.09,1.41,2.11,2.89,5.63,2.42c3.89-0.52,5.35-2.91,5.35-2.91s2.21,3.14,6.48,3.33c4.27,0.19,5.26-2.53,4.08-2.91 c-1.6-0.51-2.6-0.41-5.02-1.17C67.89,80.65,64.23,76.48,64.23,76.48z" fill="#573a32" /><ellipse cx="48.8" cy="49" rx="4.55" ry="4.55" fill="#573a32" /><ellipse cx="79.1" cy="49.5" rx="4.4" ry="4.4" fill="#573a32" /></g>
+<path d="M33 67q3-8 10-12m44 29 9-5" fill="none" stroke="#dfa974" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M84 28c0-8 8-17 17-16 6 0 7 7 12 8 5 2 10 4 10 8-2 10-15 13-26 9-9-2-13-5-13-9Z" fill="#b88263" />
+<path d="M90 26q3-6 8-7 6 1 10 7" fill="none" stroke="#daa781" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

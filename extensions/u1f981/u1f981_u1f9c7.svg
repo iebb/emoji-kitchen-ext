@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lion × Waffle</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="108" rx="51" ry="4.7" fill="#e6cba2" />
+<g transform="translate(65 41) rotate(-13) scale(0.93 0.93) translate(0 0)"><ellipse cx="-32" cy="0" rx="11.2" ry="10.9" fill="#efb867" transform="rotate(-19 -32 0)" /><ellipse cx="-32" cy="0.3" rx="6.5" ry="6.9" fill="#d8924e" transform="rotate(-19 -32 0.3)" /><ellipse cx="32" cy="0" rx="11.2" ry="10.9" fill="#efb867" transform="rotate(19 32 0)" /><ellipse cx="32" cy="0.3" rx="6.5" ry="6.9" fill="#d8924e" transform="rotate(19 32 0.3)" /></g>
+<path d="M18 63c-2-19 12-27 29-31l43-11c12-3 19 5 22 15l7 31c3 12-4 25-17 29l-50 10c-15 3-23-4-26-15Z" fill="#bb814c" />
+<path d="M18 61c1-15 11-24 28-28l43-11c15-3 22 8 23 16l7 30c0 10-7 17-19 21l-52 10c-12 3-20-3-22-12Z" fill="#e1ac63" />
+<path d="M29 51l14-5 5 12-13 5Zm21-6 12-3 3 11-12 3Zm23-9 13-4 3 13-12 3Zm18 13 13-4 3 12-13 3Zm-54 20 13-4 4 13-13 4Zm44 9 15-5 4 10-16 4Z" fill="#bd8653" />
+<path d="M48 65c2-11 13-18 26-17 13 1 23 9 23 17 1 15-12 22-25 24-13 1-24-8-24-24Z" fill="#eeb36a" />
+<g transform="translate(70 70) rotate(-13) scale(0.67 0.67) translate(-64 -61)"><path d="M64.51,57c-8.54-0.26-16.05,9.39-16.05,25.43c0,15.58,8.26,19.24,14.92,19.24 c8.45,0,16.42-5.54,15.49-20.65C78,67.04,73.61,57.28,64.51,57z" fill="#f4d395" /><path d="M54.56,65.82c-0.84,0.84,0.75,5.44,2.16,7.79s5.44,6.19,7.7,6.1c2.25-0.09,6.48-4.79,7.79-8.26 c1.31-3.47,1.69-5.63,1.13-6.48s-7.23,0.19-9.76,0.19S55.41,64.98,54.56,65.82z" fill="#5c4232" /><path d="M64.23,76.48c0,0-3.63,3.95-5.21,4.55c-2.21,0.84-5.63,0.12-5.73,1.48 c-0.09,1.41,2.11,2.89,5.63,2.42c3.89-0.52,5.35-2.91,5.35-2.91s2.21,3.14,6.48,3.33c4.27,0.19,5.26-2.53,4.08-2.91 c-1.6-0.51-2.6-0.41-5.02-1.17C67.89,80.65,64.23,76.48,64.23,76.48z" fill="#5c4232" /><ellipse cx="48.8" cy="49" rx="4.55" ry="4.55" fill="#5c4232" /><ellipse cx="79.1" cy="49.5" rx="4.4" ry="4.4" fill="#5c4232" /></g>
+<ellipse cx="30" cy="59" rx="1.6" ry="1.6" fill="#f3d198" />
+<ellipse cx="45" cy="48" rx="1.8" ry="1.8" fill="#f3d198" />
+<ellipse cx="70" cy="35" rx="1.6" ry="1.6" fill="#f3d198" />
+<ellipse cx="86" cy="53" rx="1.7" ry="1.7" fill="#f3d198" />
+<ellipse cx="108" cy="65" rx="1.4" ry="1.4" fill="#f3d198" />
+<ellipse cx="57" cy="83" rx="1.8" ry="1.8" fill="#f3d198" />
+</svg>

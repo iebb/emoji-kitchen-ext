@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hamburger × Lion</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="50" ry="4.7" fill="#e7cca1" />
+<g transform="translate(65 36) rotate(-2) scale(0.96 0.96) translate(0 0)"><ellipse cx="-31" cy="0" rx="11.2" ry="10.9" fill="#efb867" transform="rotate(-19 -31 0)" /><ellipse cx="-31" cy="0.3" rx="6.5" ry="6.9" fill="#d8924e" transform="rotate(-19 -31 0.3)" /><ellipse cx="31" cy="0" rx="11.2" ry="10.9" fill="#efb867" transform="rotate(19 31 0)" /><ellipse cx="31" cy="0.3" rx="6.5" ry="6.9" fill="#d8924e" transform="rotate(19 31 0.3)" /></g>
+<path d="M17 66c3-26 23-42 48-42 27 0 48 13 51 38-4 11-16 15-35 14-25 4-53 4-64-10Z" fill="#b67b48" />
+<path d="M21 64c4-24 20-40 47-40 22 0 43 16 45 35-3 6-21 11-43 12-25 1-41-1-49-7Z" fill="#edbb66" />
+<path d="M19 77q20 10 49 9 25-1 44-8l1 12q-3 17-45 18-38 0-49-13Z" fill="#c2894d" />
+<path d="M18 77 29 70l5 2 8-7 9 3 8-6 8 6 11-5 7 5 9-4 8 6 12-3-3 13-10 8-11-2-13 5-9-2-13 7-9-1-10-8-11-2Z" fill="#82a052" />
+<path d="M20 85q18 7 46 7 27-1 45-7l-2 7q-20 12-46 12-25-2-41-11Z" fill="#956044" />
+<path d="M48 79q18 4 45-4l-13 17-11-5-16 4Z" fill="#f3c162" />
+<path d="M34 60l5-9 8 0 6-8 9 2 8-5 8 5 8-2 7 8 7 2 1 10-7 6-3 8-10 2-10 6-9-4-9 0-6-6-8-1Z" fill="#b98753" />
+<path d="M44 60q3-12 15-12 8-3 14 0 12-3 17 8 5 11-10 19-17 9-29-1-5-6-7-14Z" fill="#e7ae58" />
+<g transform="translate(68 61) rotate(-2) scale(0.66 0.66) translate(-64 -61)"><path d="M64.51,57c-8.54-0.26-16.05,9.39-16.05,25.43c0,15.58,8.26,19.24,14.92,19.24 c8.45,0,16.42-5.54,15.49-20.65C78,67.04,73.61,57.28,64.51,57z" fill="#f4d395" /><path d="M54.56,65.82c-0.84,0.84,0.75,5.44,2.16,7.79s5.44,6.19,7.7,6.1c2.25-0.09,6.48-4.79,7.79-8.26 c1.31-3.47,1.69-5.63,1.13-6.48s-7.23,0.19-9.76,0.19S55.41,64.98,54.56,65.82z" fill="#5c4232" /><path d="M64.23,76.48c0,0-3.63,3.95-5.21,4.55c-2.21,0.84-5.63,0.12-5.73,1.48 c-0.09,1.41,2.11,2.89,5.63,2.42c3.89-0.52,5.35-2.91,5.35-2.91s2.21,3.14,6.48,3.33c4.27,0.19,5.26-2.53,4.08-2.91 c-1.6-0.51-2.6-0.41-5.02-1.17C67.89,80.65,64.23,76.48,64.23,76.48z" fill="#5c4232" /><ellipse cx="48.8" cy="49" rx="4.55" ry="4.55" fill="#5c4232" /><ellipse cx="79.1" cy="49.5" rx="4.4" ry="4.4" fill="#5c4232" /></g>
+<path d="m34 49 4-4m8-10 5-1m32 4 5 1m12 10 5 2" fill="none" stroke="#f6d899" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

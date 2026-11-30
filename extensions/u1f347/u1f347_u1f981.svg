@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Grapes × Lion</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="108" rx="48" ry="4.4" fill="#dcd0b5" />
+<path d="M66 43q-5-15 4-25 6-6 14-5" fill="none" stroke="#789653" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M69 22q9-13 27-11-6 10-27 11Z" fill="#88a356" />
+<path d="M31 43q-3-16 13-18c8-1 14 7 17 12l-10 15Z" fill="#a17cb4" />
+<path d="M78 41q5-16 19-8c6 3 7 10 4 16l-14 10Z" fill="#8867a1" />
+<path d="M31 44q10-7 23-5l-5 11Z" fill="#d09fba" />
+<path d="M85 50q5-9 14-12l-2 10-13 10Z" fill="#c997bb" />
+<ellipse cx="30" cy="66" rx="15" ry="15" fill="#9875ab" transform="rotate(-7 30 66)" />
+<ellipse cx="96" cy="64" rx="17" ry="15" fill="#8964a5" transform="rotate(17 96 64)" />
+<ellipse cx="38" cy="86" rx="16" ry="15" fill="#8f6a9e" transform="rotate(-14 38 86)" />
+<ellipse cx="85" cy="84" rx="17" ry="16" fill="#83639f" transform="rotate(14 85 84)" />
+<ellipse cx="61" cy="94" rx="17" ry="13" fill="#906ca6" />
+<ellipse cx="63" cy="66" rx="32" ry="27" fill="#ad86b9" transform="rotate(-3 63 66)" />
+<g transform="translate(64 68) rotate(-7) scale(0.68 0.68) translate(-64 -61)"><path d="M64.51,57c-8.54-0.26-16.05,9.39-16.05,25.43c0,15.58,8.26,19.24,14.92,19.24 c8.45,0,16.42-5.54,15.49-20.65C78,67.04,73.61,57.28,64.51,57z" fill="#dc9cb6" /><path d="M54.56,65.82c-0.84,0.84,0.75,5.44,2.16,7.79s5.44,6.19,7.7,6.1c2.25-0.09,6.48-4.79,7.79-8.26 c1.31-3.47,1.69-5.63,1.13-6.48s-7.23,0.19-9.76,0.19S55.41,64.98,54.56,65.82z" fill="#54385e" /><path d="M64.23,76.48c0,0-3.63,3.95-5.21,4.55c-2.21,0.84-5.63,0.12-5.73,1.48 c-0.09,1.41,2.11,2.89,5.63,2.42c3.89-0.52,5.35-2.91,5.35-2.91s2.21,3.14,6.48,3.33c4.27,0.19,5.26-2.53,4.08-2.91 c-1.6-0.51-2.6-0.41-5.02-1.17C67.89,80.65,64.23,76.48,64.23,76.48z" fill="#54385e" /><ellipse cx="48.8" cy="49" rx="4.55" ry="4.55" fill="#54385e" /><ellipse cx="79.1" cy="49.5" rx="4.4" ry="4.4" fill="#54385e" /></g>
+<path d="m34 58 4 1m-2 20 5 3m47-29 5 3m-19 25 4 2" fill="none" stroke="#bf9cc3" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
