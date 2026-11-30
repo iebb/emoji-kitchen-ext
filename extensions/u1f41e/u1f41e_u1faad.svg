@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lady beetle × Folding hand fan</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M64 104C45 90 28 81 10 65c3-20 26-35 52-35 26-2 51 14 58 32-21 14-36 26-56 42z" fill="#bc696c" />
+<path d="M12 65c9-18 31-33 50-35 27-2 50 13 58 32l-18 8c-4-18-22-31-40-37 4 15 7 26 5 42l-19 2c-1-14-10-24-21-27-5 4-10 9-15 15z" fill="#e98b79" />
+<path d="M18 72c14-7 31-1 46 19 14-20 33-29 51-28-24 16-37 28-51 41-18-12-31-22-46-32z" fill="#dca875" />
+<path d="M64 104 26 62m38 42-28-54m28 54-8-65m8 65 11-65m-11 65 30-52m-30 52 43-42" fill="none" stroke="#b48860" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="29" cy="50" rx="4.1" ry="4.7" fill="#9c535e" transform="rotate(-12 29 50)" />
+<ellipse cx="45" cy="43" rx="4.7" ry="5" fill="#9c535e" transform="rotate(-10 45 43)" />
+<ellipse cx="66" cy="42" rx="4.7" ry="5" fill="#9c535e" transform="rotate(5 66 42)" />
+<ellipse cx="84" cy="46" rx="4.7" ry="5" fill="#9c535e" transform="rotate(10 84 46)" />
+<ellipse cx="100" cy="53" rx="4.7" ry="5" fill="#9c535e" transform="rotate(20 100 53)" />
+<g transform="translate(63 96) rotate(39) scale(0.48 0.48) translate(-52 -45)"><path style="fill:#ab6b60;" d="M53.29,31.33c-8.31,2.82-13.09,9.01-14.22,11.12c-1.13,2.11-4.5,1.55-4.5,1.55s-2.11,1.74-3.47,4.22 c-1.06,1.93-1.31,4.79-1.31,4.79s10.98-1.17,16.89-0.61s16.47,2.44,16.47,2.44s5.96-8.54,10.28-12.95c2.72-2.78,9.95-8.92,9.95-8.92 s-2.86-2.11-4.97-2.53c-1.67-0.33-5.3-0.8-7.04,0.19C71.22,30.63,61.9,28.42,53.29,31.33z" /><path style="fill:#f7dfae;" d="M40.11,45.83c2.22-2.29-0.66-6.76-2.91-6.66c-2.25,0.09-2.16,1.6-2.72,2.91 c-0.56,1.31-1.51,1.84-1.31,3.28C33.35,46.77,36.73,49.31,40.11,45.83z" /><path style="fill:#f7dfae;" d="M67.14,33.91c3.94,2.44,6.66-1.31,6.85-3.19s-2.91-2.16-3.85-2.72c-0.94-0.56-2.44-2.63-3.85-0.47 C64.89,29.69,64.9,32.53,67.14,33.91z" /></g>
+<path d="M103 36q3 -1 4 -4 1 3 4 4q-3 1 -4 4-1 -3 -4 -4z" fill="#ddbb98" />
+<path d="M15 38q3 -1 4 -4 1 3 4 4q-3 1 -4 4-1 -3 -4 -4z" fill="#e4bea4" />
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bug × Lady beetle</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M22 73c-10-13-12-31 2-42 16-12 30-4 34 10 6 13 6 19 19 22 8 1 17 6 28 4l13-12c8 26-8 43-28 44-21 3-51-10-68-26z" fill="#90ae4e" />
+<ellipse cx="97" cy="85" rx="10" ry="12" fill="#b6c45c" transform="rotate(-17 97 85)" />
+<ellipse cx="81" cy="86" rx="10" ry="13" fill="#aec553" transform="rotate(-18 81 86)" />
+<ellipse cx="64" cy="80" rx="11" ry="12" fill="#b8c869" transform="rotate(-25 64 80)" />
+<ellipse cx="48" cy="75" rx="12" ry="14" fill="#a2b653" transform="rotate(-28 48 75)" />
+<g transform="translate(37 54) rotate(-29) scale(0.49 0.49) translate(-52 -45)"><path style="fill:#5c7746;" d="M53.29,31.33c-8.31,2.82-13.09,9.01-14.22,11.12c-1.13,2.11-4.5,1.55-4.5,1.55s-2.11,1.74-3.47,4.22 c-1.06,1.93-1.31,4.79-1.31,4.79s10.98-1.17,16.89-0.61s16.47,2.44,16.47,2.44s5.96-8.54,10.28-12.95c2.72-2.78,9.95-8.92,9.95-8.92 s-2.86-2.11-4.97-2.53c-1.67-0.33-5.3-0.8-7.04,0.19C71.22,30.63,61.9,28.42,53.29,31.33z" /><path style="fill:#f3edb2;" d="M40.11,45.83c2.22-2.29-0.66-6.76-2.91-6.66c-2.25,0.09-2.16,1.6-2.72,2.91 c-0.56,1.31-1.51,1.84-1.31,3.28C33.35,46.77,36.73,49.31,40.11,45.83z" /><path style="fill:#f3edb2;" d="M67.14,33.91c3.94,2.44,6.66-1.31,6.85-3.19s-2.91-2.16-3.85-2.72c-0.94-0.56-2.44-2.63-3.85-0.47 C64.89,29.69,64.9,32.53,67.14,33.91z" /></g>
+<path d="M28 39c-2-15-9-19-16-20m24 18q4-11 1-17" fill="none" stroke="#6d8e4b" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M45 86l-6 11-7 1m22-9-1 10-8 3m28-8-2 9-5 0m23-8-1 9-7 0m22-14 4 8" fill="none" stroke="#76964c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="45" cy="63" rx="4" ry="5" fill="#6d8f45" />
+<ellipse cx="65" cy="77" rx="4.6" ry="5" fill="#6d8f45" transform="rotate(-24 65 77)" />
+<ellipse cx="79" cy="79" rx="4.5" ry="5" fill="#6d8f45" transform="rotate(-24 79 79)" />
+<ellipse cx="98" cy="77" rx="3.2" ry="4" fill="#6d8f45" transform="rotate(-12 98 77)" />
+</svg>

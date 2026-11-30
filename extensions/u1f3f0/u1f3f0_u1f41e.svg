@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Castle × Lady Beetle</title>
+<desc>A red-spotted lady beetle forms the central round turret of a small gray castle with two coral flags. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="#958b98" d="M16 73h26v41H16zm69-2h26v43H85z" />
+<path fill="#bf827d" d="M25 54L12 74h31zm74 0L84 73h31z" />
+<path fill="#a6a1a0" d="M38 51h53v66H37z" />
+<path fill="#8d7078" d="M44 114V97q5-17 18-17 15 0 20 17v18z" />
+<path fill="none" stroke="#b99384" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M56 97v17m8-18v18m8-16v16" />
+<g transform="translate(64 54) rotate(-6) scale(0.55 0.55) translate(-64 -64)"><path fill="#c88781" d="M35 48c9-12 24-17 40-13 17 6 29 23 29 43 0 23-14 37-38 37-25 0-42-13-43-35-1-11 4-23 12-32z" /><path fill="#a2737a" d="M66 38c20 1 38 17 38 42 0 23-16 36-38 35-13-2-19-7-23-12 19 8 31 2 38-11 10-16 1-40-15-54z" /><path fill="#deaaa0" d="M40 51c5-5 15-6 19-7-16 13-20 26-23 41-5-11-3-22 4-34z" /><path fill="none" stroke="#a2737a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M64 44c-6 14-5 38-1 63" /><ellipse cx="44" cy="60" rx="7" ry="7" fill="#94777c" /><ellipse cx="82" cy="57" rx="7.8" ry="8" fill="#94777c" /><ellipse cx="50" cy="84" rx="9" ry="9" fill="#94777c" /><ellipse cx="82" cy="86" rx="9.7" ry="9.9" fill="#94777c" /><ellipse cx="66" cy="50" rx="5" ry="5" fill="#94777c" /><g transform="translate(64 32) rotate(0) scale(1 1) translate(-64 -32)"><path fill="none" stroke="#917181" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" d="M53 29l-8-12-9-5" /><path fill="none" stroke="#917181" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" d="M74 28l9-12 0-9" /><path fill="#94777c" d="M42 41c-1-9 5-21 16-24 15-4 27 5 29 17l-3 15-20 5-19-5z" /><ellipse cx="48" cy="33" rx="4.6" ry="6.0" fill="#e5dfc6" /><ellipse cx="80" cy="33" rx="4.4" ry="6" fill="#e5dfc6" /></g></g>
+<path fill="#c7b0a2" d="M37 79h13v8H37zm43 0h13v8H80z" />
+<path fill="none" stroke="#9b737c" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" d="M26 54V38m73 16V37" />
+<path fill="#cd8c81" d="M27 38l13 0-2 9H27zm73-1 12 1-2 8-10-1z" />
+<path fill="#edc580" d="M20 24q1 5 6 6q-5 2 -6 6q-1 -5 -6 -6q5 -2 6 -6z" />
+<path fill="#edc580" d="M110 19q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>

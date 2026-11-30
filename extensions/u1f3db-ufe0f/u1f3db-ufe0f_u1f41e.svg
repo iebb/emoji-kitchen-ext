@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Classical Building × Lady Beetle</title>
+<desc>A stone relief with lady beetle spots fills a classical portico’s pediment above a row of broad fluted columns. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="#9c98a4" d="M13 108h104l2 11H11zm6-8h93l4 9H16z" />
+<path fill="#7c8896" d="M25 50h77v51H25z" />
+<path fill="#aab4b9" d="M17 51l47-34 49 34-6 10H23z" />
+<path fill="#d3cbbd" d="M32 49l32-22 34 22z" />
+<g transform="translate(64 42) rotate(-6) scale(0.25 0.25) translate(-64 -64)"><path fill="#c4b4a7" d="M35 48c9-12 24-17 40-13 17 6 29 23 29 43 0 23-14 37-38 37-25 0-42-13-43-35-1-11 4-23 12-32z" /><path fill="#ac9f9d" d="M66 38c20 1 38 17 38 42 0 23-16 36-38 35-13-2-19-7-23-12 19 8 31 2 38-11 10-16 1-40-15-54z" /><path fill="#d9c6b0" d="M40 51c5-5 15-6 19-7-16 13-20 26-23 41-5-11-3-22 4-34z" /><path fill="none" stroke="#ac9f9d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M64 44c-6 14-5 38-1 63" /><ellipse cx="44" cy="60" rx="7" ry="7" fill="#a28d96" /><ellipse cx="82" cy="57" rx="7.8" ry="8" fill="#a28d96" /><ellipse cx="50" cy="84" rx="9" ry="9" fill="#a28d96" /><ellipse cx="82" cy="86" rx="9.7" ry="9.9" fill="#a28d96" /><ellipse cx="66" cy="50" rx="5" ry="5" fill="#a28d96" /><g transform="translate(64 32) rotate(0) scale(1 1) translate(-64 -32)"><path fill="none" stroke="#a99d9e" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" d="M53 29l-8-8-7 1" /><path fill="none" stroke="#a99d9e" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" d="M74 29l9-8 7 1" /><path fill="#a28d96" d="M42 41c-1-9 5-21 16-24 15-4 27 5 29 17l-3 15-20 5-19-5z" /><ellipse cx="48" cy="33" rx="4.6" ry="6.0" fill="#e5dfc6" /><ellipse cx="80" cy="33" rx="4.4" ry="6" fill="#e5dfc6" /></g></g>
+<path fill="none" stroke="#d5cbbe" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round" d="M29 60v37m22-37v37m24-37v37m24-37v37" />
+<path fill="none" stroke="#bfada6" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" d="M22 59h13m9 0h14m10 0h14m10 0h14M21 100h86" />
+<path fill="none" stroke="#bba8a4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M30 70v17m22-16v17m24-17v17m24-17v17" />
+<path fill="#edc580" d="M111 21q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>

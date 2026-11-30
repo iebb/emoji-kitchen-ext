@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hourglass Done × Lady Beetle</title>
+<desc>A lady beetle appears in the settled sand at the base of an hourglass, with ocher spots pressed into the dune. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="#91bec9" d="M33 22h63c3 21-7 31-20 42 11 9 21 24 20 46H33c-3-17 7-35 21-46-13-10-22-24-21-42z" />
+<path fill="#bedbd1" d="M39 27h51c-2 16-13 22-17 34-2 6 8 17 12 23 4 8 6 15 5 21H39c0-9 6-20 10-25 6-7 12-12 11-17-8-14-17-19-21-36z" />
+<path fill="#dfb677" d="M38 103q7-14 26-24 14 11 26 24z" />
+<path fill="none" stroke="#e1eee0" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M45 29q1 8 7 17m-8 45q2-6 4-10" />
+<path fill="#a77c62" d="M25 17q12-6 39-6 27 0 39 6v8q-13 6-40 6-26 0-38-5zm0 89q13-5 39-5 27 0 39 6v8q-14 6-40 6-25 0-38-6z" />
+<path fill="none" stroke="#d4a182" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M31 22q32 4 66-1m-66 91q35 5 65-1" />
+<g transform="translate(64 89) rotate(-8) scale(0.39 0.39) translate(-64 -64)"><path fill="#dcb97d" d="M35 48c9-12 24-17 40-13 17 6 29 23 29 43 0 23-14 37-38 37-25 0-42-13-43-35-1-11 4-23 12-32z" /><path fill="#c4a272" d="M66 38c20 1 38 17 38 42 0 23-16 36-38 35-13-2-19-7-23-12 19 8 31 2 38-11 10-16 1-40-15-54z" /><path fill="#eed098" d="M40 51c5-5 15-6 19-7-16 13-20 26-23 41-5-11-3-22 4-34z" /><path fill="none" stroke="#c4a272" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M64 44c-6 14-5 38-1 63" /><ellipse cx="44" cy="60" rx="7" ry="7" fill="#a58367" /><ellipse cx="82" cy="57" rx="7.8" ry="8" fill="#a58367" /><ellipse cx="50" cy="84" rx="9" ry="9" fill="#a58367" /><ellipse cx="82" cy="86" rx="9.7" ry="9.9" fill="#a58367" /><ellipse cx="66" cy="50" rx="5" ry="5" fill="#a58367" /><g transform="translate(64 32) rotate(0) scale(1 1) translate(-64 -32)"><path fill="none" stroke="#b4936e" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" d="M53 30l-9-8-7-2" /><path fill="none" stroke="#b4936e" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" d="M73 30l7-8 8-2" /><path fill="#a58367" d="M42 41c-1-9 5-21 16-24 15-4 27 5 29 17l-3 15-20 5-19-5z" /><ellipse cx="48" cy="33" rx="4.6" ry="6.0" fill="#e5dfc6" /><ellipse cx="80" cy="33" rx="4.4" ry="6" fill="#e5dfc6" /></g></g>
+<circle cx="44" cy="102" r="1.6" fill="#ecc78a" />
+<circle cx="49" cy="104" r="1.4" fill="#ecc78a" />
+<circle cx="80" cy="103" r="1.4" fill="#ecc78a" />
+<circle cx="84" cy="101" r="1.6" fill="#ecc78a" />
+<path fill="#edc580" d="M106 38q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>

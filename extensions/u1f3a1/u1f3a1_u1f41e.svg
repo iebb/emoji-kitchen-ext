@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ferris Wheel × Lady Beetle</title>
+<desc>A small spotted lady beetle rides the lowest gondola of a violet Ferris wheel, two feet around the sill. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<ellipse cx="64" cy="111" rx="46" ry="8" fill="#d3cba6" />
+<path fill="none" stroke="#a28da6" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" d="M43 108l17-44h7l18 44m-40 0h41" />
+<circle cx="64" cy="49" r="36" fill="#ad9bb4" />
+<circle cx="64" cy="49" r="31" fill="#e6d9c8" />
+<path fill="none" stroke="#b296af" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" d="M64 19v59m-31-29h61m-53-23 45 45m1-46-43 45" />
+<circle cx="64" cy="49" r="4.6" fill="#8c7894" />
+<path fill="#b697aa" d="M17 52h28l-2 13H21zm68-1h28l-4 14H87z" />
+<g transform="translate(65 77) rotate(-10) scale(0.36 0.36) translate(-64 -64)"><path fill="none" stroke="#53535d" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M35 57L20 51 11 65m19 7-16 2-4 17m25 2-9 11 3 10" /><path fill="none" stroke="#53535d" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M91 55l16-6 11 9m-20 14 15 8 2 13m-23-1 8 12-5 10" /><path fill="#ed453d" d="M35 48c9-12 24-17 40-13 17 6 29 23 29 43 0 23-14 37-38 37-25 0-42-13-43-35-1-11 4-23 12-32z" /><path fill="#ca3941" d="M66 38c20 1 38 17 38 42 0 23-16 36-38 35-13-2-19-7-23-12 19 8 31 2 38-11 10-16 1-40-15-54z" /><path fill="#f47763" d="M40 51c5-5 15-6 19-7-16 13-20 26-23 41-5-11-3-22 4-34z" /><path fill="none" stroke="#ca3941" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M64 44c-6 14-5 38-1 63" /><ellipse cx="44" cy="60" rx="7" ry="7" fill="#34343a" /><ellipse cx="82" cy="57" rx="7.8" ry="8" fill="#34343a" /><ellipse cx="50" cy="84" rx="9" ry="9" fill="#34343a" /><ellipse cx="82" cy="86" rx="9.7" ry="9.9" fill="#34343a" /><ellipse cx="66" cy="50" rx="5" ry="5" fill="#34343a" /><g transform="translate(64 32) rotate(0) scale(1 1) translate(-64 -32)"><path fill="none" stroke="#53535d" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" d="M53 29l-8-12-9-5" /><path fill="none" stroke="#53535d" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" d="M74 28l9-12 0-9" /><path fill="#34343a" d="M42 41c-1-9 5-21 16-24 15-4 27 5 29 17l-3 15-20 5-19-5z" /><ellipse cx="48" cy="33" rx="4.6" ry="6.0" fill="#e5dfc6" /><ellipse cx="80" cy="33" rx="4.4" ry="6" fill="#e5dfc6" /></g></g>
+<path fill="#a48aa5" d="M45 86h37l-3 16H48z" />
+<path fill="none" stroke="#d3b1bb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M47 88h33" />
+<path fill="#edc580" d="M108 21q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>

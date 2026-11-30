@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lady Beetle × Construction</title>
+<desc>A lady beetle grips a roadwork barrier’s striped edge, with the dark feet bent around its yellow underside. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="none" stroke="#999391" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" d="M27 89l-4 22m81-21 3 20" />
+<path fill="#e4ba75" d="M14 68l100-2 1 22-100 5z" />
+<path fill="#756971" d="M17 69l16-1-12 24-7 0zm25-1 16-1-13 24H31zm26-1h15L70 90H56zm24-1h15L94 89H81zm23 8v14l-13 0z" />
+<g transform="translate(64 57) rotate(-51) scale(0.6 0.6) translate(-64 -64)"><path fill="none" stroke="#7f6569" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M35 56l-14-6-9 12m19 10-17 7-1 12m23-1-11 13" /><path fill="none" stroke="#7f6569" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M92 55l17-8 9 7m-22 16 12 10 3 12m-18-2 9 9-5 11" /><path fill="#da936e" d="M35 48c9-12 24-17 40-13 17 6 29 23 29 43 0 23-14 37-38 37-25 0-42-13-43-35-1-11 4-23 12-32z" /><path fill="#b67567" d="M66 38c20 1 38 17 38 42 0 23-16 36-38 35-13-2-19-7-23-12 19 8 31 2 38-11 10-16 1-40-15-54z" /><path fill="#ecb283" d="M40 51c5-5 15-6 19-7-16 13-20 26-23 41-5-11-3-22 4-34z" /><path fill="none" stroke="#b67567" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M64 44c-6 14-5 38-1 63" /><ellipse cx="44" cy="60" rx="7" ry="7" fill="#936463" /><ellipse cx="82" cy="57" rx="7.8" ry="8" fill="#936463" /><ellipse cx="50" cy="84" rx="9" ry="9" fill="#936463" /><ellipse cx="82" cy="86" rx="9.7" ry="9.9" fill="#936463" /><ellipse cx="66" cy="50" rx="5" ry="5" fill="#936463" /><g transform="translate(64 32) rotate(0) scale(1 1) translate(-64 -32)"><path fill="none" stroke="#7f6569" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" d="M53 29l-8-12-9-5" /><path fill="none" stroke="#7f6569" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" d="M74 28l9-12 0-9" /><path fill="#936463" d="M42 41c-1-9 5-21 16-24 15-4 27 5 29 17l-3 15-20 5-19-5z" /><ellipse cx="48" cy="33" rx="4.6" ry="6.0" fill="#e5dfc6" /><ellipse cx="80" cy="33" rx="4.4" ry="6" fill="#e5dfc6" /></g></g>
+<circle cx="20" cy="62" r="4.8" fill="#e6997e" />
+<circle cx="108" cy="59" r="4.8" fill="#e6997e" />
+<circle cx="20" cy="60" r="2.2" fill="#f6cc93" />
+<circle cx="108" cy="57" r="2.2" fill="#f6cc93" />
+<path fill="#edc580" d="M106 28q1 6 7 7q-6 2 -7 7q-1 -6 -7 -7q6 -2 7 -7z" />
+</svg>
