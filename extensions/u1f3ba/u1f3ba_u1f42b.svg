@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Trumpet × Two-hump camel</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M64 42q23 4 48-18l4 48q-30-6-54-2Z" fill="#ba8352" />
+<path d="M69 47q23 0 42-19l3 40q-23-6-46-3Z" fill="#e9ba76" />
+<ellipse cx="113" cy="47" rx="6" ry="24" fill="#ab7452" transform="rotate(-7 113 47)" />
+<ellipse cx="113" cy="47" rx="3" ry="17" fill="#f3d198" transform="rotate(-7 113 47)" />
+<path d="M39 53h35v35H48q-9 0-9-11V62" fill="none" stroke="#dcaa64" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M46 40v30m12-30v31m11-31v30" fill="none" stroke="#b58152" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M42 39h8m4 0h8m3 0h8" fill="none" stroke="#e8bc7c" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(45 70) rotate(-22) scale(-0.64 0.64) translate(0 0)"><path d="M-9-27q21-1 24 17 2 9-5 16 5 4 3 10 7 3 5 10 5 1 10 7l-9 10q-15-1-18-7-8 2-12-4-9-1-7-11-8-3-4-11-5-5 0-11Z" fill="#cc7958" /><path d="M6-27q5-7 11-4 5 3 0 10l-8 4Z" fill="#dc914b" /><path d="M-44-18q3-9 13-13 12-3 24-3 15 1 19 10 4 11-8 19-6 5-7 14-2 13 14 22l18 2-3 12q-20 3-34-8-9-8-12-21-1-9 0-15-12 4-21-3-6-4-3-13Z" fill="#f5b146" /><path d="M-45-19q3-9 13-12 9-1 13 3-8 3-9 7 6 2 5 9-10 7-18 0Z" fill="#f6c97d" /><path d="M-25-33q2-8 13-9 11-2 20 5 2 4-4 5-3 3-7 2-2 7-9 5-2 3-6 2-4-2-2-5-4 0-5-5Z" fill="#cc7958" /><ellipse cx="-35" cy="-23" rx="2.7" ry="1.65" fill="#cc7958" transform="rotate(-16 -35 -23)" /><path d="M-18-24q6-2 12 0-1 6-6 6-5-1-6-6Z" fill="#6a4a43" /><path d="M-17-22l-3 2m5-1-2 3" fill="none" stroke="#6a4a43" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-41-15q12 2 18-2-1 13-11 12-5 0-7-10Z" fill="#6a4a43" /><path d="M-36-8q5-4 8-2-3 5-8 2Z" fill="#cc7958" /></g>
+<g transform="translate(58 88) rotate(-80) scale(0.43 0.43) translate(0 0)"><path d="M-7 14q-3-7-1-17 2-9 7-10 8-3 12 7l1 20q-9 6-19 0Z" fill="#f5b146" /><path d="M-7 10q6 2 9-1 5 2 10 0l-1 5q-8 6-17-1Z" fill="#cc7958" /></g>
+<g transform="translate(99 91) rotate(17) scale(0.88 0.88) translate(0 0)"><path d="M-1 5v-13l7 2" fill="none" stroke="#be8795" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#be8795" transform="rotate(-18 -3 5)" /></g>
+</svg>

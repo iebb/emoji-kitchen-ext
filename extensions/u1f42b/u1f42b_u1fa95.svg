@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Two-hump camel × Banjo</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M68 59l23-44 10-3 10 6-29 50Z" fill="#a98062" />
+<path d="M91 16l10-4 9 6-30 48-6-3Z" fill="#d1a471" />
+<ellipse cx="54" cy="79" rx="35" ry="34" fill="#b48b6e" transform="rotate(-14 54 79)" />
+<ellipse cx="54" cy="78" rx="29" ry="28" fill="#e4c49a" transform="rotate(-14 54 78)" />
+<ellipse cx="54" cy="77" rx="17" ry="17" fill="#f0d6ae" transform="rotate(-14 54 77)" />
+<g transform="translate(55 76) rotate(-13) scale(-0.67 0.67) translate(0 0)"><path d="M-9-27q21-1 24 17 2 9-5 16 5 4 3 10 7 3 5 10 5 1 10 7l-9 10q-15-1-18-7-8 2-12-4-9-1-7-11-8-3-4-11-5-5 0-11Z" fill="#a5917e" /><path d="M6-27q5-7 11-4 5 3 0 10l-8 4Z" fill="#b7a890" /><path d="M-44-18q3-9 13-13 12-3 24-3 15 1 19 10 4 11-8 19-6 5-7 14-2 13 14 22l18 2-3 12q-20 3-34-8-9-8-12-21-1-9 0-15-12 4-21-3-6-4-3-13Z" fill="#e3d2b3" /><path d="M-45-19q3-9 13-12 9-1 13 3-8 3-9 7 6 2 5 9-10 7-18 0Z" fill="#f2e4c8" /><path d="M-25-33q2-8 13-9 11-2 20 5 2 4-4 5-3 3-7 2-2 7-9 5-2 3-6 2-4-2-2-5-4 0-5-5Z" fill="#a5917e" /><ellipse cx="-35" cy="-23" rx="2.7" ry="1.65" fill="#a5917e" transform="rotate(-16 -35 -23)" /><path d="M-18-24q6-2 12 0-1 6-6 6-5-1-6-6Z" fill="#595456" /><path d="M-17-22l-3 2m5-1-2 3" fill="none" stroke="#595456" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-41-15q12 2 18-2-1 13-11 12-5 0-7-10Z" fill="#595456" /><path d="M-36-8q5-4 8-2-3 5-8 2Z" fill="#a5917e" /></g>
+<path d="M45 87l57-71m-51 73 54-72" fill="none" stroke="#806f65" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M46 86l10-4 4 6-9 5Z" fill="#a98b70" />
+<g transform="translate(80 66) rotate(-54) scale(0.39 0.39) translate(0 0)"><path d="M-7 14q-3-7-1-17 2-9 7-10 8-3 12 7l1 20q-9 6-19 0Z" fill="#e3d2b3" /><path d="M-7 10q6 2 9-1 5 2 10 0l-1 5q-8 6-17-1Z" fill="#a5917e" /></g>
+<g transform="translate(112 51) rotate(16) scale(0.83 0.83) translate(0 0)"><path d="M-1 5v-13l7 2" fill="none" stroke="#b28a99" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#b28a99" transform="rotate(-18 -3 5)" /></g>
+</svg>
