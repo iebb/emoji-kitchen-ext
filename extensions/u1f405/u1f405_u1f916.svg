@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Tiger × Robot</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="116" rx="44" ry="3.7" fill="#d4cdae" />
+<g transform="translate(89 82) rotate(9) scale(0.9)"><path fill="none" stroke="#6197b0" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round" d="M-14-9q19-1 23 16 2 11 14 11 9 0 13-8" /><path fill="none" stroke="#85bace" stroke-width="7.25" stroke-linecap="round" stroke-linejoin="round" d="M-14-9q19-1 23 16 2 11 14 11 9 0 13-8" /><path fill="none" stroke="#3c596b" stroke-width="7.5" stroke-dasharray="6.7 8.2" stroke-dashoffset="2.0" stroke-linecap="butt" d="M-14-9q19-1 23 16 2 11 14 11 9 0 13-8" /><ellipse cx="36" cy="10" rx="3.65" ry="3.65" fill="#3c596b" /></g>
+<path d="M39 74q2-19 22-21h26c16 1 24 12 25 27 1 16-13 26-32 26-21 0-43-9-41-32Z" fill="#577e89" />
+<path d="M42 74q3-17 20-19h25c15 0 22 11 23 25 0 14-13 24-30 24-19 0-40-8-38-30Z" fill="#80adae" />
+<path d="M73 56h6v27h-6m15-26h6v23h-6m14-18h6v15h-6" fill="#547d88" />
+<rect x="55" y="92" width="14" height="14" rx="3" fill="#537c89" />
+<rect x="87" y="95" width="15" height="12" rx="3" fill="#557b88" />
+<path d="M33 46V34h13v14m18-4V32h14v19" fill="#648fa0" />
+<path d="M22 61l13-4 7-13h26l13 11v17L66 83H35L22 75Z" fill="#507581" />
+<path d="M24 62l12-4 8-12h23l12 10v15L65 81H36L24 74Z" fill="#86b0b0" />
+<rect x="41" y="53" width="30" height="15" rx="2.8" fill="#d2d9b5" />
+<rect x="46" y="57" width="6" height="6" rx="1" fill="#466977" />
+<rect x="60" y="57" width="6" height="6" rx="1" fill="#466977" />
+<path d="M32 67h12v5H32m20 0h10v4H52m-10-27h14v3H42Z" fill="#4a7381" />
+<ellipse cx="91" cy="90" rx="2.85" ry="2.85" fill="#e4b267" />
+</svg>
