@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">House × Blowfish</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M15 63l38-32 51 17 16 49-77 24-23-16Z" fill="#a0755c" />
+<path d="M22 65l32-28 46 14 14 44-70 20-20-13Z" fill="#e5b786" />
+<path d="M12 65l24-31 7-14 11 8 14-12 8 12 14-4 31 27-7 11-46-11-51 24Z" fill="#ad6958" />
+<path d="M19 63l21-27 6-10 9 7 13-12 9 11 11-3 27 24-4 5-44-10-47 24Z" fill="#d88c72" />
+<g transform="translate(63 49) rotate(-13) scale(0.67 0.4958)"><path d="M-48 0Q-40-19-23-24Q3-36 31-24Q48-16 47 2Q43 19 22 26Q-5 33-31 20Q-46 12-48 0Z" fill="#cb9078" /><path d="M-46 4Q-19-7 8-5Q33-4 47 4Q42 23 17 28Q-16 31-39 16Z" fill="#e9bd9e" /><path d="M-13-20l6-4 5 3m19-4 7 0 2 4" fill="none" stroke="#a97063" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-31 7q6-3 12 0l-7 10Zm12 11q6-4 11 1l-6 9Zm17-17q7-5 13-1l-7 12Zm13 14q5-3 12-1l-5 11Zm13-7q7-3 11 0l-5 9Z" fill="#f1dac0" /><g transform="translate(5 0) rotate(-16) scale(0.94 0.94)"><path d="M-7 0Q-1-10 10-11Q17-4 16 8Q8 9-7 2Z" fill="#89675d" /><path d="M-4 1Q5-5 13-6m-15 8q9 0 17 2" fill="none" stroke="#c29a7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(-31 -9) rotate(0) scale(1.0 1.0)"><ellipse cx="0" cy="0" rx="8.6" ry="7.55" fill="#eac281" transform="rotate(-17 0 0)" /><ellipse cx="-0.25" cy="0" rx="5.45" ry="4.8505" fill="#4e423d" transform="rotate(-9 -0.25 0)" /></g><g transform="translate(-47 2) rotate(0) scale(1 1)"><path d="M3-8Q-4-10-6-4Q-8-2-8 2Q-7 7-2 8Q5 7 8 1Q10-5 3-8Z" fill="#d98276" /><path d="M-7-1Q-4-4 2-2Q5 1 1 3Q-4 5-6 3Z" fill="#8c5146" /></g></g>
+<path d="M29 69l34-16 52 2-4 8-44-4-31 16Z" fill="#bd755d" />
+<path d="M46 112l-3-19q0-13 14-18 14-3 18 10l3 20Z" fill="#aa765c" />
+<path d="M50 109l-2-15q0-11 9-14 10-2 14 7l2 17Z" fill="#c58a67" />
+<path d="M82 75l15-5 6 17-17 5Z" fill="#8caaa0" />
+<path d="M89 72l6 18m-11-6 16-6" fill="none" stroke="#ebe1b5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M15 117l10-10 15 8 59-15 12 4 8-7 5 9-101 16Z" fill="#8eaa80" />
+</svg>

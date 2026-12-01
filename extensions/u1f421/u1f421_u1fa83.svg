@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">Blowfish × Boomerang</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M15 63q2-19 17-30 18-13 37-4 16 7 25 24l25 32q9 13 1 21-7 8-20-2L66 82q-25 10-44 0-10-7-7-19Z" fill="#aa795f" />
+<path d="M19 62q4-17 18-25 15-10 30-4 14 7 24 24l23 30q8 10 3 15-4 5-15-2L66 76q-29 10-42 0-6-5-5-14Z" fill="#d1a06f" />
+<path d="M34 52q14-12 28-8l18 8 16 23-13 8-18-15-19 4-17-9Z" fill="#dfb07c" />
+<g transform="translate(55 62) rotate(-23) scale(0.56 0.3864)"><path d="M-48 0Q-40-19-23-24Q3-36 31-24Q48-16 47 2Q43 19 22 26Q-5 33-31 20Q-46 12-48 0Z" fill="#d9ae73" /><path d="M-46 4Q-19-7 8-5Q33-4 47 4Q42 23 17 28Q-16 31-39 16Z" fill="#efd29a" /><path d="M-13-20l6-4 5 3m19-4 7 0 2 4" fill="none" stroke="#b7875e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-31 7q6-3 12 0l-7 10Zm12 11q6-4 11 1l-6 9Zm17-17q7-5 13-1l-7 12Zm13 14q5-3 12-1l-5 11Zm13-7q7-3 11 0l-5 9Z" fill="#fcdfae" /><g transform="translate(-31 -9) rotate(0) scale(1.0 1.0)"><ellipse cx="0" cy="0" rx="8.6" ry="7.55" fill="#f5d16f" transform="rotate(-17 0 0)" /><ellipse cx="-0.25" cy="0" rx="5.0" ry="4.45" fill="#554138" transform="rotate(-9 -0.25 0)" /></g><g transform="translate(-47 2) rotate(0) scale(1 1)"><path d="M3-8Q-4-10-6-4Q-8-2-8 2Q-7 7-2 8Q5 7 8 1Q10-5 3-8Z" fill="#e69073" /><path d="M-7-1Q-4-4 2-2Q5 1 1 3Q-4 5-6 3Z" fill="#a75543" /></g></g>
+<path d="M64 65q10-5 17 0l11 15q-8 4-16-2l-12-6Z" fill="#e0b482" />
+<path d="M37 75q18-1 27-11" fill="none" stroke="#bd956b" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65 63q12 0 25 4l15 18-8 9-18-11-16-5Z" fill="#cd9c6c" />
+<path d="M24 59q5-12 15-16m57 47 11 8m-27-79q17 5 28 18m-8-21q10 5 17 11" fill="none" stroke="#e3bf8a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

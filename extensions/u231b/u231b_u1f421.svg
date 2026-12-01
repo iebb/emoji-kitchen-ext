@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">Hourglass done × Blowfish</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M24 21q10 33 32 45-22 13-29 41l77 0q-7-34-31-42 22-10 27-46Z" fill="#91aea9" />
+<path d="M30 25q10 27 29 38l11 3q21-12 25-42Z" fill="#bdd5bf" />
+<path d="M56 71q-16 12-23 31l65 1q-4-18-16-27-9-6-27-5Z" fill="#e0b477" />
+<g transform="translate(64 88) rotate(-8) scale(0.49 0.3773)"><path d="M-48 0Q-40-19-23-24Q3-36 31-24Q48-16 47 2Q43 19 22 26Q-5 33-31 20Q-46 12-48 0Z" fill="#d9ae73" /><path d="M-46 4Q-19-7 8-5Q33-4 47 4Q42 23 17 28Q-16 31-39 16Z" fill="#efd29a" /><path d="M-13-20l6-4 5 3m19-4 7 0 2 4" fill="none" stroke="#b7875e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-31 7q6-3 12 0l-7 10Zm12 11q6-4 11 1l-6 9Zm17-17q7-5 13-1l-7 12Zm13 14q5-3 12-1l-5 11Zm13-7q7-3 11 0l-5 9Z" fill="#fcdfae" /><g transform="translate(5 0) rotate(-16) scale(0.94 0.94)"><path d="M-7 0Q-1-10 10-11Q17-4 16 8Q8 9-7 2Z" fill="#99715a" /><path d="M-4 1Q5-5 13-6m-15 8q9 0 17 2" fill="none" stroke="#c3a678" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(-31 -9) rotate(0) scale(1.0 1.0)"><ellipse cx="0" cy="0" rx="8.6" ry="7.55" fill="#f5d16f" transform="rotate(-17 0 0)" /><ellipse cx="-0.25" cy="0" rx="5.0" ry="4.45" fill="#554138" transform="rotate(-9 -0.25 0)" /></g><g transform="translate(-47 2) rotate(0) scale(1 1)"><path d="M3-8Q-4-10-6-4Q-8-2-8 2Q-7 7-2 8Q5 7 8 1Q10-5 3-8Z" fill="#e69073" /><path d="M-7-1Q-4-4 2-2Q5 1 1 3Q-4 5-6 3Z" fill="#a75543" /></g></g>
+<path d="M25 28q7 29 32 39-23 15-28 40m72-84q-6 30-28 43 24 11 30 40" fill="none" stroke="#a07557" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="63" cy="20" rx="43" ry="7.6" fill="#b18b64" transform="rotate(-1 63 20)" />
+<ellipse cx="64" cy="111" rx="44" ry="8.5" fill="#a27956" transform="rotate(2 64 111)" />
+<ellipse cx="63" cy="64" rx="2.1" ry="2.1" fill="#e1b876" transform="rotate(0 63 64)" />
+<ellipse cx="66" cy="59" rx="1.5" ry="1.5" fill="#d9bf8c" transform="rotate(0 66 59)" />
+</svg>

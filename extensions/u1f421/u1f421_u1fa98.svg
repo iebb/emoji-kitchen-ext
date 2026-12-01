@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">Blowfish × Long drum</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 53q23-16 50-4l14 44-18 23-57-4 12-23Z" fill="#a57b65" />
+<path d="M46 57q22-14 43-4l12 40-17 18-47-4 12-17Z" fill="#cfa276" />
+<ellipse cx="67" cy="51" rx="28" ry="13" fill="#a58986" transform="rotate(-9 67 51)" />
+<ellipse cx="67" cy="50" rx="23" ry="9.7" fill="#e1cdad" transform="rotate(-9 67 50)" />
+<g transform="translate(62 47) rotate(-9) scale(0.6 0.414)"><path d="M-40-5Q-44-20-27-29Q-1-39 21-27Q40-20 41 2Q40 22 20 33Q0 40-23 29Q-40 19-40-5Z" fill="#d9ae73" /><path d="M-40 4Q-13-11 11-7Q30-5 41 7Q34 30 10 34Q-15 37-35 18Z" fill="#efd29a" /><path d="M-13-23l6-5 4 4m18 0 5 0 2 5" fill="none" stroke="#b7875e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-27 10q5-4 8 0l-5 11Zm11 12q6-3 10 1l-5 9Zm15-20q8-5 13-1l-6 12Zm11 21q6-5 12 0l-5 9Zm15-17q5-3 9 1l-5 9Z" fill="#fcdfae" /><g transform="translate(-1 -2) rotate(-16) scale(0.94 0.94)"><path d="M-7 0Q-1-10 10-11Q17-4 16 8Q8 9-7 2Z" fill="#99715a" /><path d="M-4 1Q5-5 13-6m-15 8q9 0 17 2" fill="none" stroke="#c3a678" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(-29 -12) rotate(0) scale(1.0 1.0)"><ellipse cx="0" cy="0" rx="8.6" ry="7.55" fill="#f5d16f" transform="rotate(-17 0 0)" /><path d="M-4 1q3-5 8-1" fill="none" stroke="#554138" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(-41 -2) rotate(0) scale(1 1)"><path d="M3-8Q-4-10-6-4Q-8-2-8 2Q-7 7-2 8Q5 7 8 1Q10-5 3-8Z" fill="#e69073" /><path d="M-7-1Q-4-4 2-2Q5 1 1 3Q-4 5-6 3Z" fill="#a75543" /></g></g>
+<path d="M74 41q7-2 14 3l4 8q-3 5-10 5l-12-7Z" fill="#d6ad7a" />
+<path d="M43 57l12 31m38-30L80 88M62 57l4 42m16-44-7 49" fill="none" stroke="#a87f70" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M35 106q30 5 49-1l10-10-11 15-47 1Z" fill="#ac8067" />
+<g transform="translate(106 29) rotate(10) scale(0.68 0.68)"><path d="M-1 6v-14l8 2" fill="none" stroke="#b78c9e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#b78c9e" transform="rotate(-18 -3 5)" /></g>
+</svg>

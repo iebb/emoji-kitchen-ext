@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">Game die × Blowfish</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M18 39l44-24 48 15 5 66-47 25-47-23Z" fill="#5c8599" />
+<path d="M22 40l40-21 43 13-40 23Z" fill="#a4c3ba" />
+<path d="M24 47l39 14v54L25 95Z" fill="#bed0c0" />
+<path d="M68 60l38-23 5 57-41 21Z" fill="#87afb3" />
+<g transform="translate(61 83) rotate(-12) scale(0.59 0.48379999999999995)"><path d="M-48 0Q-40-19-23-24Q3-36 31-24Q48-16 47 2Q43 19 22 26Q-5 33-31 20Q-46 12-48 0Z" fill="#7fabb6" /><path d="M-46 4Q-19-7 8-5Q33-4 47 4Q42 23 17 28Q-16 31-39 16Z" fill="#cce2db" /><path d="M-13-20l6-4 5 3m19-4 7 0 2 4" fill="none" stroke="#5b8c9f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-31 7q6-3 12 0l-7 10Zm12 11q6-4 11 1l-6 9Zm17-17q7-5 13-1l-7 12Zm13 14q5-3 12-1l-5 11Zm13-7q7-3 11 0l-5 9Z" fill="#ebeee0" /><g transform="translate(5 0) rotate(-16) scale(0.94 0.94)"><path d="M-7 0Q-1-10 10-11Q17-4 16 8Q8 9-7 2Z" fill="#52788e" /><path d="M-4 1Q5-5 13-6m-15 8q9 0 17 2" fill="none" stroke="#90b7b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(-31 -9) rotate(0) scale(1.0 1.0)"><ellipse cx="0" cy="0" rx="8.6" ry="7.55" fill="#d5d59a" transform="rotate(-17 0 0)" /><ellipse cx="-0.25" cy="0" rx="5.45" ry="4.8505" fill="#344957" transform="rotate(-9 -0.25 0)" /></g><g transform="translate(-47 2) rotate(0) scale(1 1)"><path d="M3-8Q-4-10-6-4Q-8-2-8 2Q-7 7-2 8Q5 7 8 1Q10-5 3-8Z" fill="#d78e9e" /><path d="M-7-1Q-4-4 2-2Q5 1 1 3Q-4 5-6 3Z" fill="#965a6c" /></g></g>
+<ellipse cx="56" cy="32" rx="3.1" ry="2.8" fill="#eee3bf" transform="rotate(-11 56 32)" />
+<ellipse cx="72" cy="42" rx="3.1" ry="2.8" fill="#eee3bf" transform="rotate(-11 72 42)" />
+<ellipse cx="85" cy="32" rx="3.1" ry="2.8" fill="#eee3bf" transform="rotate(-11 85 32)" />
+<ellipse cx="80" cy="68" rx="3.1" ry="2.8" fill="#eee3bf" transform="rotate(-11 80 68)" />
+<ellipse cx="100" cy="72" rx="3.1" ry="2.8" fill="#eee3bf" transform="rotate(-11 100 72)" />
+<ellipse cx="85" cy="97" rx="3.1" ry="2.8" fill="#eee3bf" transform="rotate(-11 85 97)" />
+</svg>
