@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Seal × Socks</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M13 54q11-17 29-15 13 1 22 15 8 13 26 20 12 6 10 17-3 16-25 22-24 6-48-8-20-10-21-30 0-13 7-21Z" fill="#b8d4dd" />
+<path d="M12 55q10-14 26-13 14 1 20 11-4 9-18 14-20 5-30 0Z" fill="#d9e8e7" />
+<path d="M15 87q21 16 43 15 18 0 39-14l2 3q-4 14-24 20-24 6-47-6-11-7-13-18Z" fill="#8aafbe" />
+<path d="M60 64q4-16 17-20 8-1 8 5 0 7-14 18l-6 3Z" fill="#a2c3cc" />
+<path d="M70 83q-2-16 4-29l1-19q0-9 7-10l20 1q8 1 9 9 1 7-6 11l-13 1-3 16q-1 16-11 23Z" fill="#b9e1e9" />
+<path d="M99 26q10 0 12 9 1 7-6 11l-10 1q-3-12 4-21Z" fill="#6caed5" />
+<path d="M71 63q7 5 17 4l-1 4q-10 1-17-4Zm-1 8q7 5 17 4l-2 4q-9 2-15-3Z" fill="#e9554f" />
+<path d="M77 36q2-7 8-8l9 0-3 4-7 0-2 9Z" fill="#e5f1ef" />
+<path d="M83 92q7-13 10-24 1-10 7-13 4-3 8 0l11 9q6 5 4 11-3 7-14 4l-4 12q-4 9-11 12Z" fill="#d0e8ed" />
+<path d="M101 56q5-4 9 1l9 7q6 5 4 11-3 7-14 4l-4-3q3-10-4-20Z" fill="#77bedf" />
+<path d="M87 89q7 6 16 4l-2 4q-9-1-16-6Zm-3 6q8 6 15 4l-5 5q-6-2-10-6Z" fill="#ed5d58" />
+<path d="M104 82q1 6-2 10-5 0-8-4l3-8Z" fill="#94cce1" />
+<path d="M42 78q11-7 25-1 10 4 13 11 1 3-4 5-10 2-21-3-9-3-13-12Z" fill="#83afbc" />
+<path d="M43 78q11-7 25-1 9 4 11 9-12 3-24-2Z" fill="#afcfd9" />
+<g transform="translate(32 63) rotate(-22) scale(0.92)"><path d="M-13 3q5-6 13-3 8-3 14 3 5 7-2 12-5 3-11 1-8 4-14-1-6-5 0-12Z" fill="#deebe8" /><ellipse cx="-10" cy="-7" rx="2.72" ry="3.02" fill="#233943" transform="rotate(-10 -10 -7)" /><ellipse cx="10" cy="-7" rx="2.7" ry="3.05" fill="#233943" transform="rotate(10 10 -7)" /><path d="M-4.8 2Q0-.2 4.8 2 6 4 2.6 6.5L0 8l-2.6-1.5Q-6 4-4.8 2Z" fill="#233943" /><path d="M0 6v4q-4 3-7 1m7-1q4 3 7-1" fill="none" stroke="#233943" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M-10 5q-4-2-8-2m8 4q-5 0-9 2m10 0q-4 2-7 5m26-9q4-2 8-2m-8 4q5 0 9 2m-10 0q4 2 7 5" fill="none" stroke="#4d6873" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

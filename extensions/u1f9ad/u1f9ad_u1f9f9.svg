@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Seal × Broom</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M49 84 116 13" fill="none" stroke="#995632" stroke-width="8.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52 82 116 14" fill="none" stroke="#c48448" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M58 64q20-1 27 14l24 34q-15 10-35 8-24-2-36-16 12-12 20-40Z" fill="#f6b642" />
+<path d="M62 67q15 0 22 13l15 30q-12 9-28 6-14-2-26-12 12-18 17-37Z" fill="#ffd066" />
+<path d="M84 84l25 28q-10 8-23 9l-9-20Zm-32 19q10 14 23 16-20 0-37-15l9-9Z" fill="#e6952d" />
+<path d="M56 76q9-4 22-3l6 7q-12-2-30 3Zm-5 11q16-7 34-5l3 6q-19-2-41 5Z" fill="#e66b34" />
+<path d="M48 103q9-9 16-22m-4 29q8-9 11-22m6 23q1-9 0-17m15 16-9-14" fill="none" stroke="#c28235" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M13 40q9-17 27-19 15-3 25 12 9 14 4 30-4 12-18 26-6 10-6 21-10 0-22-4-18-12-18-34 0-15 8-32Z" fill="#e3ac57" />
+<path d="M14 42q9-17 25-20 16-3 23 12-8 8-21 12-17 5-29 3Z" fill="#ffdd81" />
+<path d="M10 86q16 14 35 8l3-7-3 12-1 10q-19 1-28-10Z" fill="#c98a41" />
+<path d="M43 61q5-14 20-20 9-3 12 1 2 5-6 13-11 11-24 14Z" fill="#bd864b" />
+<path d="M44 61q6-13 19-19 8-3 11 0-7 13-29 24Z" fill="#edbe6e" />
+<path d="M59 65q10-12 22-16 9-2 10 2 1 7-11 14-9 6-18 7Z" fill="#d2924c" />
+<g transform="translate(35 47) rotate(-12) scale(0.94)"><path d="M-13 3q5-6 13-3 8-3 14 3 5 7-2 12-5 3-11 1-8 4-14-1-6-5 0-12Z" fill="#ffe6a9" /><ellipse cx="-10" cy="-7" rx="2.72" ry="3.02" fill="#563e35" transform="rotate(-10 -10 -7)" /><ellipse cx="10" cy="-7" rx="2.7" ry="3.05" fill="#563e35" transform="rotate(10 10 -7)" /><path d="M-4.8 2Q0-.2 4.8 2 6 4 2.6 6.5L0 8l-2.6-1.5Q-6 4-4.8 2Z" fill="#563e35" /><path d="M0 6v4q-4 3-7 1m7-1q4 3 7-1" fill="none" stroke="#563e35" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M-10 5q-4-2-8-2m8 4q-5 0-9 2m10 0q-4 2-7 5m26-9q4-2 8-2m-8 4q5 0 9 2m-10 0q4 2 7 5" fill="none" stroke="#946334" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>
