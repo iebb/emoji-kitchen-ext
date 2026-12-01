@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Robot × Zebra</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="116" rx="43" ry="3.5" fill="#d5cdaf" />
+<g transform="translate(94 81) rotate(9) scale(0.74)"><path fill="none" stroke="#57839c" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" d="M-12-8q15-1 21 6 5 9 11 11" /><path fill="none" stroke="#70a5bf" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" d="M-12-8q15-1 21 6 5 9 11 11" /><path fill="#57839c" d="M13 5q6-2 10 3 3 4 2 7-4 1-7-3z" /></g>
+<path d="M39 74q2-19 22-21h26c16 1 24 12 25 27 1 16-13 26-32 26-21 0-43-9-41-32Z" fill="#577f8b" />
+<path d="M42 74q3-17 20-19h25c15 0 22 11 23 25 0 14-13 24-30 24-19 0-40-8-38-30Z" fill="#80aeaf" />
+<path d="M73 56h6v27h-6m15-26h6v23h-6m14-18h6v15h-6" fill="#537f89" />
+<rect x="55" y="91" width="14" height="15" rx="3" fill="#547d8a" />
+<rect x="87" y="95" width="15" height="12" rx="3" fill="#567d89" />
+<path d="M35 46V33h11v15m18-4V32h14v18M58 38h5v12h-5" fill="#658fa2" />
+<path d="M22 62l13-5 7-13h27l12 11v17L66 83H35L22 75Z" fill="#507682" />
+<path d="M24 63l12-4 8-13h24l11 10v15L65 81H36L24 74Z" fill="#88b0b3" />
+<rect x="41" y="53" width="30" height="15" rx="2.8" fill="#d1d9b7" />
+<rect x="46" y="57" width="6" height="6" rx="1" fill="#466978" />
+<rect x="60" y="57" width="6" height="6" rx="1" fill="#466978" />
+<rect x="22" y="63" width="14" height="12" rx="3" fill="#527a87" />
+<path d="M33 69h12v4H33m19 0h10v5H52m-10-28h14v3H42Z" fill="#4b7481" />
+<ellipse cx="91" cy="90" rx="2.83" ry="2.83" fill="#e5b36a" />
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Locomotive × Zebra</title>
+<desc>A zebra leans out of a blue locomotive with a forehoof on the throttle. Artwork based on 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="114" rx="53" ry="4.2" fill="#b9c09e" />
+<path d="M10 107h107m-89 1-6 8m36-8-6 8m36-8-6 8m27-8-6 8" fill="none" stroke="#ab967e" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M58 45q3-11 24-12l25 2 9 7v6H58z" fill="#677d96" />
+<path d="M62 45h46v43H62z" fill="#94a9b9" />
+<path d="M70 50h29v24H70z" fill="#647887" />
+<path d="M12 83q3-20 20-25h25q10 3 15 17l2 11H12z" fill="#95aeb3" />
+<path d="M15 73q8-14 19-13h21l8 6H27z" fill="#bed0c2" />
+<path d="M28 59V44m-7-2h14" fill="none" stroke="#5d6d7e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M10 30q1-5 7-8 0-8 9-8 9-1 14 7 9-1 13 4 4 8-7 12H21Q9 36 10 30z" fill="#c8d3cc" />
+<path d="M16 29q8 1 14-4" fill="none" stroke="#e1e5d1" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(88 72) rotate(68) scale(0.55 0.55)"><path d="M-37 9q-4-15 9-24 11-5 21-3 10 1 19-3 20-7 32 3 7 8 .5 25-5 12-20 12-14 1-28-2-12 4-23 2-9-1-10-10z" fill="#e2e4e1" /><path d="M-35 9q11 4 24 1 18 5 33 0 15-2 26-11-1 19-22 20-16 2-31-2-12 4-23 2-5-1-7-10z" fill="#a8adb1" /><path d="M-23-16l6-2q7 15 1 26l-7 7-4-2q7-11 4-29z" fill="#393c44" /><path d="M-11-18l7 1q5 13 0 25l-5 8-5 1q9-16 3-35z" fill="#393c44" /><path d="M0-18l6-1q8 12 6 24-1 6-6 14H0q7-16 0-37z" fill="#393c44" /><path d="M14-22l7-1q10 10 9 22-1 10-6 18l-6 2q7-11 5-20-1-11-9-21z" fill="#393c44" /><path d="M29-23l8 2q9 10 8 17-2 12-8 17l-7 3q8-10 8-20-1-10-9-19z" fill="#393c44" /></g>
+<g transform="translate(82 61) rotate(-5) scale(0.73 0.73)"><path d="M-13-29q9-5 19-1 10 5 17 16l11 24-9 9Q17 4 7-6z" fill="#50535b" /><path d="M-10-30l3-1 6 8-3 2z" fill="#e2e4e1" /><path d="M-1-31l4 1 4 8-3 2z" fill="#e2e4e1" /><path d="M7-28l4 2 1 7-4 1z" fill="#e2e4e1" /><path d="M14-23l4 4-2 7-4 1z" fill="#e2e4e1" /><path d="M21-14l3 6-5 4-3-2z" fill="#e2e4e1" /><path d="M26-3l3 6-5 5-3-4z" fill="#e2e4e1" /><path d="M-14-19q-7-4-8-13-1-4 2-4 8 3 11 11z" fill="#a8adb1" /><path d="M-17-23q-3-4-3-9 4 2 7 7z" fill="#50535b" /><path d="M22 15q-7-13-15-23l-9-13q-.4-10-5-15-3 0-7 6l-2 8q-7 3-11 10l-13 11q-4 5 1 10 7 5 17 2l12-5q6 7 9 18l2 6h22z" fill="#e2e4e1" /><path d="M-10 1q7 4 11 16l3 11-9 1-5-15q-3-6-7-8z" fill="#a8adb1" /><path d="M-38-3q6-4 14 0l3 8-4 7q-12 4-16-3-3-5 3-12z" fill="#606870" /><path d="M-17-24q0-5 5-10 2 4 2 8-3 3-7 2z" fill="#606870" /><path d="M-11-22q1 8-8 16l-3-2q8-9 7-13zm8 4 4 6q-5 3-10 12l-3-2q4-9 9-16zm7 10 4 5q-5 7-14 11l-2-3q7-5 12-13zm7 9 4 5q-5 8-15 12l-2-4q7-5 13-13zm7 10 4 6q-4 7-17 10l-2-5q9-3 15-11z" fill="#393c44" /><ellipse cx="-20" cy="-12.6" rx="2.9" ry="3.35" fill="#393c44" /><ellipse cx="-20.8" cy="-13.8" rx="0.82" ry="0.92" fill="#f4f0df" /><ellipse cx="-36" cy="2.2" rx="1.65" ry="1.95" fill="#393c44" /><path d="M-36 8q5 3 11-1" fill="none" stroke="#393c44" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M13 83h98l7 5-5 11H12l-6-8z" fill="#806d86" />
+<path d="M12 84h101l4 4-4 3H11z" fill="#ba9aaf" />
+<path d="M66 89l-11-9" fill="none" stroke="#615a6c" stroke-width="4.15" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="55" cy="80" rx="3.2" ry="3.2" fill="#c6a679" />
+<path d="M79 73q-7 12-21 7" fill="none" stroke="#393c44" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M79 73q-7 12-21 7" fill="none" stroke="#e2e4e1" stroke-width="7.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M79 73q-7 12-21 7" fill="none" stroke="#393c44" stroke-width="7.3" stroke-dasharray="3.3 7.2" stroke-dashoffset="5.7" />
+<g transform="translate(58 80) rotate(80) scale(1 1)"><path d="M-4-7q4 2 8 .2l1 6q0 2-4 2h-5q-2-1-1-2z" fill="#393c44" /></g>
+<ellipse cx="30" cy="99" rx="11.8" ry="11.8" fill="#525863" />
+<ellipse cx="30" cy="99" rx="7.5520000000000005" ry="7.5520000000000005" fill="#aabab8" />
+<ellipse cx="30" cy="99" rx="2.7140000000000004" ry="2.7140000000000004" fill="#50535b" />
+<ellipse cx="95" cy="100" rx="13.7" ry="13.7" fill="#525863" />
+<ellipse cx="95" cy="100" rx="8.767999999999999" ry="8.767999999999999" fill="#aabab8" />
+<ellipse cx="95" cy="100" rx="3.151" ry="3.151" fill="#50535b" />
+<path d="M30 99l65 1" fill="none" stroke="#d9ba8b" stroke-width="4.45" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="30" cy="99" rx="2.25" ry="2.25" fill="#67707c" />
+<ellipse cx="95" cy="100" rx="2.25" ry="2.25" fill="#67707c" />
+</svg>
