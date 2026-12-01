@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Microphone × Chipmunk</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M78 56q6-11 15-7l9 8-23 55q-4 8-11 4l-10-6q-6-4-1-9Z" fill="#73688a" />
+<path d="M82 55l15 5-22 49-10-5Z" fill="#ab90af" />
+<ellipse cx="92" cy="35" rx="22" ry="21" fill="#7394a7" transform="rotate(-16 92 35)" />
+<ellipse cx="91" cy="33" rx="16" ry="16" fill="#aec4c1" transform="rotate(-16 91 33)" />
+<path d="M82 22l18 18m-23-10 16 16m-11-26 18 17m-24 0 24-12m-20 18 22-11" fill="none" stroke="#7998a4" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(47 64) rotate(-9) scale(-0.69 0.69) translate(0 0)"><path d="M-12-22q-7-14 3-20 9 1 13 17Z" fill="#8a6f94" /><path d="M1-22q-1-14 9-18 10-4 13 7 3 8-2 17Z" fill="#b097ad" /><path d="M8-24q-1-8 4-11 6-3 7 4 1 4-2 9Z" fill="#c5aabd" /><path d="M-16-19q8-8 22-9 16 2 24 13 8 12 2 26-6 17-24 20-22 1-36-10-9-7-3-18 7-12 15-22Z" fill="#b097ad" /><path d="M-17-9q12-11 22-2l-2 11q-11 0-20 9-8 3-14-2 1-8 14-16Z" fill="#d8c1cc" /><path d="M-30 10q11 2 19-6 12-7 23 0 12 9 3 20-14 11-34 5-13-5-11-19Z" fill="#c5aabd" /><path d="M-29 10q12 0 17-5 8-4 13 0 7 7-8 16-12 5-18-2Z" fill="#d8c1cc" /><path d="M13-17q5 6 9 14 3 8-2 13-3-10-13-13Z" fill="#a58ca6" /><ellipse cx="-27" cy="9" rx="3.3" ry="2.65" fill="#59465e" transform="rotate(-14 -27 9)" /><ellipse cx="-11" cy="-4" rx="2.8" ry="3.8" fill="#59465e" transform="rotate(-11 -11 -4)" /><circle cx="-11.5" cy="-5.5" r="1.05" fill="#ebd7cc" /><path d="M-25 16q9 2 16-3-2 11-8 14-7-2-8-11Z" fill="#59465e" /><path d="M-23 16l5 1-1 6-4-2Z" fill="#ebd7cc" /></g>
+<path d="M48 77Q52 102 72 87" fill="none" stroke="#b097ad" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M48 75.625Q52 100.42857142857143 72 85.625" fill="none" stroke="#c5aabd" stroke-width="3.8499999999999996" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(72 87) rotate(28.13010235415598) scale(0.7333333333333333 0.7333333333333333) translate(0 0)"><path d="M-8-2q0-8 6-8 5 0 7 6 7-3 9 2 1 4-4 6 4 1 2 6-2 4-11 2-11-5-9-14Z" fill="#b097ad" /><path d="M7 1l4 3m-5 2 3 3" fill="none" stroke="#8a6f94" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(114 16) rotate(15) scale(0.65 0.65) translate(0 0)"><path d="M-1 6v-14l8 2" fill="none" stroke="#bd8aa1" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#bd8aa1" transform="rotate(-18 -3 5)" /></g>
+</svg>
