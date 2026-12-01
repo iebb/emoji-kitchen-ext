@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Balloon × Spider web</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M63 89q7 11-3 17-8 6 8 13" fill="none" stroke="#a88b8e" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M27 45q-1-25 26-34 31-9 46 16 13 27-2 48-10 13-30 14l-8 9 1-9q-28-10-33-44z" fill="#c58b9d" />
+<defs><clipPath id="balloon-web"><path d="M27 45q-1-25 26-34 31-9 46 16 13 27-2 48-10 13-30 14l-8 9 1-9q-28-10-33-44z" fill="white" /></clipPath></defs>
+<g clip-path="url(#balloon-web)"><path d="M61.00 48.00L62.00 11.00M61.00 48.00L84.00 16.00M61.00 48.00L101.00 35.00M61.00 48.00L102.00 60.00M61.00 48.00L88.00 81.00M61.00 48.00L60.00 88.00M61.00 48.00L38.00 74.00M61.00 48.00L27.00 49.00M61.00 48.00L35.00 23.00M61.34 35.42Q64.18 38.85 68.82 37.12Q69.35 42.03 74.60 43.58Q71.74 47.87 74.94 52.08Q70.02 53.97 70.18 59.22Q64.45 57.68 60.66 61.60Q57.82 56.75 53.18 56.84Q53.44 51.58 49.44 48.34Q53.04 44.82 52.16 39.50Q57.69 39.78 61.34 35.42M61.66 23.58Q67.18 30.24 76.18 26.88Q77.22 36.42 87.40 39.42Q81.85 47.74 88.06 55.92Q78.50 59.58 78.82 69.78Q67.69 66.79 60.34 74.40Q54.82 64.99 45.82 65.16Q46.33 54.95 38.56 48.66Q45.56 41.82 43.84 31.50Q54.56 32.04 61.66 23.58M62.00 11.00Q70.36 21.09 84.00 16.00Q85.57 30.45 101.00 35.00Q92.59 47.61 102.00 60.00Q87.52 65.55 88.00 81.00Q71.14 76.47 60.00 88.00Q51.64 73.74 38.00 74.00Q38.77 58.53 27.00 49.00Q37.60 38.64 35.00 23.00Q51.25 23.82 62.00 11.00" fill="none" stroke="#f0d3c6" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M40 30q7-10 19-12" fill="none" stroke="#f3c2bd" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M106.05 46q3.95 -1 4.95 -4.95 1 3.95 4.95 4.95q-3.95 1 -4.95 4.95-1 -3.95 -4.95 -4.95z" fill="#e6c395" />
+</svg>

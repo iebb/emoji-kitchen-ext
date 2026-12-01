@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Spider web × Lying face</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M52 39q8-19 28-17 22 1 31 23 10 24-4 44-11 17-37 15-15-1-21-13l-7-15z" fill="#e3c58d" />
+<defs><clipPath id="lying-profile"><path d="M52 39q8-19 28-17 22 1 31 23 10 24-4 44-11 17-37 15-15-1-21-13l-7-15z" fill="white" /></clipPath></defs>
+<g clip-path="url(#lying-profile)"><path d="M79.00 63.00L79.00 22.00M79.00 63.00L101.00 31.00M79.00 63.00L113.00 53.00M79.00 63.00L109.00 76.00M79.00 63.00L93.00 101.00M79.00 63.00L71.00 103.00M79.00 63.00L52.00 91.00M79.00 63.00L42.00 65.00M79.00 63.00L52.00 43.00M79.00 49.47Q81.69 54.09 86.26 52.44Q85.84 57.87 90.22 59.70Q86.81 63.37 88.90 67.29Q84.37 69.23 83.62 75.54Q79.73 72.52 76.36 76.20Q74.73 71.30 70.09 72.24Q71.19 66.66 66.79 63.66Q71.19 60.80 70.09 56.40Q75.70 55.55 79.00 49.47M79.00 35.12Q84.54 44.63 93.96 41.24Q93.09 52.43 102.12 56.20Q95.10 63.75 99.40 71.84Q90.07 75.83 88.52 88.84Q80.51 82.62 73.56 90.20Q70.19 80.11 60.64 82.04Q62.90 70.55 53.84 64.36Q62.90 58.47 60.64 49.40Q72.21 47.65 79.00 35.12M79.00 22.00Q87.14 35.99 101.00 31.00Q99.72 47.46 113.00 53.00Q102.68 64.11 109.00 76.00Q95.28 81.87 93.00 101.00Q81.22 91.86 71.00 103.00Q66.05 88.16 52.00 91.00Q55.32 74.10 42.00 65.00Q55.32 56.34 52.00 43.00Q69.01 40.43 79.00 22.00" fill="none" stroke="#b08c72" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M61 56l-41 8q-10 2-9 10 1 9 12 9l43-8q6-4 5-10-1-8-10-9z" fill="#e4c88d" />
+<path d="M25 70l28-5m-19 0 1 13m12-16 2 13" fill="none" stroke="#bb9574" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="18" cy="73" rx="5.3" ry="5.5" fill="#8b6d73" />
+<ellipse cx="68" cy="52" rx="4.3" ry="5.3" fill="#694d67" />
+<path d="M53 88q8 6 14 2" fill="none" stroke="#694d67" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M10.15 41q3.8499999999999996 -1 4.85 -4.85 1 3.8499999999999996 4.85 4.85q-3.8499999999999996 1 -4.85 4.85-1 -3.8499999999999996 -4.85 -4.85z" fill="#e7bf85" />
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ice skate × Spider web</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="63" cy="109" rx="51" ry="7" fill="#b4d7dd" />
+<path d="M13 109l13-1m78-2 11-2" fill="none" stroke="#e1e9da" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M26 63q5-17 21-15l17 1q9 0 10 13l11 17 19 5q11 11 1 17H28q-10-1-9-10z" fill="#8ea6b2" />
+<defs><clipPath id="skate"><path d="M26 63q5-17 21-15l17 1q9 0 10 13l11 17 19 5q11 11 1 17H28q-10-1-9-10z" fill="white" /></clipPath></defs>
+<g clip-path="url(#skate)"><path d="M52.00 74.00L29.00 53.00M52.00 74.00L51.00 47.00M52.00 74.00L74.00 51.00M52.00 74.00L84.00 78.00M52.00 74.00L105.00 90.00M52.00 74.00L75.00 101.00M52.00 74.00L44.00 101.00M52.00 74.00L21.00 87.00M42.80 65.60Q48.45 66.90 51.60 63.20Q55.11 66.60 60.80 64.80Q59.99 71.19 64.80 75.60Q64.58 76.96 73.20 80.40Q63.25 80.36 61.20 84.80Q54.22 81.99 48.80 84.80Q46.23 79.92 39.60 79.20Q44.01 72.82 42.80 65.60M36.36 59.72Q45.96 61.92 51.32 55.64Q57.28 61.42 66.96 58.36Q65.59 69.22 73.76 76.72Q73.39 79.03 88.04 84.88Q71.12 84.82 67.64 92.36Q55.77 87.59 46.56 92.36Q42.19 84.06 30.92 82.84Q38.41 71.99 36.36 59.72M29.00 53.00Q43.12 56.24 51.00 47.00Q59.77 55.50 74.00 51.00Q71.98 66.97 84.00 78.00Q83.45 81.40 105.00 90.00Q80.12 89.91 75.00 101.00Q57.55 93.98 44.00 101.00Q37.57 88.80 21.00 87.00Q32.02 71.04 29.00 53.00" fill="none" stroke="#e7e8d4" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M28 101l-1 8q21 5 62 0 17-1 20-9m-33 4v5" fill="none" stroke="#738e9d" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20 44l-9-4m8 11-11-4" fill="none" stroke="#9ebac2" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M89.9 42q4.1 -1 5.1 -5.1 1 4.1 5.1 5.1q-4.1 1 -5.1 5.1-1 -4.1 -5.1 -5.1z" fill="#abc3bd" />
+</svg>

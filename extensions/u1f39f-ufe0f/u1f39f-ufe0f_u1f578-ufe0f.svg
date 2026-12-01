@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Admission tickets × Spider web</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="109" rx="46" ry="4.5" fill="#ccc39e" />
+<g transform="translate(68 74) rotate(18) scale(0.96 0.96) translate(-64 -63)"><path d="M13 56l82-24 7 15q-9 3-7 8 2 6 10 3l7 15-81 25-6-13q9-4 7-9-2-5-12-3z" fill="#9da5a6" /></g>
+<path d="M13 56l82-24 7 15q-9 3-7 8 2 6 10 3l7 15-81 25-6-13q9-4 7-9-2-5-12-3z" fill="#dca977" />
+<defs><clipPath id="ticket-web"><path d="M13 56l82-24 7 15q-9 3-7 8 2 6 10 3l7 15-81 25-6-13q9-4 7-9-2-5-12-3z" fill="white" /></clipPath></defs>
+<g clip-path="url(#ticket-web)"><path d="M56.00 64.00L37.00 43.00M56.00 64.00L58.00 41.00M56.00 64.00L75.00 37.00M56.00 64.00L83.00 55.00M56.00 64.00L83.00 73.00M56.00 64.00L62.00 80.00M56.00 64.00L41.00 88.00M56.00 64.00L29.00 62.00M48.78 56.02Q53.61 57.81 56.76 55.26Q58.95 56.97 63.22 53.74Q62.47 58.94 66.26 60.58Q63.59 64.00 66.26 67.42Q60.64 67.52 58.28 70.08Q54.73 69.62 50.30 73.12Q50.09 67.09 45.74 63.24Q49.53 60.77 48.78 56.02M42.89 49.51Q51.66 52.77 57.38 48.13Q61.36 51.23 69.11 45.37Q67.74 54.81 74.63 57.79Q69.79 64.00 74.63 70.21Q64.42 70.38 60.14 75.04Q53.70 74.21 45.65 80.56Q45.28 69.62 37.37 62.62Q44.26 58.13 42.89 49.51M37.00 43.00Q49.71 47.72 58.00 41.00Q63.77 45.50 75.00 37.00Q73.02 50.68 83.00 55.00Q75.98 64.00 83.00 73.00Q68.21 73.25 62.00 80.00Q52.67 78.80 41.00 88.00Q40.46 72.14 29.00 62.00Q38.98 55.49 37.00 43.00" fill="none" stroke="#a57969" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M87 37l2 4m1 6 2 4m1 6 2 4m2 5 1 3" fill="none" stroke="#f2d4a2" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M105.8 43q4.2 -1 5.2 -5.2 1 4.2 5.2 5.2q-4.2 1 -5.2 5.2-1 -4.2 -5.2 -5.2z" fill="#ebc78b" />
+</svg>
