@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Leopard × Face with bags under eyes</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="114" rx="51" ry="5" fill="#cec4ab" />
+<ellipse cx="64" cy="62" rx="41" ry="37" fill="#ac9ab9" />
+<circle cx="36" cy="34" r="13" fill="#8a769e" />
+<circle cx="92" cy="33" r="13" fill="#8a769e" />
+<circle cx="37" cy="34" r="7" fill="#beabc2" />
+<circle cx="91" cy="32" r="7" fill="#beabc2" />
+<ellipse cx="53" cy="79" rx="18" ry="16" fill="#d6c4d1" transform="rotate(-12 53 79)" />
+<ellipse cx="75" cy="79" rx="18" ry="16" fill="#d6c4d1" transform="rotate(13 75 79)" />
+<ellipse cx="45" cy="64" rx="11" ry="8" fill="#867397" transform="rotate(6 45 64)" />
+<ellipse cx="83" cy="63" rx="11" ry="8" fill="#867397" transform="rotate(-7 83 63)" />
+<path d="M36 59q7 5 17 0m21-1q7 5 18-1" fill="none" stroke="#513d59" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="46" cy="65" r="2.6" fill="#513d59" />
+<circle cx="82" cy="64" r="2.6" fill="#513d59" />
+<path d="M57 74q5-4 14-2-2 7-8 8-5 0-6-6z" fill="#513d59" />
+<path d="M63 81v4m-7 4q8-6 16-1" fill="none" stroke="#513d59" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(64 43) rotate(14) scale(0.7 0.7)"><path d="M-3-6q4-5 9 1 5 7-2 11-6 2-10-3-3-4 3-9z" fill="#786184" /><path d="M-2-3q5-4 8 1 2 4-3 6-4-1-6-4z" fill="#ceadca" /></g>
+<g transform="translate(35 79) rotate(15) scale(0.48 0.48)"><path d="M-3-6q4-5 9 1 5 7-2 11-6 2-10-3-3-4 3-9z" fill="#786184" /><path d="M-2-3q5-4 8 1 2 4-3 6-4-1-6-4z" fill="#ceadca" /></g>
+<g transform="translate(94 76) rotate(-12) scale(0.49 0.49)"><path d="M-3-6q4-5 9 1 5 7-2 11-6 2-10-3-3-4 3-9z" fill="#786184" /><path d="M-2-3q5-4 8 1 2 4-3 6-4-1-6-4z" fill="#ceadca" /></g>
+<path d="M111 43q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5z" fill="#dabe9a" />
+</svg>

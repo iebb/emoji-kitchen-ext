@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Leopard × Alien</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="48" ry="4.2" fill="#ddd2aa" />
+<g transform="translate(37 42) rotate(-14) scale(0.79 0.79) translate(0 0)"><path d="M-13 0c1-11 5-18 14-16 7 0 13 6 12 17-6 8-20 10-26-1Z" fill="#3f6571" /><path d="M-8 0c1-7 5-10 9-9 5 2 7 6 6 10-5 4-11 5-15-1Z" fill="#a5c48c" /></g>
+<g transform="translate(89 40) rotate(18) scale(-0.83 0.83) translate(0 0)"><path d="M-13 0c1-11 5-18 14-16 7 0 13 6 12 17-6 8-20 10-26-1Z" fill="#3f6571" /><path d="M-8 0c1-7 5-10 9-9 5 2 7 6 6 10-5 4-11 5-15-1Z" fill="#a5c48c" /></g>
+<path d="M18 58c7-20 24-31 45-33 26-1 45 12 47 31 3 24-20 40-46 48-20-7-51-23-46-46Z" fill="#79946e" />
+<path d="M21 57c7-18 23-30 43-31 26-1 43 12 45 30 3 23-19 38-45 46-18-6-47-22-43-45Z" fill="#a8bf80" />
+<path d="M48 48q0-8 9-9m21 0q7 2 8 8M62 45l5-4m-30 17 4-4m51 0 4 5" fill="#71966c" />
+<ellipse cx="43" cy="59" rx="9.4" ry="12.3" fill="#425f61" transform="rotate(-26 43 59)" />
+<ellipse cx="84" cy="57" rx="9.7" ry="12.5" fill="#425f61" transform="rotate(25 84 57)" />
+<ellipse cx="40" cy="56" rx="2.4" ry="3.3" fill="#d7dda4" transform="rotate(-27 40 56)" />
+<ellipse cx="82" cy="54" rx="2.5" ry="3.5" fill="#d7dda4" transform="rotate(25 82 54)" />
+<path d="M40 77c4-8 17-11 24-5 9-7 23-2 24 8-1 10-17 15-26 9-10 6-23-1-22-12Z" fill="#c6d49c" />
+<path d="M59 76q6-4 12 0-3 5-6 5-4-1-6-5Z" fill="#547063" />
+<path d="M52 83q6 6 12 1 6 4 12-2" fill="none" stroke="#57776b" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 39q1 3 4 4q-3 1 -4 4q-1 -3 -4 -4q3 -1 4 -4Z" fill="#c7d598" />
+<path d="M112 27q1 3 4 4q-3 1 -4 4q-1 -3 -4 -4q3 -1 4 -4Z" fill="#c8d59a" />
+</svg>
