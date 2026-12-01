@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Game die × Sauropod</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M16 43l49-23 52 22-1 49-47 27-52-24Z" fill="#6b859b" />
+<path d="M19 43l46-21 49 21-47 23Z" fill="#b2c7bc" />
+<path d="M19 49l46 18 2 48-48-22Z" fill="#92aeba" />
+<path d="M69 67l45-23-1 46-43 25Z" fill="#799aaa" />
+<ellipse cx="54" cy="44" rx="4.2" ry="4.2" fill="#668693" />
+<ellipse cx="76" cy="35" rx="4.0" ry="4.0" fill="#668693" />
+<ellipse cx="78" cy="53" rx="4" ry="4" fill="#668693" />
+<g transform="translate(45 74) rotate(-10) scale(0.64) scale(-1 1)"><path d="M-20 7Q-16-6-9-8Q-7-17 2-17Q10-17 12-8Q14-4 19-2Q25 2 22 11Q19 17 11 16L-15 18Z" fill="#93b7bf" /><path d="M-20 10q9-10 25-9l17 1q1 5-3 9l-10 4-23 3Z" fill="#cad7b7" /><ellipse cx="18" cy="3" rx="1.4" ry="1.4" fill="#759cad" /><ellipse cx="2" cy="-4" rx="4.4" ry="4.8" fill="#3b5264" /><ellipse cx="0.7" cy="-5.5" rx="1.1" ry="1.1" fill="#c8d9c8" /><path d="M8 10q6 1 12-1" fill="none" stroke="#648a92" stroke-width="1.72" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(52 94) rotate(-9) scale(0.32)"><path d="M-7-14q7-4 13 1l3 9q5 6 3 11-4 6-19 4-7-1-7-6 0-6 7-10Z" fill="#93b7bf" /><path d="M-12 6q8 3 21 1-2 5-12 5-8 0-9-6Z" fill="#cad7b7" /></g>
+<ellipse cx="83" cy="77" rx="4.15" ry="4.15" fill="#d4dbc1" />
+<ellipse cx="98" cy="69" rx="4.1" ry="4.1" fill="#d4dbc1" />
+<ellipse cx="86" cy="96" rx="4.15" ry="4.15" fill="#d4dbc1" />
+<g transform="translate(113 29) rotate(-7) scale(0.61 0.61) translate(0 0)"><path d="M0-7l5-7m-1 15 11-4m-13 9 9 3" fill="none" stroke="#c5ad8d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>
