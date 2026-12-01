@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Eagle × Long drum</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 53q23-16 50-4l14 44-18 23-57-4 12-23Z" fill="#a57b65" />
+<path d="M46 57q22-14 43-4l12 40-17 18-47-4 12-17Z" fill="#cfa276" />
+<ellipse cx="67" cy="51" rx="28" ry="13" fill="#a58986" transform="rotate(-9 67 51)" />
+<ellipse cx="67" cy="50" rx="23" ry="9.7" fill="#e1cdad" transform="rotate(-9 67 50)" />
+<g transform="translate(76 54) rotate(-13) scale(0.64)"><path d="M-21-3q7-16 30-13 13 2 20 13l-6 5 5 4-9 4 4 4-14 2 3 4-17-2q-14-2-17-14Z" fill="#bb8a66" /><path d="M-13-5q13-10 31-1l-6 4 6 4-11 7q-18 3-23-8Z" fill="#d6ab7b" /><path d="M1 12q9-1 16-5" fill="none" stroke="#94654f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(60 39) rotate(-10) scale(0.7)"><path d="M-18-5q7-15 21-13 16 2 23 20l-5 14-7-3 1 9-11-6 2 8q-15-3-22-16-4-6-2-13Z" fill="#f4d5a3" /><path d="M-1 9q7 1 9-1l8 5 3-8 5-4-2 15-7-3 1 9-11-6 2 8-9-3-5-5Z" fill="#dfb486" /><path d="M-14-3q-13 1-13 11 0 7 8 7-3-5 1-7l8-1q5-5-4-10Z" fill="#edbd78" /><path d="M-26 8q-1 5 7 7-3-6 1-7l-4 1Z" fill="#be8a5f" /><ellipse cx="-18" cy="2" rx="1.3" ry="1.3" fill="#be8a5f" /><path d="M-10-4q3-5 8-1" fill="none" stroke="#6d5046" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M74 41q7-2 14 3l4 8q-3 5-10 5l-12-7Z" fill="#d6ad7a" />
+<path d="M43 57l12 31m38-30L80 88M62 57l4 42m16-44-7 49" fill="none" stroke="#a87f70" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(58 54) rotate(-11) scale(0.46)"><path d="M-3-15q3-2 6 0l1 8 4 3 7 2q4 3 1 6-7 3-9-1l-2 4q-3 5-7 2l-2-5-4 1q-8 5-9 1-2-6 7-9l5-2Z" fill="#edbd78" /><path d="M-15 4q-2 2-1 5 3 0 4-4ZM-2 7q1 5 4 5l2-6Zm15-4q4 0 4 3 3-1 1-4Z" fill="#be8a5f" /></g>
+<path d="M35 106q30 5 49-1l10-10-11 15-47 1Z" fill="#ac8067" />
+<g transform="translate(106 29) rotate(10) scale(0.68 0.68) translate(0 0)"><path d="M-1 6v-14l8 2" fill="none" stroke="#b78c9e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#b78c9e" transform="rotate(-18 -3 5)" /></g>
+</svg>
