@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Spaghetti × Whale</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="63" cy="108" rx="54" ry="12" fill="#c8cec2" />
+<ellipse cx="63" cy="104" rx="53" ry="10" fill="#e5e3d1" />
+<ellipse cx="63" cy="104" rx="43" ry="7" fill="#ccb777" />
+<path d="M25 104q7-10 21-8 13 1 19 6-1 5-12 4-9-3 4-10 14-3 30 1 16 4 10 8-16 5-48 3" fill="none" stroke="#e2bd6b" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(63 68) rotate(-6) scale(0.89)"><g transform="translate(-64 -64) rotate(0) scale(1)"><path d="M33 85Q30 91 24 98Q21 103 28 104Q42 101 46 90Z" fill="#876d52" /><path d="M8 55Q4 49 11 44Q23 34 41 35Q64 32 77 49Q86 56 95 54Q103 53 114 47Q108 43 109 38Q111 34 115 38Q119 41 122 40Q126 38 127 42Q126 48 117 54Q121 59 116 62Q109 67 99 59Q83 65 76 72Q67 92 42 96Q26 99 12 80Q2 65 8 55Z" fill="#c3a271" /><path d="M10 51Q25 50 43 61Q57 71 73 70Q91 64 107 56Q100 63 89 66Q79 68 73 77Q64 88 48 89Q31 89 18 69Z" fill="#a98c5d" /><path d="M24 44Q30 35 46 36Q59 33 64 42Q78 40 90 48L97 59Q88 65 78 59Q70 57 68 52Q59 57 51 50Q46 48 42 47Q35 49 24 44Z" fill="#b87657" /><path d="M8 58Q18 55 38 69Q58 82 72 78Q66 91 47 95Q33 99 21 92Q11 83 7 67Z" fill="#d9b36b" /><path d="M10 65Q20 74 24 85Q28 91 35 96M16 64Q22 73 30 82Q36 92 45 95M23 65Q32 72 40 85Q49 92 55 92M33 70Q44 76 50 85Q59 89 64 87" fill="none" stroke="#f1cc80" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M8 55Q17 52 31 61Q47 71 54 71Q56 74 53 76Q40 76 28 68Q17 60 7 60Z" fill="#f3dea2" /><g transform="translate(46 60) rotate(0) scale(1)"><ellipse cx="0" cy="0" rx="3.35" ry="3.48" fill="#2e302f" /></g><g transform="translate(54 72) rotate(8) scale(0.74)" /><path d="M62 68Q73 74 84 72Q96 72 96 77Q93 86 81 90Q68 94 62 85Q59 80 62 68Z" fill="#b29266" /><path d="M63 72Q72 77 86 76" fill="none" stroke="#d9b36b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<path d="M69 63Q70 48 82 44L104 31M69 56l9 4m-12 0 9 4m-12-1 9 4" fill="none" stroke="#879e9a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65 63q-7 8 2 13 7 5-4 10m3-21q6 4 3 10-2 6 2 10" fill="none" stroke="#e2b765" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M71 71q13 5 23 1 5 0 3 5-4 8-15 8-10-1-11-7Z" fill="#b29266" />
+</svg>

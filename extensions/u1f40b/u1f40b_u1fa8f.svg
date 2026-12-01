@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Whale × Shovel</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M14 110Q24 95 43 95Q63 87 82 99Q110 98 123 109Q108 118 74 119Q37 119 14 112Z" fill="#c8ad7b" />
+<g transform="translate(64 71) rotate(-10) scale(0.88)"><g transform="translate(-64 -64) rotate(0) scale(1)"><path d="M33 85Q30 91 24 98Q21 103 28 104Q42 101 46 90Z" fill="#66795e" /><path d="M8 55Q4 49 11 44Q23 34 41 35Q64 32 77 49Q86 56 95 54Q103 53 114 47Q108 43 109 38Q111 34 115 38Q119 41 122 40Q126 38 127 42Q126 48 117 54Q121 59 116 62Q109 67 99 59Q83 65 76 72Q67 92 42 96Q26 99 12 80Q2 65 8 55Z" fill="#98a38b" /><path d="M10 51Q25 50 43 61Q57 71 73 70Q91 64 107 56Q100 63 89 66Q79 68 73 77Q64 88 48 89Q31 89 18 69Z" fill="#7f927f" /><path d="M8 58Q18 55 38 69Q58 82 72 78Q66 91 47 95Q33 99 21 92Q11 83 7 67Z" fill="#b6c1a1" /><path d="M10 65Q20 74 24 85Q28 91 35 96M16 64Q22 73 30 82Q36 92 45 95M23 65Q32 72 40 85Q49 92 55 92M33 70Q44 76 50 85Q59 89 64 87" fill="none" stroke="#e1e4be" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M8 55Q17 52 31 61Q47 71 54 71Q56 74 53 76Q40 76 28 68Q17 60 7 60Z" fill="#e9deb6" /><g transform="translate(46 60) rotate(0) scale(1)"><ellipse cx="1.25" cy="0" rx="3.35" ry="3.48" fill="#2e302f" /></g><g transform="translate(54 72) rotate(8) scale(0.74)" /><path d="M62 68Q73 74 84 72Q96 72 96 77Q93 86 81 90Q68 94 62 85Q59 80 62 68Z" fill="#9ca78b" /><path d="M63 72Q72 77 86 76" fill="none" stroke="#b6c1a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<path d="M42 101l51-62" fill="none" stroke="#ad875b" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M88 40l12-18q4-5 9-2l11 9q4 5 0 10l-11 12-4-5 9-11-10-7-9 15Z" fill="#839f9f" />
+<path d="M25 89L51 108Q47 117 33 117Q20 117 14 105Z" fill="#83a5a3" />
+<path d="M26 95l13 11q-8 9-16 3l-3-5Z" fill="#abc1ac" />
+<path d="M61 73q9 5 16 0 10-4 10 2-7 15-19 13-9-2-7-15Z" fill="#9ca78b" />
+<ellipse cx="88" cy="111" rx="3.2" ry="1.9" fill="#e1c58c" />
+</svg>
