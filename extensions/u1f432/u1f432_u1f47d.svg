@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dragon face × Alien</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="116" rx="43" ry="3.6" fill="#cfcfa9" />
+<g transform="translate(65 44) rotate(-5) scale(0.75 0.75) translate(0 0)"><path d="M-17-18q9-13 17-13v10q8-7 16-9l1 15Z" fill="#bce0b6" /><g transform="translate(-15 -21) rotate(-11) scale(0.8)"><path fill="#d9c889" d="M-4 19q-7-8-5-20 1-7 5-11 3-3 4 2l1 8q1 7 8 13 5 4 4 10-5 4-16-2z" /></g><g transform="translate(15 -21) rotate(11) scale(0.83) scale(-1 1)"><path fill="#d9c889" d="M-4 19q-7-8-5-20 1-7 5-11 3-3 4 2l1 8q1 7 8 13 5 4 4 10-5 4-16-2z" /></g></g>
+<g transform="translate(34 61) rotate(-13) scale(0.66 0.66) translate(0 0)"><path d="M-10 15Q-23 3-18-16q10 0 17 12 4-10 15-12 4 10-2 19 8 0 11 7-9 15-33 5Z" fill="#73ae8d" /><path d="M-11 11q-10-10-7-24 10 5 15 15 3-11 14-17 3 15-8 26Z" fill="#517e68" /></g>
+<g transform="translate(96 60) rotate(11) scale(-0.66 0.66) translate(0 0)"><path d="M-10 15Q-23 3-18-16q10 0 17 12 4-10 15-12 4 10-2 19 8 0 11 7-9 15-33 5Z" fill="#73ae8d" /><path d="M-11 11q-10-10-7-24 10 5 15 15 3-11 14-17 3 15-8 26Z" fill="#517e68" /></g>
+<path d="M27 51c2-20 22-31 38-29 20 1 36 15 37 35-1 19-13 34-36 45-17-7-32-19-38-34-1-5-2-11-1-17Z" fill="#76a983" />
+<path d="M29 51c2-18 20-29 36-27 20 2 34 14 35 33-1 18-14 33-34 42-17-7-30-18-36-32-1-6-2-11-1-16Z" fill="#99cfa1" />
+<ellipse cx="48" cy="57" rx="10.2" ry="14.7" fill="#3c6154" transform="rotate(-31 48 57)" />
+<ellipse cx="80" cy="56" rx="10.7" ry="14.9" fill="#3e6255" transform="rotate(28 80 56)" />
+<ellipse cx="44" cy="53" rx="2.57" ry="4.2" fill="#cce3ad" transform="rotate(-32 44 53)" />
+<ellipse cx="83" cy="51" rx="2.62" ry="4.2" fill="#cbe3ae" transform="rotate(28 83 51)" />
+<path d="M53 72q-13-2-13 8 0 5-5 6m40-14q13-1 14 9 0 5 5 6" fill="none" stroke="#a6bb7d" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(64 74) rotate(-4) scale(0.62 0.62) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1)"><path fill="#bed5a5" d="M-20 1q0-5 5-7 7-5 13 2 2 2 5-1 6-6 13-1 5 3 4 7-2 5-9 6-7 3-11-1-6 5-13 0-5-3-7-5z" /><path fill="#517e68" d="M-13-3q5 0 5 6-.8 3-3 1-7-5-2-7zm21 6q0-6 5-6 5 2-2 7-2 2-3-1z" /></g></g>
+<path d="M58 84q6 4 11 0" fill="none" stroke="#4e6d5b" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M112 57.78q1 4.22 5.22 5.22q-4.22 1 -5.22 5.22q-1 -4.22 -5.22 -5.22q4.22 -1 5.22 -5.22Z" fill="#dac77b" />
+<path d="M17 51.38q1 3.62 4.62 4.62q-3.62 1 -4.62 4.62q-1 -3.62 -4.62 -4.62q3.62 -1 4.62 -4.62Z" fill="#d9c783" />
+</svg>
