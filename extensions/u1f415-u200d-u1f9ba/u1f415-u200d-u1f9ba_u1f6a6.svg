@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Service dog × Vertical traffic light</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 8h45q8 0 8 8v96q0 8-8 8H41q-9-1-9-9V17q1-9 10-9Z" fill="#45484a" />
+<path d="M41 10h45q6 0 6 6v94q-1 7-7 8H40q-5-1-5-7V18q0-8 6-8Z" fill="#505456" />
+<ellipse cx="64" cy="30" rx="14.8" ry="14.3" fill="#36383a" />
+<ellipse cx="64" cy="30" rx="12.7" ry="12.2" fill="#983f3d" />
+<ellipse cx="64" cy="62" rx="14.8" ry="14.3" fill="#36383a" />
+<ellipse cx="64" cy="62" rx="12.7" ry="12.2" fill="#a17a3e" />
+<ellipse cx="64" cy="95" rx="17.4" ry="16.8" fill="#374843" />
+<ellipse cx="64" cy="95" rx="15.7" ry="15.2" fill="#aee987" />
+<path d="M47 29q2-16 17-16 13 0 17 15M47 61q2-16 17-16 13 0 17 15M45 93q2-17 19-17 15 0 19 15" fill="none" stroke="#767976" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 28q3-5 8-5m-8 37q3-5 8-5" fill="none" stroke="#c48a65" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M53 99l4-5-1-7 3-4 3 4 4-4 1 7 5 6 1 5 4 2q-3 4-6 2H60l1-4-5 1-5-2Z" fill="#3c744a" />
+<path d="M54 98l5-4-1-6 1-2 3 4 4-3 0 4 5 6v5h-4l-2-3-3 1 0 3h-3l1-6-5 2Z" fill="#6cb66a" />
+<circle cx="61" cy="93" r="1.25" fill="#37583e" />
+<circle cx="53.5" cy="98" r="1.3" fill="#36593e" />
+<path d="M60 96l9-1 2 4-7 2Z" fill="#e3b277" />
+<path d="M68 96l8-6" fill="none" stroke="#66d6b0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
