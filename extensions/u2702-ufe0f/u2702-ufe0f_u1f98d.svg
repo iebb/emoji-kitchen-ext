@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Scissors × Gorilla</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M30 15q-16 1-21 16-4 17 13 23 10 6 21-4l15 18 8-8-15-19q2-15-11-23-4-3-10-3Z" fill="#c46c7d" />
+<path d="M84 16q-14 7-14 20l5 12-18 22 8 8 19-25q15 1 24-10 9-13 2-23-8-10-26-4Z" fill="#d48291" />
+<ellipse cx="31" cy="35" rx="10" ry="11" fill="#f0decb" transform="rotate(-17 31 35)" />
+<ellipse cx="93" cy="34" rx="10" ry="11" fill="#f0decb" transform="rotate(21 93 34)" />
+<path d="M51 62l11-12 47 57q4 6 0 10L77 94Z" fill="#a7bcc3" />
+<path d="M62 60l10 10-34 42q-6 4-10-1Z" fill="#7898ab" />
+<circle cx="63" cy="72" r="5.1" fill="#e7dabb" />
+<g transform="translate(46 91) rotate(-9) scale(0.59 0.59) translate(0 0)"><path d="M-31 1q0-19 12-30 17-13 34-6 13 7 17 22 4 20-10 35-12 10-28 5-18-4-23-15-3-5-2-11Z" fill="#7795ac" /><path d="M-31-9q4-20 20-22 15-1 29 9 9 8 8 18-8-9-21-9-16 0-26 7Z" fill="#54728b" /><path d="M-18-8q4-6 12-5 6 3 12 0 7-1 13 5 2 6-2 12-1 14-9 19-9 5-22-1-6-5-8-12-4-9 4-18Z" fill="#b6cacf" /><path d="M-19-9q11-7 21-1 7-5 17 1l-1 5q-9-5-16 0-11-4-21 0Z" fill="#54728b" /><path d="M-8 4q9-4 15 0 2 3-1 6l-5-1-6 1q-4-3-3-6Z" fill="#48667f" /><path d="M-14-3q4 4 8 0m11 0q4 4 8 0" fill="none" stroke="#394e63" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-12 13q11 5 23-1" fill="none" stroke="#394e63" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M52 100Q69 101 77 94" fill="none" stroke="#7795ac" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52 101.375Q69 103.75 77 95.57142857142857" fill="none" stroke="#54728b" stroke-width="3.74" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(77 94) rotate(48.81407483429035) scale(0.5789473684210527 0.5789473684210527) translate(0 0)"><path d="M-10-1q-2-10 5-12 5-2 12 2 8 5 7 14-2 8-10 9-12 1-14-11Z" fill="#7795ac" /><path d="M4 0l6 4M1 5l5 4m-9-3 3 4" fill="none" stroke="#54728b" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M10 91l13-6 6 11-10 12-10-2-5-8Z" fill="#e6c9ad" />
+<path d="M109 55l10-5m-7 13 10 2" fill="none" stroke="#dfaa93" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

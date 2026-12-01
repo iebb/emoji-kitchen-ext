@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Moai × Gorilla</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M43 43q2-20 20-28 20-9 37 4 16 13 12 36l-5 13 4 20-13 22-13 8-42 2-16-13 3-16-13-14 10-16Z" fill="#84958c" />
+<path d="M48 42q2-17 17-24 16-6 31 2 15 11 12 31l-7 13 4 16-10 14-21 8-32-7-12-19 11-18Z" fill="#a9b4a2" />
+<path d="M45 48q14-14 31-13 16 0 28 10l-6 9-11-4-16 1-12 5-17-1Z" fill="#708578" />
+<path d="M43 63q8-7 17-6 7 1 12 7 8-3 14 0 11 3 10 13-3 15-19 21-12 4-27-2-10-4-12-15-3-10 5-18Z" fill="#b9c3aa" />
+<ellipse cx="54" cy="65" rx="3.0" ry="2.6" fill="#6e8473" transform="rotate(-19 54 65)" />
+<ellipse cx="79" cy="64" rx="3" ry="2.6" fill="#6e8473" transform="rotate(19 79 64)" />
+<path d="M56 73l17-4 10 8-18 6Z" fill="#809682" />
+<path d="M51 86q15 7 33-3" fill="none" stroke="#6c8175" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40 112l54-9 10 11-57 8-15-4Z" fill="#9caa99" />
+</svg>
