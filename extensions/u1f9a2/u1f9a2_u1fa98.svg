@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Swan × Long drum</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 53q23-16 50-4l14 44-18 23-57-4 12-23Z" fill="#a57b65" />
+<path d="M46 57q22-14 43-4l12 40-17 18-47-4 12-17Z" fill="#cfa276" />
+<ellipse cx="67" cy="51" rx="28" ry="13" fill="#a58986" transform="rotate(-9 67 51)" />
+<ellipse cx="67" cy="50" rx="23" ry="9.7" fill="#e1cdad" transform="rotate(-9 67 50)" />
+<g transform="translate(76 54) rotate(-13) scale(0.64)"><path d="M-30 4q8-16 22-19 22-4 40 4L22-1l9 2-5 8-10 1 4 5-11 6q-15 4-37-8Z" fill="#c3926b" /><path d="M-23 7q22 13 37 7 7-3 4-8 12 0 10-8m-47 3q17 9 32 5 5-3 2-7 9 0 9-6" fill="none" stroke="#986653" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(60 39) rotate(-10) scale(0.7)"><path d="M-14-11q6-12 19-11 18 3 20 19 0 10-7 22L0 30l-10-12 2-12-9-5Z" fill="#c3926b" /><path d="M-18-1q-3 6-9 8-6 4-5 9 2 6 12 1l14-13-3-4Z" fill="#e4b880" /><path d="M-15-9q8-4 12 4l-3 7-4 7-8-7-2-6Z" fill="#6f5147" /><path d="M-28 11q9-4 15-10l3 3q-8 11-17 13Z" fill="#c18d66" /><path d="M-9-10q3-4 6-2" fill="none" stroke="#6f5147" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M74 41q7-2 14 3l4 8q-3 5-10 5l-12-7Z" fill="#d6ad7a" />
+<path d="M43 57l12 31m38-30L80 88M62 57l4 42m16-44-7 49" fill="none" stroke="#a87f70" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(58 54) rotate(-11) scale(0.46)"><path d="M-4-15q4-3 8-1l1 8 5 5 6 8q0 5-6 5l-6-3-5 3-7-4-5 0q-4-3-1-8l7-6Z" fill="#986653" /><path d="M-8 3l6 1m2 1 5-2" fill="none" stroke="#d9ae7b" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M35 106q30 5 49-1l10-10-11 15-47 1Z" fill="#ac8067" />
+<g transform="translate(106 29) rotate(10) scale(0.68 0.68) translate(0 0)"><path d="M-1 6v-14l8 2" fill="none" stroke="#b78c9e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#b78c9e" transform="rotate(-18 -3 5)" /></g>
+</svg>

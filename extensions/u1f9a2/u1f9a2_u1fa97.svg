@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Swan × Accordion</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M35 62l49-23 14 49-46 22Z" fill="#787e96" />
+<path d="M43 66l42-21 10 39-41 19Z" fill="#c0b2b5" />
+<path d="M47 62l11 41m-3-44 12 40m-4-44 13 39m-4-44 12 39m-3-43 13 39" fill="none" stroke="#777f9a" stroke-width="2.43" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(62 40) rotate(-8) scale(0.7)"><g transform="translate(-64 -64) rotate(0) scale(1)"><path d="M32 83q11-21 40-21 19-2 36 9l13-8q3 23-16 40-13 12-45 11-29 0-35-17Z" fill="#dcedf5" /><path d="M26 95q20 16 53 13 27-3 38-23-5 28-45 29-37 2-46-19Z" fill="#bddce6" /><path d="M44 93q-19-9-16-23 2-10 14-7l9 2q6-17-3-21l-19 1-5-13q20-14 38-3 11 10 5 24-6 15-16 20 10 4 18 0l5 13Z" fill="#dcedf5" /><path d="M43 94q24 16 45 8 7-3 4-8 15-1 12-12M48 87q15 9 32 7 12-2 8-9 10 1 8-9" fill="none" stroke="#68a4af" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(36 37) rotate(14) scale(0.65)"><path d="M-14-11q6-12 19-11 18 3 20 19 0 10-7 22L0 30l-10-12 2-12-9-5Z" fill="#dcedf5" /><path d="M-18-1q-3 6-9 8-6 4-5 9 2 6 12 1l14-13-3-4Z" fill="#fea6a4" /><path d="M-15-9q8-4 12 4l-3 7-4 7-8-7-2-6Z" fill="#464b4e" /><path d="M-28 11q9-4 15-10l3 3q-8 11-17 13Z" fill="#e37d89" /><ellipse cx="-5" cy="-11" rx="4.0" ry="4.0" fill="#464b4e" /><ellipse cx="-6" cy="-12" rx="0.86" ry="0.86" fill="#eaf5f7" /></g></g></g>
+<path d="M25 64l17-9 18 48-22 14q-8 4-11-4L16 78q-3-8 9-14Zm50-23 22-13q7-2 9 5l13 39q3 8-7 13L92 96Z" fill="#a97590" />
+<path d="M23 71l16-9 14 41-15 8Z" fill="#e9dabb" />
+<path d="M27 79l16-9m-12 19 16-8m-13 17 16-8" fill="none" stroke="#846e8d" stroke-width="2.51" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="96" cy="48" rx="3.06" ry="3.06" fill="#eed0b2" />
+<ellipse cx="105" cy="59" rx="3" ry="3" fill="#eed0b2" />
+<ellipse cx="101" cy="71" rx="2.9" ry="2.9" fill="#eed0b2" />
+<g transform="translate(52 59) rotate(-16) scale(0.41)"><path d="M-4-15q4-3 8-1l1 8 5 5 6 8q0 5-6 5l-6-3-5 3-7-4-5 0q-4-3-1-8l7-6Z" fill="#68a4af" /><path d="M-8 3l6 1m2 1 5-2" fill="none" stroke="#aacdd7" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(80 52) rotate(-18) scale(0.4)"><path d="M-4-15q4-3 8-1l1 8 5 5 6 8q0 5-6 5l-6-3-5 3-7-4-5 0q-4-3-1-8l7-6Z" fill="#68a4af" /><path d="M-8 3l6 1m2 1 5-2" fill="none" stroke="#aacdd7" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(12 35) rotate(-9) scale(0.68 0.68) translate(0 0)"><path d="M-1 6v-14l8 2" fill="none" stroke="#b98da2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#b98da2" transform="rotate(-18 -3 5)" /></g>
+</svg>

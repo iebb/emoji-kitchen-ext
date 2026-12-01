@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Swan × Nazar amulet</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="67" cy="65" rx="47" ry="49" fill="#6698b2" transform="rotate(-13 67 65)" />
+<ellipse cx="67" cy="64" rx="38" ry="39" fill="#9cbdc5" transform="rotate(-13 67 64)" />
+<ellipse cx="67" cy="64" rx="29" ry="29" fill="#e4e0b9" transform="rotate(-13 67 64)" />
+<ellipse cx="67" cy="64" rx="22" ry="21" fill="#749eaf" transform="rotate(-13 67 64)" />
+<g transform="translate(63 61) rotate(-9) scale(0.64)"><path d="M-14-11q6-12 19-11 18 3 20 19 0 10-7 22L0 30l-10-12 2-12-9-5Z" fill="#a3c1bf" /><path d="M-18-1q-3 6-9 8-6 4-5 9 2 6 12 1l14-13-3-4Z" fill="#ceab86" /><path d="M-15-9q8-4 12 4l-3 7-4 7-8-7-2-6Z" fill="#435e71" /><path d="M-28 11q9-4 15-10l3 3q-8 11-17 13Z" fill="#b98a76" /><ellipse cx="-5" cy="-11" rx="4.0" ry="4.0" fill="#435e71" /><ellipse cx="-6" cy="-12" rx="0.86" ry="0.86" fill="#d7e1cc" /></g>
+<path d="M79 58q6 3 6 9-4 6-13 11l-11 5-1-9q11-5 15-12Z" fill="#729aab" />
+<path d="M30 80q23 24 66 11-11 16-32 17-24-1-34-28Z" fill="#739ab3" />
+<path d="M45 34q11-8 32-4" fill="none" stroke="#d2e1cd" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(114 28) rotate(-9) scale(0.56 0.56) translate(0 0)"><path d="M0-7l5-7m-1 15 11-4m-13 9 9 3" fill="none" stroke="#d3ad85" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>
