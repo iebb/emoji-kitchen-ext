@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Moai × Duck</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 18q18-11 48-7 16 3 19 16l-3 41 11 38q-23 14-60 14L41 93l-1-26-21 6-8-10 30-27Z" fill="#6d8489" />
+<path d="M45 19q20-9 45-5 15 3 15 15l-4 40 10 32q-24 12-52 13L47 88l-2-22-21 4-7-7 31-21Z" fill="#9fab9f" />
+<path d="M35 41q26-15 59-9l-3 10q-25-3-47 10Z" fill="#678389" />
+<ellipse cx="56" cy="51" rx="7.5" ry="8.05" fill="#4c6572" transform="rotate(-12 56 51)" />
+<path d="M42 51l-29 12 11 8 29-6 11-8Z" fill="#b1b79f" />
+<path d="M43 55q-10 11-19 10-3 4 6 7 13 1 25-7Z" fill="#839c9c" />
+<g transform="translate(76 75) rotate(-13) scale(0.43)"><path d="M-22-9Q-7-16 13-13Q27-11 25-4Q24 1 20 3Q20 10 13 13Q-8 22-22 11Q-30 2-22-9Z" fill="#b3cac5" /><path d="M-17 8q13 8 31 3" fill="none" stroke="#90afba" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M45 24q13-9 31-10l17 4q-31 0-48 6Z" fill="#c3c8b0" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Duck × Wood</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M16 78q0-16 10-23l3-18 16-12 13 4 15-4 12 12 18-5 13 10 3 17-10 14-4 22-19 16-39 8-24-13Z" fill="#926956" />
+<path d="M20 80q1-15 12-21l2-19 12-11 12 5 14-5 12 13 19-6 10 8 2 14-10 13-3 20-17 16-35 7-23-12Z" fill="#b98161" />
+<g transform="translate(45 51) rotate(0) scale(1)"><g transform="translate(0 0) rotate(-12) scale(0.69)"><path d="M-13-5q-6 5-16 6l-12-1q-7 1-7 6 1 5 12 7l22-1Q-4 9-10 0Z" fill="#e5b275" /><path d="M-45 6q14-3 31-7l-1 5q-15 3-30 2z" fill="#ffd956" /><ellipse cx="-17" cy="2" rx="1.65" ry="1.25" fill="#d4a073" /><path d="M-44 7q16 6 28-1" fill="none" stroke="#946850" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M-15-6Q-13-18 2-22Q14-25 23-17Q35-7 30 9Q27 20 20 27Q13 34 4 33Q-7 31-10 25Q-6 16-9 10Q-17 6-15-6Z" fill="#d4a776" /><path d="M-5 11Q4 16 15 11Q24 7 29 4Q27 18 19 28Q11 35 4 32Q-6 30-9 25Q-5 18-5 11Z" fill="#986e55" /><path d="M-12 1Q1 8 15 3Q22 0 28-5L28 8Q17 17 6 17Q-3 15-8 13Z" fill="#b58d65" /><path d="M-8 24Q3 28 13 26Q18 25 22 21L20 27Q12 35 3 34Q-5 32-9 27Z" fill="#e9d1a5" /><path d="M6 6q4-4 8-4" fill="none" stroke="#ebca92" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="6" cy="-5" rx="4.45" ry="4.85" fill="#694f48" /></g></g>
+<ellipse cx="78" cy="76" rx="25" ry="18" fill="#a77856" transform="rotate(-16 78 76)" />
+<ellipse cx="78" cy="76" rx="20" ry="13.5" fill="#dcac7b" transform="rotate(-16 78 76)" />
+<path d="M66 72q14-8 21-2 7 4-3 10-11 6-14-1m23-2q-2 11-19 13m-32 6q6 7 27 2" fill="none" stroke="#986c56" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M30 84q10 8 15 17l-10-4-4-7Zm65-46 6 9-7 5-7-6Z" fill="#c9a172" />
+<path d="M102 50l8-5m-7 13 8-5m-76-19 12-7" fill="none" stroke="#dbaf81" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(113 19) rotate(12) scale(0.52 0.52) translate(0 0)"><path d="M0-7l5-7m-1 15 11-4m-13 9 9 3" fill="none" stroke="#caa585" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>
