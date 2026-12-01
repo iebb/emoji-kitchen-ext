@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pineapple × Bison</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="47" ry="4.5" fill="#e0d0a4" />
+<path d="M62 48c-13-1-18-14-26-24 7-2 15 2 24 8 0-10 6-18 14-26 7 10 4 24-1 33 12-9 21-9 32-8-4 10-17 21-32 20Z" fill="#7c9e55" />
+<path d="M61 45q10-29 21-33 2 15-11 31m12-2q10-6 20-9" fill="#98b05b" />
+<g transform="translate(65 65) rotate(-4) scale(0.99 0.99) translate(0 0)"><g transform="translate(-21 -15) rotate(-23) scale(0.76 0.76) translate(0 0)"><path d="M2 7c2-8-1-11-3-14l-3-4 2-10-5-1-8 12c-4 7-1 16 6 21 5 2 9 0 11-4Z" fill="#ad794d" /><path d="M0 6c1-6-3-11-6-15l3-12-4-1-8 12c-3 7 0 14 6 18 4 3 8 1 9-2Z" fill="#e6ac69" /><path d="m-9-13 5-6-2 10q0 8 3 12c-6-3-8-10-6-16Z" fill="#f4cd7b" /></g><g transform="translate(23 -15) rotate(17) scale(-0.76 0.76) translate(0 0)"><path d="M2 7c2-8-1-11-3-14l-3-4 2-10-5-1-8 12c-4 7-1 16 6 21 5 2 9 0 11-4Z" fill="#ad794d" /><path d="M0 6c1-6-3-11-6-15l3-12-4-1-8 12c-3 7 0 14 6 18 4 3 8 1 9-2Z" fill="#e6ac69" /><path d="m-9-13 5-6-2 10q0 8 3 12c-6-3-8-10-6-16Z" fill="#f4cd7b" /></g></g>
+<path d="M26 76c-3-24 10-37 37-39 25-2 45 10 45 32-1 25-18 39-40 41-25 1-38-10-42-34Z" fill="#cc9a4c" />
+<path d="M28 74c-3-23 11-35 36-37 22-1 42 8 42 27-2 20-24 37-42 37-22 1-33-10-36-27Z" fill="#e9b95e" />
+<path d="M33 55l54 46m-41-57 57 47m-43-51 44 32m-70 18 62-43m-49 48 57-38m-45 46 41-30" fill="none" stroke="#c28f49" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="65" cy="72" rx="28" ry="24" fill="#edc06b" transform="rotate(-6 65 72)" />
+<g transform="translate(65 70) rotate(-5) scale(0.73 0.73) translate(0 0)"><path d="M-24-13c0-6 6-9 12-8 5-5 10-4 15-1 7-2 16 3 16 8-1 7-7 7-13 5-5 5-10 5-14 1-5 4-15 2-16-5Z" fill="#bd884d" /><g transform="translate(-1 -2) rotate(0) scale(0.72 0.72) translate(0 0)"><ellipse cx="-17" cy="-7" rx="3.25" ry="4.3875" fill="#77553d" transform="rotate(-3 -17 -7)" /><ellipse cx="17" cy="-8" rx="3.25" ry="4.3225" fill="#77553d" transform="rotate(3 17 -8)" /></g><g transform="translate(-5 5) rotate(-6) scale(0.75 0.75) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)"><path d="M-19 11q5-10 18-11c12-1 17 4 17 12 0 10-9 15-18 15-12-1-21-9-17-16Z" fill="#f4cd7b" /><path d="M-9 9q4-2 8 0 5-2 8 0-1 5-6 5-3 1-5-2-4 2-5-3Z" fill="#77553d" /><path d="M-8 17q8 6 16 0" fill="none" stroke="#77553d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+</svg>

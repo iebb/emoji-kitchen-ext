@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bison × Blueberries</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="49" ry="4.5" fill="#dcd0bd" />
+<path d="M87 85q7-16 23-21" fill="none" stroke="#769552" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95 73q10-12 23-12-3 11-19 16Z" fill="#7e9d5a" />
+<ellipse cx="49" cy="85" rx="24" ry="14" fill="#786ea9" transform="rotate(-13 49 85)" />
+<ellipse cx="86" cy="85" rx="27" ry="18" fill="#6c70a5" transform="rotate(19 86 85)" />
+<ellipse cx="38" cy="56" rx="12" ry="12" fill="#786da7" />
+<ellipse cx="49" cy="47" rx="11" ry="11" fill="#786da7" />
+<ellipse cx="61" cy="44" rx="12" ry="12" fill="#786da7" />
+<ellipse cx="74" cy="48" rx="11" ry="11" fill="#786da7" />
+<ellipse cx="85" cy="59" rx="11" ry="11" fill="#786da7" />
+<ellipse cx="85" cy="73" rx="10" ry="10" fill="#786da7" />
+<ellipse cx="75" cy="80" rx="8" ry="8" fill="#786da7" />
+<ellipse cx="53" cy="82" rx="12" ry="12" fill="#786da7" />
+<ellipse cx="42" cy="75" rx="8" ry="8" fill="#786da7" />
+<path d="M40 64c3-13 17-18 29-16 14 3 19 12 17 22-3 12-13 21-26 18-13-3-23-13-20-24Z" fill="#9693c3" />
+<g transform="translate(64 64) rotate(-10) scale(0.64 0.64) translate(0 0)"><path d="M-24-13c0-6 6-9 12-8 5-5 10-4 15-1 7-2 16 3 16 8-1 7-7 7-13 5-5 5-10 5-14 1-5 4-15 2-16-5Z" fill="#9693c3" /><g transform="translate(-1 -2) rotate(0) scale(0.72 0.72) translate(0 0)"><ellipse cx="-17" cy="-7" rx="3.25" ry="4.3875" fill="#464569" transform="rotate(-3 -17 -7)" /><ellipse cx="17" cy="-8" rx="3.25" ry="4.3225" fill="#464569" transform="rotate(3 17 -8)" /></g><g transform="translate(-5 5) rotate(-6) scale(0.75 0.75) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)"><path d="M-19 11q5-10 18-11c12-1 17 4 17 12 0 10-9 15-18 15-12-1-21-9-17-16Z" fill="#b29bbc" /><path d="M-9 9q4-2 8 0 5-2 8 0-1 5-6 5-3 1-5-2-4 2-5-3Z" fill="#464569" /><path d="M-8 17q8 6 16 0" fill="none" stroke="#464569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+<path d="M91 86q2-6 6-6l4 5m-2-6 6 3M44 52q3-5 8-6" fill="none" stroke="#b4afce" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

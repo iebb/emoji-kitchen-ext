@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Alien × Bison</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="50" ry="4.35" fill="#ddd0ab" />
+<path d="M26 55c-3-21 13-38 38-37 23-4 41 16 40 35 0 24-15 42-35 48-17 6-35-11-40-24-3-7-5-16-3-22Z" fill="#839e77" />
+<path d="M28 54c0-20 12-35 36-36 22-3 39 16 38 35 0 24-14 39-34 45-17 4-34-9-38-22-3-7-4-13-2-22Z" fill="#afc68d" />
+<g transform="translate(45 43) rotate(-24) scale(0.67 0.67) translate(0 0)"><path d="M2 7c2-8-1-11-3-14l-3-4 2-10-5-1-8 12c-4 7-1 16 6 21 5 2 9 0 11-4Z" fill="#c2cc91" /><path d="M0 6c1-6-3-11-6-15l3-12-4-1-8 12c-3 7 0 14 6 18 4 3 8 1 9-2Z" fill="#e4dda7" /><path d="m-9-13 5-6-2 10q0 8 3 12c-6-3-8-10-6-16Z" fill="#c8d99b" /></g>
+<g transform="translate(83 44) rotate(17) scale(-0.69 0.69) translate(0 0)"><path d="M2 7c2-8-1-11-3-14l-3-4 2-10-5-1-8 12c-4 7-1 16 6 21 5 2 9 0 11-4Z" fill="#c2cc91" /><path d="M0 6c1-6-3-11-6-15l3-12-4-1-8 12c-3 7 0 14 6 18 4 3 8 1 9-2Z" fill="#e4dda7" /><path d="m-9-13 5-6-2 10q0 8 3 12c-6-3-8-10-6-16Z" fill="#c8d99b" /></g>
+<path d="M40 33c1-7 8-12 15-12 7-6 16-5 20 0 8-1 15 6 15 11-1 7-10 9-17 6-5 6-12 7-18 2-5 4-12 2-15-7Z" fill="#91ad7b" />
+<ellipse cx="49" cy="53" rx="8.5" ry="12.1" fill="#446769" transform="rotate(-23 49 53)" />
+<ellipse cx="79" cy="52" rx="8.5" ry="12" fill="#446769" transform="rotate(23 79 52)" />
+<ellipse cx="47" cy="50" rx="2.65" ry="3.85" fill="#d5dda4" transform="rotate(-23 47 50)" />
+<ellipse cx="77" cy="49" rx="2.65" ry="3.85" fill="#d5dda4" transform="rotate(23 77 49)" />
+<path d="M44 76q7-10 20-11c13 0 23 6 20 14-2 13-18 17-29 11-8-4-11-9-11-14Z" fill="#c7d398" />
+<path d="M58 75q5-3 13 0-1 5-7 6-5-2-6-6Z" fill="#577966" />
+<path d="M59 85q5 3 11-1" fill="none" stroke="#577966" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M17 37.65q1 3.3499999999999996 4.35 4.35q-3.3499999999999996 1 -4.35 4.35q-1 -3.3499999999999996 -4.35 -4.35q3.3499999999999996 -1 4.35 -4.35Z" fill="#cdd1a1" />
+<path d="M110 32.6q1 3.4000000000000004 4.4 4.4q-3.4000000000000004 1 -4.4 4.4q-1 -3.4000000000000004 -4.4 -4.4q3.4000000000000004 -1 4.4 -4.4Z" fill="#d3d8a8" />
+</svg>

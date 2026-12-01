@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Microphone × Bison</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M77 56q6-11 15-7l10 7-23 56q-4 7-11 3l-10-5q-5-5-1-10Z" fill="#726687" />
+<path d="M81 55l16 5-22 49-11-5Z" fill="#a78ea9" />
+<ellipse cx="93" cy="35" rx="22" ry="21" fill="#7292a6" transform="rotate(-16 93 35)" />
+<ellipse cx="91" cy="33" rx="16" ry="16" fill="#acc2c2" transform="rotate(-16 91 33)" />
+<path d="M82 22l18 18m-23-10 16 16m-11-26 18 17m-24 0 24-12m-20 18 22-11" fill="none" stroke="#7898a5" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(48 66) rotate(-10) scale(-0.76 0.76) translate(0 0)"><path d="M-25-21q-14-5-11-17 1-4 5-8-2 10 4 14l6 2Z" fill="#ead1ac" /><path d="M-24-18q8-12 24-10 16 0 25 13 9 13 1 26-7 13-24 13-17 0-23-14-5-12-3-28Z" fill="#a887a5" /><path d="M-9 14q11 3 27-10-3 10-7 16-2 3-1 9-5-2-9 5-9-5-10-20Z" fill="#654c70" /><path d="M-29-25q5-12 15-13 5-7 11-3 9-6 15-1 9-4 16 2 7 1 10 7 8 2 9 10-2 4-1 8-3 6-10 5-2 8-9 5-8 6-15-1-7 2-10-7-13 2-13-12Z" fill="#7f6286" /><path d="M21-31q6-7 4-16 9 6 10 15 1 9-7 12-9 1-7-11Z" fill="#ead1ac" /><path d="M-20 5q5-6 12 0 4 7 1 12-4 6-12 1-4-9-1-13Z" fill="#d2b0bd" /><ellipse cx="-23" cy="-6" rx="2.5" ry="2.9" fill="#514158" /><ellipse cx="-8" cy="-4" rx="2.65" ry="3.1" fill="#514158" /><path d="M-20 8q4-2 9 0 1 3-4 4-4-1-5-4Z" fill="#514158" /><path d="M-20 14q6 2 11-1-2 7-7 7-5-2-4-6Z" fill="#514158" /></g>
+<g transform="translate(71 85) rotate(-62) scale(0.46 0.46) translate(0 0)"><path d="M-8 13q-4-7-2-17 1-10 7-11 9-2 12 6l1 22q-7 7-18 0Z" fill="#a887a5" /><path d="M-8 8q7 1 10-1 4 2 8 0v6q-8 6-18 0Z" fill="#d2b0bd" /></g>
+<g transform="translate(114 15) rotate(15) scale(0.68 0.68) translate(0 0)"><path d="M-1 6v-14l8 2" fill="none" stroke="#bc8ba0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#bc8ba0" transform="rotate(-18 -3 5)" /></g>
+</svg>

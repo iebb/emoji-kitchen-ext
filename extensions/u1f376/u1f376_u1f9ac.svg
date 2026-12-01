@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sake × Bison</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="49" ry="4.6" fill="#dfcfb3" />
+<path d="M41 32q3-10 20-10c9 0 16 4 17 10l-3 17c5 11 18 19 18 34-1 16-16 25-35 25-18-1-31-13-31-26 0-14 14-24 17-36Z" fill="#8da59a" />
+<path d="M43 33q2-9 18-10c9 0 15 4 15 9l-2 16c5 9 17 20 18 33-5 17-21 23-37 22-19-2-25-13-26-24 1-11 13-21 16-31Z" fill="#b7c3ab" />
+<ellipse cx="59" cy="31" rx="15" ry="6" fill="#8aa399" />
+<ellipse cx="59" cy="31" rx="11" ry="3.4" fill="#718e87" />
+<path d="M36 66c6-10 17-11 25-2-1 10-8 14-18 14-5-1-7-6-7-12Zm32-9q12-1 19 12c2 9-9 13-14 7-7-5-6-12-5-19Z" fill="#8ca89b" />
+<g transform="translate(58 76) rotate(1) scale(0.58 0.58) translate(0 0)"><path d="M-24-13c0-6 6-9 12-8 5-5 10-4 15-1 7-2 16 3 16 8-1 7-7 7-13 5-5 5-10 5-14 1-5 4-15 2-16-5Z" fill="#678e98" /><g transform="translate(-1 -2) rotate(0) scale(0.72 0.72) translate(0 0)"><ellipse cx="-17" cy="-7" rx="3.25" ry="4.3875" fill="#476a70" transform="rotate(-3 -17 -7)" /><ellipse cx="17" cy="-8" rx="3.25" ry="4.3225" fill="#476a70" transform="rotate(3 17 -8)" /></g><g transform="translate(-5 5) rotate(-6) scale(0.75 0.75) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)"><path d="M-19 11q5-10 18-11c12-1 17 4 17 12 0 10-9 15-18 15-12-1-21-9-17-16Z" fill="#bed6cd" /><path d="M-9 9q4-2 8 0 5-2 8 0-1 5-6 5-3 1-5-2-4 2-5-3Z" fill="#476a70" /><path d="M-8 17q8 6 16 0" fill="none" stroke="#476a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+<path d="M89 87h32c-2 16-8 21-16 21s-14-9-16-21Z" fill="#91aaa1" />
+<ellipse cx="105" cy="87" rx="16" ry="5.4" fill="#c8d2b1" />
+<ellipse cx="105" cy="87" rx="12.5" ry="3" fill="#dedbb2" />
+<path d="M36 77q-2 7 5 12" fill="none" stroke="#d5d9b6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

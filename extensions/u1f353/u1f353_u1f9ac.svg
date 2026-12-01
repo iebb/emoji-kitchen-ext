@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Strawberry × Bison</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="51" ry="4.3" fill="#e3c6a8" />
+<path d="M15 64q3-18 23-27c15-10 34-9 45-2 19-3 31 2 36 15 7 15-1 33-13 41-14 11-39 19-62 14-21-7-31-24-29-41Z" fill="#b54f45" />
+<path d="M16 64q5-17 23-27c15-9 32-9 44-2 18-3 31 2 35 15 7 15-1 31-13 40-14 10-37 18-59 12-22-6-31-21-30-38Z" fill="#df6d51" />
+<path d="M63 36q-5-12-14-16c8-5 17-3 23 2 4-9 11-13 20-11l-3 11q10-3 18 1-4 8-16 11-6 6-17 8Z" fill="#82a053" />
+<path d="M23 57c2-8 10-13 18-12 6-6 16-7 23-2 8 0 16 5 15 13-2 7-8 10-16 9-7 6-13 5-19 1-7 2-15 2-21-7Z" fill="#ba5647" />
+<g transform="translate(30 60) rotate(-24) scale(0.45 0.45) translate(0 0)"><path d="M2 7c2-8-1-11-3-14l-3-4 2-10-5-1-8 12c-4 7-1 16 6 21 5 2 9 0 11-4Z" fill="#a65c4d" /><path d="M0 6c1-6-3-11-6-15l3-12-4-1-8 12c-3 7 0 14 6 18 4 3 8 1 9-2Z" fill="#edab7a" /><path d="m-9-13 5-6-2 10q0 8 3 12c-6-3-8-10-6-16Z" fill="#ee9574" /></g>
+<g transform="translate(65 58) rotate(17) scale(-0.47 0.47) translate(0 0)"><path d="M2 7c2-8-1-11-3-14l-3-4 2-10-5-1-8 12c-4 7-1 16 6 21 5 2 9 0 11-4Z" fill="#a65c4d" /><path d="M0 6c1-6-3-11-6-15l3-12-4-1-8 12c-3 7 0 14 6 18 4 3 8 1 9-2Z" fill="#edab7a" /><path d="m-9-13 5-6-2 10q0 8 3 12c-6-3-8-10-6-16Z" fill="#ee9574" /></g>
+<path d="M37 72q6-6 15-5c9 0 15 5 13 11-3 8-15 11-23 8-5-3-7-9-5-14Z" fill="#eb9571" />
+<ellipse cx="41" cy="67" rx="1.9" ry="2.63" fill="#84463e" />
+<ellipse cx="61" cy="67" rx="1.9" ry="2.63" fill="#84463e" />
+<path d="M45 73q4-3 10-1-1 4-5 5-3-1-5-4Z" fill="#84463e" />
+<path d="M46 79q4 3 9-1" fill="none" stroke="#84463e" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="30" cy="76" rx="1.8" ry="1.8" fill="#f5c486" />
+<ellipse cx="55" cy="90" rx="2.05" ry="2.05" fill="#f5c486" />
+<ellipse cx="79" cy="84" rx="2.1" ry="2.1" fill="#f5c486" />
+<ellipse cx="101" cy="53" rx="2" ry="2" fill="#f5c486" />
+<ellipse cx="97" cy="69" rx="2.1" ry="2.1" fill="#f5c486" />
+<ellipse cx="87" cy="94" rx="1.75" ry="1.75" fill="#f5c486" />
+</svg>

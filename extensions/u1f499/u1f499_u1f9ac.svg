@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Blue heart × Bison</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="50" ry="4.2" fill="#b8d1c6" />
+<path d="M16 66c1-15 10-27 25-28 5-11 19-12 29-4 9-9 20-10 31-3 11 9 11 23 4 35-11 16-25 23-36 31-11-3-20-9-26-16-13 5-27-2-27-15Z" fill="#719ba9" />
+<path d="M17 66c1-14 10-26 25-27 5-10 18-12 28-3 9-9 20-9 30-3 10 8 10 21 3 33-9 14-22 21-35 30-12-4-21-8-26-16-11 5-25-1-25-14Z" fill="#a1c4c5" />
+<g transform="translate(36 51) rotate(-23) scale(0.51 0.51) translate(0 0)"><path d="M2 7c2-8-1-11-3-14l-3-4 2-10-5-1-8 12c-4 7-1 16 6 21 5 2 9 0 11-4Z" fill="#bcb5c7" /><path d="M0 6c1-6-3-11-6-15l3-12-4-1-8 12c-3 7 0 14 6 18 4 3 8 1 9-2Z" fill="#e1d6b6" /><path d="m-9-13 5-6-2 10q0 8 3 12c-6-3-8-10-6-16Z" fill="#ccdad5" /></g>
+<g transform="translate(64 52) rotate(17) scale(-0.53 0.53) translate(0 0)"><path d="M2 7c2-8-1-11-3-14l-3-4 2-10-5-1-8 12c-4 7-1 16 6 21 5 2 9 0 11-4Z" fill="#bcb5c7" /><path d="M0 6c1-6-3-11-6-15l3-12-4-1-8 12c-3 7 0 14 6 18 4 3 8 1 9-2Z" fill="#e1d6b6" /><path d="m-9-13 5-6-2 10q0 8 3 12c-6-3-8-10-6-16Z" fill="#ccdad5" /></g>
+<path d="M31 52c4-6 11-7 16-7 5-5 13-4 18 0 7 0 10 5 8 10-2 5-9 7-15 4-4 4-9 5-13 1-6 3-12 0-14-8Z" fill="#7ba5b0" />
+<path d="M34 70q6-9 15-8c9 0 16 5 16 13-2 10-17 13-25 6-4-3-6-7-6-11Z" fill="#bed6cc" />
+<ellipse cx="41" cy="62" rx="2.25" ry="2.95" fill="#547789" />
+<ellipse cx="57" cy="63" rx="2.25" ry="2.95" fill="#547789" />
+<path d="M44 71q4-2 10 0-1 4-5 5-3-1-5-5Z" fill="#547789" />
+<path d="M45 78q4 3 9-1" fill="none" stroke="#547789" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M17 99q11-7 21-4-6 5-21 4Zm66 0q16-8 27-3-7 7-27 3Z" fill="#abd0c7" />
+<path d="M91 40q7 4 7 10" fill="none" stroke="#c1d9cc" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

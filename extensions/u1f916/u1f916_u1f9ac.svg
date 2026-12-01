@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Robot × Bison</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="51" ry="4.25" fill="#e0c8aa" />
+<path d="M65 35V21" fill="none" stroke="#839da0" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="65" cy="20" rx="4.62" ry="4.62" fill="#bc9a71" />
+<ellipse cx="64" cy="19" rx="1.38" ry="1.38" fill="#efd098" />
+<path d="M24 57c1-12 11-25 26-25 13-7 27-7 37-1 16 5 24 20 22 35 0 13-7 21-15 28l-7 13-10-1-6 5-9-4-8 2-4-10c-16-8-29-24-26-42Z" fill="#66858a" />
+<path d="M26 56c2-12 12-22 25-23 12-7 26-7 36-1 15 5 23 20 20 34 0 13-7 21-15 27l-6 11-9-1-6 5-9-4-7 1-4-9c-15-8-28-24-25-40Z" fill="#a7bfb6" />
+<path d="M30 52q-8-8-4-21l8-11 3 10-4 7 6 9Zm62 1c8-6 10-12 5-22l-4-10-4 13 3 7-6 7Z" fill="#d4ceb2" />
+<path d="M36 48l10-11 12 2 11-7 10 6 14 1 5 12-12 5-10-3-13 4-12-4-9 2Z" fill="#829d9c" />
+<path d="M44 79q7-10 21-10c18 0 25 6 25 15-3 10-14 15-25 15-13-2-24-8-21-20Z" fill="#d5d5c0" />
+<ellipse cx="53" cy="61" rx="3.55" ry="4.55" fill="#4e6f75" />
+<ellipse cx="80" cy="61" rx="3.55" ry="4.55" fill="#4e6f75" />
+<ellipse cx="52" cy="60" rx="1.1" ry="1.1" fill="#ecce94" />
+<ellipse cx="79" cy="60" rx="1.1" ry="1.1" fill="#ecce94" />
+<path d="M58 77h15v6H58Z" fill="#55767a" />
+<path d="M58 89q8 5 17-1" fill="none" stroke="#55767a" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="36" cy="66" rx="1.5" ry="1.5" fill="#76989a" />
+<ellipse cx="98" cy="63" rx="1.5" ry="1.5" fill="#76989a" />
+<ellipse cx="48" cy="92" rx="1.5" ry="1.5" fill="#76989a" />
+<ellipse cx="85" cy="92" rx="1.5" ry="1.5" fill="#76989a" />
+</svg>
