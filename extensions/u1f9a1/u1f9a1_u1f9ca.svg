@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Badger × Ice</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="63" cy="112" rx="53" ry="6" fill="#a7cad0" />
+<path d="M56 94 48 76l2-25 20-13 40 4 9 23-12 40-37 9z" fill="#87bccc" />
+<path d="M50 51l20-13 40 4-16 23-46 11z" fill="#b7dce0" />
+<path d="M94 65l16-23 9 23-12 40-18-1z" fill="#69a5be" />
+<g transform="translate(45 69) rotate(-9) scale(0.79 0.79)"><ellipse cx="10" cy="-22" rx="8.6" ry="10.2" fill="#d4ebdf" transform="rotate(-15 10 -22)" /><ellipse cx="12" cy="-22" rx="4.7" ry="5.4" fill="#b6c7d7" transform="rotate(-15 12 -22)" /><ellipse cx="27" cy="-21" rx="9.7" ry="10.6" fill="#d4ebdf" transform="rotate(12 27 -21)" /><ellipse cx="28" cy="-21" rx="5.5" ry="6.5" fill="#b6c7d7" transform="rotate(12 28 -21)" /><path d="M-38 10q8-5 15-12 14-17 33-19 18 0 25 9l12 20-12 20-22 9-19-6-12-10q-16 2-22-7z" fill="#74a9c0" /><path d="M-39 10q14-5 18-17 14-16 34-17 14 0 24 11-9-8-20-2-14 10-24 13 7 6 13 4 8-1 14-7 9 1 14 11l14 18-14 0-20-9q-13-4-28 0-25 5-27-5z" fill="#d4ebdf" /><path d="M-25 7q7-4 13-12 13-18 29-16l18 5 4 10-13-2q-11-2-20 7-11 10-23 10z" fill="#6ea5bb" /><ellipse cx="-38" cy="10" rx="7.7" ry="5.4" fill="#456879" transform="rotate(-15 -38 10)" /><path d="M-17-1q3 4 9 2" fill="none" stroke="#456879" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M-34 16q5 5 13 2" fill="none" stroke="#456879" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M69 99l7-13-9-10m25-7-6 15 8 10" fill="none" stroke="#b6d9dc" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(55 102) rotate(-9) scale(0.48 0.48)"><path d="M-12 3q0-9 6-11 8-5 15 1l5 11-3 8h-21z" fill="#74a9c0" /><ellipse cx="-7" cy="10" rx="2.6" ry="3.4" fill="#d4ebdf" transform="rotate(-11 -7 10)" /><ellipse cx="-0.6" cy="10.5" rx="2.3" ry="3.3" fill="#d4ebdf" /><ellipse cx="5" cy="10.3" rx="2.4" ry="3.3" fill="#d4ebdf" transform="rotate(10 5 10.3)" /></g>
+<path d="M114 22q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#c8dfd7" />
+</svg>

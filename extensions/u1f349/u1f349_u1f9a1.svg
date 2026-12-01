@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Watermelon × Badger</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="48" ry="4.4" fill="#ead1a9" />
+<g transform="translate(35 53) rotate(-22) scale(0.69 0.69) translate(0 0)"><path d="M-10 4c-2-8 0-15 7-18 8-3 15 1 17 9 2 6-3 11-7 13-7 2-15 0-17-4Z" fill="#b05249" /><path d="M-8 3c-2-8 0-13 6-16 7-2 13 1 15 8 1 5-3 10-7 12-6 2-13 0-14-4Z" fill="#f4a679" /><path d="M-4 2c-1-4 0-8 4-10 4-2 8 1 9 5 1 4-3 8-7 8-3 0-6-1-6-3Z" fill="#c66d55" /></g>
+<g transform="translate(91 41) rotate(12) scale(-0.62 0.62) translate(0 0)"><path d="M-10 4c-2-8 0-15 7-18 8-3 15 1 17 9 2 6-3 11-7 13-7 2-15 0-17-4Z" fill="#b05249" /><path d="M-8 3c-2-8 0-13 6-16 7-2 13 1 15 8 1 5-3 10-7 12-6 2-13 0-14-4Z" fill="#f4a679" /><path d="M-4 2c-1-4 0-8 4-10 4-2 8 1 9 5 1 4-3 8-7 8-3 0-6-1-6-3Z" fill="#c66d55" /></g>
+<path d="M17 61 107 28c11 21 10 46-8 63-19 19-57 19-74 4-7-7-9-24-8-34Z" fill="#739451" />
+<path d="M19 61 107 29c9 18 9 38-8 53-16 16-52 20-72 6-7-4-8-18-8-27Z" fill="#adbb70" />
+<path d="M23 60 105 30c7 18 5 34-7 46-16 15-49 17-66 8-7-4-8-14-9-24Z" fill="#df7c69" />
+<g transform="translate(65 66) rotate(-14) scale(0.74 0.74) translate(0 0)"><path d="M-9-30q8-7 19 0l5 13-9 15-2 11-8 1-3-12-9-15Z" fill="#f4a679" /><path d="M-29-19q5-7 14-9c4 2 4 9 7 17 4 8 6 15 3 24-2 5-5 6-9 4-8-4-11-10-15-14-5-7-5-17 0-22Zm58 0q-5-7-14-9c-4 2-4 9-7 17-4 8-6 15-3 24 2 5 5 6 9 4 8-4 11-10 15-14 5-7 5-17 0-22Z" fill="#b05249" /><ellipse cx="-16" cy="-6" rx="3.08" ry="4.24" fill="#763d36" transform="rotate(-5 -16 -6)" /><ellipse cx="16" cy="-6" rx="3.08" ry="4.24" fill="#763d36" transform="rotate(5 16 -6)" /><path d="M-20 12c5-9 11-10 20-8q13-3 21 7c5 8 0 16-9 19-5 2-10 0-12-2-3 3-8 4-14 1-7-2-11-9-6-17Z" fill="#f4a679" /><path d="M-6 9q1-4 6-4 6 0 7 4-2 5-7 6-4-1-6-6Z" fill="#763d36" /><path d="M0 14v4m-10 0q3 6 10 1 6 6 11-1" fill="none" stroke="#763d36" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M32 58l2 5m11-10 2 4m38-18 3 4m7 9-4 5m9 8-4 4" fill="none" stroke="#85534e" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 88q13 6 28 5m13-3 9-4" fill="none" stroke="#d1cf85" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

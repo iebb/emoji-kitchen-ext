@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Badger × Rock</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="113" rx="51" ry="5" fill="#c8c4af" />
+<path d="M30 89l9-41 29-16 33 7 13 25 10 27-18 22H51z" fill="#8d9fa8" />
+<path d="M39 48l29-16 33 7-22 18-33 1z" fill="#b0bdc0" />
+<path d="M79 57l22-18 13 25-9 19-31 8z" fill="#9cabb2" />
+<path d="M51 113l-5-27 28 5 31-8 19 8-18 22z" fill="#7f939f" />
+<g transform="translate(49 79) rotate(-10) scale(0.91 0.91)"><ellipse cx="10" cy="-22" rx="8.6" ry="10.2" fill="#e3e1d3" transform="rotate(-15 10 -22)" /><ellipse cx="12" cy="-22" rx="4.7" ry="5.4" fill="#b8c6ca" transform="rotate(-15 12 -22)" /><ellipse cx="27" cy="-21" rx="9.7" ry="10.6" fill="#e3e1d3" transform="rotate(12 27 -21)" /><ellipse cx="28" cy="-21" rx="5.5" ry="6.5" fill="#b8c6ca" transform="rotate(12 28 -21)" /><path d="M-38 10q8-5 15-12 14-17 33-19 18 0 25 9l12 20-12 20-22 9-19-6-12-10q-16 2-22-7z" fill="#718592" /><path d="M-39 10q14-5 18-17 14-16 34-17 14 0 24 11-9-8-20-2-14 10-24 13 7 6 13 4 8-1 14-7 9 1 14 11l14 18-14 0-20-9q-13-4-28 0-25 5-27-5z" fill="#e3e1d3" /><path d="M-25 7q7-4 13-12 13-18 29-16l18 5 4 10-13-2q-11-2-20 7-11 10-23 10z" fill="#758990" /><ellipse cx="-38" cy="10" rx="7.7" ry="5.4" fill="#4e6574" transform="rotate(-15 -38 10)" /><path d="M-17-1q3 4 9 2" fill="none" stroke="#4e6574" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M-34 16q5 5 13 2" fill="none" stroke="#4e6574" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(47 105) rotate(-9) scale(0.59 0.59)"><path d="M-12 3q0-9 6-11 8-5 15 1l5 11-3 8h-21z" fill="#718592" /><ellipse cx="-7" cy="10" rx="2.6" ry="3.4" fill="#e3e1d3" transform="rotate(-11 -7 10)" /><ellipse cx="-0.6" cy="10.5" rx="2.3" ry="3.3" fill="#e3e1d3" /><ellipse cx="5" cy="10.3" rx="2.4" ry="3.3" fill="#e3e1d3" transform="rotate(10 5 10.3)" /></g>
+<g transform="translate(65 107) rotate(8) scale(0.51 0.51)"><path d="M-12 3q0-9 6-11 8-5 15 1l5 11-3 8h-21z" fill="#718592" /><ellipse cx="-7" cy="10" rx="2.6" ry="3.4" fill="#e3e1d3" transform="rotate(-11 -7 10)" /><ellipse cx="-0.6" cy="10.5" rx="2.3" ry="3.3" fill="#e3e1d3" /><ellipse cx="5" cy="10.3" rx="2.4" ry="3.3" fill="#e3e1d3" transform="rotate(10 5 10.3)" /></g>
+<path d="M111 26q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#d2dbcb" />
+</svg>
