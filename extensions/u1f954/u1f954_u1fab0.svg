@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Potato × Fly</title>
+<desc>A knobbly potato pitches forward in flight, with deep dimples and two sprouting, veined wings. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M58 68Q42 62 36 47Q30 38 35 28Q40 19 49 24Q59 28 61 40Q67 45 68 55Z" fill="#8bbc94" />
+<path d="M71 63Q78 43 99 34Q113 28 119 36Q126 47 113 58Q99 69 76 69Z" fill="#73b697" />
+<path d="M60 60Q46 45 42 31m8 15 5-8m20 26q19-17 35-23m-16 11 2-7m2 7 11 .7" fill="none" stroke="#538d72" stroke-width="3" stroke-linecap="round" />
+<path d="M50 83L32 90L20 87M72 86L83 104L78 116M100 73L112 78L121 73" fill="none" stroke="#8c5b3c" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M12 77Q10 56 30 45Q41 38 54 45Q69 32 85 38Q95 41 100 52Q114 58 115 74Q118 91 103 99Q87 112 67 105Q59 105 51 110Q30 117 19 101Q13 93 12 77Z" fill="#955d3c" />
+<path d="M16 77Q15 59 32 48Q43 43 54 49Q70 36 84 41Q94 45 97 55Q111 61 112 76Q114 90 101 96Q86 108 67 102Q59 102 50 107Q32 113 22 98Q17 92 16 77Z" fill="#cd935b" />
+<path d="M28 59Q38 49 48 53Q54 54 55 59Q54 63 49 61Q39 58 33 64Q27 67 28 59ZM60 52Q67 44 77 45Q84 45 86 50Q87 54 81 55Q71 52 65 57Q60 59 60 52Z" fill="#eeb57b" />
+<path d="M72 56Q77 52 82 56M91 65q5-3 10 1m-13 23q5 1 9-3M58 96q5-4 9-3m-9-28q3-4 8-4M37 100l6 1" fill="none" stroke="#9e6546" stroke-width="3.9" stroke-linecap="round" />
+<path d="M29 103L21 114L9 113M49 106L49 119L58 122M85 107L99 111L111 105" fill="none" stroke="#9f6c44" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="28.4" cy="78.0" rx="6.2" ry="8.1" transform="rotate(27 28.4 78)" fill="#a84a34" />
+<ellipse cx="46.4" cy="78.7" rx="7.8" ry="9.5" transform="rotate(22 46.4 78.7)" fill="#a84a34" />
+<ellipse cx="27.1" cy="77.2" rx="5.8" ry="7.7" transform="rotate(27 27.1 77.2)" fill="#30221b" />
+<ellipse cx="44.9" cy="78.0" rx="7.2" ry="9.1" transform="rotate(22 44.9 78)" fill="#30221b" />
+<path d="M30 89Q35 96 41 89" fill="none" stroke="#3c2a20" stroke-width="4" stroke-linecap="round" />
+</svg>

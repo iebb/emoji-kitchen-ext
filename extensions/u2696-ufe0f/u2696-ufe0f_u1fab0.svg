@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Balance scale × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M58 27h9l5 77h-19Z" fill="#598a9d" />
+<path d="M59 31h4v72h-6Z" fill="#94cbd5" />
+<path d="M54 95h17l5 12 14 6q4 2 4 7H31q0-5 5-8l14-6Z" fill="#477c91" />
+<path d="M36 114q6-4 15-6h28l11 6Z" fill="#88b8c6" />
+<path d="M20 35q27-3 42-13 19 4 52-9l2 7Q83 36 63 31 46 42 20 42Z" fill="#6496ab" />
+<path d="M20 35q22-2 41-12 20 4 51-9l1 3q-33 14-51 11-18 8-42 10Z" fill="#a2d1d9" />
+<ellipse cx="63" cy="26" rx="7.3" ry="7.3" fill="#3f7b92" transform="rotate(0 63 26)" />
+<ellipse cx="63" cy="25" rx="3.45" ry="3.45" fill="#b2dce0" transform="rotate(0 63 25)" />
+<ellipse cx="21" cy="39" rx="4" ry="4" fill="#699aab" transform="rotate(0 21 39)" />
+<ellipse cx="110" cy="19" rx="4" ry="4" fill="#6ea1b2" transform="rotate(0 110 19)" />
+<path d="M21 40 7 85m14-45 29 42M110 19 87 63m23-44 14 43" fill="none" stroke="#6096a9" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M94 57l6-9h11l7 13q-12 7-25 1Z" fill="#6a7784" />
+<path d="M100 48h11l3 5h-17Z" fill="#9cabb0" />
+<path d="M103 45q0-4 4-4 3 0 3 5v4h-7Z" fill="#607380" />
+<path d="M24 68Q13 63 13 54 14 49 20 49 28 49 34 65Z" fill="#9edce1" />
+<path d="M30 66q3-17 12-20 9-3 10 4 1 9-11 16Z" fill="#64b9c6" />
+<path d="M18 53q4 7 10 11m10-1q8-6 10-11" fill="none" stroke="#43899a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 71q5-9 16-10 11-1 17 9 4 8-4 13-10 7-22 4-13-4-7-16Z" fill="#59616a" />
+<path d="M6 84q18 6 46-3-3 15-21 19Q12 102 6 84Zm79-22q17 7 40-2-1 13-18 16-17 3-22-14Z" fill="#5e9aac" />
+<path d="M8 86q17 6 42-3-3 6-20 8-15 2-22-5Zm80-22q13 3 34-2-4 5-16 7-12 1-18-5Z" fill="#b6dcdf" />
+<path d="M34 78q7-1 10 5l-2 4m-16-5-4 7-4 0" fill="none" stroke="#7b8489" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="25.35" cy="75" rx="5.45" ry="6.75" fill="#b43a25" transform="rotate(-15 25.35 75)" />
+<ellipse cx="24" cy="74" rx="4.9" ry="6.4" fill="#13171a" transform="rotate(-15 24 74)" />
+<ellipse cx="37.35" cy="73" rx="5.95" ry="7.25" fill="#b43a25" transform="rotate(-10 37.35 73)" />
+<ellipse cx="36" cy="72" rx="5.4" ry="6.9" fill="#13171a" transform="rotate(-10 36 72)" />
+</svg>

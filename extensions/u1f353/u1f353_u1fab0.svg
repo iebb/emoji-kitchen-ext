@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Strawberry × Fly</title>
+<desc>The bright strawberry launches into flight, with two leaf wings fanning out from the calyx. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M54 54Q39 47 32 31Q27 19 32 15Q38 10 49 17Q64 26 67 47Z" fill="#7da534" />
+<path d="M56 49Q46 37 39 20Q44 19 50 24Q61 33 62 45Z" fill="#a9ce43" />
+<path d="M66 51Q77 23 101 21Q117 21 119 29Q122 40 103 51Q87 60 68 60Z" fill="#689d36" />
+<path d="M71 53Q83 32 102 28Q113 26 115 31Q116 37 102 45Q85 55 71 53Z" fill="#8fbc3f" />
+<path d="M60 46Q50 32 41 20m33 32q19-14 36-20m-22 11 6-9m4 4 8 2" fill="none" stroke="#c3dc71" stroke-width="2.9" stroke-linecap="round" />
+<path d="M31 82L21 86L15 96M58 91L71 104L69 117M89 78L104 79L117 69" fill="none" stroke="#bd2934" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M13 66Q19 49 35 45Q46 42 56 45Q67 31 86 35Q105 37 113 51Q121 69 102 86Q91 99 74 107Q57 116 38 109Q17 102 13 84Q10 75 13 66Z" fill="#bb2830" />
+<path d="M16 65Q22 52 36 48Q46 44 57 49Q68 34 85 38Q104 40 110 53Q116 70 99 84Q87 97 72 104Q56 113 39 106Q20 100 16 83Q13 74 16 65Z" fill="#f34237" />
+<path d="M21 60Q27 52 40 50Q48 50 49 55Q49 60 44 60Q35 57 27 67Q21 69 21 60Z" fill="#fb7d60" />
+<path d="M61 53Q47 43 49 33Q55 36 63 37Q64 26 69 23Q76 26 76 34Q87 29 97 35Q92 40 86 44Q97 48 97 54Q83 58 75 49Q70 54 61 53Z" fill="#77a833" />
+<path d="M66 46Q72 42 77 39m-15 8 1-7" fill="none" stroke="#b6cf56" stroke-width="2.4" stroke-linecap="round" />
+<path d="M32 101L26 114L14 114M50 109L50 119L62 120M81 101L92 109L107 104" fill="none" stroke="#c73836" stroke-width="6.9" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="34.7" cy="76.1" rx="6.8" ry="8.4" transform="rotate(24 34.7 76.1)" fill="#a22a2f" />
+<ellipse cx="53.3" cy="76.6" rx="8.0" ry="9.5" transform="rotate(23 53.3 76.6)" fill="#a22a2f" />
+<ellipse cx="33.2" cy="75.3" rx="6.3" ry="8.0" transform="rotate(24 33.2 75.3)" fill="#30201e" />
+<ellipse cx="51.7" cy="75.9" rx="7.5" ry="9.0" transform="rotate(23 51.7 75.9)" fill="#30201e" />
+<path d="M35 89Q40 96 46 89" fill="none" stroke="#382321" stroke-width="3.9" stroke-linecap="round" />
+<path d="M80 60q3-3 3-1t-2 5q-2 2-3 .2t2-4Zm17-6q2-2 3-1t-1 5q-2 3-3 1t1-5ZM70 72q2-3 3-2t-.3 5q-1 3-2.7 2t0-5Zm20 2q2-3 3-2t-.8 5q-1.4 3-2.8 1.5t.6-4.5ZM77 90q3-3 4-1t-2 5q-2 2-3-.2t1-3.8ZM61 99q3-3 4-1t-2 5q-2 2-3.2-.2T61 99ZM56 57q2-2 3-1t-.5 5q-1 2-2.7 1.1t.2-5.1Z" fill="#ffe2a0" />
+</svg>

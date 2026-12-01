@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Gear × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<g transform="translate(4 1) scale(.94)"><path d="M40 10h14l2 13 12 5 12-7 10 10-7 12 5 12 14 2v15l-15 3-5 10 7 13-10 11-13-7-12 5-2 13H38l-3-14-11-5-13 8L2 98l8-13-4-11-2-2V57l11-2 5-11-6-13 11-10 12 7 1-1Zm4 38q-16 0-16 16 0 18 17 18 17 0 17-17 0-17-18-17Z" fill="#79b7ca" fill-rule="evenodd" /><path d="M40 10h14l2 13 12 5 12-7 10 10-7 12q-7-11-26-11-22-4-35 9l-8-10 11-10 12 7 1-1Z" fill="#a6d7e0" /><path d="M4 71l11 1q6 18 24 24 21 5 39-12l3 1 8 13-10 11-13-7-12 5-2 13H38l-3-14-11-5-13 8L2 98l8-13-4-11Z" fill="#4c8fa7" /><path d="M44 45q17 0 21 15 1 8-2 12-2-15-13-19-10-4-20 1-5 5-5 12-3-8 2-15 7-7 17-6Z" fill="#68a0b8" /></g>
+<path d="M91 64Q83 48 92 35 100 25 107 31 116 40 104 57Z" fill="#9edce1" />
+<path d="M99 64q8-17 18-17 8 0 7 8-1 9-15 14Z" fill="#64b9c6" />
+<path d="M99 35q1 12-5 25m12 6q10-5 14-14" fill="none" stroke="#43899a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M86 66q-10-5-18 0l-4 4m19 1q-14 3-17 12l2 3m25-3q-5 8-3 15l-8 3m27-16q7 5 3 12l-4 1" fill="none" stroke="#7b8489" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M80 67q8-13 22-13 14 1 21 13 5 11-7 20-13 9-28 1-12-7-8-21Z" fill="#59616a" />
+<ellipse cx="89.35" cy="70" rx="6.6499999999999995" ry="8.25" fill="#b43a25" transform="rotate(20 89.35 70)" />
+<ellipse cx="88" cy="69" rx="6.1" ry="7.9" fill="#13171a" transform="rotate(20 88 69)" />
+<ellipse cx="105.35" cy="68" rx="7.35" ry="8.65" fill="#b43a25" transform="rotate(24 105.35 68)" />
+<ellipse cx="104" cy="67" rx="6.8" ry="8.3" fill="#13171a" transform="rotate(24 104 67)" />
+<path d="M94 80q3 2 7-2" fill="none" stroke="#13171a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

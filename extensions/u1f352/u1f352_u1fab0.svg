@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Cherries × Fly</title>
+<desc>Two cherry flies swing around the two ends of their joined stem. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M29 64Q16 56 13 43Q9 32 14 28Q21 24 30 32Q41 41 42 60Z" fill="#94bdc6" />
+<path d="M39 63Q42 47 55 41Q64 36 68 42Q71 49 62 57Q54 65 42 67Z" fill="#79aeb6" />
+<path d="M81 59Q75 45 79 34Q82 25 89 25Q96 26 96 37Q97 48 90 56Z" fill="#9bc7ca" />
+<path d="M91 59Q97 43 113 41Q121 40 124 45Q127 52 117 59Q105 67 94 65Z" fill="#7fb7bf" />
+<path d="M33 59Q24 45 18 32m24 31q10-12 20-16m22 10q3-15 5-23m8 28q13-6 21-14" fill="none" stroke="#5992a0" stroke-width="2.6" stroke-linecap="round" />
+<path d="M26 79L14 79L9 88M47 88L55 98L52 110M78 81L69 91L62 92M101 77L114 83L120 79" fill="none" stroke="#963448" stroke-width="5.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M11 83Q12 66 27 59Q44 51 57 62Q72 73 68 90Q64 109 47 112Q27 116 16 103Q10 95 11 83Z" fill="#af283b" />
+<path d="M14 83Q15 69 29 62Q44 55 56 65Q69 75 65 90Q61 107 46 109Q29 113 19 101Q13 94 14 83Z" fill="#e94b50" />
+<path d="M19 78Q24 66 34 66Q40 67 39 71Q38 75 34 74Q28 74 24 81Q20 83 19 78Z" fill="#fa7c70" />
+<path d="M68 70Q69 53 83 49Q99 43 111 55Q124 67 117 85Q111 100 95 101Q77 103 71 89Q67 79 68 70Z" fill="#9b2340" />
+<path d="M71 70Q72 55 84 52Q99 47 109 57Q120 68 114 85Q109 98 94 98Q79 100 74 88Q70 79 71 70Z" fill="#d93a53" />
+<path d="M89 54Q99 50 105 58Q109 62 104 63Q96 58 90 60Q85 60 89 54Z" fill="#f37a79" />
+<path d="M35 66Q35 45 52 28Q59 22 69 20Q87 30 91 53" fill="none" stroke="#71973f" stroke-width="5.5" stroke-linecap="round" />
+<path d="M67 22Q78 10 92 12Q98 13 96 18Q88 29 72 27Z" fill="#719e42" />
+<path d="M73 23Q83 20 92 16" fill="none" stroke="#abd063" stroke-width="2.4" stroke-linecap="round" />
+<path d="M25 106L22 115L13 118M43 110L48 119L56 121M79 96L76 106L67 109M100 97L108 105L118 104" fill="none" stroke="#b53c4a" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="27.3" cy="83.4" rx="5.8" ry="7.5" transform="rotate(21 27.3 83.4)" fill="#9b2a30" />
+<ellipse cx="43.4" cy="84.3" rx="6.5" ry="8.3" transform="rotate(22 43.4 84.3)" fill="#a12b35" />
+<ellipse cx="26.3" cy="82.8" rx="5.4" ry="7.1" transform="rotate(21 26.3 82.8)" fill="#2c1c24" />
+<ellipse cx="42.2" cy="83.6" rx="6.1" ry="7.9" transform="rotate(22 42.2 83.6)" fill="#2c1c24" />
+<path d="M28 94Q32 100 38 95" fill="none" stroke="#38222a" stroke-width="3.6" stroke-linecap="round" />
+<path d="M78 73Q82 67 87 70m9 4q5-7 11-2m-19 11q7 5 12-.5" fill="none" stroke="#341c25" stroke-width="3.8" stroke-linecap="round" />
+</svg>

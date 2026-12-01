@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Banana × Fly</title>
+<desc>The peel splits into wings and follows the curved banana fly as it does a rising turn. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M53 76Q37 70 30 55Q20 35 26 24Q32 14 38 25Q41 31 37 42Q50 39 55 35Q64 29 67 37Q69 44 61 53Q55 62 60 72Z" fill="#d3952a" />
+<path d="M52 71Q40 65 34 52Q25 34 30 25Q34 20 36 26Q37 32 34 46Q51 44 59 38Q64 36 64 41Q63 47 58 52Q53 62 56 71Z" fill="#f6c447" />
+<path d="M64 75Q72 58 88 53Q100 49 107 52Q119 52 120 58Q121 65 112 69Q103 71 86 68Q77 68 70 78Z" fill="#d48d29" />
+<path d="M67 72Q75 59 89 56Q102 52 109 56Q115 55 116 59Q114 65 107 66Q98 67 86 65Q77 65 69 74Z" fill="#f8d054" />
+<path d="M52 70Q43 54 33 28m36 45q15-15 41-14" fill="none" stroke="#ffe28a" stroke-width="2.9" stroke-linecap="round" />
+<path d="M29 85L15 82L8 90M63 85L68 98L61 109M87 75L98 88L110 85" fill="none" stroke="#a76a34" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M14 78Q19 75 28 81Q37 87 51 78Q75 64 84 40Q89 28 93 13L104 12Q113 36 104 61Q91 93 62 107Q39 117 22 105Q10 96 12 84Z" fill="#ca852c" />
+<path d="M16 80Q20 77 29 84Q37 91 53 81Q78 67 88 41Q92 29 96 16L102 15Q109 37 101 59Q88 90 60 104Q40 114 24 102Q12 95 16 80Z" fill="#ffd452" />
+<path d="M25 84Q41 93 56 82Q80 65 91 38Q94 28 98 19Q103 38 97 58Q84 86 61 100Q40 113 24 101Q17 94 19 86Z" fill="#ffe58a" />
+<path d="M25 101Q38 105 53 98Q80 86 97 57Q93 77 78 93Q67 104 51 109Q38 112 28 107Z" fill="#f4b93f" />
+<path d="M93 16L94 8L102 7L105 14Q104 18 97 19Z" fill="#99713c" />
+<path d="M25 104L19 114L9 115M44 108L42 117L49 121M64 106L77 108L84 115" fill="none" stroke="#bf8b39" stroke-width="6.25" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="26.9" cy="88.6" rx="5.9" ry="7.5" transform="rotate(24 26.9 88.6)" fill="#aa6030" />
+<ellipse cx="42.6" cy="91.0" rx="7.2" ry="8.7" transform="rotate(24 42.6 91.0)" fill="#aa6030" />
+<ellipse cx="25.7" cy="88" rx="5.5" ry="7.1" transform="rotate(24 25.7 88)" fill="#372820" />
+<ellipse cx="41.2" cy="90.4" rx="6.7" ry="8.2" transform="rotate(24 41.2 90.4)" fill="#372820" />
+<path d="M28 100Q32 104 37 100" fill="none" stroke="#483121" stroke-width="3.8" stroke-linecap="round" />
+</svg>
