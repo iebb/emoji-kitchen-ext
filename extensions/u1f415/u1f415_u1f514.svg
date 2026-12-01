@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dog × Bell</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M63 40q-13-1-13-15 5-12 17-9 9 2 10 9-1 14-14 15" fill="none" stroke="#a68963" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 90q7-9 10-19 2-38 37-39 32 1 38 37 3 12 10 21 1 8-8 11H24q-8-4-8-11z" fill="#d4a460" />
+<path d="M29 87q5-35 12-45 10-12 23-10 21 2 27 13l9 42z" fill="#e9c377" />
+<g transform="translate(64 69) rotate(-3) scale(0.65 0.65)"><path d="M-18-34q-24-5-29 13-3 23 9 30 8 4 15-3l7-20z" fill="#936956" /><path d="M18-33q23-6 27 11 3 24-7 31-8 4-15-4L15-17z" fill="#936956" /><path d="M-29-24q6-14 27-14 27-1 33 21 6 22-5 40-9 15-28 15-18-1-28-17-9-19 1-45z" fill="#edc19b" /><ellipse cx="15" cy="-5" rx="12" ry="15" fill="#c6866b" transform="rotate(-11 15 -5)" /><ellipse cx="0" cy="14" rx="17" ry="13" fill="#f4d8b3" /><path d="M-20-6q4-6 10-1m21 1q5-6 10 0" fill="none" stroke="#493b37" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="0" cy="7" rx="7.5" ry="4.5" fill="#493b37" transform="rotate(-3 0 7)" /><path d="M-11 16q5 7 11 0 6 6 12-1" fill="none" stroke="#493b37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="16" y="89" width="95" height="11" rx="5" fill="#b68d62" />
+<ellipse cx="64" cy="104" rx="13" ry="8" fill="#9f7d64" />
+<path d="M14 57l-7 9m109-7 6 7" fill="none" stroke="#d2ad70" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

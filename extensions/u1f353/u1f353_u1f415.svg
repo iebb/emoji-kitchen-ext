@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Strawberry × Dog</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="49" ry="4.24" fill="#e7c8a8" />
+<g transform="translate(37 57) rotate(19) scale(0.69 0.69) translate(0 0)"><path d="M-13-8c5-8 18-9 23-3 5 6 5 18 0 27-4 8-13 8-18 1-5-9-8-20-5-25Z" fill="#af554a" /><path d="M-10-7c6-5 14-5 17 1 3 6 2 13-2 21-4 5-9 4-12-2-4-6-6-15-3-20Z" fill="#cb6e54" /></g>
+<g transform="translate(96 56) rotate(-18) scale(-0.68 0.68) translate(0 0)"><path d="M-13-8c5-8 18-9 23-3 5 6 5 18 0 27-4 8-13 8-18 1-5-9-8-20-5-25Z" fill="#af554a" /><path d="M-10-7c6-5 14-5 17 1 3 6 2 13-2 21-4 5-9 4-12-2-4-6-6-15-3-20Z" fill="#cb6e54" /></g>
+<path d="M19 65c6-20 26-27 45-21 18-6 40 1 46 17 6 20-16 41-44 49-20-5-52-26-47-45Z" fill="#ad4d47" />
+<path d="M21 65c6-19 25-26 43-20 18-5 39 1 45 17 5 18-16 39-43 46-20-5-50-24-45-43Z" fill="#df6e55" />
+<path d="M64 48q-15-2-24-12l14-3-2-12q12 3 17 12 11-10 23-5l-9 8 12 3q-11 9-31 9Z" fill="#82a254" />
+<g transform="translate(64 69) rotate(-3) scale(0.83 0.83) translate(0 0)"><ellipse cx="16" cy="-5" rx="10.6" ry="13.4" fill="#cb6e54" transform="rotate(-9 16 -5)" /><ellipse cx="-16" cy="-6" rx="3.09" ry="4.23" fill="#754038" transform="rotate(-5 -16 -6)" /><ellipse cx="16" cy="-6" rx="3.09" ry="4.23" fill="#754038" transform="rotate(5 16 -6)" /><path d="M-20 11c3-8 11-11 20-8 7-3 17 0 21 7 5 8 0 16-9 19-5 2-9 1-12-2-4 4-10 5-15 1-6-2-10-9-5-17Z" fill="#f2a17a" /><path d="M-7 8q2-4 7-4 5 0 8 3-2 5-8 7-5-1-7-6Z" fill="#754038" /><path d="M0 13v4m-11 0q4 6 11 0 5 7 11-1" fill="none" stroke="#754038" stroke-width="2.13" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M31 61l-2 4m10 9 2 4m9 11 3 3m31-4 4-4m9-12 2-4m-3-10-2-3" fill="none" stroke="#f4ae81" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

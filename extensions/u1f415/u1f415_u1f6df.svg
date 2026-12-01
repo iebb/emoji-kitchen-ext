@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dog × Ring buoy</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="104" rx="56" ry="10" fill="#9bc5cb" />
+<circle cx="64" cy="65" r="38" fill="none" stroke="#c37d76" stroke-width="15" />
+<path d="M58 21h13l2 16H55zm41 55 14 5-6 12-14-7zm-76 1 13 4-10 12-12-8z" fill="#efdbc2" />
+<g transform="translate(66 62) rotate(1) scale(0.83 0.83)"><path d="M-18-34q-24-5-29 13-3 23 9 30 8 4 15-3l7-20z" fill="#a6c8d0" /><path d="M18-33q23-6 27 11 3 24-7 31-8 4-15-4L15-17z" fill="#a6c8d0" /><path d="M-29-24q6-14 27-14 27-1 33 21 6 22-5 40-9 15-28 15-18-1-28-17-9-19 1-45z" fill="#86b5c2" /><ellipse cx="15" cy="-5" rx="12" ry="15" fill="#597e98" transform="rotate(-11 15 -5)" /><ellipse cx="0" cy="14" rx="17" ry="13" fill="#bdd5d3" /><path d="M-20-6q4-6 10-1m21 1q5-6 10 0" fill="none" stroke="#385260" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="0" cy="7" rx="7.5" ry="4.5" fill="#385260" transform="rotate(-3 0 7)" /><path d="M-11 16q5 7 11 0 6 6 12-1" fill="none" stroke="#385260" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M23 83q42 24 80-2-10 25-41 25-27-1-39-23z" fill="#d09081" />
+<g transform="translate(54 87) rotate(5) scale(0.52 0.52)"><path d="M-11 5q-3-7 5-13 10-5 16 2 6 6 2 14-4 5-15 4-8 0-8-7z" fill="#86b5c2" /><path d="M-6 4l-1 5m6-5-1 6m6-6-1 5" fill="none" stroke="#597e98" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M16 108l15 3m67-4 13-5" fill="none" stroke="#dae9dd" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(113 66) rotate(20) scale(0.42 0.42)"><path d="M0-14c-6 8-9 13-8 18a8 8 0 0 0 16 0c1-5-2-10-8-18z" fill="#78b4c1" /></g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sunflower × Dog</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M64 89q-1 9 3 27" fill="none" stroke="#799a73" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65 105q13-17 28-12-6 13-27 14zm0 2q-8-16-26-15 1 14 24 19z" fill="#a4b986" />
+<g transform="translate(64 58) rotate(0) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#efca73" /></g>
+<g transform="translate(64 58) rotate(36) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#e7b959" /></g>
+<g transform="translate(64 58) rotate(72) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#efca73" /></g>
+<g transform="translate(64 58) rotate(108) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#e7b959" /></g>
+<g transform="translate(64 58) rotate(144) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#efca73" /></g>
+<g transform="translate(64 58) rotate(180) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#e7b959" /></g>
+<g transform="translate(64 58) rotate(216) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#efca73" /></g>
+<g transform="translate(64 58) rotate(252) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#e7b959" /></g>
+<g transform="translate(64 58) rotate(288) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#efca73" /></g>
+<g transform="translate(64 58) rotate(324) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#e7b959" /></g>
+<circle cx="64" cy="58" r="34" fill="#d69954" />
+<g transform="translate(64 58) rotate(-6) scale(0.7 0.7)"><path d="M-18-34q-24-5-29 13-3 23 9 30 8 4 15-3l7-20z" fill="#936956" /><path d="M18-33q23-6 27 11 3 24-7 31-8 4-15-4L15-17z" fill="#936956" /><path d="M-29-24q6-14 27-14 27-1 33 21 6 22-5 40-9 15-28 15-18-1-28-17-9-19 1-45z" fill="#edc19b" /><ellipse cx="15" cy="-5" rx="12" ry="15" fill="#c6866b" transform="rotate(-11 15 -5)" /><ellipse cx="0" cy="14" rx="17" ry="13" fill="#f4d8b3" /><path d="M-20-6q4-6 10-1m21 1q5-6 10 0" fill="none" stroke="#493b37" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="0" cy="7" rx="7.5" ry="4.5" fill="#493b37" transform="rotate(-3 0 7)" /><path d="M-11 16q5 7 11 0 6 6 12-1" fill="none" stroke="#493b37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M109 13q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#e8c885" />
+</svg>

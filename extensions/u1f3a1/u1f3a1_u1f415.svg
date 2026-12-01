@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ferris wheel × Dog</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<circle cx="64" cy="56" r="39" fill="none" stroke="#9a8da8" stroke-width="5.4" />
+<path d="M64 17v78m-39-39h78M36 29l57 53m-57 0 57-53" fill="none" stroke="#bdb1c5" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40 110l22-54m21 54-18-54m-31 55h61" fill="none" stroke="#8a8fa7" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="9" y="42" width="32" height="22" rx="7" fill="#c391a2" />
+<rect x="87" y="62" width="31" height="22" rx="7" fill="#9db5ad" />
+<rect x="49" y="7" width="29" height="18" rx="6" fill="#c5b38b" />
+<g transform="translate(27 54) rotate(-4) scale(-0.4 0.4)"><path d="M-18-34q-24-5-29 13-3 23 9 30 8 4 15-3l7-20z" fill="#edb1b3" /><path d="M18-33q23-6 27 11 3 24-7 31-8 4-15-4L15-17z" fill="#edb1b3" /><path d="M-29-24q6-14 27-14 27-1 33 21 6 22-5 40-9 15-28 15-18-1-28-17-9-19 1-45z" fill="#ce929e" /><ellipse cx="15" cy="-5" rx="12" ry="15" fill="#976279" transform="rotate(-11 15 -5)" /><ellipse cx="0" cy="14" rx="17" ry="13" fill="#edc1b9" /><ellipse cx="-15" cy="-7" rx="4.3" ry="5.1" fill="#62394e" /><ellipse cx="15" cy="-6" rx="4.55" ry="5.4" fill="#62394e" /><ellipse cx="0" cy="7" rx="7.5" ry="4.5" fill="#62394e" transform="rotate(-3 0 7)" /><path d="M-11 16q5 7 11 0 6 6 12-1" fill="none" stroke="#62394e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(103 74) rotate(5) scale(0.42 0.42)"><path d="M-18-34q-24-5-29 13-3 23 9 30 8 4 15-3l7-20z" fill="#bdc99e" /><path d="M18-33q23-6 27 11 3 24-7 31-8 4-15-4L15-17z" fill="#bdc99e" /><path d="M-29-24q6-14 27-14 27-1 33 21 6 22-5 40-9 15-28 15-18-1-28-17-9-19 1-45z" fill="#a1b48e" /><ellipse cx="15" cy="-5" rx="12" ry="15" fill="#69886e" transform="rotate(-11 15 -5)" /><ellipse cx="0" cy="14" rx="17" ry="13" fill="#d1d9b5" /><ellipse cx="-15" cy="-7" rx="4.3" ry="5.1" fill="#415643" /><ellipse cx="15" cy="-6" rx="4.55" ry="5.4" fill="#415643" /><ellipse cx="0" cy="7" rx="7.5" ry="4.5" fill="#415643" transform="rotate(-3 0 7)" /><path d="M-11 16q5 7 11 0 6 6 12-1" fill="none" stroke="#415643" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<circle cx="64" cy="56" r="6.5" fill="#e2c59e" />
+<path d="M111 26q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#e5c397" />
+</svg>

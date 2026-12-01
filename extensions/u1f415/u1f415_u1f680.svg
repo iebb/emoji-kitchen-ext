@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dog × Rocket</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M9 114q11-22 36-36l15 14c-12 17-22 20-51 22z" fill="#d99d85" />
+<path d="M35 92q9-44 74-69 0 46-33 73l-25 10z" fill="#a0adc2" />
+<path d="M76 37q21-12 33-14l-2 27q-14 0-31-13z" fill="#cc95a6" />
+<circle cx="78" cy="63" r="18" fill="#7c97ad" />
+<circle cx="78" cy="63" r="14" fill="#d2dbcf" />
+<g transform="translate(76 63) rotate(-11) scale(-0.34 0.34)"><path d="M-18-34q-24-5-29 13-3 23 9 30 8 4 15-3l7-20z" fill="#ceadca" /><path d="M18-33q23-6 27 11 3 24-7 31-8 4-15-4L15-17z" fill="#ceadca" /><path d="M-29-24q6-14 27-14 27-1 33 21 6 22-5 40-9 15-28 15-18-1-28-17-9-19 1-45z" fill="#ac9ab9" /><ellipse cx="15" cy="-5" rx="12" ry="15" fill="#786184" transform="rotate(-11 15 -5)" /><ellipse cx="0" cy="14" rx="17" ry="13" fill="#d6c4d1" /><ellipse cx="-15" cy="-7" rx="4.3" ry="5.1" fill="#513d59" /><ellipse cx="15" cy="-6" rx="4.55" ry="5.4" fill="#513d59" /><ellipse cx="0" cy="7" rx="7.5" ry="4.5" fill="#513d59" transform="rotate(-3 0 7)" /><path d="M-11 16q5 7 11 0 6 6 12-1" fill="none" stroke="#513d59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M41 76 17 87l9-19 22-10zm21 17 7 17 20-18-4-19z" fill="#b7879e" />
+<path d="M34 18q1 7 8 8q-7 1 -8 8q-1 -7 -8 -8q7 -1 8 -8z" fill="#ebc292" />
+<path d="M112 85q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7z" fill="#ebc292" />
+</svg>

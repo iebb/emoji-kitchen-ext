@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dog × Locomotive</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="51" ry="5" fill="#c7c4ad" />
+<path d="M12 106h105m-78 1-5 7m41-7-5 7m36-7-3 6" fill="none" stroke="#9e8275" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M10 87q8-11 26-17l15-23 30 16 27-1 11 17v18H13z" fill="#a87e81" />
+<path d="M50 61q19-14 32 3l25-1 8 17H50z" fill="#cf9b8c" />
+<rect x="83" y="64" width="22" height="18" rx="4" fill="#c7cec1" />
+<g transform="translate(37 73) rotate(-5) scale(0.53 0.53)"><path d="M-18-34q-24-5-29 13-3 23 9 30 8 4 15-3l7-20z" fill="#efba8c" /><path d="M18-33q23-6 27 11 3 24-7 31-8 4-15-4L15-17z" fill="#efba8c" /><path d="M-29-24q6-14 27-14 27-1 33 21 6 22-5 40-9 15-28 15-18-1-28-17-9-19 1-45z" fill="#dc9d71" /><ellipse cx="15" cy="-5" rx="12" ry="15" fill="#96644d" transform="rotate(-11 15 -5)" /><ellipse cx="0" cy="14" rx="17" ry="13" fill="#eec39b" /><ellipse cx="-15" cy="-7" rx="4.3" ry="5.1" fill="#673f35" /><ellipse cx="15" cy="-6" rx="4.55" ry="5.4" fill="#673f35" /><ellipse cx="0" cy="7" rx="7.5" ry="4.5" fill="#673f35" transform="rotate(-3 0 7)" /><path d="M-11 16q5 7 11 0 6 6 12-1" fill="none" stroke="#673f35" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M59 63V35m-6 0h12" fill="none" stroke="#7a7e83" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M11 89h26l-7 14H10z" fill="#c5a583" />
+<g transform="translate(67 25) rotate(0) scale(0.44 0.44)"><path d="M-42 7c0-11 10-17 20-16 3-19 26-27 39-8q18-3 24 10c16 13 7 25-7 26h-57c-9 0-15-2-19-12z" fill="#aebcb7" /><path d="M-41 5c1-9 10-15 21-14 4-18 24-25 37-8 12-3 22 3 24 11 10 9 5 17-6 18h-57c-8 0-15-1-19-7z" fill="#c6cfc6" /></g>
+<circle cx="46" cy="96" r="11" fill="#6b5e6a" />
+<circle cx="46" cy="96" r="5.720000000000001" fill="#d7b38d" />
+<circle cx="46" cy="96" r="2.035" fill="#6b5e6a" />
+<circle cx="100" cy="96" r="14" fill="#6b5e6a" />
+<circle cx="100" cy="96" r="7.28" fill="#d7b38d" />
+<circle cx="100" cy="96" r="2.59" fill="#6b5e6a" />
+</svg>

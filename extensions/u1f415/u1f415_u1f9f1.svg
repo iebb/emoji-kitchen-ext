@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dog × Brick</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="51" ry="5" fill="#c7c4ad" />
+<path d="M11 58l21-19 76-9 13 20-3 47-85 13-22-19z" fill="#ba8275" />
+<path d="M13 58l20-18 76-10 12 20-87 15z" fill="#d59b80" />
+<path d="M33 78l79-13m-77 25 80-11m-63-5v14m33-19v14m-23 4v14m30-17v11" fill="none" stroke="#dfa98a" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(55 79) rotate(-4) scale(-0.72 0.72)"><path d="M-18-34q-24-5-29 13-3 23 9 30 8 4 15-3l7-20z" fill="#efba8c" /><path d="M18-33q23-6 27 11 3 24-7 31-8 4-15-4L15-17z" fill="#efba8c" /><path d="M-29-24q6-14 27-14 27-1 33 21 6 22-5 40-9 15-28 15-18-1-28-17-9-19 1-45z" fill="#dc9d71" /><ellipse cx="15" cy="-5" rx="12" ry="15" fill="#96644d" transform="rotate(-11 15 -5)" /><ellipse cx="0" cy="14" rx="17" ry="13" fill="#eec39b" /><ellipse cx="-15" cy="-7" rx="4.3" ry="5.1" fill="#673f35" /><ellipse cx="15" cy="-6" rx="4.55" ry="5.4" fill="#673f35" /><ellipse cx="0" cy="7" rx="7.5" ry="4.5" fill="#673f35" transform="rotate(-3 0 7)" /><path d="M-11 16q5 7 11 0 6 6 12-1" fill="none" stroke="#673f35" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M108 16q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#e7c899" />
+</svg>

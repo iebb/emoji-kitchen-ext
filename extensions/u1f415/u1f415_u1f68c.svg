@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dog × Bus</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="51" ry="5" fill="#c7c4ad" />
+<rect x="8" y="43" width="112" height="55" rx="12" fill="#7c9b9d" />
+<rect x="16" y="48" width="100" height="30" rx="7" fill="#cad9c5" />
+<rect x="16" y="81" width="97" height="9" rx="4" fill="#9cb9af" />
+<path d="M42 49v27m24-27v27m24-27v27" fill="none" stroke="#7c9b9d" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(27 65) rotate(-4) scale(0.33 0.33)"><path d="M-18-34q-24-5-29 13-3 23 9 30 8 4 15-3l7-20z" fill="#a6c8d0" /><path d="M18-33q23-6 27 11 3 24-7 31-8 4-15-4L15-17z" fill="#a6c8d0" /><path d="M-29-24q6-14 27-14 27-1 33 21 6 22-5 40-9 15-28 15-18-1-28-17-9-19 1-45z" fill="#86b5c2" /><ellipse cx="15" cy="-5" rx="12" ry="15" fill="#597e98" transform="rotate(-11 15 -5)" /><ellipse cx="0" cy="14" rx="17" ry="13" fill="#bdd5d3" /><ellipse cx="-15" cy="-7" rx="4.3" ry="5.1" fill="#385260" /><ellipse cx="15" cy="-6" rx="4.55" ry="5.4" fill="#385260" /><ellipse cx="0" cy="7" rx="7.5" ry="4.5" fill="#385260" transform="rotate(-3 0 7)" /><path d="M-11 16q5 7 11 0 6 6 12-1" fill="none" stroke="#385260" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(76 65) rotate(6) scale(-0.34 0.34)"><path d="M-18-34q-24-5-29 13-3 23 9 30 8 4 15-3l7-20z" fill="#a6c8d0" /><path d="M18-33q23-6 27 11 3 24-7 31-8 4-15-4L15-17z" fill="#a6c8d0" /><path d="M-29-24q6-14 27-14 27-1 33 21 6 22-5 40-9 15-28 15-18-1-28-17-9-19 1-45z" fill="#86b5c2" /><ellipse cx="15" cy="-5" rx="12" ry="15" fill="#597e98" transform="rotate(-11 15 -5)" /><ellipse cx="0" cy="14" rx="17" ry="13" fill="#bdd5d3" /><path d="M-20-6q4-6 10-1m21 1q5-6 10 0" fill="none" stroke="#385260" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="0" cy="7" rx="7.5" ry="4.5" fill="#385260" transform="rotate(-3 0 7)" /><path d="M-11 16q5 7 11 0 6 6 12-1" fill="none" stroke="#385260" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="28" y="37" width="30" height="8" rx="4" fill="#9cb9af" />
+<circle cx="31" cy="98" r="13" fill="#586b75" />
+<circle cx="31" cy="98" r="6.76" fill="#cfbd99" />
+<circle cx="31" cy="98" r="2.405" fill="#586b75" />
+<circle cx="100" cy="98" r="13" fill="#586b75" />
+<circle cx="100" cy="98" r="6.76" fill="#cfbd99" />
+<circle cx="100" cy="98" r="2.405" fill="#586b75" />
+<rect x="13" y="83" width="9" height="6" rx="3" fill="#eedab0" />
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dog × Jellyfish</title>
+<desc>A violet jellyfish-dog drifts beneath a rounded bell. Its pale muzzle and floppy ear tips follow the curved tentacles downward. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<circle cx="20" cy="29" r="3.4" fill="#afd0d4" />
+<circle cx="30" cy="18" r="3.7" fill="#afd0d4" />
+<circle cx="110" cy="15" r="2.65" fill="#afd0d4" />
+<path fill="none" stroke="#b48cb7" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" d="M42 75q-17 13-11 23 11 12 4 19m19-38q-10 17-4 27 4 7-3 13m20-38q-2 16 4 22 6 8 3 16m11-41q9 16 16 22 9 9 2 16m-3-38q17 8 18 22" />
+<path fill="#c7a8c8" d="M19 66q3-23 24-39 22-15 48-6 20 8 27 26 8 16-4 28-11 9-29 5-11 6-26 1-11 4-24-3-14 0-16-12z" />
+<path fill="#ddc0d2" d="M26 55q11-26 44-29 21 0 36 18-9-3-14-3-28-4-66 14z" />
+<g transform="translate(66 58) rotate(0) scale(0.65 0.65) translate(-57 -64)"><path fill="#ab8bb2" d="M34 37q-15-12-28-5-9 7-4 26 6 21 16 24 11 3 17-13l6-21zm58-3q18-12 34-3 7 8 2 25-4 15-13 22-10 6-16-6-8-11-8-38z" /><path fill="#d1b7cc" d="M20 55q3-19 20-25 25-9 48 0 16 5 19 19 7 21-4 40-10 18-36 22-28 0-41-15-13-17-6-41z" /><path fill="#b893b6" d="M85 33q19 4 22 22 6 23-8 39-9 10-27 14 11-8 15-14 12-17-2-61z" /><path fill="#edd9e1" d="M32 87q8-13 19-10 7 2 13 6 9-10 19-6 16 6 13 19-9 14-28 14-26-1-36-23z" /><ellipse cx="85" cy="65" rx="14" ry="17" fill="#bd99bd" /><ellipse cx="45" cy="66" rx="4.85" ry="6.05" fill="#282422" /><ellipse cx="83" cy="65" rx="5.05" ry="6.55" fill="#282422" /><path fill="#282422" d="M52 83q11-7 23 0 0 7-11 10-11-2-12-10z" /><path fill="none" stroke="#382a25" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" d="M42 93q9 8 17 5 5-1 5-5 2 8 9 5 6-2 11-8" /></g>
+</svg>
