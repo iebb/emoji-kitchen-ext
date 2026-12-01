@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Taxi × Hippopotamus</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="49" ry="7" fill="#d9c7a3" />
+<path d="M12 93c0-9 11-18 24-21 13-16 27-22 44-22 15 0 24 8 34 20 8 9 8 20 4 29l-12 6H28z" fill="#e0ae59" />
+<path d="M43 71c9-12 24-15 43-14l12 14z" fill="#a1c7c6" />
+<rect x="61" y="43" width="22" height="8" rx="3" fill="#f1c36d" />
+<g transform="translate(73 68) rotate(-11) scale(0.40800000000000003 0.40800000000000003)"><ellipse cx="-12" cy="-25" rx="7.9" ry="9.5" fill="#ad8569" transform="rotate(-20 -12 -25)" /><ellipse cx="16" cy="-28" rx="8.5" ry="9.8" fill="#d7b68d" transform="rotate(20 16 -28)" /><ellipse cx="16" cy="-29" rx="4.6" ry="5.1" fill="#ad8569" transform="rotate(21 16 -29)" /><path d="M-31 8c-1-15 7-31 18-36 12-6 30-3 40 6 12 10 15 26 8 37-6 12-18 17-34 17-15 0-31-10-32-24z" fill="#d7b68d" /><path d="M24-24c10 6 16 13 18 24-1 13-13 27-27 30-8 1-8-6-5-9 11-9 18-20 17-30-1-6-1-12-3-15z" fill="#ad8569" /><ellipse cx="-20" cy="-7" rx="3.1" ry="3.7" fill="#594339" transform="rotate(-10 -20 -7)" /><ellipse cx="4" cy="-6" rx="4.3" ry="4.8" fill="#594339" /><ellipse cx="13" cy="12" rx="6" ry="3.8" fill="#e2bd95" transform="rotate(-22 13 12)" /><path d="M-46 14c2-12 12-16 24-14 10-1 22 2 29 12 6 10 0 20-12 24-13 4-32 0-39-9-3-4-4-10-2-15z" fill="#bc9673" /><path d="M-44 27q14 12 39 5c7-2 10-7 12-13 2 13-10 20-23 20-12 0-22-3-28-12z" fill="#ad8569" /><ellipse cx="-35" cy="14" rx="3.1" ry="4.2" fill="#594339" transform="rotate(-22 -35 14)" /><ellipse cx="-18" cy="17" rx="3.3" ry="4.1" fill="#594339" transform="rotate(27 -18 17)" /></g>
+<path d="M49 87h7v4h-7zm7-4h8v4h-8zm8 4h7v4h-7zm7-4h7v4h-7zm7 4h7v4h-7z" fill="#907752" />
+<circle cx="33" cy="101" r="10" fill="#454a52" />
+<circle cx="33" cy="101" r="5.2" fill="#b2c3bf" />
+<circle cx="33" cy="101" r="1.85" fill="#454a52" />
+<circle cx="100" cy="102" r="11" fill="#454a52" />
+<circle cx="100" cy="102" r="5.720000000000001" fill="#b2c3bf" />
+<circle cx="100" cy="102" r="2.035" fill="#454a52" />
+</svg>

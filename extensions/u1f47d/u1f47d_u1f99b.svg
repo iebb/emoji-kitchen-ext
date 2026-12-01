@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Alien × Hippopotamus</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="112" rx="48" ry="4.5" fill="#d8ceae" />
+<g transform="translate(34 42) rotate(-12) scale(0.76 0.76) translate(0 0)"><path d="M-11 1c-5-7-3-16 2-19 7-4 15 4 16 12 2 9-3 12-8 12-5 0-8-3-10-5Z" fill="#99af66" /><path d="M-7-2c-4-7-2-12 2-12 3-1 8 4 8 9 1 6-5 8-10 3Z" fill="#719352" /></g>
+<g transform="translate(92 43) rotate(10) scale(-0.81 0.81) translate(0 0)"><path d="M-11 1c-5-7-3-16 2-19 7-4 15 4 16 12 2 9-3 12-8 12-5 0-8-3-10-5Z" fill="#99af66" /><path d="M-7-2c-4-7-2-12 2-12 3-1 8 4 8 9 1 6-5 8-10 3Z" fill="#719352" /></g>
+<path d="M28 55c-1-25 16-44 36-44 23 0 39 19 40 41 0 16-8 33-23 45-14 11-35-3-43-16-5-7-10-15-10-26Z" fill="#87a783" />
+<path d="M31 53c1-23 14-42 33-42 19 0 34 16 38 35-1 21-9 40-27 48-14 5-41-20-44-41Z" fill="#b0c993" />
+<ellipse cx="47" cy="48" rx="10.5" ry="13" fill="#446468" transform="rotate(-26 47 48)" />
+<ellipse cx="82" cy="48" rx="10" ry="12.8" fill="#446468" transform="rotate(21 82 48)" />
+<ellipse cx="44" cy="45" rx="3.2" ry="4.2" fill="#d2dba4" transform="rotate(-23 44 45)" />
+<ellipse cx="79" cy="45" rx="3.0" ry="4.1" fill="#d2dba4" transform="rotate(23 79 45)" />
+<g transform="translate(65 73) rotate(-6) scale(0.85 0.85) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)"><path d="M-33 6c0-10 13-16 30-16 18-1 32 2 36 13 7 17-9 28-31 29-21 0-37-9-35-26Z" fill="#719381" /><path d="M-31 7c2-10 12-16 28-17 17 0 32 3 35 12 3 9-4 16-15 18-6 2-16 2-27 1-14-2-23-5-21-14Z" fill="#a8c28a" /><path d="M-27 4c3-9 15-11 24-12 16 0 28 1 31 8-9 7-40 12-55 4Z" fill="#c3d498" /><ellipse cx="-14" cy="3" rx="5" ry="2.9" fill="#405e60" transform="rotate(17 -14 3)" /><ellipse cx="14" cy="3" rx="5" ry="2.9" fill="#405e60" transform="rotate(-17 14 3)" /><path d="M-11 15q10 8 22 0" fill="none" stroke="#405e60" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<path d="M24 22q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="#d5d79f" />
+<path d="M109 22q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="#d8dab1" />
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lemon × Hippopotamus</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="48" ry="4.5" fill="#e5d0a4" />
+<path d="M13 79c1-8 15-11 19-24 7-19 15-27 35-31 13-3 22 1 36 2 7 0 10 3 10 8-1 9 3 18 3 28 1 19-15 35-33 42-16 6-42-4-52-11-8-6-15-6-18-14Z" fill="#c39f4d" />
+<path d="M16 77c2-6 13-8 17-21 7-19 16-27 33-32 13-3 23 3 36 2 7-1 11 4 10 8-1 9 3 18 3 23-2 17-16 32-31 36-18 7-43 1-53-6-6-5-12-6-15-10Z" fill="#eac35e" />
+<path d="M39 63c6-10 11-16 18-18l11-4 6 4 8-2c8 5 16 9 15 19-2 11-14 20-28 22-12 3-26-8-30-21Z" fill="#efce72" />
+<g transform="translate(68 64) rotate(-13) scale(0.7 0.7) translate(0 0)"><ellipse cx="-18" cy="-11" rx="3.8" ry="5.054" fill="#664837" transform="rotate(-6 -18 -11)" /><ellipse cx="18" cy="-11" rx="3.8" ry="5.054" fill="#664837" transform="rotate(6 18 -11)" /><ellipse cx="-19.2" cy="-13" rx="1.2" ry="1.2" fill="#f6d299" /><ellipse cx="16.8" cy="-13" rx="1.2" ry="1.2" fill="#f6d299" /><g transform="translate(0 0) rotate(0) scale(0.82 0.82) translate(0 0)"><g transform="translate(0 0) rotate(-4) scale(1 1) translate(0 0)"><path d="M-33 6c0-10 13-16 30-16 18-1 32 2 36 13 7 17-9 28-31 29-21 0-37-9-35-26Z" fill="#ae7c4a" /><path d="M-31 7c2-10 12-16 28-17 17 0 32 3 35 12 3 9-4 16-15 18-6 2-16 2-27 1-14-2-23-5-21-14Z" fill="#e4a95d" /><path d="M-27 4c3-9 15-11 24-12 16 0 28 1 31 8-9 7-40 12-55 4Z" fill="#efbf76" /><ellipse cx="-14" cy="3" rx="5" ry="2.9" fill="#664837" transform="rotate(17 -14 3)" /><ellipse cx="14" cy="3" rx="5" ry="2.9" fill="#664837" transform="rotate(-17 14 3)" /><path d="M-11 15q10 8 22 0" fill="none" stroke="#664837" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+<path d="M93 29q3-9 11-11" fill="none" stroke="#9f9252" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M99 25q12-9 23-7-4 10-23 7Z" fill="#91a652" />
+</svg>

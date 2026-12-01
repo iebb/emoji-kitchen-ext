@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hippopotamus × Mouse trap</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M11 75l83-28 23 18v17l-83 32-22-18Z" fill="#a77b5c" />
+<path d="M12 75l83-31 23 18-86 32Z" fill="#dfb07a" />
+<path d="M12 77l21 18 1 19-21-18Z" fill="#b78b66" />
+<path d="M41 85l-2-31 42-17 25 25-45 20Z" fill="none" stroke="#748797" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M41 79l34-32 18 21M64 75v-9m6 7v-8m6 7v-8m6 7v-8" fill="none" stroke="#7d8b98" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M50 70l15-10 13 6v8l-24 5Z" fill="#edc96a" />
+<circle cx="66" cy="67" r="2.15" fill="#b28450" />
+<g transform="translate(84 39) rotate(-20) scale(0.57 0.57) translate(0 0)"><path d="M-17-20q-7-8-7-16 1-6 6-6 7 2 7 9l3 6Zm25-4q1-10 8-15 5-3 8 3 3 7-4 17Z" fill="#ad826f" /><path d="M12-27q3-9 8-6 3 6-3 11Z" fill="#d4a996" /><path d="M-34 0q1-15 12-24 13-10 32-6 18 5 25 22 6 20-7 33-8 8-25 6-7 7-22 6-21 0-26-11-5-9-1-17 4-5 12-9Z" fill="#ad826f" /><path d="M-40 5q9-6 24-4 10 1 16 10 5 10-2 17-6 8-19 8-13 1-22-7-6-6-3-15 1-5 6-9Z" fill="#cfa090" /><ellipse cx="-33" cy="15" rx="2.8" ry="4.4" fill="#453437" transform="rotate(-33 -33 15)" /><ellipse cx="-18" cy="16" rx="2.8" ry="4.1" fill="#453437" transform="rotate(29 -18 16)" /><ellipse cx="5" cy="-12" rx="3.8" ry="4.5" fill="#453437" transform="rotate(18 5 -12)" /><ellipse cx="-23" cy="-15" rx="2.55" ry="4" fill="#453437" transform="rotate(22 -23 -15)" /><path d="M-35 25q10 8 31 0-3 14-17 17-11-1-14-17Z" fill="#80594c" /><path d="M-32 28l5 2v6l-4-1Zm18 2 7-2-3 8-4 1Z" fill="#f4e1b6" /><path d="M18 4q2 0 4 4 1 5-4 11-4 1-3-4Z" fill="#d4a996" /></g>
+<g transform="translate(87 64) rotate(-16) scale(0.44 0.44) translate(0 0)"><path d="M-11 11q-4-4-2-11 1-8 6-11 7-5 14 0 6 5 4 18-5 8-22 4Z" fill="#ad826f" /><path d="M-8 10q1-7 5-6 4 0 5 6 2-5 6-5 5 1 4 5-7 5-20 0Z" fill="#80594c" /></g>
+</svg>
