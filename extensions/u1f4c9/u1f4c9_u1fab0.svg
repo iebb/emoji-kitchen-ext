@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Chart decreasing × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M12 17h102v87q0 10-10 10H14q-4 0-4-5V25q0-6 2-8Z" fill="#c3dde1" />
+<path d="M13 17h97v89H13Z" fill="#f1f7ec" />
+<path d="M15 32h94m-94 15h94m-94 15h94m-94 15h94m-94 15h94M29 18v89m16-89v89m16-89v89m16-89v89m16-89v89" fill="none" stroke="#b4cfd1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 23 36 53 54 38 107 106" fill="none" stroke="#188ac5" stroke-width="6.25" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M17 23 36 51 54 36 108 104" fill="none" stroke="#4bb8e6" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(4 19) scale(.82)"><path d="M54 67Q31 62 22 49 17 39 25 35 36 29 55 54Z" fill="#9fdce1" /><path d="M56 69q-6-15 2-28 6-9 13-4 11 7-3 29Z" fill="#62bac6" /><path d="M26 41q10 13 24 21m13-21q2 9-4 20" fill="none" stroke="#448b9b" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" /><path d="M44 60q22-7 44 9 14 10 11 25-6 16-23 15-20-1-39-18-12-12 7-31Z" fill="#4f5f6a" /><path d="M42 64q16-8 36 1 10 6 12 11-13 9-39 4-11-3-9-16Z" fill="#778890" /><path d="M60 89q-7 1-10 7l-6 0m27 1q-5 10 6 15l6 0m-1-14q10 6 15 3l7 2" fill="none" stroke="#79868e" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M62 72q16-9 29-1 14 8 12 22-3 12-15 17-14 6-29-7-12-10 3-31Z" fill="#59636b" /><ellipse cx="75.4" cy="84" rx="7.68" ry="8.75" fill="#b23927" transform="rotate(-30 75.4 84)" /><ellipse cx="74" cy="83" rx="7.1" ry="8.4" fill="#15181b" transform="rotate(-30 74 83)" /><ellipse cx="91.4" cy="88" rx="7.98" ry="9.35" fill="#b23927" transform="rotate(-25 91.4 88)" /><ellipse cx="90" cy="87" rx="7.4" ry="9" fill="#15181b" transform="rotate(-25 90 87)" /><path d="M77 97q4 3 8 1" fill="none" stroke="#15181b" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M76 99q8 2 16-3l4-2" fill="none" stroke="#79868e" stroke-width="3.35" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

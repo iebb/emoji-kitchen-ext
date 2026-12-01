@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Bar chart × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M10 28h103v83H10Z" fill="#e9f4eb" />
+<path d="M15 43h95m-95 15h95m-95 15h95m-95 15h95" fill="none" stroke="#bdd8d7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M10 29h4v75h99v7H10Z" fill="#93b9c6" />
+<path d="M14 104h99" fill="none" stroke="#b5d2d6" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25 61h16v43H25Z" fill="#76ba4d" />
+<path d="M47 74h16v30H47Z" fill="#ec6851" />
+<path d="M72 44h23v60H72Z" fill="#268ecb" />
+<path d="M25 61h5v43h-5Z" fill="#a1d362" />
+<path d="M47 74h5v30h-5Z" fill="#ff9873" />
+<path d="M25 61h16v5H25Z" fill="#a3d75d" />
+<path d="M47 74h16v5H47Z" fill="#ff9b6b" />
+<path d="M72 44h23v6H72Z" fill="#64cbea" />
+<path d="M72 50h5v54h-5Z" fill="#4aafd9" />
+<path d="M77 34Q62 23 66 13 72 6 81 12 91 18 86 33Z" fill="#9fdce1" />
+<path d="M83 34q9-18 21-17 8 0 8 6-1 11-18 15Z" fill="#62bac6" />
+<path d="M73 14q4 11 9 16m11 4q10-5 14-11" fill="none" stroke="#448b9b" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M77 28q11-10 23-7 14 3 17 17 3 12-8 18-12 6-26-1-14-7-6-27Z" fill="#56656b" />
+<path d="M83 40q-10-1-12 8l3 3m25-3q7 7 2 14l-6 0m-7-12q-6 6-3 13" fill="none" stroke="#79868e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="86.4" cy="35" rx="6.78" ry="8.5" fill="#b23927" transform="rotate(19 86.4 35)" />
+<ellipse cx="85" cy="34" rx="6.2" ry="8.15" fill="#15181b" transform="rotate(19 85 34)" />
+<ellipse cx="100.4" cy="36" rx="7.73" ry="9.549999999999999" fill="#b23927" transform="rotate(26 100.4 36)" />
+<ellipse cx="99" cy="35" rx="7.15" ry="9.2" fill="#15181b" transform="rotate(26 99 35)" />
+<path d="M90 46q4 2 7-1" fill="none" stroke="#15181b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

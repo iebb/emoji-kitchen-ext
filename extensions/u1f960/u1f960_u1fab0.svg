@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Fortune Cookie × Fly</title>
+<desc>The folded cookie becomes a fly that pulls its fortune from between the two toasted folds. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M53 59Q37 50 31 35Q26 22 33 16Q39 10 48 17Q63 29 63 49Z" fill="#a2c8c7" />
+<path d="M66 59Q74 36 94 29Q109 24 115 32Q122 43 108 54Q96 65 70 66Z" fill="#80b9c0" />
+<path d="M54 53Q41 36 36 23m11 15 4-8m21 31q17-16 34-24m-18 13 9 1" fill="none" stroke="#5298a0" stroke-width="2.8" stroke-linecap="round" />
+<path d="M36 75L23 79L16 74M60 88L73 104L66 116M92 79L106 82L117 75" fill="none" stroke="#a97440" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M13 75Q16 62 28 55Q50 43 58 23Q62 12 72 16Q82 20 86 33Q90 48 107 58Q118 67 115 86Q112 102 98 108Q84 115 70 108Q65 105 66 98Q55 108 39 108Q23 112 16 98Q11 88 13 75Z" fill="#b16b31" />
+<path d="M17 75Q21 63 31 59Q53 48 62 25Q66 16 72 20Q80 24 82 34Q87 50 103 61Q115 69 111 85Q107 100 96 104Q82 111 73 105Q67 102 70 92Q55 104 39 104Q25 108 20 97Q16 87 17 75Z" fill="#efab47" />
+<path d="M22 72Q25 65 34 62Q58 49 67 28Q72 19 76 28Q80 37 77 45Q74 60 68 71Q62 85 53 94Q43 103 33 98Q22 95 21 86Z" fill="#ffd16f" />
+<path d="M73 89Q82 72 81 54Q99 60 106 73Q112 84 102 96Q94 105 83 103Q73 103 73 89Z" fill="#f7bd5e" />
+<path d="M72 89Q79 75 81 55Q84 60 84 67Q83 88 75 99" fill="none" stroke="#a66837" stroke-width="3.8" stroke-linecap="round" />
+<path d="M70 88Q58 85 49 90Q40 97 26 95L16 91Q10 90 10 96L9 104Q9 110 15 111L26 114Q36 117 46 110Q58 101 72 106Z" fill="#aa895e" />
+<path d="M70 91Q58 88 50 94Q41 100 25 98L15 95Q12 94 12 97L12 104Q13 107 17 108L27 110Q37 113 45 107Q58 98 71 102Z" fill="#fff0ca" />
+<path d="M20 103q7 3 14 2m5-3 10-5" fill="none" stroke="#c69f71" stroke-width="2.3" stroke-linecap="round" />
+<path d="M32 99L25 109L17 109M55 99L51 112L61 120M91 106L102 112L114 107" fill="none" stroke="#bc8445" stroke-width="6.9" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="34.5" cy="72.3" rx="6.4" ry="8.2" transform="rotate(22 34.5 72.3)" fill="#b3542d" />
+<ellipse cx="53.2" cy="72.6" rx="7.6" ry="9.2" transform="rotate(22 53.2 72.6)" fill="#b3542d" />
+<ellipse cx="33.1" cy="71.6" rx="6" ry="7.8" transform="rotate(22 33.1 71.6)" fill="#35251c" />
+<ellipse cx="51.6" cy="71.9" rx="7.1" ry="8.8" transform="rotate(22 51.6 71.9)" fill="#35251c" />
+<path d="M35 84Q41 90 46 84" fill="none" stroke="#422e20" stroke-width="3.8" stroke-linecap="round" />
+</svg>

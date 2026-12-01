@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Accordion × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M58 57Q44 43 50 30 55 23 62 26 71 31 71 48Z" fill="#a0dce0" />
+<path d="M73 53q10-23 24-24 10 0 10 7-1 11-24 21Z" fill="#64b9c6" />
+<path d="M55 31q5 14 12 20m13 1q15-8 21-16" fill="none" stroke="#438b9b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M28 69 85 44l27 27-67 37Z" fill="#ba7741" />
+<path d="M33 69 86 44l24 25-67 37Z" fill="#ffd07a" />
+<path d="M35 68l9-5 16 33-9 6Zm17-8 8-4 15 31-8 5Zm16-7 7-4 16 30-8 5Zm14-7 6-4 18 29-7 4Z" fill="#784d39" />
+<path d="M45 63l8-4 15 31-8 6Zm16-7 8-4 15 31-8 5Zm16-7 7-4 17 29-9 5Z" fill="#f1aa5c" />
+<path d="M11 70l19-10 25 41-21 14Z" fill="#dc4e39" />
+<path d="M13 70l16-8 22 36-18 14Z" fill="#f85e46" />
+<path d="M16 72l12-7 17 28-14 9Z" fill="#fff1d5" />
+<path d="M19 76l13-7m-9 12 13-8m-10 12 12-7m-9 12 12-7m-8 12 11-7" fill="none" stroke="#a7b3ae" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20 76l6-3m-1 11 6-3m0 9 5-3" fill="none" stroke="#354851" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M80 36l20-15 22 13-2 34-17 20-20-15Z" fill="#dc4e39" />
+<path d="M82 37l18-13 19 13-1 29-14 16-18-12Z" fill="#f77551" />
+<path d="M92 39l9-9 14 9-1 24-9 13-12-9Z" fill="#e4593d" />
+<ellipse cx="103" cy="41" rx="2.05" ry="2.1" fill="#ffd493" transform="rotate(0 103 41)" />
+<ellipse cx="110" cy="46" rx="2.05" ry="2.1" fill="#ffd493" transform="rotate(0 110 46)" />
+<ellipse cx="103" cy="50" rx="2.05" ry="2.1" fill="#ffd493" transform="rotate(0 103 50)" />
+<ellipse cx="111" cy="55" rx="2.05" ry="2.1" fill="#ffd493" transform="rotate(0 111 55)" />
+<ellipse cx="104" cy="60" rx="2.05" ry="2.1" fill="#ffd493" transform="rotate(0 104 60)" />
+<ellipse cx="108" cy="66" rx="2.05" ry="2.1" fill="#ffd493" transform="rotate(0 108 66)" />
+<path d="M43 46q10-10 25-8 16 3 22 15 6 13-5 23-13 12-30 6-14-4-17-17-2-9 5-19Z" fill="#5a646b" />
+<path d="M51 66q-12 1-15 11l-5 2m48-15q12 0 14-9l4-3m-27 28q-1 10-10 12l-3-2" fill="none" stroke="#77848a" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="52.35" cy="56" rx="6.95" ry="8.85" fill="#b63a26" transform="rotate(12 52.35 56)" />
+<ellipse cx="51" cy="55" rx="6.45" ry="8.5" fill="#15171a" transform="rotate(12 51 55)" />
+<ellipse cx="70.35" cy="55" rx="8.1" ry="9.95" fill="#b63a26" transform="rotate(17 70.35 55)" />
+<ellipse cx="69" cy="54" rx="7.6" ry="9.6" fill="#15171a" transform="rotate(17 69 54)" />
+<path d="M58 69q5 2 8-2" fill="none" stroke="#15171a" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

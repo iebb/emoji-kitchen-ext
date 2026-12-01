@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pretzel × Fly</title>
+<desc>A twist of pretzel dough loops into a banked fly. The raised wings and dark baked knot leave three openings in the bread. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M44 51Q24 47 18 30Q14 19 21 13Q27 8 39 15Q56 22 61 42Z" fill="#9fc8c9" />
+<path d="M69 48Q78 27 96 20Q111 13 118 22Q124 33 111 44Q94 56 74 54Z" fill="#7fb7c0" />
+<path d="M47 45Q35 30 26 18m48 32q18-18 35-25m-15 10 8 1" fill="none" stroke="#52939d" stroke-width="2.8" stroke-linecap="round" />
+<path d="M39 84L22 85L13 78M63 90L74 106L67 117M94 78L109 83L118 76" fill="none" stroke="#a66a31" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M102 99C116 90 121 67 111 49C102 31 84 29 74 43C63 58 73 76 91 91M29 99C11 92 9 71 19 54C27 40 45 40 58 52C68 64 62 79 48 94M31 99C48 112 77 114 103 98" fill="none" stroke="#a35728" stroke-width="15.5" stroke-linecap="round" />
+<path d="M101 97C115 87 118 67 109 50C101 35 85 33 76 45C66 59 76 75 91 89M30 96C15 89 13 71 22 55C30 43 45 43 56 54C66 64 59 78 47 92M33 97C49 109 77 110 102 96" fill="none" stroke="#de8936" stroke-width="10.2" stroke-linecap="round" />
+<path d="M37 100Q48 84 66 78Q80 73 88 57" fill="none" stroke="#9f5429" stroke-width="15.2" stroke-linecap="round" />
+<path d="M42 98Q53 85 68 81Q83 74 90 60" fill="none" stroke="#e59a46" stroke-width="10.5" stroke-linecap="round" />
+<path d="M89 103Q75 94 66 78Q58 65 48 62" fill="none" stroke="#ad602d" stroke-width="15.6" stroke-linecap="round" />
+<path d="M86 101Q73 93 64 78Q57 68 49 65" fill="none" stroke="#f1ab54" stroke-width="10.9" stroke-linecap="round" />
+<path d="M35 104L28 114L17 114M56 109L54 119L65 122M90 107L103 112L114 105" fill="none" stroke="#b97b3f" stroke-width="6.7" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="57.2" cy="88.3" rx="5.1" ry="6.9" transform="rotate(21 57.2 88.3)" fill="#ad4929" />
+<ellipse cx="71.1" cy="86.6" rx="6.7" ry="8.3" transform="rotate(22 71.1 86.6)" fill="#ad4929" />
+<ellipse cx="56" cy="87.7" rx="4.8" ry="6.5" transform="rotate(21 56 87.7)" fill="#331f19" />
+<ellipse cx="69.6" cy="86" rx="6.2" ry="7.9" transform="rotate(22 69.6 86)" fill="#331f19" />
+<path d="M58 98Q63 103 68 97" fill="none" stroke="#423021" stroke-width="3.6" stroke-linecap="round" />
+<path d="M24 63l3-2m14-12 4 .5m6 13 4 1m25-20 3-3m15 0 4 3m10 14 1 4m-4 15-1 5M32 88l3 2m52 6 3 2" fill="none" stroke="#ffe0a3" stroke-width="3.25" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Megaphone × Fly</title>
+<desc>A scarlet megaphone opens into the fly’s shout, with its legs braced beneath the handle and two wings caught by the blast. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M52 58Q48 39 55 25Q61 11 70 13Q81 15 83 27Q85 47 69 59Z" fill="#a7cfd2" />
+<path d="M65 59Q83 35 101 36Q117 34 122 43Q127 54 112 66Q97 76 71 69Z" fill="#7ab7c3" />
+<path d="M59 52Q62 29 69 21m-7 17 9-5m5 34q19-13 39-21m-18 11 7 2" fill="none" stroke="#5898a3" stroke-width="3.0" stroke-linecap="round" />
+<path d="M78 87Q80 81 87 81L96 82Q101 85 98 91L91 107Q89 112 83 110L78 108Q73 106 75 100Z" fill="#45798b" />
+<path d="M80 92L86 86L94 87L88 105L82 103Z" fill="#77abba" />
+<path d="M34 78L22 84L13 81M59 92L68 108L61 119M100 79L114 87L122 82" fill="none" stroke="#ab453a" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M32 37Q45 30 54 42Q73 60 107 62Q115 62 118 69L118 82Q116 90 106 91Q74 91 47 102Q35 111 25 105Q13 98 13 74Q12 51 32 37Z" fill="#af352f" />
+<path d="M39 42Q46 37 52 45Q72 63 107 65Q114 65 115 71L114 81Q113 87 105 88Q75 88 49 98Q38 107 31 101Q18 94 18 74Q17 52 39 42Z" fill="#ed4e37" />
+<path d="M66 63Q82 70 107 69Q111 69 111 73Q111 76 107 76Q83 76 65 69Z" fill="#ff974b" />
+<path d="M36 38Q49 39 59 56Q67 70 61 86Q55 102 41 106Q24 110 15 95Q8 84 10 68Q12 48 24 42Q30 39 36 38Z" fill="#83bdc0" />
+<path d="M36 43Q48 43 56 57Q63 69 58 84Q52 98 41 101Q25 105 18 92Q12 82 14 68Q17 52 28 47Q32 44 36 43Z" fill="#3b6c76" />
+<path d="M21 73Q23 60 33 58Q45 56 53 66Q59 75 54 87Q48 97 37 98Q25 98 20 87Q18 81 21 73Z" fill="#72a9a6" />
+<ellipse cx="29.6" cy="72.6" rx="5.8" ry="7" transform="rotate(19 29.6 72.6)" fill="#b95e4b" />
+<ellipse cx="44.1" cy="72.2" rx="6.8" ry="8.1" transform="rotate(17 44.1 72.2)" fill="#b95e4b" />
+<ellipse cx="28.3" cy="72" rx="5.4" ry="6.7" transform="rotate(19 28.3 72)" fill="#1a2b2c" />
+<ellipse cx="42.8" cy="71.5" rx="6.4" ry="7.8" transform="rotate(17 42.8 71.5)" fill="#1a2b2c" />
+<path d="M30 84Q33 80 38 82Q45 83 43 89Q41 95 36 95Q29 94 30 84Z" fill="#28302c" />
+<path d="M30 105L26 116L17 116M57 98L57 113L66 119M91 88L102 103L113 101" fill="none" stroke="#bd5340" stroke-width="6.45" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20 37L13 28M12 49L5 46M24 28L21 17" fill="none" stroke="#e88447" stroke-width="3.5" stroke-linecap="round" />
+</svg>
