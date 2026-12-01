@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Gem stone × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M39 57 11 44 7 24l19-11 24 23 5 14Z" fill="#75d8ea" />
+<path d="M72 57l15-25 26-12 11 14-15 23-23 8Z" fill="#43b6dc" />
+<path d="M7 24l19-11 14 13-19 7Z" fill="#c4f3f2" />
+<path d="M87 32l26-12 11 14-23 8Z" fill="#97e8ef" />
+<path d="M22 28l25 21m48 4 20-20" fill="none" stroke="#579fc8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M35 75q-11-1-13 8l-5 2m70-11q10 0 12 6l-5 5m-49 14q-7 4-7 10l-6 0m46-9q4 8 11 7" fill="none" stroke="#5288a4" stroke-width="3.95" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M28 40 47 26h29l22 12 15 24-50 59L12 63Z" fill="#399bd4" />
+<path d="M28 40 47 26h29l22 12-18 23-34 2Z" fill="#a0e5ef" />
+<path d="M28 40l18 23-34 0ZM98 38l15 24-33-1Z" fill="#6ac8e7" />
+<path d="M46 63l17 58-51-58Zm34-2-17 60 50-59Z" fill="#307fbe" />
+<path d="M46 63l34-2-17 60Z" fill="#8edced" />
+<path d="M21 62l22-3 11 31Zm72-2 16 3-21 24Z" fill="#5db8e0" />
+<path d="M32 40 49 29h21l-9 10Z" fill="#e0faf5" />
+<path d="M42 47q12-10 30-9 15 2 20 13 3 11-8 19-14 10-30 4-16-4-17-15 0-6 5-12Z" fill="#3d83aa" />
+<path d="M43 49q14-10 30-9 10 2 15 8-12 7-23 6-14 1-22-5Z" fill="#65afd0" />
+<ellipse cx="52.35" cy="55.95" rx="8.25" ry="9.780000000000001" fill="#a66753" transform="rotate(-16 52.35 55.95)" />
+<ellipse cx="51" cy="55" rx="7.7" ry="9.4" fill="#14171a" transform="rotate(-16 51 55)" />
+<ellipse cx="73.35" cy="54.95" rx="9.25" ry="10.48" fill="#ae654a" transform="rotate(-12 73.35 54.95)" />
+<ellipse cx="72" cy="54" rx="8.7" ry="10.1" fill="#14171a" transform="rotate(-12 72 54)" />
+<path d="M58 69q5 2 10-2" fill="none" stroke="#235376" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

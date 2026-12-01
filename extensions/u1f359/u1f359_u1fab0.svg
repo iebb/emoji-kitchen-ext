@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Rice Ball × Fly</title>
+<desc>Onigiri tilts into flight; the two pieces of nori unfurl as wings while the remaining band folds around the rice. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M49 65Q31 57 23 45L13 25Q11 16 16 13Q21 10 30 15L54 33Q64 43 62 56Z" fill="#445950" />
+<path d="M48 59Q33 51 26 40L18 20Q19 16 24 19L51 36Q58 45 57 53Z" fill="#638072" />
+<path d="M69 64Q75 46 91 36L112 26Q119 23 123 27Q127 34 121 43Q109 64 79 70Z" fill="#3d5149" />
+<path d="M73 62Q83 46 95 40L116 31Q121 28 120 34Q111 59 80 65Z" fill="#5b7061" />
+<path d="M32 37q11 7 20 19m27 8q24-14 35-27m-17 13 10 1" fill="none" stroke="#8ba298" stroke-width="2.7" stroke-linecap="round" />
+<path d="M37 78L23 80L11 76M63 88L76 102L71 116M92 78L107 85L119 78" fill="none" stroke="#85998c" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M13 83Q23 61 38 47L48 37Q62 23 75 32Q89 41 99 55Q113 71 115 85Q116 103 97 111Q80 119 62 112Q40 117 23 109Q7 101 13 83Z" fill="#b9bfb0" />
+<path d="M17 82Q27 62 42 49L51 39Q62 27 73 35Q89 45 97 58Q109 72 111 85Q111 101 96 108Q80 116 62 108Q39 113 24 106Q12 98 17 82Z" fill="#fbf6dd" />
+<path d="M22 83Q30 67 41 56Q43 53 47 55Q49 58 45 64Q35 73 31 83Q28 90 22 87Z" fill="#fffbe8" />
+<path d="M50 91L85 82Q93 79 97 86L103 105Q93 112 81 114Q73 114 62 110L53 113Z" fill="#3c4d43" />
+<path d="M54 94L86 85Q91 83 93 88L98 106Q90 111 80 111Q73 111 62 108L57 110Z" fill="#566d59" />
+<path d="M59 96l3 3m9-7 4 2m9-3 5 3M77 105l11-4" fill="none" stroke="#758972" stroke-width="2.7" stroke-linecap="round" />
+<path d="M34 109L29 117L18 117M48 112L47 120L55 122M88 114L101 117L113 110" fill="none" stroke="#82937f" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="34.2" cy="77.8" rx="6.4" ry="8.4" transform="rotate(20 34.2 77.8)" fill="#ad5942" />
+<ellipse cx="51.8" cy="77.2" rx="7.9" ry="9.6" transform="rotate(22 51.8 77.2)" fill="#ad5942" />
+<ellipse cx="32.8" cy="77.2" rx="6.0" ry="8.0" transform="rotate(20 32.8 77.2)" fill="#2d332b" />
+<ellipse cx="50.3" cy="76.5" rx="7.4" ry="9.1" transform="rotate(22 50.3 76.5)" fill="#2d332b" />
+<path d="M35 90Q40 96 46 90" fill="none" stroke="#333b30" stroke-width="3.8" stroke-linecap="round" />
+<path d="M56 44l3-2m7 12 5 2m7 10 4-1m-18 5 3-1M25 95l4 2" fill="none" stroke="#c6cbb7" stroke-width="3.5" stroke-linecap="round" />
+</svg>

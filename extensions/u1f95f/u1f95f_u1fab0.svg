@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dumpling × Fly</title>
+<desc>A dumpling folds its pleated upper corners into flight. The fly peeks out of the soft forward wrapper as it turns right. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M48 62Q31 54 26 42Q18 32 21 24Q23 18 29 21Q33 15 40 18Q45 20 45 27Q53 28 58 39Q62 49 54 60Z" fill="#d5a26b" />
+<path d="M47 57Q34 50 30 41Q22 32 25 25Q27 22 31 25Q34 19 40 22Q43 24 42 30Q51 33 54 41Q58 50 51 55Z" fill="#f6d49c" />
+<path d="M66 64Q72 41 87 31Q91 28 97 32Q103 27 107 32Q114 33 111 42Q116 48 109 54Q98 68 72 72Z" fill="#c9935f" />
+<path d="M71 63Q79 45 90 35Q93 33 98 37Q105 31 108 35Q111 39 107 44Q112 49 106 52Q95 65 73 68Z" fill="#f4cb8d" />
+<path d="M47 53Q37 41 29 29m7-4q3 5 3 10m34 30q16-16 29-23m-11 4 3-9" fill="none" stroke="#d4a56f" stroke-width="3.2" stroke-linecap="round" />
+<path d="M39 81L21 80L12 86M66 88L76 101L70 115M94 77L107 82L117 77" fill="none" stroke="#bb905e" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M15 80Q18 68 30 64Q28 52 39 46Q47 44 51 47Q55 32 67 36Q74 37 77 43Q86 35 93 40Q102 44 100 52Q112 54 115 64Q120 80 110 94Q99 112 76 112Q56 118 38 111Q16 105 15 80Z" fill="#c2915e" />
+<path d="M19 80Q21 69 34 67Q32 55 42 50Q49 48 53 52Q58 38 67 40Q74 42 77 47Q86 39 91 44Q99 48 96 56Q110 57 112 66Q117 80 107 92Q96 110 75 108Q57 114 39 107Q20 103 19 80Z" fill="#f1cf98" />
+<path d="M24 80Q30 69 43 66Q59 63 68 55Q76 49 89 54Q101 58 106 68Q112 81 102 91Q92 102 75 105Q57 110 40 104Q23 100 24 80Z" fill="#ffe6b8" />
+<path d="M32 64Q40 57 46 60Q49 62 47 65m5-12q5-7 10-6 6 2 5 7m10-6q6-5 11-3 5 2 3 6M46 105Q58 112 74 106" fill="none" stroke="#d4a66d" stroke-width="3.4" stroke-linecap="round" />
+<path d="M34 105L26 114L17 114M57 111L54 119L64 122M91 106L103 109L113 103" fill="none" stroke="#c29766" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="76.9" cy="78.8" rx="7.3" ry="9.0" transform="rotate(-22 76.9 78.8)" fill="#b35d42" />
+<ellipse cx="96.1" cy="81.1" rx="6.3" ry="8.0" transform="rotate(-22 96.1 81.1)" fill="#b35d42" />
+<ellipse cx="75.4" cy="78" rx="6.8" ry="8.6" transform="rotate(-22 75.4 78)" fill="#352922" />
+<ellipse cx="94.6" cy="80.4" rx="5.9" ry="7.7" transform="rotate(-22 94.6 80.4)" fill="#352922" />
+<path d="M80 92Q85 97 90 92" fill="none" stroke="#3e3025" stroke-width="4.0" stroke-linecap="round" />
+</svg>

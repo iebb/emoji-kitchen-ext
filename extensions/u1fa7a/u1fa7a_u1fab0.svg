@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Stethoscope × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M31 23Q18 24 21 34l7 14 17 17m23-48q15 1 16 12l-2 17-18 19" fill="none" stroke="#a3b8bc" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M31 23Q22 23 23 32l8 15m38-30q12 1 12 12l-2 15" fill="none" stroke="#d3e2df" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M31 23l9-2m28-4h-9" fill="none" stroke="#52646d" stroke-width="6.65" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M29 48q9 17 17 19 11 2 18-2 12-6 17-20M54 68q-1 10 1 19 2 26 24 29 27 2 31-21l-2-15" fill="none" stroke="#27a6cc" stroke-width="7.65" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M30 48q9 14 16 16 10 2 18-2 12-6 16-16M57 74q-2 15 5 28 6 12 21 11 24-1 25-19" fill="none" stroke="#65d3e4" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="109" cy="77" rx="12.4" ry="13.0" fill="#6798a6" transform="rotate(0 109 77)" />
+<ellipse cx="109" cy="76" rx="8.4" ry="9.15" fill="#c3d7d6" transform="rotate(0 109 76)" />
+<ellipse cx="107" cy="73" rx="5" ry="4.9" fill="#e5efdf" transform="rotate(0 107 73)" />
+<path d="M37 62Q19 53 13 41 7 30 15 27 27 22 43 52Z" fill="#9edce0" />
+<path d="M46 58q4-19 16-25 10-4 14 3 4 12-17 24Z" fill="#69c0cb" />
+<path d="M18 32q7 14 19 22m16 1q10-8 17-16" fill="none" stroke="#438d9d" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M29 59q15-13 31-9 14 4 18 17 3 11-8 21-14 11-33 6-17-5-17-18 1-9 9-17Z" fill="#58636b" />
+<path d="M45 64q-9-8-7-13l-3-3m27 29q14 6 23 2l13 2 2-3m-43 10q4 12 1 15l-4 0m-14-11q-5 9-15 8" fill="none" stroke="#78868a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="34.35" cy="67.95" rx="7.6499999999999995" ry="9.780000000000001" fill="#b33b28" transform="rotate(-16 34.35 67.95)" />
+<ellipse cx="33" cy="67" rx="7.1" ry="9.4" fill="#14171a" transform="rotate(-16 33 67)" />
+<ellipse cx="50.35" cy="67.95" rx="8.600000000000001" ry="10.58" fill="#b33b28" transform="rotate(-10 50.35 67.95)" />
+<ellipse cx="49" cy="67" rx="8.05" ry="10.2" fill="#14171a" transform="rotate(-10 49 67)" />
+<path d="M41 82q5 3 9-1" fill="none" stroke="#14171a" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

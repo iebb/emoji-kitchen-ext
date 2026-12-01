@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Fly × Pea Pod</title>
+<desc>An open pea pod becomes a banked fly. The foremost pea winks while the trailing peas follow its curved green shell. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M52 60Q35 56 22 41Q13 29 18 20Q24 13 33 20Q48 31 58 50Z" fill="#83ad4c" />
+<path d="M49 55Q34 50 24 36Q18 26 22 21Q28 19 36 28Q48 40 52 53Z" fill="#a5c661" />
+<path d="M63 57Q70 37 89 27Q102 17 112 24Q119 31 109 43Q95 57 68 63Z" fill="#6fa149" />
+<path d="M68 55Q79 39 93 31Q104 25 109 28Q113 33 104 41Q90 54 70 58Z" fill="#94bd57" />
+<path d="M50 53Q36 39 25 25m12 14 3-8m29 25q14-15 33-26m-17 12 8 0" fill="none" stroke="#c4d77b" stroke-width="2.8" stroke-linecap="round" />
+<path d="M36 83L23 87L12 81M58 92L69 106L65 117M91 80L108 86L120 80" fill="none" stroke="#527b3d" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M13 82Q24 54 50 48Q68 43 84 47Q98 38 112 42Q122 44 125 49Q117 54 111 62Q104 80 89 90Q71 105 46 109Q24 111 11 91Z" fill="#427738" />
+<path d="M17 83Q29 57 51 51Q68 47 85 50Q100 41 112 45L120 49Q113 55 108 62Q101 79 86 88Q69 103 46 105Q26 107 15 91Z" fill="#7eaf44" />
+<path d="M20 86Q33 64 51 58Q67 54 83 56Q92 52 106 49Q101 61 94 70Q87 82 73 91Q50 106 30 100Q19 96 20 86Z" fill="#4e913d" />
+<path d="M24 89Q32 77 46 70Q52 67 63 68Q53 74 47 85Q40 95 31 96Q25 96 24 89Z" fill="#6aa744" />
+<ellipse cx="41" cy="87" rx="11" ry="10" transform="rotate(-13 41 87)" fill="#a4c75a" />
+<ellipse cx="58.4" cy="79.1" rx="10.7" ry="10.25" transform="rotate(-10 58.4 79.1)" fill="#b8cf66" />
+<ellipse cx="79.5" cy="67.8" rx="16.3" ry="16.9" transform="rotate(-18 79.5 67.8)" fill="#b6d166" />
+<path d="M37 83q4-3 7-1m11-8q3-4 7-2m11-16q7-4 11 .5" fill="none" stroke="#dce693" stroke-width="3.2" stroke-linecap="round" />
+<path d="M16 92Q34 106 62 96Q89 86 107 62Q102 80 87 91Q69 106 47 108Q28 112 16 100Z" fill="#9cc555" />
+<path d="M35 104L28 115L16 113M59 103L61 116L73 120M85 94L98 101L112 97" fill="none" stroke="#6b944b" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M69 68q6-6 11-1" fill="none" stroke="#ac7948" stroke-width="5.7" stroke-linecap="round" />
+<path d="M68 67q6-6 11-1" fill="none" stroke="#334124" stroke-width="3.2" stroke-linecap="round" />
+<ellipse cx="86.3" cy="64.4" rx="4.25" ry="5.5" transform="rotate(-18 86.3 64.4)" fill="#b07c48" />
+<ellipse cx="85.3" cy="63.9" rx="3.9" ry="5.15" transform="rotate(-18 85.3 63.9)" fill="#344023" />
+<path d="M75 74Q79 79 84 73" fill="none" stroke="#3c4828" stroke-width="3.2" stroke-linecap="round" />
+</svg>

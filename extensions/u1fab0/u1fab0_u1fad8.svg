@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Fly × Beans</title>
+<desc>Three roasted kidney beans tuck together into one springing fly, with visible grooves and a red-brown bean-skin sheen. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M51 63Q34 58 29 42Q22 31 28 23Q34 15 43 21Q57 29 63 54Z" fill="#94c4c4" />
+<path d="M65 60Q68 37 87 26Q103 18 110 26Q119 37 105 49Q88 62 69 66Z" fill="#80b8bf" />
+<path d="M54 58Q42 41 35 26m9 14 3-7m25 26q14-18 29-27m-18 13 2-8m0 7 11 1" fill="none" stroke="#5a959d" stroke-width="2.9" stroke-linecap="round" />
+<path d="M33 80L22 82L12 75M62 92L78 100L75 111M88 80L104 89L116 84" fill="none" stroke="#8f3c31" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(-2.5 7)"><path d="M74 69Q64 56 74 46Q86 37 100 44Q114 49 116 62Q120 74 106 79Q98 83 95 74Q91 66 82 72Q78 75 74 69Z" fill="#843125" /><path d="M77 66Q69 56 77 49Q86 41 99 47Q112 52 112 63Q115 72 105 76Q100 79 97 71Q93 65 88 67Q81 72 77 66Z" fill="#b75036" /><path d="M101 54Q109 61 107 67Q104 70 101 67Q100 62 95 60Q91 58 93 55Q97 51 101 54Z" fill="#ed8c58" /></g>
+<path d="M60 71Q70 63 81 71Q89 77 87 87Q98 84 107 93Q115 102 107 110Q99 119 85 113Q71 111 57 104Q48 100 51 89Q50 78 60 71Z" fill="#94362d" />
+<path d="M63 74Q71 67 80 74Q87 79 84 89Q96 86 105 96Q111 103 104 108Q95 115 84 110Q70 108 59 101Q52 97 55 89Q54 80 63 74Z" fill="#c55f3f" />
+<path d="M67 78Q76 74 81 82Q84 87 79 89Q75 86 72 86Q63 87 62 83Q60 80 67 78Z" fill="#ee905d" />
+<path d="M14 79Q18 64 34 60Q50 56 58 67Q67 78 60 89Q57 94 62 103Q68 112 58 116Q45 122 29 112Q12 101 14 79Z" fill="#93402d" />
+<path d="M18 79Q22 67 35 64Q50 60 56 70Q63 79 57 87Q54 95 59 103Q63 110 56 113Q44 118 31 109Q16 99 18 79Z" fill="#cb643e" />
+<path d="M23 78Q27 68 37 68Q42 68 43 73Q43 77 39 76Q31 75 28 82Q24 85 23 78Z" fill="#f08a58" />
+<path d="M32 111L28 120L17 118M57 113L64 120L77 119M90 112L102 117L113 112" fill="none" stroke="#a04a35" stroke-width="6.65" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="30.5" cy="88.2" rx="6.7" ry="8.0" transform="rotate(20 30.5 88.2)" fill="#a0442f" />
+<ellipse cx="47.8" cy="87.6" rx="7.2" ry="9.0" transform="rotate(20 47.8 87.6)" fill="#a0442f" />
+<ellipse cx="29.0" cy="87.5" rx="6.2" ry="7.6" transform="rotate(20 29 87.5)" fill="#321e1d" />
+<ellipse cx="46.2" cy="86.8" rx="6.7" ry="8.6" transform="rotate(20 46.2 86.8)" fill="#321e1d" />
+<path d="M32 100Q39 104 44 98" fill="none" stroke="#442623" stroke-width="3.95" stroke-linecap="round" />
+</svg>

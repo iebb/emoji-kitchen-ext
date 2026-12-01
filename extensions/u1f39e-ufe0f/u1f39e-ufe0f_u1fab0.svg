@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Film frames × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M7 34Q49 14 86 10q18-2 31 4l-8 66q-18-7-42-2-21 4-43 18Z M15 33l6-2 3 7-6 2Z M27 29l6-3 3 7-6 2Z M39 24l6-2 3 7-6 2Z M51 20l6-1 2 7-6 2Z M63 17l6-1 2 7-6 1Z M75 15l6 0 1 7-6 1Z M87 14h6v8h-6Z M99 15l6 1-1 7-6-1Z M28 80l6-2 3 7-6 2Z M40 76l6-2 3 7-6 2Z M52 72l6-2 3 7-6 2Z M64 68l6-1 2 7-6 1Z M76 66l6-1 1 7-6 1Z M88 66h6v7h-6Z" fill="#344552" fill-rule="evenodd" />
+<path d="M16 44l24-10 11 35-25 10Z" fill="#e6ac5c" />
+<path d="M43 33q16-7 30-9l5 36q-10 1-25 8Z" fill="#f1c579" />
+<path d="M77 23q18-2 32 1l-5 36q-10-4-23 0Z" fill="#d9a05b" />
+<path d="M17 44l23-10 3 10-21 13Zm27-11q16-7 29-9l2 9q-16 4-29 10Zm33-10q18-2 32 1l-1 9q-13 0-29 0Z" fill="#f7d38a" />
+<path d="M95 74Q86 58 91 47 97 39 104 43 112 49 106 68Z" fill="#9edce0" />
+<path d="M103 79q8-18 18-15 5 1 4 7-2 9-13 12Z" fill="#69c0cb" />
+<path d="M98 48q4 11 1 23m12 8q8-6 10-11" fill="none" stroke="#438d9d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M80 77q11-10 27-7 14 4 17 17 1 14-14 20-14 6-27-1-13-6-9-18Z" fill="#58636b" />
+<path d="M83 91q-13 2-17-4l4-5m11 15q-9 8-16 2l3-4m34 10q4 9-3 12l-6-1" fill="none" stroke="#78868a" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="86.35" cy="86.95" rx="7.1499999999999995" ry="9.08" fill="#b33b28" transform="rotate(-18 86.35 86.95)" />
+<ellipse cx="85" cy="86" rx="6.6" ry="8.7" fill="#14171a" transform="rotate(-18 85 86)" />
+<ellipse cx="102.35" cy="86.95" rx="8.200000000000001" ry="9.73" fill="#b33b28" transform="rotate(-15 102.35 86.95)" />
+<ellipse cx="101" cy="86" rx="7.65" ry="9.35" fill="#14171a" transform="rotate(-15 101 86)" />
+<path d="M91 99q4 2 8-1" fill="none" stroke="#14171a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
