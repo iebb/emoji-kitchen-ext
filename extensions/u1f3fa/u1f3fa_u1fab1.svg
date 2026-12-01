@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Amphora × Worm</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M37 70Q15 54 11 72Q7 87 29 94m61-20q17-21 27-9 11 17-18 29" fill="none" stroke="#a96954" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M33 68Q16 57 14 71m78-3q13-14 21-5" fill="none" stroke="#df9d76" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="65" cy="61" rx="34" ry="10" fill="#936254" />
+<ellipse cx="65" cy="62" rx="27" ry="5" fill="#624d51" />
+<defs><clipPath id="contour-a"><path d="M24 43Q22 34 32 28Q44 22 54 32Q62 40 62 53Q62 60 68 65Q77 72 88 66Q103 59 102 44Q101 33 92 27Q86 23 89 18Q93 14 101 20Q116 31 114 48Q112 67 97 76Q82 85 66 80Q52 76 48 65Q44 54 37 51Q28 51 24 43Z" fill="#fff" /></clipPath></defs>
+<path d="M24 43Q22 34 32 28Q44 22 54 32Q62 40 62 53Q62 60 68 65Q77 72 88 66Q103 59 102 44Q101 33 92 27Q86 23 89 18Q93 14 101 20Q116 31 114 48Q112 67 97 76Q82 85 66 80Q52 76 48 65Q44 54 37 51Q28 51 24 43Z" fill="#fea8a7" />
+<g clip-path="url(#contour-a)"><path d="M35 25Q42 32 40 52l-1 4 9 2Q54 41 49 23Z" fill="#ec7fac" /><path d="M53 52q5-5 13-5l9 15q-7 2-14 13l-10-10Z" fill="#ec7fac" /><path d="M78 63l10-1Q101 71 102 79l-15 5Q87 71 78 63Z" fill="#ec7fac" /><path d="M104 35l12-4 2 9-15 5Z" fill="#ec7fac" /><path d="M97 23l9-5 5 5-10 8Z" fill="#ec7fac" /></g>
+<g transform="translate(32 39) rotate(0) scale(0.83)"><ellipse cx="-4.6" cy="-2.5" rx="2.36" ry="2.5488" fill="#262120" /><ellipse cx="4.4" cy="-2.6" rx="2.4308" ry="2.5488" fill="#262120" /><path d="M-4 2.2Q-.6 7.2 3.5 2.3Q4.8 1.9 4.7 3.2Q2.6 7.1-.7 7Q-4 6.7-5 3.3Q-5.2 2.3-4 2.2Z" fill="#262120" /></g>
+<path d="M30 61Q63 70 98 61Q92 72 98 79Q110 100 88 113Q65 124 39 115Q19 108 23 89Q28 74 30 61Z" fill="#bf7754" />
+<path d="M25 88Q56 99 100 83l3 12q-25 16-51 13-18-1-31-10z" fill="#e7aa7a" />
+<path d="M28 94l7 4 6-5 7 5 7-4 7 4 7-5 7 3 7-5 7 2" fill="none" stroke="#ae705b" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M30 61Q62 73 98 61" fill="none" stroke="#f1bc8d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

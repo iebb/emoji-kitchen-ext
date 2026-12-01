@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Broom × Worm</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M55 85Q77 58 111 26" fill="none" stroke="#a97056" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M58 84Q81 54 112 26" fill="none" stroke="#e4b27e" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62 79Q48 75 28 88Q18 92 10 104Q21 109 31 108L47 116Q63 101 65 89Z" fill="#d4a367" />
+<path d="M51 85Q27 90 12 104l19 4 12-12Z" fill="#ebc67d" />
+<path d="M44 89l-15 13m24-11-14 18m18-15-7 16" fill="none" stroke="#ad8360" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M48 80l11 11m-8-13 11 10" fill="none" stroke="#8e6b64" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" />
+<defs><clipPath id="contour-b"><path d="M16 61Q16 52 26 48Q35 45 44 54Q50 59 54 67Q60 75 68 70Q75 66 73 58Q71 52 77 46Q82 42 88 46Q95 51 90 57Q86 61 84 69Q80 82 68 89Q55 96 44 88Q35 83 34 73Q23 72 18 69Q15 67 16 61Z" fill="#fff" /></clipPath></defs>
+<path d="M16 61Q16 52 26 48Q35 45 44 54Q50 59 54 67Q60 75 68 70Q75 66 73 58Q71 52 77 46Q82 42 88 46Q95 51 90 57Q86 61 84 69Q80 82 68 89Q55 96 44 88Q35 83 34 73Q23 72 18 69Q15 67 16 61Z" fill="#fea8a7" />
+<g clip-path="url(#contour-b)"><path d="M30 46q8 10 3 27l9 5q8-17 2-28Z" fill="#ec7fac" /><path d="M44 64q7 2 12 8l-8 17-7-5Z" fill="#ec7fac" /><path d="M61 72l7-4 8 13-12 9Z" fill="#ec7fac" /><path d="M75 54l8 1 6 11-4 7-13-3Z" fill="#ec7fac" /><path d="M83 43l10 5-2 9-10-6Z" fill="#ec7fac" /></g>
+<g transform="translate(25 59) rotate(0) scale(0.8)"><ellipse cx="-4.6" cy="-2.5" rx="2.36" ry="2.5488" fill="#262120" /><ellipse cx="4.4" cy="-2.6" rx="2.4308" ry="2.5488" fill="#262120" /><path d="M-4 2.2Q-.6 7.2 3.5 2.3Q4.8 1.9 4.7 3.2Q2.6 7.1-.7 7Q-4 6.7-5 3.3Q-5.2 2.3-4 2.2Z" fill="#262120" /></g>
+<path d="M76 60Q84 50 91 46" fill="none" stroke="#b87b5d" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M78 59q8-10 14-14" fill="none" stroke="#e1a979" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 81l8 4m67-1 9-6" fill="none" stroke="#b2cfdb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

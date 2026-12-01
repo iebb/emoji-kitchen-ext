@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Watch × Worm</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M45 11q17-7 34-1l9 33-42 6zm8 75 39-5-4 34q-18 14-37 4z" fill="#ae7a73" />
+<path d="M57 14l3 8m5 85 2 7m6-9 2 7" fill="none" stroke="#dda990" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M105 46l9-1 2 13-11 4z" fill="#c8976f" />
+<ellipse cx="64" cy="62" rx="46" ry="38" fill="#a2746b" />
+<ellipse cx="64" cy="60" rx="42" ry="35" fill="#dbac83" />
+<ellipse cx="64" cy="60" rx="35" ry="29" fill="#f3d9ab" />
+<path d="M64 35v4m0 41v4m-29-23h4m49 0h5m-47-17 3 3m29 29 3 3" fill="none" stroke="#b79171" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<defs><clipPath id="contour-w"><path d="M40 54Q37 46 43 42Q51 36 58 41Q63 45 60 53Q56 61 60 67Q65 74 73 72Q83 69 83 61Q82 56 78 54Q75 52 76 49Q79 46 84 50Q93 57 89 68Q85 81 72 84Q56 86 48 75Q43 68 46 59Q43 59 40 54Z" fill="#fff" /></clipPath></defs>
+<path d="M40 54Q37 46 43 42Q51 36 58 41Q63 45 60 53Q56 61 60 67Q65 74 73 72Q83 69 83 61Q82 56 78 54Q75 52 76 49Q79 46 84 50Q93 57 89 68Q85 81 72 84Q56 86 48 75Q43 68 46 59Q43 59 40 54Z" fill="#f5a797" />
+<g clip-path="url(#contour-w)"><path d="M47 38Q53 45 51 59l8 4q5-18-3-23Z" fill="#df819c" /><path d="M49 62Q55 68 62 67l5 7q-8 5-14 6Z" fill="#df819c" /><path d="M67 71l6-1q6 6 6 12l-8 4Z" fill="#df819c" /><path d="M79 66l4-6q5-2 10 2l-2 7Z" fill="#df819c" /></g>
+<g transform="translate(47 49) rotate(-5) scale(0.54)"><ellipse cx="-4.6" cy="-2.5" rx="1.9" ry="2.052" fill="#262120" /><ellipse cx="4.4" cy="-2.6" rx="1.9569999999999999" ry="2.052" fill="#262120" /><path d="M-4 2.2Q-.6 7.2 3.5 2.3Q4.8 1.9 4.7 3.2Q2.6 7.1-.7 7Q-4 6.7-5 3.3Q-5.2 2.3-4 2.2Z" fill="#262120" /></g>
+<path d="M65 60l5-14m-5 14 11 4" fill="none" stroke="#87665f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="65" cy="60" rx="2.6" ry="2.6" fill="#f3c47a" />
+</svg>

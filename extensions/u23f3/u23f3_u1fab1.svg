@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hourglass not done × Worm</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M27 22h74q-1 24-15 33-12 6-12 10t12 10q13 8 15 31H27Q29 83 42 75Q55 67 55 64Q55 60 42 54Q29 46 27 22Z" fill="#a5c4ce" />
+<path d="M33 24h62q-2 16-14 24-12 6-15 16h-4Q60 54 48 48Q36 41 33 24zm-.7 78q1-11 12-18 15-7 18-17h3q3 9 16 15 12 7 15 20z" fill="#e3efef" />
+<path d="M33 101Q47 85 62 89Q82 90 96 101l-3 4H37Z" fill="#efd098" />
+<defs><clipPath id="contour-hu"><path d="M39 39Q39 32 46 31Q52 30 57 35Q60 41 67 43Q77 46 81 42Q83 40 79 35Q80 31 84 34Q91 39 86 46Q81 55 69 55Q57 55 49 48Q41 48 39 39Z" fill="#fff" /></clipPath></defs>
+<path d="M39 39Q39 32 46 31Q52 30 57 35Q60 41 67 43Q77 46 81 42Q83 40 79 35Q80 31 84 34Q91 39 86 46Q81 55 69 55Q57 55 49 48Q41 48 39 39Z" fill="#f6a7a5" />
+<g clip-path="url(#contour-hu)"><path d="M48 29q7 8 2 16l8 4q5-8 3-17Z" fill="#e486a5" /><path d="M62 38l8 4-4 13-7-2Z" fill="#e486a5" /><path d="M76 43l7-4 4 6-9 10Z" fill="#e486a5" /></g>
+<g transform="translate(46 38) rotate(-6) scale(0.46)"><ellipse cx="-4.6" cy="-2.5" rx="1.9" ry="2.052" fill="#262120" /><ellipse cx="4.4" cy="-2.6" rx="1.9569999999999999" ry="2.052" fill="#262120" /><path d="M-4 2.2Q-.6 7.2 3.5 2.3Q4.8 1.9 4.7 3.2Q2.6 7.1-.7 7Q-4 6.7-5 3.3Q-5.2 2.3-4 2.2Z" fill="#262120" /></g>
+<defs><clipPath id="contour-hl"><path d="M45 93Q41 87 46 81Q50 75 57 76Q65 76 66 84Q67 89 73 89Q81 88 83 82Q85 79 89 82Q91 85 86 91Q78 101 67 100Q60 97 55 98Q48 99 45 93Z" fill="#fff" /></clipPath></defs>
+<path d="M45 93Q41 87 46 81Q50 75 57 76Q65 76 66 84Q67 89 73 89Q81 88 83 82Q85 79 89 82Q91 85 86 91Q78 101 67 100Q60 97 55 98Q48 99 45 93Z" fill="#e8bb80" />
+<g clip-path="url(#contour-hl)"><path d="M53 75q6 6 2 23l8 5 5-9q-3-12-1-19Z" fill="#ce9a73" /><path d="M68 85l6 2 2 13-9 1Z" fill="#ce9a73" /><path d="M80 84l4-6 6 5-4 8Z" fill="#ce9a73" /></g>
+<g transform="translate(52 86) rotate(3) scale(0.49)"><path d="M-7-2q1.5 2.4 3.6 0m6.3 0q1.5 2.4 3.4 0" fill="none" stroke="#262120" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M-4 2.2Q-.6 7.2 3.5 2.3Q4.8 1.9 4.7 3.2Q2.6 7.1-.7 7Q-4 6.7-5 3.3Q-5.2 2.3-4 2.2Z" fill="#262120" /></g>
+<path d="M63 55l1 5m0 5v5m0 4v3" fill="none" stroke="#d5a37b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M21 12h86v11H21zm0 92h86v12H21Z" fill="#9a7484" />
+<path d="M23 16h82m-82 94h82" fill="none" stroke="#d8a89c" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

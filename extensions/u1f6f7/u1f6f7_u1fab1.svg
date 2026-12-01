@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sled × Worm</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M16 103Q52 102 85 92Q111 85 122 88Q115 106 83 113Q51 122 16 103Z" fill="#b1d5de" />
+<path d="M20 91Q12 83 15 82Q20 78 26 86Q43 94 61 91Q89 87 111 67" fill="none" stroke="#a96b57" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M23 79Q51 88 75 75L105 65L110 72Q83 97 32 92Z" fill="#d69462" />
+<path d="M30 83Q69 92 106 70" fill="none" stroke="#f2bd87" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M44 89l-2 13m42-21-2 13" fill="none" stroke="#a76a55" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<defs><clipPath id="contour-s"><path d="M17 59Q13 49 24 43Q36 37 46 45Q53 51 56 61Q60 69 70 71Q84 72 91 64Q98 57 94 46Q93 40 98 38Q104 37 107 43Q117 58 108 72Q97 90 78 94Q55 98 41 83Q34 76 32 68Q22 67 17 59Z" fill="#fff" /></clipPath></defs>
+<path d="M17 59Q13 49 24 43Q36 37 46 45Q53 51 56 61Q60 69 70 71Q84 72 91 64Q98 57 94 46Q93 40 98 38Q104 37 107 43Q117 58 108 72Q97 90 78 94Q55 98 41 83Q34 76 32 68Q22 67 17 59Z" fill="#fea8a7" />
+<g clip-path="url(#contour-s)"><path d="M32 40q8 9 3 28l8 7q9-16 4-33Z" fill="#ec7fac" /><path d="M47 57q8-1 14 5l-7 20-9-9Z" fill="#ec7fac" /><path d="M62 69l10 2 1 24-10-1Z" fill="#ec7fac" /><path d="M82 68l8-5 12 17-9 9Z" fill="#ec7fac" /><path d="M93 51l13-8 7 8-15 11Z" fill="#ec7fac" /></g>
+<g transform="translate(25 54) rotate(-5) scale(0.8)"><ellipse cx="-4.6" cy="-2.5" rx="1.9" ry="2.052" fill="#262120" /><ellipse cx="4.4" cy="-2.6" rx="1.9569999999999999" ry="2.052" fill="#262120" /><path d="M-4 2.2Q-.6 7.2 3.5 2.3Q4.8 1.9 4.7 3.2Q2.6 7.1-.7 7Q-4 6.7-5 3.3Q-5.2 2.3-4 2.2Z" fill="#262120" /></g>
+<path d="M18 101Q11 96 14 92Q19 89 24 97Q46 112 80 99Q100 93 112 83" fill="none" stroke="#b77258" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M35 103q34 9 68-13" fill="none" stroke="#ebae83" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M108 49l8-5m-5 17 9-5" fill="none" stroke="#9fc7d5" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

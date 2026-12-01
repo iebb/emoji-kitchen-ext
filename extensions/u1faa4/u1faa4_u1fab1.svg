@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Mouse trap × Worm</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M9 89l28-18 77 9-16 24-66 13-23-13z" fill="#a87551" />
+<path d="M9 89l28-18 77 9-17 19-64 14z" fill="#dda67b" />
+<path d="M26 88l18-10 24 2-18 15m-12-3q9 5 16 2m-7-3 9 2m-5-5 8 3" fill="none" stroke="#837575" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+<defs><clipPath id="contour-t"><path d="M29 65Q26 59 33 52Q43 45 52 52Q58 56 60 64Q63 71 71 72Q82 72 86 66Q89 61 84 56Q80 50 84 48Q89 45 95 50Q105 57 102 68Q98 81 83 86Q69 90 56 85Q42 81 41 73Q33 73 29 65Z" fill="#fff" /></clipPath></defs>
+<path d="M29 65Q26 59 33 52Q43 45 52 52Q58 56 60 64Q63 71 71 72Q82 72 86 66Q89 61 84 56Q80 50 84 48Q89 45 95 50Q105 57 102 68Q98 81 83 86Q69 90 56 85Q42 81 41 73Q33 73 29 65Z" fill="#fea8a7" />
+<g clip-path="url(#contour-t)"><path d="M43 49q6 10 2 25l10 6q6-11 4-26Z" fill="#ec7fac" /><path d="M59 67l9 4-3 17-10-5Z" fill="#ec7fac" /><path d="M77 71l10-6 8 13-12 8Z" fill="#ec7fac" /><path d="M86 52l9-3 6 5-9 7Z" fill="#ec7fac" /></g>
+<g transform="translate(35 62) rotate(6) scale(0.68)"><ellipse cx="-4.6" cy="-2.5" rx="1.9" ry="2.052" fill="#262120" /><ellipse cx="4.4" cy="-2.6" rx="1.9569999999999999" ry="2.052" fill="#262120" /><path d="M-4 2.2Q-.6 7.2 3.5 2.3Q4.8 1.9 4.7 3.2Q2.6 7.1-.7 7Q-4 6.7-5 3.3Q-5.2 2.3-4 2.2Z" fill="#262120" /></g>
+<path d="M16 77l12-10 16 5v10l-20 6-8-5Z" fill="#eebf66" />
+<ellipse cx="31" cy="76" rx="2.8" ry="2" fill="#be8951" />
+<path d="M18 50q1 3 4 4q-3 1 -4 4q-1 -3 -4 -4q3 -1 4 -4z" fill="#e8b97d" />
+</svg>
