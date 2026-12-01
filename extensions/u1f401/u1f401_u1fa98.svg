@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Mouse × Long drum</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 53q23-16 50-4l14 44-18 23-57-4 12-23Z" fill="#a57b65" />
+<path d="M46 57q22-14 43-4l12 40-17 18-47-4 12-17Z" fill="#cfa276" />
+<ellipse cx="67" cy="51" rx="28" ry="13" fill="#a58986" transform="rotate(-9 67 51)" />
+<ellipse cx="67" cy="50" rx="23" ry="9.7" fill="#e1cdad" transform="rotate(-9 67 50)" />
+<g transform="translate(76 54) rotate(-13) scale(0.64)"><path d="M-21 6q1-16 17-21 17-5 27 8 8 12 0 23-8 12-22 10-12-2-22-20Z" fill="#c79b6e" /><path d="M-11 18q-2-10 4-17 9-7 17-7-8 4-10 11-4 10 7 15-6 4-18-2Z" fill="#956a54" /></g>
+<g transform="translate(60 39) rotate(-10) scale(0.7)"><g transform="translate(-4 -24) rotate(0) scale(1)"><ellipse cx="0" cy="0" rx="12.5" ry="12.3" fill="#956a54" /></g><g transform="translate(13 -21) rotate(12) scale(1)"><ellipse cx="0" cy="0" rx="14" ry="14" fill="#c79b6e" /><ellipse cx="0.3" cy="0.1" rx="8.4" ry="8.82" fill="#e3aa7c" /></g><path d="M-34 7Q-28 0-23-6Q-12-17 4-17Q24-18 29-6Q34 7 25 17Q12 28-5 25Q-16 23-23 18Q-33 14-35 9Z" fill="#c79b6e" /><path d="M-29 10Q-18 9-9 15Q-3 19 8 17Q5 22-2 23Q-16 22-24 17Z" fill="#e4b880" /><path d="M-13 19Q5 31 17 14" fill="none" stroke="#956a54" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-32 7Q-30 3-25 5Q-23 7-25 9Q-31 12-33 10Z" fill="#e3aa7c" /><path d="M-30 6q-8-5-17-4m16 6q-11 0-17 3m20-1q-9 4-18 10" fill="none" stroke="#956a54" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M-26 14q4 4 10 2-2 7-6 6-5-1-4-8z" fill="#e4b880" /><path d="M-28 10q4 8 13 3" fill="none" stroke="#6f5146" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" /><path d="M-11-1q5-5 9 0" fill="none" stroke="#6f5146" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M74 41q7-2 14 3l4 8q-3 5-10 5l-12-7Z" fill="#d6ad7a" />
+<path d="M43 57l12 31m38-30L80 88M62 57l4 42m16-44-7 49" fill="none" stroke="#a87f70" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(58 54) rotate(-11) scale(0.46)"><path d="M-7-10Q-1-14 3-11Q8-12 10-6Q13 0 8 4Q8 10 3 10Q0 9-1 7Q-9 12-12 5Q-15-1-7-10Z" fill="#c79b6e" /><path d="M-12 3q5-4 10 0 3 2 9-.2Q9 9 3 10Q0 10-1 7q-9 5-11-2z" fill="#e3aa7c" /></g>
+<path d="M35 106q30 5 49-1l10-10-11 15-47 1Z" fill="#ac8067" />
+<g transform="translate(106 29) rotate(10) scale(0.68 0.68) translate(0 0)"><path d="M-1 6v-14l8 2" fill="none" stroke="#b78c9e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#b78c9e" transform="rotate(-18 -3 5)" /></g>
+</svg>

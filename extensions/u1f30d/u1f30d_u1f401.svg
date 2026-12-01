@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Globe showing Europe-Africa × Mouse</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="66" rx="50" ry="52" fill="#568eac" transform="rotate(-10 64 66)" />
+<ellipse cx="64" cy="64" rx="46" ry="46" fill="#79b7c8" transform="rotate(-10 64 64)" />
+<path d="M36 35q1-14 15-19 9-2 17 6 12-6 20 4 7 8 1 17l4 11-10 10-11 2-8 9-9-2-11-9-10 1-11-6 10-9-2-8Z" fill="#88ab76" />
+<path d="M51 65q12-8 22 2l10 11-7 9-13 7-5 14-9-2-8-13-7-9 2-10Z" fill="#8dab6f" />
+<path d="M88 56l10-3 7 7-4 13-9 1-5-9Zm-18 47 5-5 5 3-6 8Z" fill="#8bae76" />
+<path d="M37 39q3-16 14-19 7-2 13 7l9 0 3-4 11 6-3 9-18 2-13 12-16 6-8-3 10-6Z" fill="#b4c782" />
+<g transform="translate(59 48) rotate(-8) scale(0.63)"><g transform="translate(-1 -20) rotate(10) scale(1)"><ellipse cx="0" cy="0" rx="12" ry="9" fill="#758d71" /></g><g transform="translate(14 -15) rotate(20) scale(1)"><ellipse cx="0" cy="0" rx="13" ry="11.0" fill="#a7bc86" /><ellipse cx="0.3" cy="0.1" rx="7.8" ry="6.93" fill="#c1be92" /></g><path d="M-34 7Q-28 0-23-6Q-12-17 4-17Q24-18 29-6Q34 7 25 17Q12 28-5 25Q-16 23-23 18Q-33 14-35 9Z" fill="#a7bc86" /><path d="M-29 10Q-18 9-9 15Q-3 19 8 17Q5 22-2 23Q-16 22-24 17Z" fill="#c2ce9c" /><path d="M-13 19Q5 31 17 14" fill="none" stroke="#758d71" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-32 7Q-30 3-25 5Q-23 7-25 9Q-31 12-33 10Z" fill="#c1be92" /><path d="M-30 6q-8-5-17-4m16 6q-11 0-17 3m20-1q-9 4-18 10" fill="none" stroke="#758d71" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M-26 14q4 4 10 2-2 7-6 6-5-1-4-8z" fill="#c2ce9c" /><path d="M-28 10q4 8 13 3" fill="none" stroke="#5e755c" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-7" cy="-3" rx="3.5" ry="4.1" fill="#5e755c" /></g>
+<path d="M83 71q4 9 16 12 10 2 8 10-1 5-11 7l-6-3q12-4 9-8-2-3-10-4-8-3-15-8Z" fill="#8cae78" />
+<path d="M24 70q3-23 14-33m27 74q16-1 25-7m-47-2q7 5 11 6" fill="none" stroke="#a9d3d5" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(108 21) rotate(11) scale(0.64 0.64) translate(0 0)"><path d="M0-7l5-7m-1 15 11-4m-13 9 9 3" fill="none" stroke="#c5b18b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

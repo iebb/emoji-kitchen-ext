@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Mouse × Alien</title>
+<desc>Original vector composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="113" rx="39" ry="3.45" fill="#d7c091" />
+<g transform="translate(86 89) rotate(10) scale(0.73 0.73) translate(0 0)"><path d="M-10-2q23-8 34-3 13 4 15 14 2 12-9 18-13 6-37-1-9-2-18 2-8 4-6 0 2-9 17-9 11-1 25 3 14 2 17-8 3-9-10-11-12-2-25 5Z" fill="#c6ba75" /></g>
+<g transform="translate(56 104) rotate(-34) scale(0.65)"><path d="M-5-11Q2-14 7-6Q10 1 5 6Q2 12-6 11Q-13 9-12 4Q-10 1-7 0Z" fill="#b4c062" /><path d="M-12 5q6-4 12 0l4 .4q-3 8-11 6-6-2-5-6z" fill="#d1ba79" /></g>
+<g transform="translate(76 104) rotate(34) scale(0.67)"><path d="M-5-11Q2-14 7-6Q10 1 5 6Q2 12-6 11Q-13 9-12 4Q-10 1-7 0Z" fill="#b4c062" /><path d="M-12 5q6-4 12 0l4 .4q-3 8-11 6-6-2-5-6z" fill="#d1ba79" /></g>
+<ellipse cx="69" cy="78" rx="37.6" ry="30.0" fill="#a4b356" transform="rotate(12 69 78)" />
+<ellipse cx="69" cy="75" rx="35.9" ry="27.9" fill="#b8c66a" transform="rotate(12 69 75)" />
+<path d="M31 43q2-24 23-30 22-6 41 8 14 12 11 30-6 24-31 36-25-1-38-21-7-11-6-23Z" fill="#899e4c" />
+<path d="M34 43q3-22 21-28 22-6 39 8 13 11 10 28-5 21-29 33-22 0-36-20-6-10-5-21Z" fill="#b7c96a" />
+<ellipse cx="35" cy="38" rx="9.8" ry="10.7" fill="#9fb25b" transform="rotate(-7 35 38)" />
+<ellipse cx="88" cy="31" rx="13.8" ry="12.3" fill="#c9d37c" transform="rotate(12 88 31)" />
+<ellipse cx="88" cy="31" rx="8.3" ry="7.9" fill="#d9ba86" transform="rotate(12 88 31)" />
+<ellipse cx="50" cy="46" rx="13.5" ry="8.86" fill="#43553d" transform="rotate(27 50 46)" />
+<ellipse cx="83" cy="44" rx="12.7" ry="8.57" fill="#43553d" transform="rotate(-32 83 44)" />
+<ellipse cx="47" cy="43" rx="2.19" ry="2.19" fill="#d8e092" />
+<ellipse cx="80" cy="41" rx="2.14" ry="2.14" fill="#d8e092" />
+<path d="M60 59q7-5 12 0-4 7-7 7-2 0-5-7Z" fill="#dbbb81" />
+<path d="M65 65q1 6 8 6m-12-7-13-3m11 8-12 3" fill="none" stroke="#73834b" stroke-width="2.48" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M110 60.85q1 4.15 5.15 5.15q-4.15 1 -5.15 5.15q-1 -4.15 -5.15 -5.15q4.15 -1 5.15 -5.15Z" fill="#d1bf70" />
+</svg>

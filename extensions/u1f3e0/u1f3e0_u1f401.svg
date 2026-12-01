@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">House × Mouse</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M20 60l38-27 46 24 10 48-79 11-15-14Z" fill="#a87c63" />
+<path d="M24 60l35-23 41 22 9 44-73 10-13-14Z" fill="#e6bf8a" />
+<path d="M14 66l33-32 13-10 22 3 36 31-11 12-47-13-33 16Z" fill="#a76554" />
+<path d="M20 64l31-29 12-8 17 3 32 28-7 6-46-11-32 16Z" fill="#d68563" />
+<path d="M54 47q-3-10 9-19-7-12 2-17 10-6 19 7 15-4 19 7 3 12-10 17l-10 14-19 1Z" fill="#bd785b" />
+<g transform="translate(79 40) rotate(-7) scale(0.6)"><path d="M-21 6q1-16 17-21 17-5 27 8 8 12 0 23-8 12-22 10-12-2-22-20Z" fill="#c79b6e" /><path d="M-11 18q-2-10 4-17 9-7 17-7-8 4-10 11-4 10 7 15-6 4-18-2Z" fill="#956a54" /></g>
+<g transform="translate(65 39) rotate(-8) scale(0.58)"><g transform="translate(-1 -20) rotate(10) scale(1)"><ellipse cx="0" cy="0" rx="12" ry="9" fill="#956a54" /></g><g transform="translate(14 -15) rotate(20) scale(1)"><ellipse cx="0" cy="0" rx="13" ry="11.0" fill="#c79b6e" /><ellipse cx="0.3" cy="0.1" rx="7.8" ry="6.93" fill="#e3aa7c" /></g><path d="M-34 7Q-28 0-23-6Q-12-17 4-17Q24-18 29-6Q34 7 25 17Q12 28-5 25Q-16 23-23 18Q-33 14-35 9Z" fill="#c79b6e" /><path d="M-29 10Q-18 9-9 15Q-3 19 8 17Q5 22-2 23Q-16 22-24 17Z" fill="#e4b880" /><path d="M-13 19Q5 31 17 14" fill="none" stroke="#956a54" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-32 7Q-30 3-25 5Q-23 7-25 9Q-31 12-33 10Z" fill="#e3aa7c" /><path d="M-30 6q-8-5-17-4m16 6q-11 0-17 3m20-1q-9 4-18 10" fill="none" stroke="#956a54" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M-26 14q4 4 10 2-2 7-6 6-5-1-4-8z" fill="#e4b880" /><path d="M-28 10q4 4 10 5" fill="none" stroke="#6f5146" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-7" cy="-3" rx="3.5" ry="4.1" fill="#6f5146" /></g>
+<path d="M41 53q10 3 20-5m30-3 12 8" fill="none" stroke="#ecab77" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 88q0-11 11-14 12-3 15 10l3 20-26 4Z" fill="#986752" />
+<path d="M44 87q0-7 7-9 7-1 10 7l3 17-19 4Z" fill="#bf855e" />
+<path d="M75 70l17-3 3 19-19 3Z" fill="#82aea5" />
+<path d="M82 69l3 17m-11-9 18-2" fill="none" stroke="#e7cda3" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M15 113q9-9 19-6l4 6 57-6q9-10 17-5l9 7-101 13Z" fill="#9ca987" />
+</svg>
