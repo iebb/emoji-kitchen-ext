@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Seal × Basket</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M31 66q-13-24-8-40 4-12 16-6 13 7 20 38m11-1q9-30 23-34 13-3 15 11 1 12-8 29" fill="none" stroke="#bf7639" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M32 59q-13-24-6-34 8-9 18 6l8 15m23 7q10-20 21-25 9 1 6 14" fill="none" stroke="#ffd084" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M12 69q18-17 43-15 25-3 58 9l-7 27q-7 25-40 31-27 4-44-12-13-13-10-40Z" fill="#c8853b" />
+<path d="M15 69q15-15 42-14 23-3 52 8l-7 23q-5 19-34 25-27 3-42-11-11-11-11-31Z" fill="#eca950" />
+<path d="M56 76q26-5 52-14l-10 37-15 12-22 7-3-23Z" fill="#dc9144" />
+<path d="M11 69q14 10 38 10 38 0 65-17l-2 8q-29 19-66 18-21 0-33-10Z" fill="#f7bb65" />
+<path d="M17 72q13 10 32 11 39-1 60-15" fill="none" stroke="#ffe297" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M17 83q19 11 48 8 27-2 43-13m-85 16q15 9 42 5 25-3 38-11m-74 15q13 8 37 4 20-4 32-10m-64 14q18 7 48-3" fill="none" stroke="#a36a41" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M26 85v6m8 6 0 5m5-14v7m9 5v5m6-14v7m8 3v5m8-17v6m4 6v7m9-22v7m8 2v5m6-18v7m-43 19v4" fill="none" stroke="#ffe8a0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M13 64q5-15 17-23 15-10 29-4 14 8 17 24-1 18-17 24-18 8-36-3-15-7-10-18Z" fill="#edb15f" />
+<path d="M16 62q6-14 17-19 12-7 24-3 4 5 6 10-17 17-47 17Z" fill="#ffdf91" />
+<path d="M59 80q15-14 31-15 7 0 9 4 2 5-7 12-14 10-29 11Z" fill="#e2a04d" />
+<path d="M62 80q16-12 29-13 6 0 5 4-15 12-34 14Z" fill="#fbd487" />
+<g transform="translate(39 63) rotate(-10) scale(0.96)"><path d="M-13 3q5-6 13-3 8-3 14 3 5 7-2 12-5 3-11 1-8 4-14-1-6-5 0-12Z" fill="#ffe4a7" /><ellipse cx="-10" cy="-7" rx="2.72" ry="3.02" fill="#613943" transform="rotate(-10 -10 -7)" /><ellipse cx="10" cy="-7" rx="2.7" ry="3.05" fill="#613943" transform="rotate(10 10 -7)" /><path d="M-4.8 2Q0-.2 4.8 2 6 4 2.6 6.5L0 8l-2.6-1.5Q-6 4-4.8 2Z" fill="#613943" /><path d="M0 6v4q-4 3-7 1m7-1q4 3 7-1" fill="none" stroke="#613943" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M-10 5q-4-2-8-2m8 4q-5 0-9 2m10 0q-4 2-7 5m26-9q4-2 8-2m-8 4q5 0 9 2m-10 0q4 2 7 5" fill="none" stroke="#a47243" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>
