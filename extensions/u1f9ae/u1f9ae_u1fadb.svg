@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Guide dog × Pea pod</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="50" ry="4.24" fill="#e2d0a3" />
+<path d="M15 86c12-10 19-25 41-39 21-12 37-8 55-28 8 24-6 55-29 71-19 15-39 19-58 14-9-3-13-11-9-18Z" fill="#668a4e" />
+<path d="M17 86c12-10 20-24 40-38 22-12 37-7 54-27 8 23-7 53-29 68-19 15-39 18-57 13-9-2-12-10-8-16Z" fill="#96aa64" />
+<path d="M26 85c9-10 21-25 39-34 14-9 32-7 43-19-7 24-25 46-44 53-16 8-30 10-38 0Z" fill="#6a8951" />
+<ellipse cx="82" cy="60" rx="12.4" ry="10.2" fill="#bcce83" transform="rotate(-25 82 60)" />
+<ellipse cx="97" cy="47" rx="9.4" ry="7.8" fill="#acbd71" transform="rotate(-30 97 47)" />
+<g transform="translate(41 75) rotate(19) scale(0.51 0.51) translate(0 0)"><path d="M-7-7c10-6 16-2 19 5 3 11-1 27-8 28-8 1-13-13-14-23-1-5 1-8 3-10Z" fill="#7d975a" /><path d="M-6-5c9-5 15-2 17 4 3 10 0 24-6 25-7 1-12-12-13-21-1-4 0-6 2-8Z" fill="#99ab64" /></g>
+<g transform="translate(62 67) rotate(-19) scale(-0.52 0.52) translate(0 0)"><path d="M-7-7c10-6 16-2 19 5 3 11-1 27-8 28-8 1-13-13-14-23-1-5 1-8 3-10Z" fill="#7d975a" /><path d="M-6-5c9-5 15-2 17 4 3 10 0 24-6 25-7 1-12-12-13-21-1-4 0-6 2-8Z" fill="#99ab64" /></g>
+<path d="M33 76c6-10 19-13 28-12 13 3 15 13 9 21-7 7-20 13-32 9-9-3-11-11-5-18Z" fill="#b2be71" />
+<g transform="translate(49 77) rotate(-17) scale(0.58 0.58) translate(0 0)"><ellipse cx="-17" cy="-6" rx="3.2" ry="4.2" fill="#526947" transform="rotate(-5 -17 -6)" /><ellipse cx="17" cy="-6" rx="3.2" ry="4.2" fill="#526947" transform="rotate(5 17 -6)" /><path d="M-19 11c3-7 11-11 19-9 9-2 17 2 19 9 4 8-5 17-14 19-9 3-26-4-24-19Z" fill="#d8d989" /><path d="M-6 7q2-3 6-3 8 0 8 4-2 5-8 6-5-1-6-7Z" fill="#526947" /><path d="M0 12v3m-9 0q4 7 9 1 5 6 10-1" fill="none" stroke="#526947" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M35 100q18-1 31-7m19-12 11-10" fill="none" stroke="#c5ca82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lizard × Guide Dog</title>
+<desc>Four low lizard feet replace the guide dog’s broad paws. Its teal collar still wraps the neck and a thin loop curves over the green back. Inspired by Google Emoji Kitchen and adapted from Noto Emoji 2D artwork. Copyright 2013 Google, Inc. Licensed under Apache 2.0.</desc>
+<ellipse cx="64" cy="110" rx="52" ry="6" fill="#c6ce9f" />
+<path d="M15 109l26-14 28 9 25-7 19 12-30 10z" fill="#aab697" />
+<path d="M81 85q15 4 24 0 15-6 7-20-3-5-8-5" fill="none" stroke="#829c65" stroke-width="8.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M98 87q10-3 13-9" fill="none" stroke="#bbc486" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40 78q18-17 42-16 18 1 23 14 3 15-15 20-26 9-50-1z" fill="#a2b477" />
+<path d="M48 87l-16 14-10 1m10 0-3 7m27-10-8 12m34-17 14 13 10-2m-11 1 5 5" fill="none" stroke="#819a64" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 75q12-6 19-16 4-6 6-2 2 8-16 19" fill="none" stroke="#a9b4a8" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M61 75q14-8 32 0" fill="none" stroke="#c3cb8d" stroke-width="4.15" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(44 72) rotate(-8) scale(0.53) translate(-64 -64)"><path d="M73 100q21-9 29-28 5-10 8-7 5 8-3 21-11 20-24 24" fill="none" stroke="#aab6b5" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M42 84q-14 7-16 25 14 11 37 8 23 3 38-8-2-17-17-25z" fill="#b2c07a" /><path d="M34 98q14 12 29 12 19 0 30-12l4 7q-12 13-34 13-20 0-33-12z" fill="#18b3cc" /><path d="M36 42q-25-4-25 14 2 17 12 23 7 2 11-4l10-21zm57 0q25-4 25 14-2 17-12 23-7 2-11-4l-10-21z" fill="#82935c" /><path d="M32 47q7-17 29-21 20-2 33 12 11 12 10 30-1 19-14 29-10 8-27 7-18 0-30-10-10-8-9-22 0-12 8-25z" fill="#b2c07a" /><path d="M41 73q12-10 24-6 16-4 25 9 7 11-4 20-10 7-22 6-15 0-23-8-8-9 0-21z" fill="#eedfac" /><ellipse cx="45" cy="57" rx="5.2" ry="6.5" fill="#49593e" /><ellipse cx="82" cy="57" rx="5.2" ry="6.5" fill="#49593e" /><circle cx="43.5" cy="55.2" r="1.25" fill="#eedfac" /><circle cx="80.5" cy="55.2" r="1.25" fill="#eedfac" /><g transform="translate(66 62) rotate(3) scale(1) translate(-64 -64)"><path d="M64 84q0 9-8 10-7 0-9-6m17-4q0 9 7 10 7 0 10-6" fill="none" stroke="#49593e" stroke-width="3.45" stroke-linecap="round" stroke-linejoin="round" /><path d="M55 72q8-5 17 1 4 3 0 7l-7 5-8-4q-7-5-2-9z" fill="#49593e" /></g></g>
+</svg>

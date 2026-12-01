@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Smiling face with halo × Guide dog</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="66" cy="112" rx="48" ry="4.5" fill="#e4d1b0" />
+<ellipse cx="65" cy="26" rx="27" ry="7" fill="#bd985d" transform="rotate(-3 65 26)" />
+<ellipse cx="65" cy="24" rx="25" ry="5" fill="#eac37c" transform="rotate(-3 65 24)" />
+<ellipse cx="65" cy="23" rx="19" ry="2.7" fill="#f3ecda" transform="rotate(-3 65 23)" />
+<g transform="translate(65 65) rotate(-6) scale(0.88 0.88) translate(0 0)"><path d="M-22 20h39l8 16q-9 9-26 10-14 1-28-9Z" fill="#b7744f" /><path d="M-20 20h37l6 15q-9 9-24 10-15 0-26-9Z" fill="#ffba37" /><g transform="translate(-26 -5) rotate(17) scale(1.2 1.2) translate(0 0)"><path d="M-7-7c10-6 16-2 19 5 3 11-1 27-8 28-8 1-13-13-14-23-1-5 1-8 3-10Z" fill="#b7744f" /><path d="M-6-5c9-5 15-2 17 4 3 10 0 24-6 25-7 1-12-12-13-21-1-4 0-6 2-8Z" fill="#eca43b" /></g><g transform="translate(26 -5) rotate(-21) scale(-1.16 1.16) translate(0 0)"><path d="M-7-7c10-6 16-2 19 5 3 11-1 27-8 28-8 1-13-13-14-23-1-5 1-8 3-10Z" fill="#b7744f" /><path d="M-6-5c9-5 15-2 17 4 3 10 0 24-6 25-7 1-12-12-13-21-1-4 0-6 2-8Z" fill="#eca43b" /></g><path d="M-30-13c7-14 24-18 38-15 15 3 27 18 26 33 1 14-14 25-31 26-19 2-38-8-39-21-1-10 1-17 6-23Z" fill="#b7744f" /><path d="M-29-14c7-12 24-17 38-14 14 3 26 18 25 33 1 13-14 25-31 25-19 1-37-8-38-21-1-9 1-17 6-23Z" fill="#ffba37" /><path d="M-21-6q4-6 9-1m24 0q4-6 9-1" fill="none" stroke="#303139" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-19 11c3-7 11-11 19-9 9-2 17 2 19 9 4 8-5 17-14 19-9 3-26-4-24-19Z" fill="#ffe6b0" /><path d="M-6 7q2-3 6-3 8 0 8 4-2 5-8 6-5-1-6-7Z" fill="#303139" /><path d="M0 12v3m-9 0q4 7 9 1 5 6 10-1" fill="none" stroke="#303139" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round" /><path d="M-22 34q21 11 44 0" fill="none" stroke="#42afbc" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="9" cy="40" rx="2.75" ry="2.75" fill="#fff0c8" /></g>
+<path d="M30 85q-18 2-21-6 11 0 20-8Zm70 1q19 1 22-9-9 3-19-7Z" fill="#dce0cc" />
+<path d="M27 32q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="#e6c18f" />
+<path d="M104 35q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6Z" fill="#e7c280" />
+</svg>
