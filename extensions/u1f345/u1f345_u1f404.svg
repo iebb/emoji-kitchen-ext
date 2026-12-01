@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Tomato × Cow</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="49" ry="4.6" fill="#e3c9a8" />
+<path d="M15 77c-4-18 9-34 24-40 10-8 25-8 42-4 18-3 33 5 37 17 7 16 3 37-13 47-14 9-40 14-66 9-16-2-22-16-24-29Z" fill="#b85447" />
+<path d="M16 75c-4-18 10-33 24-38 12-9 26-8 41-4 20-3 32 6 37 17 7 15-4 31-19 40-16 9-42 17-64 10-12-5-15-15-19-25Z" fill="#df704f" />
+<path d="M23 78c12-9 19-11 31-8 14 5 24 13 21 22-6 11-39 12-45 5-6-5-8-12-7-19Z" fill="#d2775b" />
+<path d="M63 34q-3-8-13-10 15-8 25 2l9-14 7 2-5 14q10-4 20 2-7 8-17 9l-11 9-11-4Z" fill="#84a054" />
+<g transform="translate(48 77) rotate(-8) scale(0.72 0.72) translate(0 0)"><path d="M9-22c6-4 16-1 18 7 1 6-7 10-13 8-6-2-8-10-5-15Z" fill="#ad4c49" /><g transform="translate(0 -5) rotate(0) scale(1 1) translate(0 0)"><ellipse cx="-18" cy="-11" rx="3.8" ry="5.054" fill="#714547" transform="rotate(-6 -18 -11)" /><ellipse cx="18" cy="-11" rx="3.8" ry="5.054" fill="#714547" transform="rotate(6 18 -11)" /><ellipse cx="-19.2" cy="-13" rx="1.2" ry="1.2" fill="#f0bb96" /><ellipse cx="16.8" cy="-13" rx="1.2" ry="1.2" fill="#f0bb96" /></g><g transform="translate(0 0) rotate(0) scale(0.86 0.86) translate(0 0)"><g transform="translate(0 0) rotate(-4) scale(1 1) translate(0 0)"><path d="M-30 8c-4-11 5-18 16-19h25c11 2 25 7 24 19-1 14-10 20-29 21-20 1-31-6-36-21Z" fill="#de9381" /><path d="M-25 1q2-8 15-8 24-1 33 5 3 5-3 6-21-2-37 1-7 1-8-4Z" fill="#e4a088" /><ellipse cx="-12" cy="5" rx="4.8" ry="3.0" fill="#ad4c49" transform="rotate(29 -12 5)" /><ellipse cx="12" cy="5" rx="4.8" ry="3.0" fill="#ad4c49" transform="rotate(-29 12 5)" /><path d="M-10 14q10 8 20 0" fill="none" stroke="#714547" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+<path d="M36 50q4-7 10-8m45 54 9-5" fill="none" stroke="#f89f72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

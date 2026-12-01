@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Cow × Flatbread</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="51" ry="4.6" fill="#e5cda7" />
+<path d="M16 75c0-18 14-33 40-44 22-10 47-8 58 10 13 21-1 44-19 56-24 15-53 14-69 0-7-5-10-14-10-22Z" fill="#bc8750" />
+<path d="M18 73c2-17 14-31 38-42 23-9 46-8 57 8 10 18 0 37-18 50-20 13-49 17-66 5-6-4-10-12-11-21Z" fill="#e8b973" />
+<path d="M29 63q14-19 27-20c7 11 1 21-9 25-8 2-15 1-18-5Zm59-21q18 0 24 15-1 9-11 12-17-7-13-27Z" fill="#c28b56" />
+<g transform="translate(67 71) rotate(-13) scale(0.73 0.73) translate(0 0)"><path d="M9-22c6-4 16-1 18 7 1 6-7 10-13 8-6-2-8-10-5-15Z" fill="#ae7c4a" /><g transform="translate(0 -5) rotate(0) scale(1 1) translate(0 0)"><ellipse cx="-18" cy="-11" rx="3.8" ry="5.054" fill="#664837" transform="rotate(-6 -18 -11)" /><ellipse cx="18" cy="-11" rx="3.8" ry="5.054" fill="#664837" transform="rotate(6 18 -11)" /><ellipse cx="-19.2" cy="-13" rx="1.2" ry="1.2" fill="#f6d299" /><ellipse cx="16.8" cy="-13" rx="1.2" ry="1.2" fill="#f6d299" /></g><g transform="translate(0 0) rotate(0) scale(0.86 0.86) translate(0 0)"><g transform="translate(0 0) rotate(-4) scale(1 1) translate(0 0)"><path d="M-30 8c-4-11 5-18 16-19h25c11 2 25 7 24 19-1 14-10 20-29 21-20 1-31-6-36-21Z" fill="#c99463" /><path d="M-25 1q2-8 15-8 24-1 33 5 3 5-3 6-21-2-37 1-7 1-8-4Z" fill="#d8a875" /><ellipse cx="-12" cy="5" rx="4.8" ry="3.0" fill="#ae7c4a" transform="rotate(29 -12 5)" /><ellipse cx="12" cy="5" rx="4.8" ry="3.0" fill="#ae7c4a" transform="rotate(-29 12 5)" /><path d="M-10 14q10 8 20 0" fill="none" stroke="#664837" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+<path d="M29 68l12-12m-7 28 15-14m26-25 9-8m10 41 11-12m-36 33 10-9" fill="none" stroke="#ba8955" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M24 77q3 8 9 12m38-55 5-1" fill="none" stroke="#f2cd8a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

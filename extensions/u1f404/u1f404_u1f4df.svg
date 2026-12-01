@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Cow × Pager</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M21 24l79-4 17 13-2 63-13 13-76-2q-13-1-14-14l1-53q0-10 8-16Z" fill="#55678e" />
+<path d="M23 27l80-4 12 12-2 53q-1 12-13 13H24q-10 0-10-11l1-51q1-8 8-12Z" fill="#8391af" />
+<path d="M23 37l67-4 4 46H24Z" fill="#38576f" />
+<path d="M28 43l57-3 2 33H30Z" fill="#acc6b1" />
+<g transform="translate(59 58) rotate(-10) scale(0.45 0.45) translate(0 0)"><path d="M-5-24q-6-9-4-17 6 0 12 13m9 1q7-13 13-14 4 3-3 16Z" fill="#e6c47e" /><path d="M12-18q7-17 30-19 0 18-15 27l-13 1Z" fill="#71978b" /><path d="M17-17q7-12 21-16-3 12-12 17Z" fill="#d9a4a7" /><path d="M-31 7q3-14 15-23 11-10 25-9 15 1 20 15 8 15-5 30-7 7-21 9-8 7-16 6-16-1-25-10-7-5-7-12 1-6 14-6Z" fill="#c6d7b6" /><path d="M8-24q13-1 20 14 8 15-5 27-9 3-15-5-4-7-1-12-9-7 1-24Z" fill="#71978b" /><path d="M-22-9q12-14 19-10 7 7 1 16-3 4-12 2l-9 4Z" fill="#71978b" /><path d="M-39 9q6-4 16 0 9 4 8 11-3 6-10 5-13-2-15-10-1-4 1-6Z" fill="#d9a4a7" /><ellipse cx="-31" cy="13" rx="2.8" ry="1.9" fill="#ebedd2" transform="rotate(-13 -31 13)" /><path d="M-12 0q4 4 11-1" fill="none" stroke="#ebedd2" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M-28 24q6 5 14 0" fill="none" stroke="#71978b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<circle cx="103" cy="47" r="3.8" fill="#dec085" />
+<circle cx="103" cy="58" r="3.6" fill="#dec085" />
+<path d="M96 76h12m-12 7h12" fill="none" stroke="#5d6e93" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(106 20) rotate(-25) scale(0.57 0.57) translate(0 0)"><path d="M0-8l5-6m-1 14 11-4m-12 10 9 3" fill="none" stroke="#c2a6aa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

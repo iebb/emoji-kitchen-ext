@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Cow × Pile of poo</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="112" rx="50" ry="4.5" fill="#e3cbb1" />
+<path d="M19 86c2-10 12-15 22-18-4-8-2-13 7-21-3-8 4-16 14-21 10-6 17-13 13-20 18 4 26 14 23 26 11 7 17 16 12 27 9 4 15 14 13 24-4 15-24 24-53 26-27 0-50-8-51-23Z" fill="#956553" />
+<path d="M21 84c4-9 11-13 21-16-3-9 2-14 7-21-3-9 4-17 14-21 10-8 16-13 12-20 17 4 26 12 23 26 10 7 15 16 11 27 11 4 15 15 12 23-3 14-27 21-53 22-24 1-45-7-47-20Z" fill="#b98767" />
+<path d="M44 46q21 11 48-5m-52 25q31 10 65-4" fill="none" stroke="#d2a07a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(68 66) rotate(-7) scale(0.8 0.8) translate(0 0)"><ellipse cx="-18" cy="-11" rx="5.3" ry="7.049" fill="#5a4338" transform="rotate(-6 -18 -11)" /><ellipse cx="18" cy="-11" rx="5.3" ry="7.049" fill="#5a4338" transform="rotate(6 18 -11)" /><ellipse cx="-19.2" cy="-13" rx="1.2" ry="1.2" fill="#efd4a7" /><ellipse cx="16.8" cy="-13" rx="1.2" ry="1.2" fill="#efd4a7" /></g>
+<g transform="translate(67 75) rotate(-8) scale(0.76 0.76) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)"><path d="M-30 8c-4-11 5-18 16-19h25c11 2 25 7 24 19-1 14-10 20-29 21-20 1-31-6-36-21Z" fill="#c99780" /><path d="M-25 1q2-8 15-8 24-1 33 5 3 5-3 6-21-2-37 1-7 1-8-4Z" fill="#d6ab8d" /><ellipse cx="-12" cy="5" rx="4.8" ry="3.0" fill="#935f50" transform="rotate(29 -12 5)" /><ellipse cx="12" cy="5" rx="4.8" ry="3.0" fill="#935f50" transform="rotate(-29 12 5)" /><path d="M-10 14q10 8 20 0" fill="none" stroke="#5a4338" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<path d="M21 50q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="#dec095" />
+</svg>

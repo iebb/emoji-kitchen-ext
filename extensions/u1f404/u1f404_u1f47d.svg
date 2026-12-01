@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Cow × Alien</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="48" ry="4.5" fill="#dbd0ad" />
+<g transform="translate(38 46) rotate(-15) scale(0.75 0.75) translate(0 0)"><path d="M4 7c-11 1-21-5-24-14 8-7 21-3 27 6 2 4 0 7-3 8Z" fill="#698d6e" /><path d="M1 3c-8 2-16-3-18-9 8-4 17-1 20 5Z" fill="#c2cc91" /></g>
+<g transform="translate(93 45) rotate(15) scale(-0.73 0.73) translate(0 0)"><path d="M4 7c-11 1-21-5-24-14 8-7 21-3 27 6 2 4 0 7-3 8Z" fill="#698d6e" /><path d="M1 3c-8 2-16-3-18-9 8-4 17-1 20 5Z" fill="#c2cc91" /></g>
+<g transform="translate(48 21) rotate(-19) scale(0.69 0.69) translate(0 0)"><path d="M-7 7c0-7 4-17 13-23 2 7 4 17-1 22-4 4-8 3-12 1Z" fill="#e4dda7" /><path d="M3-9q3 11-2 16-4 2-6 0c5-5 6-10 8-16Z" fill="#c8d99b" /></g>
+<g transform="translate(84 22) rotate(16) scale(-0.68 0.68) translate(0 0)"><path d="M-7 7c0-7 4-17 13-23 2 7 4 17-1 22-4 4-8 3-12 1Z" fill="#e4dda7" /><path d="M3-9q3 11-2 16-4 2-6 0c5-5 6-10 8-16Z" fill="#c8d99b" /></g>
+<path d="M28 56c-4-25 12-43 35-44 23-2 40 17 42 39 1 19-10 39-27 49-15 7-38-10-45-26-3-6-4-12-5-18Z" fill="#8dad80" />
+<path d="M30 53c-2-21 12-41 33-41 23-2 37 16 41 37-2 21-18 39-35 43-13 0-35-15-39-39Z" fill="#adc68e" />
+<path d="M74 20q17 3 25 20c-10 7-24 0-27-10Z" fill="#91ad7c" />
+<ellipse cx="48" cy="47" rx="9.7" ry="13" fill="#46656a" transform="rotate(-23 48 47)" />
+<ellipse cx="83" cy="47" rx="10" ry="12.5" fill="#46656a" transform="rotate(22 83 47)" />
+<ellipse cx="44" cy="45" rx="3.1" ry="4.2" fill="#d5dda6" transform="rotate(-25 44 45)" />
+<ellipse cx="80" cy="44" rx="3.0" ry="4.0" fill="#d5dda6" transform="rotate(23 80 44)" />
+<g transform="translate(66 72) rotate(-6) scale(0.73 0.73) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)"><path d="M-30 8c-4-11 5-18 16-19h25c11 2 25 7 24 19-1 14-10 20-29 21-20 1-31-6-36-21Z" fill="#c2cc91" /><path d="M-25 1q2-8 15-8 24-1 33 5 3 5-3 6-21-2-37 1-7 1-8-4Z" fill="#cdd298" /><ellipse cx="-12" cy="5" rx="4.8" ry="3.0" fill="#698d6e" transform="rotate(29 -12 5)" /><ellipse cx="12" cy="5" rx="4.8" ry="3.0" fill="#698d6e" transform="rotate(-29 12 5)" /><path d="M-10 14q10 8 20 0" fill="none" stroke="#42656b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<path d="M22 23q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="#d5d5a2" />
+<path d="M110 21q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="#d5d9a7" />
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Cow × Flying saucer</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M21 96c4-16 13-25 27-33h32c13 7 26 20 27 34-18 15-70 19-86-1z" fill="#bbb4ca" />
+<path d="M30 70c1-23 13-44 35-44 22 0 34 18 37 41l-17 12H42z" fill="#96c7cb" />
+<g transform="translate(65 52) rotate(-9) scale(0.46 0.46)"><path d="M-24-23c-10-8-11-18-6-24 2-1 5 2 5 6 1 6 6 10 12 13zm34-4c8-4 13-10 12-17 1-3 5-3 6 1 2 10-3 20-10 24z" fill="#e7b35a" /><path d="M-28-13q-20 4-25-15c12-3 23-1 30 8zm45-6c10-13 25-16 34-14-2 14-7 22-24 23z" fill="#6c9ba9" /><path d="M-29-16q-11 1-14-8c8-1 13 0 18 6zm53-5c5-7 11-9 19-10-4 7-9 12-15 12z" fill="#cbe0ce" /><path d="M-35-5c0-13 10-26 25-30 18-5 37 3 43 19 5 15-1 34-13 43-10 8-43 10-51-7-4-6-7-16-4-25z" fill="#d1e5e3" /><path d="M-34-6c1-11 11-22 23-26 6 8 8 17-1 25-5 5-11 5-21 9z" fill="#6c9ba9" /><path d="M34-13c3 10 1 21-5 30-16 0-23-7-21-17 1-10 11-16 24-16z" fill="#6c9ba9" /><ellipse cx="-17" cy="-9" rx="3.3" ry="4.2" fill="#345467" transform="rotate(-13 -17 -9)" /><circle cx="13" cy="-7" r="4.2" fill="#345467" /><path d="M-43 16c-1-12 13-20 26-17 16 2 31 8 31 20 1 11-13 17-27 17-15 1-30-7-30-20z" fill="#a9d2d4" /><ellipse cx="-32" cy="12" rx="3.6" ry="3.1" fill="#6c9ba9" transform="rotate(-14 -32 12)" /><ellipse cx="-18" cy="14" rx="3.7" ry="3.2" fill="#6c9ba9" transform="rotate(-11 -18 14)" /><path d="M-29 26q8 5 16 0" fill="none" stroke="#6c9ba9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="64" cy="79" rx="54" ry="18" fill="#7f93ad" />
+<ellipse cx="64" cy="74" rx="53" ry="12" fill="#b2b2c6" />
+<circle cx="31" cy="78" r="3.1" fill="#f0d390" />
+<circle cx="54" cy="82" r="3.4" fill="#f5dc97" />
+<circle cx="77" cy="82" r="3.2" fill="#f5dc97" />
+<circle cx="101" cy="77" r="3.1" fill="#f0d390" />
+<path d="M45 97h38l11 18H32z" fill="#afd3c8" />
+<path d="M107 20q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7z" fill="#e4c292" />
+<path d="M18 38q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5z" fill="#e6bc92" />
+</svg>

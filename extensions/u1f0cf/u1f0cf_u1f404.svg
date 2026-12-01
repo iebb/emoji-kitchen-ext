@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Joker × Cow</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M19 16h87v102H19z" fill="#d4b18c" />
+<path d="M22 13h86v99H22z" fill="#f1dec0" />
+<g transform="translate(63 69) rotate(-8) scale(0.89 0.89) translate(-44 -59)"><path d="M27 42c-4-10-1-21 6-29 4-4 7-2 6 2-3 11-3 17 0 22zm22-6c5-11 7-22 12-26 4-3 6 0 4 7-2 9-1 18-5 23z" fill="#e7b85f" /><path d="M28 33q4-13 8-17l1 18zm24 1q4-14 8-20l-2 20z" fill="#f3ce79" /><path d="M34 44c-7-6-15-7-25-4-9 3-10 8-5 12 7 6 22 6 29 1zm26-3c8-9 16-12 27-12 8 0 8 5 5 9-7 10-17 16-31 13z" fill="#8d6886" /><path d="M7 46c7-3 16 0 22 3-7 5-17 3-22-3zm59-2c5-8 13-11 21-11-4 7-10 11-21 11z" fill="#edc4ab" /><path d="M27 39c10-9 23-12 34-5 11 8 17 19 16 33-2 16-17 26-36 21-10-3-15-8-23-7-13 2-16-7-13-17 2-8 8-16 22-25z" fill="#d7b9c0" /><path d="M50 38c11 2 22 8 22 18 1 11-3 23-14 24-12 1-24-10-23-18 0-10 9-16 15-24z" fill="#8d6886" /><path d="M26 42c-3 6-4 12-2 18-3 3-10 0-13-4 4-6 8-11 15-14z" fill="#8d6886" /><path d="M9 60c11-4 28 0 37 9 7 9-1 16-14 17-9 1-24-2-28-8-3-6-1-14 5-18z" fill="#e2acaa" /><ellipse cx="13" cy="71" rx="3.25" ry="2.35" fill="#986f70" transform="rotate(25 13 71)" /><ellipse cx="29" cy="74" rx="3.5" ry="2.5" fill="#986f70" transform="rotate(-19 29 74)" /><ellipse cx="24" cy="53" rx="2.5" ry="3.7" fill="#563757" /><ellipse cx="48" cy="56" rx="3.8" ry="4.55" fill="#242a35" /><ellipse cx="48" cy="54.5" rx="1.0" ry="1.0" fill="#e4e1d2" /></g>
+<path d="M27 42c-16-1-18-18-12-26 5-7 19-5 30 1 8-12 26-8 32 1 13-8 27-1 33 4 7 7 2 20-7 23l-10-14-19 22-17-28-17 22z" fill="#a17ab3" />
+<path d="M18 33l14-12 13-3-5 23-13 5zm30-15 12-7 14 9-7 27-12-23zm32 2 17-1 11 13-9 13-9-15-12 14z" fill="#d39b76" />
+<ellipse cx="17" cy="37" rx="4.4" ry="4.4" fill="#e1b37d" />
+<ellipse cx="54" cy="12" rx="4.0" ry="4.0" fill="#edc37d" />
+<ellipse cx="105" cy="36" rx="5.0" ry="5.0" fill="#e6b983" />
+<path d="M87 95q5 -1 6 -6 1 5 6 6q-5 1 -6 6-1 -5 -6 -6z" fill="#b7859c" />
+</svg>

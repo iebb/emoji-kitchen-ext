@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Game die × Cow</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M16 53l42-28 47 13 14 16-8 40-42 25-44-15Z" fill="#8495a8" />
+<path d="M22 60l43 12 4 45-43-12Z" fill="#aab9c4" />
+<path d="M65 72l51-22-8 42-39 25Z" fill="#d8d8cc" />
+<path d="M17 53l40-28 49 13 10 12-51 22Z" fill="#f1e4cf" />
+<ellipse cx="44" cy="42" rx="5.2" ry="4" fill="#958399" transform="rotate(-31 44 42)" />
+<ellipse cx="75" cy="52" rx="5.5" ry="4.3" fill="#9e8798" transform="rotate(-15 75 52)" />
+<ellipse cx="32" cy="74" rx="5.3" ry="5.5" fill="#738aa1" transform="rotate(14 32 74)" />
+<ellipse cx="56" cy="97" rx="5.65" ry="5.9" fill="#738aa1" transform="rotate(11 56 97)" />
+<g transform="translate(62 49) rotate(9) scale(-0.67 0.67) translate(0 0)"><path d="M-5-24q-6-9-4-17 6 0 12 13m9 1q7-13 13-14 4 3-3 16Z" fill="#e8b867" /><path d="M12-18q7-17 30-19 0 18-15 27l-13 1Z" fill="#4f5362" /><path d="M17-17q7-12 21-16-3 12-12 17Z" fill="#e89fa8" /><path d="M-31 7q3-14 15-23 11-10 25-9 15 1 20 15 8 15-5 30-7 7-21 9-8 7-16 6-16-1-25-10-7-5-7-12 1-6 14-6Z" fill="#e4e2d6" /><path d="M8-24q13-1 20 14 8 15-5 27-9 3-15-5-4-7-1-12-9-7 1-24Z" fill="#4f5362" /><path d="M-22-9q12-14 19-10 7 7 1 16-3 4-12 2l-9 4Z" fill="#4f5362" /><path d="M-39 9q6-4 16 0 9 4 8 11-3 6-10 5-13-2-15-10-1-4 1-6Z" fill="#e89fa8" /><ellipse cx="-31" cy="13" rx="2.8" ry="1.9" fill="#faf0d9" transform="rotate(-13 -31 13)" /><ellipse cx="-6" cy="-4" rx="3.5" ry="4.4" fill="#3b3c47" transform="rotate(16 -6 -4)" /><path d="M-31 20q9 2 15-3-2 13-10 13-6 0-5-10Z" fill="#3b3c47" /><path d="M-26 27q2-3 6-1l-3 3Z" fill="#e89fa8" /></g>
+<g transform="translate(79 63) rotate(-23) scale(0.45 0.45) translate(0 0)"><path d="M-9 10q-3-7-2-16 4-11 12-10 8-1 11 13l-1 14q-9 8-20-1Z" fill="#e4e2d6" /><path d="M-9 7q7 1 9-1 2 3 11 0l-1 6q-9 6-17 0Z" fill="#4f5362" /></g>
+<ellipse cx="88" cy="86" rx="6.65" ry="7" fill="#7b94a6" transform="rotate(-13 88 86)" />
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Grapes × Cow</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="110" rx="50" ry="4.5" fill="#ded0b6" />
+<path d="M65 48q-3-17 8-26 6-7 14-5" fill="none" stroke="#79965a" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M74 26q9-10 23-10-7 11-23 10Z" fill="#85a459" />
+<g transform="translate(65 61) rotate(-3) scale(0.94 0.94) translate(0 0)"><g transform="translate(-26 -11) rotate(-13) scale(1 1) translate(0 0)"><path d="M4 7c-11 1-21-5-24-14 8-7 21-3 27 6 2 4 0 7-3 8Z" fill="#7f659f" /><path d="M1 3c-8 2-16-3-18-9 8-4 17-1 20 5Z" fill="#af81a9" /></g><g transform="translate(26 -11) rotate(13) scale(-1 1) translate(0 0)"><path d="M4 7c-11 1-21-5-24-14 8-7 21-3 27 6 2 4 0 7-3 8Z" fill="#7f659f" /><path d="M1 3c-8 2-16-3-18-9 8-4 17-1 20 5Z" fill="#af81a9" /></g></g>
+<ellipse cx="34" cy="65" rx="17" ry="18" fill="#9673aa" transform="rotate(-13 34 65)" />
+<ellipse cx="94" cy="64" rx="18" ry="16" fill="#8b6ba6" transform="rotate(11 94 64)" />
+<ellipse cx="45" cy="85" rx="20" ry="17" fill="#8c6aa5" transform="rotate(-11 45 85)" />
+<ellipse cx="82" cy="85" rx="22" ry="18" fill="#8065a0" transform="rotate(15 82 85)" />
+<ellipse cx="64" cy="94" rx="14" ry="13" fill="#9271a7" />
+<ellipse cx="64" cy="65" rx="29" ry="24" fill="#ab85b5" transform="rotate(-4 64 65)" />
+<g transform="translate(66 66) rotate(-9) scale(0.78 0.78) translate(0 0)"><path d="M9-22c6-4 16-1 18 7 1 6-7 10-13 8-6-2-8-10-5-15Z" fill="#7f659f" /><g transform="translate(0 -5) rotate(0) scale(1 1) translate(0 0)"><ellipse cx="-18" cy="-11" rx="3.8" ry="5.054" fill="#55436a" transform="rotate(-6 -18 -11)" /><ellipse cx="18" cy="-11" rx="3.8" ry="5.054" fill="#55436a" transform="rotate(6 18 -11)" /><ellipse cx="-19.2" cy="-13" rx="1.2" ry="1.2" fill="#e1bbd0" /><ellipse cx="16.8" cy="-13" rx="1.2" ry="1.2" fill="#e1bbd0" /></g><g transform="translate(0 0) rotate(0) scale(0.86 0.86) translate(0 0)"><g transform="translate(0 0) rotate(-4) scale(1 1) translate(0 0)"><path d="M-30 8c-4-11 5-18 16-19h25c11 2 25 7 24 19-1 14-10 20-29 21-20 1-31-6-36-21Z" fill="#af81a9" /><path d="M-25 1q2-8 15-8 24-1 33 5 3 5-3 6-21-2-37 1-7 1-8-4Z" fill="#c094b6" /><ellipse cx="-12" cy="5" rx="4.8" ry="3.0" fill="#7f659f" transform="rotate(29 -12 5)" /><ellipse cx="12" cy="5" rx="4.8" ry="3.0" fill="#7f659f" transform="rotate(-29 12 5)" /><path d="M-10 14q10 8 20 0" fill="none" stroke="#55436a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+<ellipse cx="47" cy="48" rx="5.5" ry="3" fill="#bd9bc1" transform="rotate(-22 47 48)" />
+<ellipse cx="86" cy="78" rx="4.3" ry="2.9" fill="#aa8eb7" transform="rotate(11 86 78)" />
+</svg>
