@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Crocodile × Fox</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="105" rx="51" ry="5" fill="#e1ceb1" />
+<path fill="#df8667" d="M68 70Q81 75 98 69Q114 58 119 42Q124 49 123 60Q124 73 110 82Q91 93 75 91Z" />
+<path fill="#b47375" d="M75 83Q100 87 114 74Q121 69 122 56Q125 68 116 77Q106 91 75 91Z" />
+<g transform="translate(93 75) rotate(-10) scale(1 1)"><ellipse cx="0" cy="0" rx="4.1" ry="2.542" fill="#f1b58e" /></g>
+<g transform="translate(106 68) rotate(-34) scale(1 1)"><ellipse cx="0" cy="0" rx="3.55" ry="2.201" fill="#f1b58e" /></g>
+<g transform="translate(116 58) rotate(-55) scale(1 1)"><ellipse cx="0" cy="0" rx="3.2" ry="1.984" fill="#f1b58e" /></g>
+<path fill="#f9e8ca" d="M99 74Q114 65 119 42Q126 55 121 65Q116 77 105 82l3-5-8 2 3-4Z" />
+<path fill="#a36d6a" d="M35 76Q28 79 19 78Q14 79 14 84Q14 91 24 91Q32 90 39 86Zm47-14q10-2 17 9l7 7q4 5-3 8-10 1-15-6-9-2-11-12Z" />
+<path fill="#ea976c" d="M35 67Q42 51 54 44Q65 41 77 43Q91 44 101 56Q111 71 98 82Q87 94 66 95Q45 93 35 76Z" />
+<path fill="#f9e0b3" d="M41 74Q60 72 72 65Q98 65 102 71Q93 91 75 93Q46 99 41 74Z" />
+<g transform="translate(62 50) rotate(-12) scale(1 1)"><ellipse cx="0" cy="0" rx="3.55" ry="2.201" fill="#fdba86" /></g>
+<g transform="translate(72 52) rotate(7) scale(1 1)"><ellipse cx="0" cy="0" rx="3.4" ry="2.108" fill="#fdba86" /></g>
+<g transform="translate(85 54) rotate(15) scale(1 1)"><ellipse cx="0" cy="0" rx="3.65" ry="2.263" fill="#fdba86" /></g>
+<g transform="translate(90 62) rotate(25) scale(1 1)"><ellipse cx="0" cy="0" rx="3.4" ry="2.108" fill="#fdba86" /></g>
+<g transform="translate(65 62) rotate(-13) scale(1 1)"><ellipse cx="0" cy="0" rx="3.25" ry="2.015" fill="#fdba86" /></g>
+<path fill="#b86e6e" d="M35 58Q24 43 29 31Q33 28 53 44Q62 37 74 32Q77 48 68 59Z" />
+<path fill="#ecae94" d="M32 36l14 10-10 4Zm37 2-12 9 8 5Z" />
+<path fill="#a96e65" d="M11 74Q18 70 33 71Q47 65 60 67Q63 75 50 88Q39 96 21 94Q10 93 10 84Q10 80 13 78Z" />
+<path fill="#cc755c" d="M13 77Q24 78 34 74Q46 70 58 70Q53 80 46 82Q32 92 19 89Q14 87 13 77Z" />
+<path fill="#f8e5c8" d="M15 80q4 1 5 6l5-5q3 1 4 5l6-8 5 5 5-8 5 4 3-7 4 1-5 8-6 2-5 2-7 3-8 1-7-1Z" />
+<path fill="#e79466" d="M11 63Q16 60 25 62Q30 62 35 57Q40 48 50 48Q61 49 65 60Q62 71 48 73Q31 83 15 80Q10 78 9 73Q7 67 11 63Z" />
+<path fill="#f8e4bb" d="M10 66Q13 62 26 64Q33 63 42 57L57 59Q59 70 49 74Q33 84 15 79Q8 76 10 66Z" />
+<ellipse cx="46" cy="60" rx="4.45" ry="4.45" fill="#2d2e31" />
+<ellipse cx="14" cy="69" rx="2" ry="2" fill="#2d2e31" />
+<ellipse cx="24" cy="70" rx="1.95" ry="1.95" fill="#2d2e31" />
+<path fill="#9c6e6c" d="M42 73Q54 75 50 84Q42 88 39 93Q38 99 30 97Q25 92 30 88L31 78Zm33 1q16-4 23 1 5 4 10 11 2 7-9 5-9-5-13-4-7 1-11-4Z" />
+<path fill="#bd7e71" d="M42 73Q54 75 50 84Q42 88 39 93Q38 99 30 97Q25 92 30 88L31 78Zm33 1q16-4 23 1 5 4 10 11 2 7-9 5-9-5-13-4-7 1-11-4Z" />
+<path fill="none" stroke="#e9ad8a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" d="M30 94l5 1m66-9 4 3" />
+</svg>
