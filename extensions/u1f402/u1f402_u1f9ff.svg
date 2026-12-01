@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ox × Nazar amulet</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="68" cy="65" rx="43" ry="45" fill="#6593af" transform="rotate(-13 68 65)" />
+<ellipse cx="68" cy="65" rx="35" ry="37" fill="#9fbdc7" transform="rotate(-12 68 65)" />
+<ellipse cx="68" cy="65" rx="27" ry="27" fill="#e4e2bb" transform="rotate(-11 68 65)" />
+<ellipse cx="68" cy="65" rx="18" ry="17" fill="#80a8b5" transform="rotate(-11 68 65)" />
+<g transform="translate(65 68) rotate(-13) scale(0.48 0.48) translate(0 0)"><path d="M-18-20q-18-5-19-16-1-7 6-8-3 4 1 9 4 5 12 6l5 5Z" fill="#a98476" /><path d="M-29-40q0 9 13 12l-2 5q-16-6-15-13 0-3 4-4Z" fill="#e8b978" /><path d="M-25-24q14-10 27-4 14 3 18 15 10 6 15 24 4 12-5 24-13 9-29 0-13-5-14-22-11 1-21-9-7-10 0-16Z" fill="#91a9bd" /><path d="M3-20q17-4 24 4-3 7-11 7-7 0-10-3-1 5 3 9 5 7-2 14-5 4-10 3 6-10 0-17-4-9 0-17Z" fill="#63758d" /><path d="M-30-11q8 2 11 11 2 5-2 10-11 3-17-7-3-7 8-14Z" fill="#b6c9c1" /><ellipse cx="-31" cy="-2" rx="2.45" ry="3.2" fill="#46556b" transform="rotate(23 -31 -2)" /><ellipse cx="-13" cy="-16" rx="2.8" ry="3.85" fill="#46556b" transform="rotate(-14 -13 -16)" /><path d="M-34 3q8 4 15 0-2 8-8 8-5-2-7-8Z" fill="#46556b" /><path d="M9-22q-6-9-6-14-1-5-8-8 12-6 22 4 6 8 6 17-5 5-14 1Z" fill="#a98476" /><path d="M9-27q-1-13-14-17 9-6 18 1 7 5 9 15-5 5-13 1Z" fill="#e8b978" /></g>
+<path d="M36 88q23 24 62 5-13 18-35 17-19-3-27-22Z" fill="#7199ae" />
+<path d="M50 36q13-7 24-4" fill="none" stroke="#d4e3ce" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(111 34) rotate(-10) scale(0.52 0.52) translate(0 0)"><path d="M0-7l5-7m-1 15 11-4m-13 9 9 3" fill="none" stroke="#caaf86" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

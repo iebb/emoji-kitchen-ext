@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Scissors × Ox</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M36 14q-18-2-24 15-4 14 10 23 12 7 24-3l15 19 7-9-14-18q0-16-11-24Z" fill="#bf687b" />
+<path d="M82 17q-13 7-13 20l7 11-18 22 8 7 19-25q14 0 22-9 10-12 1-24-11-10-26-2Z" fill="#d48592" />
+<ellipse cx="34" cy="34" rx="10" ry="11" fill="#eadcc8" transform="rotate(-15 34 34)" />
+<ellipse cx="93" cy="33" rx="10" ry="11" fill="#eadcc8" transform="rotate(21 93 33)" />
+<path d="M51 61l12-11 43 54q4 5 0 10L76 93Z" fill="#9fb4be" />
+<path d="M63 57l11 11-34 43q-7 6-10-1Z" fill="#7596aa" />
+<circle cx="64" cy="72" r="5.25" fill="#ead9bc" />
+<g transform="translate(45 86) rotate(12) scale(0.56 0.56) translate(0 0)"><path d="M-18-20q-18-5-19-16-1-7 6-8-3 4 1 9 4 5 12 6l5 5Z" fill="#a98476" /><path d="M-29-40q0 9 13 12l-2 5q-16-6-15-13 0-3 4-4Z" fill="#e8b978" /><path d="M-25-24q14-10 27-4 14 3 18 15 10 6 15 24 4 12-5 24-13 9-29 0-13-5-14-22-11 1-21-9-7-10 0-16Z" fill="#91a9bd" /><path d="M3-20q17-4 24 4-3 7-11 7-7 0-10-3-1 5 3 9 5 7-2 14-5 4-10 3 6-10 0-17-4-9 0-17Z" fill="#63758d" /><path d="M-30-11q8 2 11 11 2 5-2 10-11 3-17-7-3-7 8-14Z" fill="#b6c9c1" /><ellipse cx="-31" cy="-2" rx="2.45" ry="3.2" fill="#46556b" transform="rotate(23 -31 -2)" /><ellipse cx="-13" cy="-16" rx="2.8" ry="3.85" fill="#46556b" transform="rotate(-14 -13 -16)" /><path d="M-34 3q8 4 15 0-2 8-8 8-5-2-7-8Z" fill="#46556b" /><path d="M9-22q-6-9-6-14-1-5-8-8 12-6 22 4 6 8 6 17-5 5-14 1Z" fill="#a98476" /><path d="M9-27q-1-13-14-17 9-6 18 1 7 5 9 15-5 5-13 1Z" fill="#e8b978" /></g>
+<path d="M14 93q11-5 18 8l-8 14-11-1-7-11Z" fill="#debaa5" />
+<path d="M111 55l7-5m-5 12 9 1" fill="none" stroke="#dfab97" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Saxophone × Ox</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M25 43q-8-10 5-19 18-9 33 0-14 26-12 53 2 17 21 13 16-3 17-32 1-26 17-37 9-5 15 5l-3 9q-7-6-11 4-4 11-6 36-3 28-27 38-34 14-50-9-13-16 1-61Z" fill="#cd8c4b" />
+<path d="M28 43q-7-9 5-15 14-8 26-3-14 25-11 53 1 24 24 22-17 16-34 10-25-9-10-67Z" fill="#edb264" />
+<ellipse cx="43" cy="28" rx="18" ry="8" fill="#cb824d" transform="rotate(-12 43 28)" />
+<ellipse cx="42" cy="28" rx="12" ry="4.4" fill="#9d6249" transform="rotate(-12 42 28)" />
+<g transform="translate(66 81) rotate(-13) scale(-0.62 0.62) translate(0 0)"><path d="M-18-20q-18-5-19-16-1-7 6-8-3 4 1 9 4 5 12 6l5 5Z" fill="#b58661" /><path d="M-29-40q0 9 13 12l-2 5q-16-6-15-13 0-3 4-4Z" fill="#f0c274" /><path d="M-25-24q14-10 27-4 14 3 18 15 10 6 15 24 4 12-5 24-13 9-29 0-13-5-14-22-11 1-21-9-7-10 0-16Z" fill="#c59861" /><path d="M3-20q17-4 24 4-3 7-11 7-7 0-10-3-1 5 3 9 5 7-2 14-5 4-10 3 6-10 0-17-4-9 0-17Z" fill="#9b7654" /><path d="M-30-11q8 2 11 11 2 5-2 10-11 3-17-7-3-7 8-14Z" fill="#e4b885" /><ellipse cx="-31" cy="-2" rx="2.45" ry="3.2" fill="#5e4d41" transform="rotate(23 -31 -2)" /><ellipse cx="-13" cy="-16" rx="2.8" ry="3.85" fill="#5e4d41" transform="rotate(-14 -13 -16)" /><path d="M-34 3q8 4 15 0-2 8-8 8-5-2-7-8Z" fill="#5e4d41" /><path d="M9-22q-6-9-6-14-1-5-8-8 12-6 22 4 6 8 6 17-5 5-14 1Z" fill="#b58661" /><path d="M9-27q-1-13-14-17 9-6 18 1 7 5 9 15-5 5-13 1Z" fill="#f0c274" /></g>
+<circle cx="102" cy="48" r="3.4" fill="#f0ca87" />
+<circle cx="100" cy="60" r="3.4" fill="#f0ca87" />
+<circle cx="97" cy="73" r="3.4" fill="#f0ca87" />
+<g transform="translate(78 28) rotate(6) scale(0.78 0.78) translate(0 0)"><path d="M-1 6v-14l8 2" fill="none" stroke="#b7849b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.85" fill="#b7849b" transform="rotate(-17 -3 5)" /></g>
+</svg>

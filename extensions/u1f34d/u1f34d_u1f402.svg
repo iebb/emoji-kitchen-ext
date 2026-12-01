@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pineapple × Ox</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="50" ry="4.45" fill="#dfd0a8" />
+<path d="M64 46c-11-4-25-12-27-23 8-3 16 3 21 7-1-10 4-16 12-23 9 7 9 17 7 23 9-8 18-8 27-6-3 12-15 20-28 24Z" fill="#7d9c53" />
+<path d="M19 76c-4-25 13-34 33-38 21-5 49 4 59 18 11 19 5 38-13 45-18 9-36 6-53 0-15-5-23-12-26-25Z" fill="#c5964d" />
+<path d="M20 74c-3-23 12-32 33-36 21-5 48 4 57 19 10 17 5 35-12 41-18 8-35 6-51 0-15-5-24-12-27-24Z" fill="#e7b45a" />
+<path d="M28 55l58 43m-42-47 58 38m-48-47 48 31m-72 13 39-38m-27 45 53-42m-39 51 50-39" fill="none" stroke="#c6964d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(44 54) rotate(-17) scale(0.49 0.49) translate(0 0)"><path d="M7 8c5-11 1-21-2-27-8-15-20-16-28-8 6-2 10 3 13 9 5 11-3 19 2 25 4 4 10 5 15 1Z" fill="#ad794d" /><path d="M4 6c4-11 0-21-2-26-7-12-16-14-24-8 6-1 9 3 13 9 5 11-2 20 2 25 4 3 8 3 11 0Z" fill="#e6ac69" /><path d="M-14-27c8 2 13 13 15 20l-3-2c-4-12-7-15-12-18Z" fill="#e6ac69" /></g>
+<g transform="translate(66 52) rotate(10) scale(-0.54 0.54) translate(0 0)"><path d="M7 8c5-11 1-21-2-27-8-15-20-16-28-8 6-2 10 3 13 9 5 11-3 19 2 25 4 4 10 5 15 1Z" fill="#ad794d" /><path d="M4 6c4-11 0-21-2-26-7-12-16-14-24-8 6-1 9 3 13 9 5 11-2 20 2 25 4 3 8 3 11 0Z" fill="#e6ac69" /><path d="M-14-27c8 2 13 13 15 20l-3-2c-4-12-7-15-12-18Z" fill="#e6ac69" /></g>
+<path d="M31 68q9-10 25-10c13 1 23 7 23 15-1 13-15 20-29 16-13-3-22-10-19-21Z" fill="#edc26e" />
+<ellipse cx="40" cy="67" rx="2.1" ry="2.95" fill="#81563f" />
+<ellipse cx="64" cy="66" rx="2.1" ry="2.95" fill="#81563f" />
+<ellipse cx="42" cy="76" rx="2.45" ry="1.55" fill="#81563f" transform="rotate(-17 42 76)" />
+<ellipse cx="60" cy="77" rx="2.45" ry="1.55" fill="#81563f" transform="rotate(16 60 77)" />
+<path d="M47 83q5 3 11-2" fill="none" stroke="#81563f" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

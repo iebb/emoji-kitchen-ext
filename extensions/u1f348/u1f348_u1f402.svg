@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Melon × Ox</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="50" ry="4.65" fill="#e2c8a4" />
+<path d="M14 65c13-11 30-20 50-20 18 0 38 6 51 17 1 14-17 24-42 27-25 2-48-8-59-24Z" fill="#8da15b" />
+<path d="M26 60q17-9 36-8m6 0q22 2 36 9" fill="none" stroke="#b3bb6c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25 64q13-11 29-15l12-21c14 0 24 10 26 19 12 4 18 11 22 18-13 7-30 13-52 13-18 0-33-3-37-14Z" fill="#a6ab65" />
+<g transform="translate(64 64) rotate(-7) scale(0.78 0.78) translate(0 0)"><g transform="translate(0 -8) rotate(0) scale(0.73 0.73) translate(0 0)"><ellipse cx="-17" cy="-7" rx="3.25" ry="4.3875" fill="#5a7447" transform="rotate(-3 -17 -7)" /><ellipse cx="17" cy="-8" rx="3.25" ry="4.3225" fill="#5a7447" transform="rotate(3 17 -8)" /></g><g transform="translate(-5 3) rotate(-6) scale(0.73 0.73) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)"><path d="M-25 7q5-9 21-11c15-4 22 2 26 12 4 10-4 18-20 19-15 4-27-4-27-14Z" fill="#c1ca88" /><ellipse cx="-12" cy="8" rx="3.35" ry="2.3" fill="#5a7447" transform="rotate(-24 -12 8)" /><ellipse cx="7" cy="8" rx="3.0" ry="2.25" fill="#5a7447" transform="rotate(19 7 8)" /><path d="M-8 17q8 6 16 0" fill="none" stroke="#5a7447" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+<path d="M15 65c5 17 24 35 46 39 24 5 47-5 56-23l-2-18c-10 16-29 21-50 21-22 1-40-9-50-19Z" fill="#759353" />
+<path d="M18 65q20 19 47 19 29 0 50-21l2 14c-7 16-29 22-53 20-24-2-35-9-46-32Z" fill="#e2bc7c" />
+<path d="M36 84q10 7 24 8m23 0q13-3 21-10" fill="none" stroke="#d79e67" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

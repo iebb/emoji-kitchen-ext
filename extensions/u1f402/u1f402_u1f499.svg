@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ox × Blue heart</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="50" ry="4.25" fill="#b7d1c5" />
+<path d="M15 70c-1-13 9-26 25-28 6-9 20-14 30-5 8-10 21-9 30-2 11 7 12 20 4 32-10 16-25 19-36 30-15-4-19-11-28-14-10 3-21-3-25-13Z" fill="#709bad" />
+<path d="M17 69c0-13 9-24 24-27 6-9 19-13 29-4 8-10 21-9 29-3 10 8 10 20 3 31-9 15-23 19-35 29-14-3-20-11-27-14-9 3-20-2-23-12Z" fill="#9cc3c5" />
+<g transform="translate(39 52) rotate(-12) scale(0.56 0.56) translate(0 0)"><path d="M7 8c5-11 1-21-2-27-8-15-20-16-28-8 6-2 10 3 13 9 5 11-3 19 2 25 4 4 10 5 15 1Z" fill="#bcb5c7" /><path d="M4 6c4-11 0-21-2-26-7-12-16-14-24-8 6-1 9 3 13 9 5 11-2 20 2 25 4 3 8 3 11 0Z" fill="#e1d6b6" /><path d="M-14-27c8 2 13 13 15 20l-3-2c-4-12-7-15-12-18Z" fill="#e1d6b6" /></g>
+<g transform="translate(63 50) rotate(-4) scale(-0.58 0.58) translate(0 0)"><path d="M7 8c5-11 1-21-2-27-8-15-20-16-28-8 6-2 10 3 13 9 5 11-3 19 2 25 4 4 10 5 15 1Z" fill="#bcb5c7" /><path d="M4 6c4-11 0-21-2-26-7-12-16-14-24-8 6-1 9 3 13 9 5 11-2 20 2 25 4 3 8 3 11 0Z" fill="#e1d6b6" /><path d="M-14-27c8 2 13 13 15 20l-3-2c-4-12-7-15-12-18Z" fill="#e1d6b6" /></g>
+<path d="M28 67c7-8 29-10 36-5 9 7 5 15-2 21-12 6-30 2-34-8-2-2-1-5 0-8Z" fill="#b8d4cd" />
+<ellipse cx="35" cy="61" rx="2.2" ry="3.0" fill="#52798a" />
+<ellipse cx="55" cy="60" rx="2.2" ry="3.0" fill="#52798a" />
+<ellipse cx="36" cy="70" rx="2.4" ry="1.5" fill="#52798a" transform="rotate(-15 36 70)" />
+<ellipse cx="53" cy="71" rx="2.4" ry="1.5" fill="#52798a" transform="rotate(16 53 71)" />
+<path d="M40 76q5 3 10-1" fill="none" stroke="#52798a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 98q12-7 21-4-8 6-21 4Zm68 0q15-8 25-4-7 6-25 4Z" fill="#a9cfc7" />
+<path d="M88 42q5 1 8 6m-14 28 8-5" fill="none" stroke="#bed8cf" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
