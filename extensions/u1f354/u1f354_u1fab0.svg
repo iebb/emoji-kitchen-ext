@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hamburger × Fly</title>
+<desc>The sesame bun forms the tilting fly’s back. Its face sits on the bun and the burger layers arc underneath it. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M50 59Q35 47 41 23Q46 8 56 9Q67 8 69 20Q74 41 58 57Z" fill="#a6cbcd" />
+<path d="M75 60Q86 42 105 36Q119 33 123 40Q128 49 114 62Q96 77 75 65Z" fill="#79b4bf" />
+<path d="M54 55Q52 32 57 17m-1 22 7-7m17 30q16-14 34-20m-20 10 3-10m1 9 11 1" fill="none" stroke="#5996a1" stroke-width="2.8" stroke-linecap="round" />
+<path d="M33 83L21 90L15 88M59 91L73 107L68 113M92 73L106 75L114 69" fill="none" stroke="#935834" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 89Q40 79 58 73Q79 68 109 63Q119 68 113 80Q107 92 86 102Q64 114 45 112Q24 111 18 100Q15 94 22 89Z" fill="#aa5325" />
+<path d="M24 92Q45 82 62 76Q85 69 108 67Q116 71 110 80Q103 91 85 99Q63 110 45 109Q26 109 21 100Q17 96 24 92Z" fill="#eb9340" />
+<path d="M20 90Q33 84 51 77Q73 68 102 62Q114 61 117 67Q119 73 109 80Q96 89 80 91Q58 95 46 101Q31 107 22 101Q16 97 20 90Z" fill="#855031" />
+<path d="M23 87Q34 84 45 80Q54 72 63 74Q69 62 81 64Q95 58 106 57Q111 60 115 62Q120 66 114 69Q108 73 103 71Q98 78 87 77Q79 84 73 80Q66 84 59 82Q49 93 40 89Q31 99 24 94Q19 92 23 87Z" fill="#6f9e35" />
+<path d="M23 84Q37 77 54 74Q83 59 108 54L113 62Q87 76 63 84Q42 94 27 93Z" fill="#e85230" />
+<path d="M32 88Q52 81 72 73L66 91Q64 95 59 91l-7-5-11 8Z" fill="#ffd258" />
+<path d="M13 72Q14 49 35 39Q56 26 82 33Q107 40 113 56Q116 65 99 70Q74 76 62 85Q41 101 26 93Q11 87 13 72Z" fill="#c5682c" />
+<path d="M16 70Q18 51 37 42Q56 30 80 36Q103 42 110 56Q113 62 98 66Q72 74 60 82Q41 97 28 90Q16 85 16 70Z" fill="#faab45" />
+<path d="M26 54Q34 45 47 43Q53 43 52 47Q50 51 44 52Q35 55 31 60Q26 64 26 54Z" fill="#ffd173" />
+<path d="M47 92L44 104L34 110M63 89L67 101L81 107M90 81L102 88L114 86" fill="none" stroke="#b8783e" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="29.6" cy="70.3" rx="6.9" ry="8.3" transform="rotate(28 29.6 70.3)" fill="#b3492a" />
+<ellipse cx="47.8" cy="67.0" rx="8.2" ry="9.4" transform="rotate(26 47.8 67.0)" fill="#b3492a" />
+<ellipse cx="28" cy="69.5" rx="6.4" ry="7.9" transform="rotate(28 28 69.5)" fill="#2b1d17" />
+<ellipse cx="46.2" cy="66.2" rx="7.7" ry="9.0" transform="rotate(26 46.2 66.2)" fill="#2b1d17" />
+<path d="M33 82Q39 87 44 80" fill="none" stroke="#382516" stroke-width="3.9" stroke-linecap="round" />
+<path d="M71 43l4 2m7 7 5-1m8 4 4 1m-41-7 3 2m9 5 5 1" fill="none" stroke="#ffdc88" stroke-width="3.3" stroke-linecap="round" />
+</svg>

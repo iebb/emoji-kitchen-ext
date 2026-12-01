@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Peanuts × Fly</title>
+<desc>Two pulled peanut-shell halves form the wings. The bent nut seed itself forms a hopping fly. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M53 65Q38 65 25 53Q14 44 11 31Q8 24 14 20Q27 16 39 32Q44 39 54 43Q65 48 65 58Z" fill="#c98336" />
+<path d="M53 62Q38 62 28 51Q16 42 15 31Q13 25 19 24Q29 22 38 34Q42 42 53 47Q62 52 60 56Z" fill="#eeb250" />
+<path d="M65 62Q60 53 68 45Q78 38 81 25Q86 13 100 11Q111 10 113 19Q115 30 104 41Q98 48 94 59Q88 73 74 73Z" fill="#be7331" />
+<path d="M68 61Q66 53 71 49Q82 42 85 29Q90 18 100 16Q108 15 109 21Q109 30 101 38Q94 47 90 58Q85 70 74 68Z" fill="#f1b65a" />
+<path d="M21 29Q35 35 43 48Q47 53 56 57m-29-20 7-3m0 12 9-3m2 14 6-4m21 10q11-10 18-26 6-9 14-15m-21 20 13 1m-17 7 11 1m4-20 8 1" fill="none" stroke="#aa7136" stroke-width="3.1" stroke-linecap="round" />
+<path d="M26 32l2 8m6-1 2 8m7-2 2 9m45-28 6 6m-9 2 6 6m-12 3 8 7m-14 5 7 4" fill="none" stroke="#d49343" stroke-width="2.3" stroke-linecap="round" />
+<path d="M34 90L18 88L10 95M63 82L75 94L72 105M96 73L108 77L117 70" fill="none" stroke="#a66136" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M29 80Q35 65 54 65Q66 70 75 57Q86 48 97 55Q107 62 103 74Q98 88 85 91Q71 92 63 101Q50 118 35 109Q20 100 29 80Z" fill="#bf7037" />
+<path d="M32 82Q37 68 53 68Q67 74 77 60Q86 52 95 58Q104 65 99 74Q95 85 84 88Q71 89 61 98Q49 114 36 106Q23 99 32 82Z" fill="#e29953" />
+<path d="M38 83Q44 74 53 75Q60 75 61 79Q60 83 53 82Q45 84 42 89Q36 92 38 83ZM79 65Q88 55 93 61Q96 64 91 68Q85 71 81 76Q77 78 77 73Z" fill="#f7bf78" />
+<path d="M39 105L34 113L21 113M52 108L57 116L68 120M83 88L92 99L106 101" fill="none" stroke="#ab6b40" stroke-width="6.7" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="43.2" cy="91.3" rx="7.0" ry="8.4" transform="rotate(25 43.2 91.3)" fill="#ad472b" />
+<ellipse cx="59.7" cy="91.0" rx="7.7" ry="9.2" transform="rotate(23 59.7 91.0)" fill="#ad472b" />
+<ellipse cx="41.7" cy="90.7" rx="6.5" ry="8.0" transform="rotate(25 41.7 90.7)" fill="#31221c" />
+<ellipse cx="58" cy="90.2" rx="7.3" ry="8.7" transform="rotate(23 58 90.2)" fill="#31221c" />
+<path d="M45 101Q49 107 55 101" fill="none" stroke="#37241b" stroke-width="3.8" stroke-linecap="round" />
+</svg>

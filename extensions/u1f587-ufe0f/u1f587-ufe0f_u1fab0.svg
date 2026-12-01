@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Linked paperclips × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M53 83C26 74 15 59 13 43 11 28 20 18 33 20 45 21 54 28 63 39L77 56Q87 70 75 79 65 87 53 76L34 59Q25 52 29 44 33 39 41 45l21 20" fill="none" stroke="#699caa" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M53 83C26 74 15 59 13 43 11 28 20 18 33 20 45 21 54 28 63 39L77 56Q87 70 75 79 65 87 53 76L34 59Q25 52 29 44 33 39 41 45l21 20" fill="none" stroke="#9cdce6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M75 57C80 43 94 24 106 26 118 29 121 42 117 53L102 96Q98 109 85 107 71 105 71 91L82 66Q85 60 93 62 100 64 98 72L91 91" fill="none" stroke="#be667e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M75 57C80 43 94 24 106 26 118 29 121 42 117 53L102 96Q98 109 85 107 71 105 71 91L82 66Q85 60 93 62 100 64 98 72L91 91" fill="none" stroke="#ef98ae" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M54 73Q38 73 33 61 32 56 37 54 46 50 59 64Z" fill="#88cbd7" fill-rule="nonzero" />
+<path d="M62 72Q68 57 76 56 84 55 84 62 83 72 64 78Z" fill="#58b1c2" fill-rule="nonzero" />
+<path d="M37 59q9 2 16 10m17 0 8-8" fill="none" stroke="#428d9b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M57 80q-8 4-13-4l1-4m15 15q-9 8-15 1m27-6q6 9 13 5m-10-9q10 1 13-8l-3-2m-15 3q9-1 9-10l-3-4" fill="none" stroke="#808486" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M54 69q8-12 21-7 14 5 14 18-1 12-16 16-16 3-24-7-7-11 5-20Z" fill="#53575b" fill-rule="nonzero" />
+<ellipse cx="63.5" cy="77" rx="6.8500000000000005" ry="8.85" fill="#b33b28" transform="rotate(12 63.5 77)" />
+<ellipse cx="62" cy="76" rx="6.2" ry="8.5" fill="#121214" transform="rotate(12 62 76)" />
+<ellipse cx="78.5" cy="76" rx="7.550000000000001" ry="9.45" fill="#b33b28" transform="rotate(22 78.5 76)" />
+<ellipse cx="77" cy="75" rx="6.9" ry="9.1" fill="#121214" transform="rotate(22 77 75)" />
+<path d="M68 87q4 3 7-1" fill="none" stroke="#121214" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

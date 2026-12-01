@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Electric plug × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M83 84q14 4 15 15 1 9 11 11l9-2" fill="none" stroke="#3d4043" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M86 86q9 4 10 12" fill="none" stroke="#6a6d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M53 65Q31 68 18 58 10 51 14 44 20 35 35 42 47 48 53 59Z" fill="#63b5bf" fill-rule="nonzero" />
+<path d="M20 47q14 10 27 12" fill="none" stroke="#428d9b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M67 57q10-28 30-31 13-2 15 8 1 14-16 24-13 7-28 5Z" fill="#9bd8dc" fill-rule="nonzero" />
+<path d="M76 55q15-7 26-20m-14 14-1-10m9 4 8-1" fill="none" stroke="#428d9b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M47 56 22 29q-3-5 2-7l3-1q2 0 5 3l25 24ZM39 68 14 49q-3-3 0-6l4-4q2-2 5 1l25 20Z" fill="#b8bec3" fill-rule="nonzero" />
+<path d="M22 29q-3-5 2-7l3-1q2 0 5 3l4 5-9 6ZM14 49q-3-3 0-6l4-4q2-2 5 1l5 4-8 10Z" fill="#e4e6e6" fill-rule="nonzero" />
+<path d="M73 79q6-10 13-11l10 11q4 8-8 13l-6 0Z" fill="#3b3c40" fill-rule="nonzero" />
+<path d="M83 76l9 10m-14-5 7 10" fill="none" stroke="#75787a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M53 42q17 0 29 14 12 12 6 23-5 11-20 15-16 4-30-10L28 74q-4-5 0-9Z" fill="#474b50" fill-rule="nonzero" />
+<path d="M52 44q15 1 25 12 2 9-6 16-13 10-35 9l-8-7q-3-5 2-9Z" fill="#64696c" fill-rule="nonzero" />
+<path d="M61 86q1 8-6 14l-4 0m20-11q9 5 3 11l-4 3m9-16q11 0 12 7" fill="none" stroke="#808486" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34 58q6-12 19-14 14-1 21 8 7 10-1 19-8 10-23 10-17-2-21-10-3-6 5-13Z" fill="#53575b" fill-rule="nonzero" />
+<ellipse cx="46.5" cy="60" rx="8.15" ry="9.65" fill="#b33b28" transform="rotate(-14 46.5 60)" />
+<ellipse cx="45" cy="59" rx="7.5" ry="9.3" fill="#121214" transform="rotate(-14 45 59)" />
+<ellipse cx="60.5" cy="62" rx="8.05" ry="9.65" fill="#b33b28" transform="rotate(-20 60.5 62)" />
+<ellipse cx="59" cy="61" rx="7.4" ry="9.3" fill="#121214" transform="rotate(-20 59 61)" />
+</svg>

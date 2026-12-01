@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hot Pepper × Fly</title>
+<desc>The pepper curves into a fly’s sprint, with heat trailing from its tapered abdomen. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M52 58Q32 47 27 27Q23 15 30 11Q39 5 51 17Q66 31 63 48Z" fill="#a2cacf" />
+<path d="M57 58Q58 34 78 23Q91 16 98 25Q105 34 95 46Q83 62 57 62Z" fill="#7fb7c2" />
+<path d="M53 54Q41 38 35 18m13 22-1-10m15 26q13-17 29-26m-18 11 1-10" fill="none" stroke="#5792a1" stroke-width="2.9" stroke-linecap="round" />
+<path d="M40 79L23 77L17 85M64 78L76 87L86 83M86 58L97 53L105 57" fill="none" stroke="#a93532" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M74 53Q82 38 101 40Q113 40 116 34Q122 26 118 23Q114 18 111 23Q115 23 113 28Q107 33 99 31Q84 28 73 34Z" fill="#6b9e36" />
+<path d="M12 78Q11 65 25 56Q38 46 60 53Q78 62 94 53Q104 48 108 45Q112 41 114 45Q112 63 93 75Q68 88 57 95Q37 110 21 98Q13 92 12 78Z" fill="#bd2b27" />
+<path d="M15 78Q14 66 26 59Q38 49 59 56Q76 64 94 56Q106 51 111 46Q109 63 91 72Q68 84 55 92Q37 106 24 96Q15 89 15 78Z" fill="#ed3e30" />
+<path d="M22 73Q29 60 42 61Q52 61 55 67Q54 71 49 70Q36 68 27 78Q21 82 22 73ZM63 63Q85 67 103 54Q99 65 82 70Q74 74 65 70Z" fill="#ff7446" />
+<path d="M27 99L19 109L10 111M44 100L47 111L57 116M64 88L79 97L90 95" fill="none" stroke="#b43432" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="31.4" cy="82.2" rx="7.1" ry="8.6" transform="rotate(29 31.4 82.2)" fill="#aa292a" />
+<ellipse cx="47.7" cy="78.1" rx="7.9" ry="9.3" transform="rotate(31 47.7 78.1)" fill="#b62f26" />
+<ellipse cx="29.7" cy="81.2" rx="6.6" ry="8.1" transform="rotate(29 29.7 81.2)" fill="#291618" />
+<ellipse cx="46" cy="77.1" rx="7.4" ry="8.7" transform="rotate(31 46 77.1)" fill="#291618" />
+<path d="M36 93Q42 88 47 90Q50 91 47 95Q43 101 38 99Q34 97 36 93Z" fill="#4d1d20" />
+<path d="M104 85q5-5 9-6m-9 13 12-3m-9 10 7 1" fill="none" stroke="#f28f43" stroke-width="3.4" stroke-linecap="round" />
+</svg>
