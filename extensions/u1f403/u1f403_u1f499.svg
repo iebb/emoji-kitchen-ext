@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Water buffalo × Blue heart</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="109" rx="48" ry="4.1" fill="#b8d3c8" />
+<path d="M18 73c-1-16 10-28 24-28 7-9 18-14 27-7 5-10 16-15 26-9 10 5 13 17 8 27-8 16-22 26-34 39-13-4-20-11-28-17-9 4-18 3-23-5Z" fill="#709aa9" />
+<path d="M19 72c-1-16 10-28 24-26 8-9 17-13 26-6 6-10 16-14 25-9 9 5 12 16 7 25-8 14-21 25-33 37-11-5-19-11-27-16-10 5-17 3-22-5Z" fill="#9ac0c3" />
+<g transform="translate(41 53) rotate(-8) scale(0.52 0.52) translate(0 0)"><path d="M3-7c-2-7-9-10-15-8-9 3-20 12-26 7-5-5-1-12 4-17-12 5-17 15-15 22 3 10 10 14 20 13 10-1 15-8 23-11 3-2 7-1 9-6Z" fill="#bcb5c7" /><path d="M1-8c-2-6-7-7-13-6-9 2-20 11-27 7-4-3-4-9-1-14-5 5-8 10-7 17 2 8 7 12 17 12 9-1 16-8 23-11 3-2 7-1 8-5Z" fill="#e1d6b6" /><path d="M-45-6c2 6 6 8 13 7 10-3 19-13 28-10-7 5-13 10-22 13-11 3-17 0-19-10Z" fill="#e1d6b6" /></g>
+<g transform="translate(63 53) rotate(8) scale(-0.53 0.53) translate(0 0)"><path d="M3-7c-2-7-9-10-15-8-9 3-20 12-26 7-5-5-1-12 4-17-12 5-17 15-15 22 3 10 10 14 20 13 10-1 15-8 23-11 3-2 7-1 9-6Z" fill="#bcb5c7" /><path d="M1-8c-2-6-7-7-13-6-9 2-20 11-27 7-4-3-4-9-1-14-5 5-8 10-7 17 2 8 7 12 17 12 9-1 16-8 23-11 3-2 7-1 8-5Z" fill="#e1d6b6" /><path d="M-45-6c2 6 6 8 13 7 10-3 19-13 28-10-7 5-13 10-22 13-11 3-17 0-19-10Z" fill="#e1d6b6" /></g>
+<path d="M28 68c7-8 31-9 41-1 8 7 2 16-8 19-13 6-33 2-35-8-1-4 0-7 2-10Z" fill="#b5d1cc" />
+<ellipse cx="35" cy="64" rx="2.45" ry="3.3" fill="#4b7586" />
+<ellipse cx="56" cy="64" rx="2.45" ry="3.3" fill="#4b7586" />
+<ellipse cx="37" cy="73" rx="2.6" ry="1.55" fill="#4b7586" transform="rotate(-13 37 73)" />
+<ellipse cx="55" cy="74" rx="2.6" ry="1.55" fill="#4b7586" transform="rotate(14 55 74)" />
+<path d="M41 79q5 4 10-1" fill="none" stroke="#4b7586" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M83 36q7 1 10 7m-12 36 7-5" fill="none" stroke="#bcd5c9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M17 98q10-6 23-3c-6 4-13 4-23 3Zm67 3q17-9 26-4-6 6-26 4Z" fill="#add0c7" />
+</svg>
