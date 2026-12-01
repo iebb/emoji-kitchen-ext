@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Cat × Automobile</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="51" ry="5" fill="#c7c4ad" />
+<path d="M8 86q7-16 26-17 10-28 34-34 26-4 43 39l8 6-2 15H19z" fill="#849e86" />
+<path d="M14 82q8-10 25-10 12-25 30-29 26-5 38 31l10 7-5 8H18z" fill="#a6ba92" />
+<path d="M44 71q12-25 25-24l2 25zm31 0 1-23q14 1 24 24z" fill="#cad9c4" />
+<g transform="translate(87 71) rotate(-2) scale(-0.33 0.33)"><path d="M-34 4q-6-12 0-29-1-15 5-25 13 5 22 20 9-5 23-3 5-12 14-21 10 6 11 29 6 11 1 25-5 19-27 26-22 4-43-7-7-4-6-15z" fill="#a1b48e" /><path d="M-30-30q-2-10 1-14 6 3 13 12zm47 0q4-11 12-17 4 5 7 19l-8-2z" fill="#bdc99e" /><path d="M-6-32q4 2 9 0l3 12-4 4-7-6zm13-2 8 1q4 7 1 12-6-3-9-13z" fill="#69886e" /><path d="M25-11l14-1-1 6-15 5zm-1 11 16-4-1 8-15 5z" fill="#69886e" /><path d="M-37 3q12-11 27-1 10 8 4 16-12 7-25-1-10-5-6-14z" fill="#d1d9b5" /><ellipse cx="-17" cy="-4" rx="3.7" ry="4.05" fill="#415643" transform="rotate(-15 -17 -4)" /><circle cx="-18" cy="-5" r="0.85" fill="#adbea0" /><path d="M-38 4q7-3 11 1-2 6-7 6-4-2-4-7z" fill="#415643" /><path d="M-33 10q2 7 13 5" fill="none" stroke="#415643" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" /><path d="M-25 10l-12-3m12 6l-14 0m15 4l-12 3" fill="none" stroke="#415643" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M73 74v11m10-7h7" fill="none" stroke="#849e86" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="31" cy="98" r="13" fill="#586b75" />
+<circle cx="31" cy="98" r="6.76" fill="#cfbd99" />
+<circle cx="31" cy="98" r="2.405" fill="#586b75" />
+<circle cx="100" cy="98" r="13" fill="#586b75" />
+<circle cx="100" cy="98" r="6.76" fill="#cfbd99" />
+<circle cx="100" cy="98" r="2.405" fill="#586b75" />
+<rect x="13" y="83" width="9" height="6" rx="3" fill="#eedab0" />
+</svg>

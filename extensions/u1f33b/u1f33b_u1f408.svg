@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sunflower × Cat</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M64 89q-1 9 3 27" fill="none" stroke="#799a73" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65 105q13-17 28-12-6 13-27 14zm0 2q-8-16-26-15 1 14 24 19z" fill="#a4b986" />
+<g transform="translate(64 58) rotate(0) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#efca73" /></g>
+<g transform="translate(64 58) rotate(36) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#e7b959" /></g>
+<g transform="translate(64 58) rotate(72) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#efca73" /></g>
+<g transform="translate(64 58) rotate(108) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#e7b959" /></g>
+<g transform="translate(64 58) rotate(144) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#efca73" /></g>
+<g transform="translate(64 58) rotate(180) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#e7b959" /></g>
+<g transform="translate(64 58) rotate(216) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#efca73" /></g>
+<g transform="translate(64 58) rotate(252) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#e7b959" /></g>
+<g transform="translate(64 58) rotate(288) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#efca73" /></g>
+<g transform="translate(64 58) rotate(324) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="17" fill="#e7b959" /></g>
+<circle cx="64" cy="58" r="34" fill="#d69954" />
+<g transform="translate(64 65) rotate(-6) scale(0.7 0.7)"><path d="M-34 4q-6-12 0-29-1-15 5-25 13 5 22 20 9-5 23-3 5-12 14-21 10 6 11 29 6 11 1 25-5 19-27 26-22 4-43-7-7-4-6-15z" fill="#efaf55" /><path d="M-30-30q-2-10 1-14 6 3 13 12zm47 0q4-11 12-17 4 5 7 19l-8-2z" fill="#eb9a8d" /><path d="M-6-32q4 2 9 0l3 12-4 4-7-6zm13-2 8 1q4 7 1 12-6-3-9-13z" fill="#db8642" /><ellipse cx="-6" cy="9" rx="11" ry="9" fill="#f5dca4" /><ellipse cx="10" cy="9" rx="12" ry="9" fill="#f5dca4" /><path d="M-16-3q4-6 10-2m15 2q5-7 10-2" fill="none" stroke="#49423c" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" /><path d="M-3 5q7-5 13 0-3 5-7 6-5-3-6-6z" fill="#49423c" /><path d="M3 10q-4 9-11 5m12-5q3 8 10 5" fill="none" stroke="#49423c" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" /><path d="M-16 8l-12-3m12 6l-14 0m15 4l-12 3" fill="none" stroke="#49423c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" /><path d="M22 8l12-4m-12 7h14m-14 4l12 3" fill="none" stroke="#49423c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M109 13q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#e8c885" />
+</svg>

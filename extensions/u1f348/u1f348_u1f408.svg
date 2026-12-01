@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Melon × Cat</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="50" ry="4.24" fill="#e6cfa7" />
+<path d="M16 65c5-17 25-29 51-30 26-2 44 10 48 26 6 24-18 44-47 44C39 106 15 86 16 65Z" fill="#829a56" />
+<path d="M18 65c7-17 24-26 49-27 26-1 45 9 47 24 3 20-23 36-48 37C43 99 18 84 18 65Z" fill="#d6a966" />
+<path d="M23 64c9-14 22-22 44-22 25-2 40 9 42 22 0 14-19 32-43 31-20 1-41-14-43-31Z" fill="#f0c681" />
+<g transform="translate(42 58) rotate(-19) scale(0.61 0.61) translate(0 0)"><path d="M-12 6c1-13 6-24 15-32 5 8 8 18 9 32-7 3-17 3-24 0Z" fill="#b78349" /><path d="M-10 5c1-12 5-22 13-30 4 7 7 18 8 30-6 3-15 4-21 0Z" fill="#ecb650" /><path d="M-6 5c1-8 4-15 9-21 4 6 5 13 6 20-4 2-9 3-15 1Z" fill="#d6994b" /></g>
+<g transform="translate(85 54) rotate(13) scale(-0.63 0.63) translate(0 0)"><path d="M-12 6c1-13 6-24 15-32 5 8 8 18 9 32-7 3-17 3-24 0Z" fill="#b78349" /><path d="M-10 5c1-12 5-22 13-30 4 7 7 18 8 30-6 3-15 4-21 0Z" fill="#ecb650" /><path d="M-6 5c1-8 4-15 9-21 4 6 5 13 6 20-4 2-9 3-15 1Z" fill="#d6994b" /></g>
+<path d="M40 59c5-8 20-15 33-13 14 3 21 12 16 23-6 11-15 15-25 13-20 1-31-10-24-23Z" fill="#eabb76" />
+<g transform="translate(65 63) rotate(-8) scale(0.71 0.71) translate(0 0)"><path d="M-17-20q6-3 11-4l-1 11-5 2-5-4Zm14-4h6l3 11-4 4-5-3Zm11 0 8 2 2 7-5 3-4-4Z" fill="#d6994b" /><ellipse cx="-17" cy="-6" rx="3.09" ry="4.26" fill="#755237" transform="rotate(-6 -17 -6)" /><ellipse cx="17" cy="-6" rx="3.09" ry="4.26" fill="#755237" transform="rotate(6 17 -6)" /><path d="M-21 11c2-8 11-11 19-8 7-3 19-1 23 6 6 9-1 18-11 18-5 1-8-2-10-3-4 4-10 5-16 1-5-3-8-8-5-14Z" fill="#f9d587" /><path d="M-5 7q2-4 6-4 5 0 6 4-2 5-6 6-4-1-6-6Z" fill="#755237" /><path d="M0 12v3m-10 0q3 6 10 1 6 6 10-1" fill="none" stroke="#755237" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round" /><path d="M-16 10l-13-4m13 7-16 0m17 4-13 4m44-11 13-4m-13 7h16m-17 4 13 4" fill="none" stroke="#755237" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M25 79q16 15 33 19m38-12q11-10 16-16m-46 30 11-2" fill="none" stroke="#a4a965" stroke-width="2.31" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
