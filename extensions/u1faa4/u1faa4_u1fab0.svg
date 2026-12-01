@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534" role="img" aria-labelledby="title">
+<title id="title">Mouse trap × Fly</title>
+<desc>Original flat vector mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M20 40l25-24 48 3 25 40-18 30-44-4-22-26Z" fill="#ad622e" />
+<path d="M20 40l25-24 48 3 23 38-48 0-20-16Z" fill="#e5a16a" />
+<path d="M68 57l48 0 3 5-19 30-39-3Z" fill="#bd7848" />
+<path d="M23 43l29 5 14 12-7 38-23-14Z" fill="#6d3d30" />
+<path d="M25 44l23 5 10 12-6 26-14-6Z" fill="#78452f" />
+<path d="M27 44L19 112" fill="none" stroke="#bd752e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M27 44L19 112" fill="none" stroke="#edaa4b" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M24 42l7 2-1 7-7-1Z" fill="#8e5327" />
+<path d="M81 88l24-9 19 11-1 15-30 12-16-11Z" fill="#e19b25" />
+<path d="M81 88l23-9 20 11-30 11-17 4Z" fill="#ffce48" />
+<path d="M95 99l29-10-1 15-30 12Z" fill="#ffba2c" />
+<ellipse cx="108" cy="94" rx="4.6" ry="2.6" fill="#dd8a20" transform="rotate(-24 108 94)" />
+<ellipse cx="101" cy="106" rx="3.3" ry="2.6" fill="#cf8219" transform="rotate(-29 101 106)" />
+<ellipse cx="86" cy="98" rx="3.0" ry="2.4" fill="#ec9821" transform="rotate(12 86 98)" />
+<path d="M63 65q0-12 8-22 7-8 13-4 4 4 0 11-6 11-17 16Z" fill="#86d5dd" />
+<path d="M66 66q10-13 24-15 9 0 10 6 1 8-10 12-12 3-21 1Z" fill="#57becc" />
+<path d="M69 63q6-9 9-16m-7 20q9-6 21-9" fill="none" stroke="#3499ae" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 71q-6-5-10-1l-7 1m20 5q-6 3-6 8l-5 2m12-11q6-4 11-2l6 0" fill="none" stroke="#55595a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52 64q10-10 22-10 16 1 18 15 0 11-14 17-14 4-23-5Z" fill="#575d61" />
+<ellipse cx="61" cy="70" rx="11" ry="9.7" fill="#82888b" transform="rotate(-16 61 70)" />
+<path d="M59 73q-18 4-31 8l-5 3m44-10q7 5 13 15l4 1m-13-7q8 1 12 8l6-2" fill="none" stroke="#717779" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 61q8-12 19-10 13 2 17 12 1 10-10 16-11 5-21-3-7-5-5-15Z" fill="#5b6165" />
+<ellipse cx="47.45" cy="65.1" rx="6.65" ry="8.610000000000001" fill="#b93723" transform="rotate(19 47.45 65.1)" />
+<ellipse cx="46" cy="64" rx="5.9" ry="8.3" fill="#181719" transform="rotate(19 46 64)" />
+<ellipse cx="60.45" cy="63.1" rx="6.95" ry="8.81" fill="#b93723" transform="rotate(22 60.45 63.1)" />
+<ellipse cx="59" cy="62" rx="6.2" ry="8.5" fill="#181719" transform="rotate(22 59 62)" />
+<g transform="translate(53 72) rotate(-8) scale(0.53)"><path d="M-7-2q2-2 4 1 2 3 4 2 3 0 4-3 1-2 3 0 2 3-2 6-8 6-13-1-1-2 0-5Z" fill="#181719" /></g>
+</svg>

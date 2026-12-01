@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Blue heart × Fly</title>
+<desc>A Fly dives and catches a bright blue heart in both forelegs. Its opposite wing sweeps and the small blue wake describes the turn. Original flat mashup inspired by Google Emoji Kitchen. Adapted from pinned Noto Emoji 2D artwork, copyright 2013 Google, Inc., Apache 2.0.</desc>
+<path id="wake" fill="#4abddf" d="M113 11c10 7 16 22 10 34-3 7-9 12-16 17 5-6 9-13 10-20 2-9-2-21-8-28-2-3 2-4 4-3z" />
+<path fill="#95e0ec" d="M116 11c8 7 8 15 8 20-3-8-6-12-9-16-2-2-1-4 1-4z" />
+<g id="far-legs" fill="none" stroke="#555e67" stroke-width="5.35" stroke-linecap="round" stroke-linejoin="round"><path d="M57 60 36 66 26 74m44-15 8 14 11 1m-2-23 14 8 8-7" /></g>
+<path fill="#8ec5cf" d="M56 45C40 42 20 31 15 21c-6-11 2-16 13-13 8 2 16 9 22 17 4 5 7 13 6 20z" />
+<path fill="#b2dde3" d="M19 16c0-5 7-5 13-2 7 4 11 9 14 13l-20-4z" />
+<path d="M53 42c-11-11-21-19-32-25m18 13 1-7" fill="none" stroke="#5994a6" stroke-width="2.45" stroke-linecap="round" />
+<path fill="#45525d" d="M66 29c12-10 27-9 38 0 9 10 8 25-2 34-9 9-27 11-38 3-10-8-11-28 2-37z" />
+<path fill="#344654" d="M97 25c10 4 15 13 14 24-1 10-10 17-20 19 12-10 14-29 6-43z" />
+<path fill="#879299" d="M50 35c9-12 27-14 41-6 12 8 14 22 3 37-7 10-31 14-43 6-11-8-11-25-1-37z" />
+<path fill="#74b4c2" d="M75 54c8-19 24-30 35-29 8 0 12 4 8 11-7 12-25 22-43 18z" />
+<path fill="#a6d1d8" d="M104 32c6-3 10-2 11 0 0 2-2 5-5 8l-11 2z" />
+<path d="M80 52c14-4 23-10 32-17m-16 10 1-8" fill="none" stroke="#538a9c" stroke-width="2.55" stroke-linecap="round" />
+<path fill="#5b6871" d="M37 38c13-8 31-6 40 6 10 12 8 28-3 37-11 9-31 11-42 1-9-7-12-17-8-29 2-7 8-12 13-15z" />
+<path fill="#b04831" d="M30 52c5-7 14-7 19-1 5 6 4 14-1 19-6 6-13 6-18 0-4-5-3-12 0-18zm25 5c4-6 13-7 18-2 6 5 5 13 1 18-4 6-13 8-18 3-6-3-7-12-1-19z" />
+<path fill="#10151a" d="M29 52c5-6 13-6 17 0 5 5 3 12-1 16-5 4-12 4-16 0-3-4-3-11 0-16zm25 6c4-6 11-7 16-3 4 5 4 11 0 16-4 5-11 6-16 2-4-4-4-10 0-15z" />
+<path d="M44 77c4 4 9 5 13 2" stroke="#111d24" stroke-width="3.8" fill="none" stroke-linecap="round" />
+<path d="M83 77 95 87 104 87" fill="none" stroke="#74818b" stroke-width="6.15" stroke-linecap="round" stroke-linejoin="round" />
+<g id="caught-heart"><path fill="#139ee6" d="M43 96c-4-9 1-17 9-19 5-1 10 1 15 6 5-6 13-7 19-2 9 7 4 22-9 32-5 4-9 7-10 8-3-2-6-4-8-6-7-6-13-13-16-19z" /><path fill="#147bc5" d="M86 81c9 7 4 22-9 32-4 3-8 6-10 8l-4-3c16-9 26-25 23-37z" /><path fill="#57d0f4" d="M47 87c2-5 8-7 12-4 2 2 1 4-1 3-4-1-7 1-9 3-2 1-4 0-2-2zm24-2c4-2 8-2 10 2 1 1 0 3-2 2-3-1-4-1-7 0-2 0-2-3-1-4z" /></g>
+<path d="M35 74 35 86 45 90m35-15 8 5-1 11" fill="none" stroke="#78838b" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

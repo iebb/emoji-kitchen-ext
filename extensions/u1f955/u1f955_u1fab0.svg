@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Carrot × Fly</title>
+<desc>A tapered carrot points behind the fly. Two asymmetric feathery wings unfurl from the greens at its top. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M72 48Q55 48 44 35Q38 28 43 26Q32 17 38 13Q45 10 56 22Q54 12 59 10Q66 8 68 24Q75 16 80 22Q84 29 76 49Z" fill="#4e9837" />
+<path d="M79 48Q80 28 94 23Q101 20 102 26Q113 16 119 22Q122 28 112 36Q120 38 115 43Q104 55 83 55Z" fill="#6eae3c" />
+<path d="M70 47Q60 31 47 20m10 11 4-10m13 23-17-5m27 10q10-8 26-21m-15 12 2-10m4 8 11 2" fill="none" stroke="#add968" stroke-width="2.8" stroke-linecap="round" />
+<path d="M85 78L102 91L116 89M70 71L58 84L46 83M55 73L39 81L32 75" fill="none" stroke="#b05b30" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M14 104Q36 78 45 63Q54 50 67 42Q87 33 101 43Q114 53 114 66Q113 85 95 87Q75 87 57 96Q28 110 16 114Q9 114 14 104Z" fill="#cd581e" />
+<path d="M15 104Q37 82 47 64Q55 52 68 46Q86 38 99 46Q110 54 109 65Q109 81 94 83Q74 83 56 93Q30 104 15 110Z" fill="#ff8e26" />
+<path d="M58 56Q70 47 81 47Q86 47 87 52Q86 55 81 56Q65 57 56 65Q52 66 54 61ZM26 97Q39 84 45 80Q48 78 49 81Q49 84 45 87Q32 96 27 100Q24 101 26 97Z" fill="#ffb747" />
+<path d="M47 70q8 1 15 8m-25 3q5 0 9 4m23-38q8 1 15 6M58 90l-5-4" fill="none" stroke="#d56c22" stroke-width="3.8" stroke-linecap="round" />
+<path d="M72 83L67 98L59 104M90 83L88 99L97 107M106 74L117 75L121 81" fill="none" stroke="#b46132" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M94 45Q106 47 111 56Q114 64 109 72Q102 82 88 79Q80 76 80 68Q81 55 94 45Z" fill="#ffa537" />
+<ellipse cx="88.9" cy="60.4" rx="7.0" ry="8.5" transform="rotate(-16 88.9 60.4)" fill="#b23d22" />
+<ellipse cx="104.6" cy="63.1" rx="6.8" ry="8.7" transform="rotate(-25 104.6 63.1)" fill="#b23d22" />
+<ellipse cx="87.5" cy="59.8" rx="6.4" ry="8.2" transform="rotate(-16 87.5 59.8)" fill="#241c18" />
+<ellipse cx="103.1" cy="62.5" rx="6.3" ry="8.2" transform="rotate(-25 103.1 62.5)" fill="#241c18" />
+<path d="M91 72Q97 79 102 73" fill="none" stroke="#342219" stroke-width="4.0" stroke-linecap="round" />
+</svg>

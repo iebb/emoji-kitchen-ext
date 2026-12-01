@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Growing heart × Fly</title>
+<desc>The Fly turns up into a trailing heart that expands three times behind its quick tilt. The three colors increase with the size of the heart. Original flat mashup inspired by Google Emoji Kitchen. Adapted from pinned Noto Emoji 2D artwork, copyright 2013 Google, Inc., Apache 2.0.</desc>
+<g id="expanding-heart"><path fill="#ffb8c6" d="M11 44c-5-16 1-32 15-36C37 5 48 8 56 18 65 7 81 6 93 14c17 14 12 35-1 48-10 10-23 20-33 28-19-10-41-27-48-46z" /><path fill="#fa7895" d="M21 42c-4-13 1-24 11-28 10-4 17 0 25 10 9-11 21-12 31-6 14 10 11 27 2 38-8 9-20 18-30 24-17-9-35-22-39-38z" /><path fill="#ed456d" d="M31 41c-3-10 1-19 8-21 7-2 14 1 19 8 7-7 17-9 23-4 10 7 9 19-1 29-7 7-14 13-20 17-13-7-25-16-29-29z" /><path fill="#fe5f80" d="M40 34c-2-6 0-10 3-11 6-2 12 5 15 9 3 0 8-6 14-5 4 1 5 5 3 8-6 0-11 2-15 7-5-7-13-10-20-8z" /></g>
+<g id="far-legs" fill="none" stroke="#575e66" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M83 77 99 85 106 78m-35 4 1 15 7 9m-25-26-15 10-2 10" /></g>
+<path fill="#95c7cf" d="M83 70c-15-7-23-25-21-36 1-7 6-12 12-8 11 7 17 21 18 35z" />
+<path fill="#c2dede" d="M67 37c1-5 4-9 8-5 3 3 6 7 8 11l-13 4z" />
+<path d="M82 66c-4-12-9-21-12-29m6 12 4-4" fill="none" stroke="#6697a2" stroke-width="2.5" stroke-linecap="round" />
+<path fill="#45535b" d="M67 66c9-9 26-10 34-2 11 10 8 24-1 34-9 10-21 12-32 8-15-5-16-25-1-40z" />
+<path fill="#7e888b" d="M53 71c11-11 22-13 34-4 11 8 13 21 4 32-12 15-36 13-43 0-5-8-2-20 5-28z" />
+<path fill="#79b6c2" d="M83 91c6-16 14-29 27-33 8-3 13-1 14 4 2 9-10 26-23 31-6 2-11 3-18-2z" />
+<path fill="#a8d0d6" d="M108 64c7-4 11-4 12-2 0 4-3 9-8 13l-9-4z" />
+<path d="M86 90c13-9 18-15 29-25m-13 14 3-10" fill="none" stroke="#558695" stroke-width="2.6" stroke-linecap="round" />
+<path d="M55 94 43 109 28 110m40-10 5 14 11 6m-4-26 17 10 9 10" fill="none" stroke="#797b80" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+<path fill="#60676d" d="M39 62c14-6 31 0 36 13 6 13 1 27-10 33-12 5-29 4-39-4-11-9-9-25 1-34 4-4 8-6 12-8z" />
+<path fill="#a43b2a" d="M28 76c6-6 15-4 19 2 4 7 1 12-4 16-5 4-13 3-18-2-4-5-3-12 3-16zm25-4c6-5 13-4 17 2 5 6 2 13-3 17-5 3-12 3-16-2-4-5-3-12 2-17z" />
+<path fill="#15151a" d="M27 77c5-5 13-4 16 1 4 6 2 10-2 13-6 4-11 3-15-1-4-4-3-10 1-13zm25-5c5-5 12-3 15 2 4 5 1 11-3 14-5 4-10 2-13-3-2-4-2-9 1-13z" />
+<path fill="#fde3bc" d="M32 78a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm23-3a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" />
+<path fill="#18181a" d="M41 99c5 1 11 1 15-3 2-2 4 0 2 3-3 6-10 8-15 4-2-1-3-2-2-4z" />
+</svg>

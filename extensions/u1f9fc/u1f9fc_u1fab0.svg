@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534" role="img" aria-labelledby="title">
+<title id="title">Soap × Fly</title>
+<desc>Original flat vector mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M37 54q-12-3-19-13-6-10 1-16 8-6 19 2 12 10 13 23Z" fill="#81dce0" />
+<path d="M59 47q-1-12 8-26 6-9 15-5 9 5 7 15-3 10-14 19Z" fill="#64cdd5" />
+<path d="M20 29q4-5 10-2 9 3 14 11-11-4-18-1-7-3-6-8Zm48-3q2-5 9-8 7-2 9 5-2 8-7 10-4-4-11-7Z" fill="#c5f3eb" />
+<path d="M29 37q11 7 18 13m27-24q0 10-8 20" fill="none" stroke="#43b5c7" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 65q11-15 36-20l40-6q19-2 29 9 6 9 3 22l-1 10q-7 16-22 20l-45 12q-19 3-30-5Q12 97 10 81Z" fill="#e85b8c" />
+<path d="M16 65q13-14 36-19l40-6q20-2 30 11 3 7-4 14-6 7-18 11l-46 14q-21 2-32-7-9-7-6-18Z" fill="#ff9db6" />
+<path d="M27 65q13-10 30-13l33-6q11-1 20 4-5 7-13 8l-38 8q-19 4-32-1Z" fill="#ffc8d5" />
+<path d="M37 75q13-16 35-17 17 1 23 11 3 14-16 22-17 9-33 4-13-5-9-20Z" fill="#ee709d" />
+<path d="M70 88q14 4 21 1l5-3m-28 7q11 5 19 0l6 1m-39-7q-8 5-13 3l-6-3" fill="none" stroke="#bd4d7c" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M18 60q0-5 6-7 3-5 10-4 4-4 11 0 4-1 7 1l-3 6q-11 1-15 8-10 4-16-4Z" fill="#fff3ec" />
+<ellipse cx="104" cy="48" rx="6.6" ry="4.7" fill="#fff0ed" transform="rotate(-19 104 48)" />
+<ellipse cx="112" cy="44" rx="3.7" ry="3.8" fill="#d8f7ee" transform="rotate(0 112 44)" />
+<ellipse cx="55.45" cy="76.1" rx="8.55" ry="10.71" fill="#b93723" transform="rotate(9 55.45 76.1)" />
+<ellipse cx="54" cy="75" rx="7.8" ry="10.4" fill="#181719" transform="rotate(9 54 75)" />
+<ellipse cx="77.45" cy="72.1" rx="8.95" ry="11.81" fill="#b93723" transform="rotate(10 77.45 72.1)" />
+<ellipse cx="76" cy="71" rx="8.2" ry="11.5" fill="#181719" transform="rotate(10 76 71)" />
+<g transform="translate(69 83) rotate(-10) scale(0.72)"><path d="M-7-2q2-2 4 1 2 3 4 2 3 0 4-3 1-2 3 0 2 3-2 6-8 6-13-1-1-2 0-5Z" fill="#181719" /></g>
+</svg>

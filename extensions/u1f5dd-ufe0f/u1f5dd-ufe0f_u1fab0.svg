@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534" role="img" aria-labelledby="title">
+<title id="title">Old key × Fly</title>
+<desc>Original flat vector mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M54 47l18 0 2 56-9 0v14l-11 0-1-10-13 0v-10l12 0Z" fill="#58a1b4" />
+<path d="M58 52h7l1 49-9 0Z" fill="#a2d6dc" />
+<path d="M52 97l1 10 12 0v10l-11 0-1-10-13 0v-10Z" fill="#408fa4" />
+<path d="M62 10q17-7 30 3 11 10 5 26-6 14-22 16-19 1-27-10-8-12-3-23 3-8 17-12Zm4 11q-10 2-12 9-2 9 6 14 9 4 18-1 8-4 8-11 0-8-8-11-6-3-12 0Z" fill="#66aabc" fill-rule="evenodd" />
+<path d="M50 21q10-13 25-12 12 1 16 9-7-2-16-2-16 0-25 13Z" fill="#a7d9df" />
+<path d="M57 56q-16-17-34-15-10 3-10 11 1 11 16 15 13 4 33-1Z" fill="#72c6d0" />
+<path d="M15 50q6-8 15-6 13 1 24 13-12-4-22-1-9 1-17-6Z" fill="#a9e0df" />
+<path d="M67 57q13-13 27-15 14-2 18 7 4 11-9 17-17 6-35 3Z" fill="#58b7c6" />
+<path d="M82 56q16-11 26-6 2 5-8 9-11 3-18-3Z" fill="#92d6d8" />
+<path d="M22 50q12 6 30 11m26 1q14-4 24-9" fill="none" stroke="#388fa5" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M48 63q3-15 14-17 12-1 17 11 5 10-1 19-9 8-18 5-9-2-12-10Z" fill="#578d9d" />
+<path d="M51 67q1 8 7 13 10 6 18-2-9 3-16-2-4-3-9-9Z" fill="#477c90" />
+<ellipse cx="57.45" cy="62.1" rx="5.55" ry="7.31" fill="#ad694d" transform="rotate(17 57.45 62.1)" />
+<ellipse cx="56" cy="61" rx="4.8" ry="7.0" fill="#181719" transform="rotate(17 56 61)" />
+<ellipse cx="71.45" cy="63.1" rx="6.25" ry="8.01" fill="#ad694d" transform="rotate(23 71.45 63.1)" />
+<ellipse cx="70" cy="62" rx="5.5" ry="7.7" fill="#181719" transform="rotate(23 70 62)" />
+<g transform="translate(63 73) rotate(0) scale(0.55)"><path d="M-7-2q2-2 4 1 2 3 4 2 3 0 4-3 1-2 3 0 2 3-2 6-8 6-13-1-1-2 0-5Z" fill="#181719" /></g>
+</svg>

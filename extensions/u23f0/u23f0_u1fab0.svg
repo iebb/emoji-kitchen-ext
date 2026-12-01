@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534" role="img" aria-labelledby="title">
+<title id="title">Alarm clock × Fly</title>
+<desc>Original flat vector mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M36 99l-8 17 9 3 14-16Zm43 4 11 16 9-5-8-19Z" fill="#c53038" />
+<path d="M26 27l12 15-6 5-13-15Zm70 0-11 15 6 5 13-15Z" fill="#aa3340" />
+<path d="M13 31q0-13 13-18 15-6 27 5 4 3 2 8l-35 14Z" fill="#f33942" />
+<path d="M14 30q4-15 17-17 11-1 20 7L21 34Z" fill="#ff6a5b" />
+<path d="M75 21q13-15 29-8 13 5 12 18l-8 8-35-12q-2-3 2-6Z" fill="#ef3f46" />
+<path d="M78 20q11-9 23-5 10 3 13 12l-8 3Z" fill="#ff7560" />
+<path d="M22 31q10-8 21-11m39 0q12 3 24 11" fill="none" stroke="#cd2c39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M24 62q0-18 15-30 13-9 26-9 26 0 42 27 10 16 4 35-8 26-34 31-27 4-49-14-13-11-10-29Z" fill="#e63741" />
+<path d="M29 67q2-22 19-34 11-8 21-7 19 0 28 13-5 10-15 17-21 13-53 11Z" fill="#f85156" />
+<path d="M56 25v-9q4-4 10-1l4 9-7 3Z" fill="#75bccb" />
+<path d="M43 55q1-17 12-26 8-8 20-5 15 4 17 17 3 11-7 19-12 14-31 9-13-2-11-14Z" fill="#64686a" />
+<path d="M45 55q4-4 10-4 15 7 35-5-1 12-13 18-13 7-25 4-8-4-7-13Z" fill="#53585a" />
+<ellipse cx="65" cy="78" rx="34" ry="29" fill="#fff4df" transform="rotate(-7 65 78)" />
+<ellipse cx="65" cy="78" rx="30" ry="25" fill="#fff9ee" transform="rotate(-7 65 78)" />
+<path d="M65 57v3m17 1-1 4m9 10h-4m-5 14-2-3m-12 13-1-4m-16-1 2-4m-13-11 4-1m6-14 2 4" fill="none" stroke="#bc8471" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65 77l-14-8m14 8 17-13" fill="none" stroke="#442d31" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="65" cy="77" rx="3.6" ry="3.6" fill="#d84146" transform="rotate(0 65 77)" />
+<ellipse cx="55.45" cy="40.1" rx="8.25" ry="10.51" fill="#b93723" transform="rotate(16 55.45 40.1)" />
+<ellipse cx="54" cy="39" rx="7.5" ry="10.2" fill="#181719" transform="rotate(16 54 39)" />
+<ellipse cx="75.45" cy="41.1" rx="9.45" ry="11.51" fill="#b93723" transform="rotate(18 75.45 41.1)" />
+<ellipse cx="74" cy="40" rx="8.7" ry="11.2" fill="#181719" transform="rotate(18 74 40)" />
+</svg>
