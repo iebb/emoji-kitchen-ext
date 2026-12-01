@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ant × Bus</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="114" rx="48" ry="4.6" fill="#c1c19b" />
+<path d="M8 74q3-20 21-31l76-13q14-1 16 12l3 50-13 14-78 10-24-11z" fill="#9f745e" />
+<path d="M13 74q3-16 18-26l73-13q10-1 13 8l3 47-11 13-75 9-20-10z" fill="#d29f6d" />
+<path d="M30 53l81-14 2 32-78 17z" fill="#719ba6" />
+<path d="M35 55l72-12 2 25-71 15z" fill="#c3d4b9" />
+<path d="M65 49l4 24m21-28 3 24" fill="none" stroke="#81a193" stroke-width="3.05" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 90l68-15 2 14-67 15z" fill="#bf7b62" />
+<path d="M62 92l44-10" fill="none" stroke="#e9b28a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(78 81) rotate(-9) scale(0.65 0.65) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1)"><path d="M-32 5Q-32-11-22-19Q-9-28 7-22Q21-18 30-5Q38 9 33 17Q26 25 9 26Q-7 26-21 18Q-29 14-32 5Z" fill="#9caf97" /><path d="M-30 9Q-13 23 9 21Q25 20 35 12Q35 19 27 23Q14 31-7 24Q-24 21-30 9Z" fill="#7d9984" /><path d="M5-23Q9-21 12-20Q20-5 12 23L7 26Q15 2 5-23Z" fill="#becbaa" /><path d="M23-12L28-8Q34 4 29 21L24 23Q29 7 23-12Z" fill="#becbaa" /><g transform="translate(-14 -12) rotate(-34) scale(1)"><ellipse cx="0" cy="0" rx="7.0" ry="4.45" fill="#d4ddbd" /></g></g></g>
+<path d="M32 64q24 3 32 16l-13 22-24-9z" fill="#8da4a2" />
+<g transform="translate(33 67) rotate(-9) scale(0.59)"><path d="M8-13Q17-26 13-35Q10-43 6-41" fill="none" stroke="#484e59" stroke-width="2.72" stroke-linecap="round" stroke-linejoin="round" /><path d="M-6-15Q-7-34-17-41Q-21-44-26-40" fill="none" stroke="#79989d" stroke-width="3.05" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(-26 -40) rotate(-17) scale(1)"><ellipse cx="0" cy="0" rx="3.45" ry="2.32" fill="#79989d" /></g><g transform="translate(6 -41) rotate(10) scale(1)"><ellipse cx="0" cy="0" rx="3.45" ry="2.32" fill="#484e59" /></g><path d="M-20-12Q-11-21 1-20Q16-19 22-8Q29 2 23 11Q16 21 3 21Q-10 22-18 16Q-25 11-25 2Q-25-6-20-12Z" fill="#79989d" /><path d="M-23 7Q-15 17-1 17Q11 16 24 8Q18 20 4 21Q-12 23-20 15Z" fill="#484e59" /><path d="M-21 1Q-27-2-27 4Q-26 10-22 8Q-24 5-21 1Z" fill="#3c424d" /><path d="M-21 7Q-27 9-26 13Q-24 17-20 15Q-24 13-20 11Z" fill="#33343d" /><path d="M-23 8q4 3 8 1" fill="none" stroke="#33343d" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(-5 -5) rotate(23) scale(1)"><ellipse cx="0" cy="0" rx="5.45" ry="6.27" fill="#28262c" /></g></g>
+<path d="M95 80q7 4 7 13" fill="none" stroke="#b9c3a2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="31" cy="104" rx="13.05" ry="13.05" fill="#535b70" />
+<ellipse cx="31" cy="104" rx="7.83" ry="7.83" fill="#cebda0" />
+<ellipse cx="31" cy="104" rx="3.2625" ry="3.2625" fill="#829e9e" />
+<ellipse cx="103" cy="96" rx="15.3" ry="15.3" fill="#535b70" />
+<ellipse cx="103" cy="96" rx="9.18" ry="9.18" fill="#cebda0" />
+<ellipse cx="103" cy="96" rx="3.825" ry="3.825" fill="#829e9e" />
+<path d="M104.55 23q3.45 -1 4.45 -4.45 1 3.45 4.45 4.45q-3.45 1 -4.45 4.45-1 -3.45 -4.45 -4.45z" fill="#e5be8a" />
+</svg>

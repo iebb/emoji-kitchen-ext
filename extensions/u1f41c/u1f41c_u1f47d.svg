@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ant × Alien</title>
+<desc>Original vector composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="113" rx="41" ry="3.47" fill="#d9c092" />
+<g transform="translate(84 87) rotate(9) scale(0.86 0.86) translate(0 0)"><path d="M-8 -6Q-5.5 0.0 -3 6Q-4.25 8.75 -5.5 11.5 L-8 17" fill="none" stroke="#9da65d" stroke-width="4.32" stroke-linecap="round" stroke-linejoin="round" /><path d="M-8 17Q-11.5 20.0 -15 21" fill="none" stroke="#9da65d" stroke-width="3.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M2 -10Q9.0 -4.0 16 2Q17.5 5.0 19.0 8.0 L22 14" fill="none" stroke="#9da65d" stroke-width="4.32" stroke-linecap="round" stroke-linejoin="round" /><path d="M22 14Q24.5 16.5 27 17" fill="none" stroke="#9da65d" stroke-width="3.35" stroke-linecap="round" stroke-linejoin="round" /><path d="M-8 -3Q-8.0 6.5 -8 16Q-6.75 18.25 -5.5 20.5 L-3 25" fill="none" stroke="#85994b" stroke-width="5.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M-3 25Q1.0 27.0 5 27" fill="none" stroke="#85994b" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 -7Q9.0 0.5 18 8Q18.5 11.25 19.0 14.5 L20 21" fill="none" stroke="#85994b" stroke-width="5.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M20 21Q24.0 24.0 28 25" fill="none" stroke="#85994b" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(99 78) rotate(24) scale(0.73)"><path d="M-32 5Q-32-11-22-19Q-9-28 7-22Q21-18 30-5Q38 9 33 17Q26 25 9 26Q-7 26-21 18Q-29 14-32 5Z" fill="#b4bd64" /><path d="M-30 9Q-13 23 9 21Q25 20 35 12Q35 19 27 23Q14 31-7 24Q-24 21-30 9Z" fill="#85994b" /><path d="M5-23Q9-21 12-20Q20-5 12 23L7 26Q15 2 5-23Z" fill="#d0d287" /><path d="M23-12L28-8Q34 4 29 21L24 23Q29 7 23-12Z" fill="#d0d287" /><g transform="translate(-14 -12) rotate(-34) scale(1)"><ellipse cx="0" cy="0" rx="7.0" ry="4.45" fill="#c9cd78" /></g></g>
+<g transform="translate(65 73) rotate(6) scale(0.83)"><path d="M-15-2Q-9-12 0-12Q12-12 17-3Q20 5 13 11Q7 18-5 16Q-14 15-17 7Z" fill="#b4bd64" /><path d="M-16 6Q-9 12 0 12Q11 11 17 5Q17 13 8 17Q-5 20-14 14Z" fill="#85994b" /><ellipse cx="-2" cy="-5" rx="4.6" ry="3.95" fill="#c9cd78" /></g>
+<path d="M36 43q-6-14-16-16m31 18q5-17 16-20" fill="none" stroke="#8da357" stroke-width="3.36" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="21" cy="26" rx="3.6" ry="3.6" fill="#a8be66" />
+<ellipse cx="67" cy="25" rx="3.5" ry="3.5" fill="#a8be66" />
+<path d="M21 57q2-18 18-23 18-5 32 7 12 9 9 22-4 18-23 27-17-1-30-16-6-8-6-17Z" fill="#879d4d" />
+<path d="M24 57q3-16 16-21 17-4 29 7 11 8 8 20-3 16-20 25-17-1-28-15-5-7-5-16Z" fill="#b7c76a" />
+<ellipse cx="38" cy="54" rx="8.85" ry="6.68" fill="#43553d" transform="rotate(24 38 54)" />
+<ellipse cx="62" cy="53" rx="8.63" ry="6.4" fill="#43553d" transform="rotate(-31 62 53)" />
+<ellipse cx="37" cy="52" rx="1.65" ry="1.65" fill="#d4df8d" />
+<ellipse cx="60" cy="51" rx="1.65" ry="1.65" fill="#d4df8d" />
+<path d="M44 65q5 5 9 0" fill="none" stroke="#65784d" stroke-width="2.38" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M110 54.87q1 4.13 5.13 5.13q-4.13 1 -5.13 5.13q-1 -4.13 -5.13 -5.13q4.13 -1 5.13 -5.13Z" fill="#d1bf72" />
+</svg>
