@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Jack-o-lantern × Rat</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="49" ry="4" fill="#ddbc97" />
+<path d="M66 47q4-17 14-25" fill="none" stroke="#8c9d76" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M12 81q3-30 31-29 16-15 44-1 17-3 31 17 12 41-50 44-54 1-56-31z" fill="#d69772" />
+<path d="M37 85q2-28 17-37 14-6 31 14l6 41q-22 16-49 3z" fill="#e9ae7d" />
+<g transform="translate(58 74) rotate(-9) scale(0.7654)"><path fill="#bc8165" d="M-9-9q-4-8 0-16 5-6 12-4 6 3 5 11l-5 12z" /><path fill="#bc8165" d="M-32 2q12-4 17-12 9-12 25-10 11 1 16 11 5 9-3 17-9 10-25 9-13 1-24-5-7-3-6-10z" /><g transform="translate(0.2 -0.7) rotate(0) scale(0.968)"><path fill="#d8a084" d="M-32 2q12-4 17-12 9-12 25-10 11 1 16 11 5 9-3 17-9 10-25 9-13 1-24-5-7-3-6-10z" /></g><path fill="#ebba95" d="M-28 8q11 7 24 4 13-2 21-4-5 7-18 9-14 1-27-6z" /><path fill="#d8a084" d="M4-16q3-11 14-9 9 2 9 11-2 11-12 12-10-1-11-14z" /><path fill="#e9b199" d="M9-15q1-7 7-7 6 1 6 7-1 8-8 8-6-1-5-8z" /><path fill="#bc8165" d="M-31 0q5-.8 7 1-2 4-8 7-2-2-1-6z" /><ellipse cx="-31" cy="3.05" rx="2.55" ry="2.4" fill="#754f44" /><path fill="none" stroke="#754f44" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" d="M-15-3q3.2 2.9 7.8-.4" /><path fill="none" stroke="#a57667" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M-29 8q6 4 12 3" /><path fill="none" stroke="#a57667" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" d="M-30 4l-10-5m10 7-13 .8m13 1.8-10 5" /></g>
+<path d="M93 54q13 10 10 23-8 7-8 14 10 3 18-7-2 17-21 20-8-4-4-20 5-12 5-30z" fill="#b17560" />
+<path d="M108 20q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7z" fill="#e8c18b" />
+</svg>

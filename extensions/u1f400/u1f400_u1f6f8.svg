@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Rat × Flying saucer</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 89l-14 25h64L77 86z" fill="#d2dcb4" />
+<ellipse cx="64" cy="70" rx="55" ry="25" fill="#8e89ad" />
+<ellipse cx="64" cy="64" rx="55" ry="21" fill="#aca0c2" />
+<path d="M27 63q3-40 32-43 27-5 40 20l5 26q-43 11-77-3z" fill="#9cbbcb" />
+<g transform="translate(65 54) rotate(6) scale(0.6052000000000001)"><path fill="#927ea7" d="M-9-9q-4-8 0-16 5-6 12-4 6 3 5 11l-5 12z" /><path fill="#927ea7" d="M-32 2q12-4 17-12 9-12 25-10 11 1 16 11 5 9-3 17-9 10-25 9-13 1-24-5-7-3-6-10z" /><g transform="translate(0.2 -0.7) rotate(0) scale(0.968)"><path fill="#b6a6cc" d="M-32 2q12-4 17-12 9-12 25-10 11 1 16 11 5 9-3 17-9 10-25 9-13 1-24-5-7-3-6-10z" /></g><path fill="#d4bdce" d="M-28 8q11 7 24 4 13-2 21-4-5 7-18 9-14 1-27-6z" /><path fill="#b6a6cc" d="M4-16q3-11 14-9 9 2 9 11-2 11-12 12-10-1-11-14z" /><path fill="#e5c3c9" d="M9-15q1-7 7-7 6 1 6 7-1 8-8 8-6-1-5-8z" /><path fill="#927ea7" d="M-31 0q5-.8 7 1-2 4-8 7-2-2-1-6z" /><ellipse cx="-31" cy="3.05" rx="2.55" ry="2.4" fill="#5e4d70" /><ellipse cx="-11" cy="-3.1" rx="3.7" ry="4" fill="#5e4d70" /><ellipse cx="-12.15" cy="-4.45" rx="0.94" ry="0.92" fill="#d4bdce" /><path fill="none" stroke="#97778c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M-29 8q6 4 12 3" /><path fill="none" stroke="#97778c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" d="M-30 4l-10-5m10 7-13 .8m13 1.8-10 5" /></g>
+<path d="M25 64q43 11 80-4l6 10q-36 16-87 0z" fill="#a793b3" />
+<circle cx="24" cy="75" r="4" fill="#e4c393" />
+<circle cx="67" cy="85" r="4" fill="#d3d9ad" />
+<circle cx="102" cy="75" r="4" fill="#e5c490" />
+<path d="M40 44l8-13" fill="none" stroke="#c9d8d8" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M109 26q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#e7c799" />
+</svg>
