@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Game die × Kangaroo</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M14 45l53-24 51 22-1 49-47 27-53-23Z" fill="#68849b" />
+<path d="M19 44l49-20 46 19-47 23Z" fill="#adbfbb" />
+<path d="M20 50l46 17 2 47-47-21Z" fill="#91adb8" />
+<path d="M70 66l44-21-1 45-43 25Z" fill="#7399aa" />
+<ellipse cx="54" cy="45" rx="4.2" ry="4.2" fill="#668b94" />
+<ellipse cx="75" cy="35" rx="4.0" ry="4.0" fill="#668b94" />
+<ellipse cx="79" cy="54" rx="4" ry="4" fill="#668b94" />
+<g transform="translate(49 78) rotate(-18) scale(0.52)"><path d="M-30 2q-4-13 10-22 15-13 28-11 18-1 26 14 8 14-1 24-11 14-31 12-16-3-20-8-8-2-12-9Z" fill="#91b2b5" /><path d="M-25 2q12 11 27 10 16 7 33-3-9 15-28 13-19-2-29-9Z" fill="#72949f" /><path d="M1-3q9-11 20-4 8 5 7 13" fill="none" stroke="#517382" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(66 85) rotate(-53) scale(0.53)"><path d="M-18-9q11-7 18 7 9 15 25 19 6 3 0 5-12 1-23-6-12-5-20-15Z" fill="#91b2b5" /><path d="M-15 1Q-3 15 13 17l14 2q-1 5-13 3-15-4-25-11Z" fill="#72949f" /></g>
+<g transform="translate(36 67) rotate(-7) scale(0.54)"><path d="M4-9Q-2-21-1-34Q-1-46 5-44Q12-42 14-30Q16-20 12-9Z" fill="#72949f" /><path d="M8-8Q9-24 16-36Q23-47 30-44Q35-40 31-31Q24-16 16-4Z" fill="#91b2b5" /><path d="M15-12Q17-27 24-36Q29-41 29-36Q27-26 19-14Q16-12 15-12Z" fill="#d4d8ba" /><path d="M-35 0Q-30-5-22-7Q-18-9-13-14Q-6-21 5-17Q15-16 19-6Q23 2 18 10Q11 20-1 18Q-6 16-13 14Q-21 19-29 13Q-35 10-35 0Z" fill="#91b2b5" /><path d="M-28 11Q-23 12-17 10Q-9 7-1 12Q7 17 15 13Q7 21-1 18Q-7 16-13 14Q-21 18-28 14Z" fill="#72949f" /><path d="M-35-1Q-31-6-27-4Q-24-1-26 5Q-28 10-32 7Q-34 5-35-1Z" fill="#517382" /><path d="M-29 10q6 4 10-2" fill="none" stroke="#517382" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-5" cy="-5" rx="2.95" ry="3.75" fill="#517382" /></g>
+<ellipse cx="83" cy="77" rx="4.1" ry="4.1" fill="#d9dcc5" />
+<ellipse cx="97" cy="69" rx="4.1" ry="4.1" fill="#d9dcc5" />
+<ellipse cx="87" cy="97" rx="4.1" ry="4.1" fill="#d9dcc5" />
+<g transform="translate(113 28) rotate(-9) scale(0.6)"><path d="M0-7l5-7m-1 15 11-4m-13 9 9 3" fill="none" stroke="#cbb28e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>
