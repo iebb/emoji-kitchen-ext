@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Angry Face × Fly</title>
+<desc>The impatient Fly leans low, pushes against its attached legs, and lowers two heavy eyebrows over the original dark eyes. Warm amber spreads through the head and thorax. Original flat mashup inspired by Google Emoji Kitchen. Adapted from pinned Noto Emoji 2D artwork, copyright 2013 Google, Inc., Apache 2.0.</desc>
+<g id="far-legs" fill="none" stroke="#815647" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><path d="M49 83 36 99 22 99" /><path d="M71 76 80 89 76 99" /><path d="M97 67 110 77 118 75" /></g>
+<g id="far-wing"><path fill="#80bdc8" d="M68 67C57 64 46 54 41 44 35 32 34 20 39 16c5-5 18-1 29 10 12 11 14 26 12 34z" /><path fill="#bce0e3" d="M43 21c4-3 13 1 21 8l1 14-18-7c-3-5-5-11-4-15z" /><path fill="none" stroke="#5d9dae" stroke-width="2.5" stroke-linecap="round" d="M68 62c-5-15-10-25-19-35m14 17 5-9" /></g>
+<path id="abdomen" fill="#52464a" d="M71 42c13-8 28-8 39 2 10 9 13 20 7 31-6 10-17 15-32 11-16-4-25-15-24-27 0-7 5-13 10-17z" />
+<path fill="#a34d3c" d="M93 37c11 1 19 6 24 16 4 9 2 19-5 25-5 4-11 6-15 6 18-10 18-34-4-47z" />
+<path id="shoulder" fill="#e47b34" d="M51 55c9-12 26-15 37-8 10 6 13 17 9 29-5 13-15 20-31 18-12-2-24-10-25-20-1-8 4-15 10-19z" />
+<path fill="none" stroke="#726057" stroke-width="3.1" stroke-linecap="round" d="M75 43l-1-7m9 6 1-8m8 8 3-7" />
+<g id="near-wing"><path fill="#72afbb" d="M80 68c5-17 15-34 29-42 7-4 14-4 15 3 3 14-8 29-21 36-9 5-17 6-23 3z" /><path fill="#aad2d6" d="M109 33c5-2 11-4 11 0 0 5-3 10-6 14l-15 4z" /><path fill="none" stroke="#5b96a5" stroke-width="2.7" stroke-linecap="round" d="M82 66c12-7 18-18 31-31m-14 17 2-9m-1 7 12-3" /></g>
+<g id="near-legs" fill="none" stroke="#81615a" stroke-width="6.7" stroke-linecap="round" stroke-linejoin="round"><path d="M51 87 41 102 45 111 39 118 28 117" /><path d="M67 83 70 100 61 114 53 117" /><path d="M87 78 96 92 100 106 110 110" /></g>
+<path id="head" fill="#ffad16" d="M37 50c16-4 34 1 44 12 10 12 7 28-4 39-9 10-25 14-39 10-13-3-26-13-28-26-4-16 9-30 27-35z" />
+<path fill="#ffcc37" d="M16 73c6-13 21-20 35-19 6 0 11 2 15 4-13-1-24 3-30 10-7 7-15 8-20 5z" />
+<path fill="#ed781f" d="M12 85c5 11 18 19 34 20 15 1 28-5 38-16-5 15-19 23-34 24-15 0-34-11-38-25z" />
+<g id="unhappy-eyes"><path fill="#ad411d" d="M23 71c1-6 9-9 15-6 7 3 9 10 6 16-3 7-10 8-16 5-5-2-7-8-5-15zm27 9c2-8 8-13 14-11 7 1 10 7 9 14-1 8-8 14-15 13-7-2-11-8-8-16z" /><path fill="#211719" d="M22 70c1-5 8-7 13-4 6 3 8 8 5 13-3 5-8 8-13 5-5-2-7-8-5-14zm27 9c1-7 6-11 13-10 5 1 8 7 6 12-1 8-6 13-12 12-7-1-10-7-7-14z" /><path fill="none" stroke="#612b21" stroke-width="5.6" stroke-linecap="round" d="M18 63c8 0 16 4 25 10m8 1c5-7 12-11 20-11" /></g>
+<path id="frown" fill="none" stroke="#602b22" stroke-width="4.6" stroke-linecap="round" d="M36 100c4-5 13-7 20-1" />
+</svg>

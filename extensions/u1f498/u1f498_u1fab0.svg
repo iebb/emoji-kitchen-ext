@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Heart with Arrow × Fly</title>
+<desc>An arrow crosses the coral heart formed by the abdomen of a diving fly. The face, paired teal wings, and bent legs remain part of its flight. Original flat mashup inspired by Google Emoji Kitchen. Adapted from pinned Noto Emoji 2D artwork, copyright 2013 Google, Inc., Apache 2.0.</desc>
+<g id="far-legs" fill="none" stroke="#555972" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"><path d="M44 83 24 91 17 89" /><path d="M59 78 65 92 75 98" /><path d="M83 68 96 81 104 84" /></g>
+<g id="far-wing"><path fill="#91c7d1" d="M57 72c-14-9-23-28-23-46 0-13 5-19 13-19 11 1 20 14 23 26 4 15 0 31-13 39z" /><path fill="#c1e3e7" d="M41 25c0-6 2-12 7-11 6 1 12 10 14 19l-19 7c-1-6-2-11-2-15z" /><path fill="none" stroke="#649cad" stroke-width="2.5" stroke-linecap="round" d="M57 65c0-16-4-28-9-42m6 22 8-10m-8 10-9-5" /></g>
+<g id="near-wing"><path fill="#76b5c4" d="M59 70c2-17 9-36 22-46 8-5 14-7 17-2 4 8-3 24-13 33-9 10-18 15-26 15z" /><path fill="#a6d0d8" d="M78 34c6-7 15-13 17-9 2 3 1 8-1 11l-14 9z" /><path fill="none" stroke="#548f9f" stroke-width="2.65" stroke-linecap="round" d="M61 68c13-10 18-22 28-36m-8 13 1-10m-6 17 12-5" /></g>
+<g id="heart-abdomen"><path fill="#ee4b70" d="M60 70c-4-11-1-22 7-28 8-7 19-4 25 5 6-10 16-13 23-7 7 6 7 17 3 27-6 16-23 31-42 44-2 1-4 1-5-2-4-15-7-29-11-39z" /><path fill="#c82559" d="M116 40c7 7 6 18 2 27-6 16-23 31-42 44-2 1-4 1-5-2l-1-5c17-9 35-25 41-39 4-9 5-16 5-25z" /><path fill="#ff82a0" d="M64 56c3-8 12-11 19-8 3 2 1 5-1 4-6-1-12 2-15 6-2 2-4 1-3-2zm36-8c4-5 11-7 14-3 2 2 0 4-2 3-4-2-7 1-10 3-3 2-4-1-2-3z" /></g>
+<g id="arrow-fletching"><path fill="#f1b645" d="M62 116l6-16 12-6-2 9 1 9-10 9z" /><path fill="#ffd66e" d="M62 116l6-16 12-6-9 15z" /><path fill="none" stroke="#c18029" stroke-width="4.7" stroke-linecap="round" d="M64 120 76 103l9-13" /></g>
+<path id="thorax" fill="#87879d" d="M44 61c9-9 22-13 32-5 11 8 10 25 1 35-8 9-22 13-35 5-13-8-10-23 2-35z" />
+<g id="near-legs" fill="none" stroke="#777888" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"><path d="M43 87 41 105 29 111 25 119" /><path d="M57 89 59 103 53 117" /><path d="M72 82 87 94 92 106" /></g>
+<path id="head" fill="#606077" d="M12 65c9-11 28-16 41-10 13 5 20 16 18 28-2 13-13 22-27 24-14 2-30-4-35-16-4-8-3-19 3-26z" />
+<path fill="#76758b" d="M10 71c4-8 14-15 26-15 5 0 8 2 11 4-9-1-18 7-23 11-5 4-11 4-14 0z" />
+<path fill="#55546a" d="M12 91c8 11 25 13 35 10 7-2 13-5 18-12-2 10-12 17-23 18-14 2-27-5-30-16z" />
+<g id="eyes"><path fill="#bc4c40" d="M16 73c1-6 7-10 13-8 7 1 10 8 8 14-2 7-9 12-15 10-5-2-8-9-6-16zm26-1c4-6 11-7 16-3 6 4 6 12 4 17-3 8-10 12-16 8-7-4-8-13-4-22z" /><path fill="#131219" d="M15 73c1-6 7-10 12-8 6 1 8 7 6 13-2 6-7 10-13 8-6-2-7-8-5-13zm26-1c4-6 10-7 15-3 5 4 5 11 2 16-2 6-8 10-13 7-7-4-8-12-4-20z" /><path fill="#ffe4c4" d="M22 70a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2zm27 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" /></g>
+<path id="smile" fill="#1c1623" d="M29 95c3 1 8 1 13-2 1-1 3 0 2 2-2 6-8 8-13 6-2-1-4-4-2-6z" />
+<path fill="#ef7d98" d="M34 100c1-3 5-3 7-2-1 2-4 3-7 2z" />
+<g id="arrow-point"><path fill="none" stroke="#ffc74f" stroke-width="5.7" stroke-linecap="round" d="M100 69l16-24" /><path fill="#f4b52d" d="M106 41l16-14-2 22-5-4z" /><path fill="#ffe28a" d="M106 41l16-14-7 18z" /></g>
+</svg>

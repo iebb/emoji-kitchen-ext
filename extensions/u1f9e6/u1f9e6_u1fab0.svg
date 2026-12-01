@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Socks × Fly</title>
+<desc>Original flat vector mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M29 15l19 9q4 2 2 7L42 51q-2 5 4 10 5 6 0 11-6 5-15 0L13 62q-8-5-5-12 2-5 7-7l10-25q1-4 4-3Z" fill="#a4e7ec" />
+<path d="M15 43q7 2 13 7 3 5 1 9-5 5-12 5l-4-2q-8-5-5-12 2-5 7-7Z" fill="#4ebed4" />
+<path d="M28 16l20 8q4 2 2 7l-1 3-24-10 2-6Z" fill="#bdeef0" />
+<path d="M38 49l5 2q-1 4 4 11 5 7-2 11l-7 0-8-8Z" fill="#67cbda" />
+<path d="M25 23l24 10-2 5-24-10Zm-4 10 24 10-2 5-24-10Z" fill="#f35d58" />
+<path d="M93 16l22 8q4 1 2 6l-11 26q0 4 9 9 8 5 4 12-5 7-16 5l-20-9q-12-5-9-14l14-39q2-5 5-4Z" fill="#a7e8e9" />
+<path d="M89 21q1-5 5-5l21 8q4 1 2 6l-2 5-28-10Z" fill="#b8eff0" />
+<path d="M87 24l29 11-3 6-28-11Zm-4 11 28 11-3 6-27-11Z" fill="#f35d58" />
+<path d="M76 56q11-6 18 0 3 7-4 12l-8 4q-10-5-8-13Z" fill="#65c9d9" />
+<path d="M110 61l6 4q8 5 3 12-5 7-16 5-4-7 0-13 3-5 7-8Z" fill="#47b8cf" />
+<path d="M52 69q-12 1-14 11l-7 3m23-4q-10 6-10 13l-5 5m16-9q-9 5-7 12l-2 7" fill="none" stroke="#61686b" stroke-width="3.65" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 65q9 0 14 8l9 2m-22 4q11 3 14 10l8 5m-25-5q8 4 10 11l7 5" fill="none" stroke="#777b7d" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M50 67q2-12 14-15 12-2 20 10 4 10-2 25-4 20-18 31-8-6-12-19-7-15-2-32Z" fill="#555f64" />
+<path d="M52 91q7 5 17 5 7 0 13-4l-2 7q-11 8-25 2Zm6 15q10 4 19-1l-5 7q-6 4-11 1Z" fill="#ff6862" />
+<ellipse cx="65" cy="68" rx="16" ry="13" fill="#82888a" transform="rotate(-7 65 68)" />
+<g transform="translate(64 65) rotate(-7) scale(0.71)"><path d="M-25-2q1-18 16-23 17-5 30 7 10 9 8 22-1 15-15 22-13 6-28-1-14-7-11-27Z" fill="#5e6366" /><ellipse cx="-12.5" cy="-5" rx="8.65" ry="11.4" fill="#bc3e23" transform="rotate(19 -12.5 -5)" /><ellipse cx="11.1" cy="-1.7" rx="9.35" ry="12.1" fill="#bc3e23" transform="rotate(20 11.1 -1.7)" /><ellipse cx="-14" cy="-6" rx="7.8" ry="10.75" fill="#171719" transform="rotate(20 -14 -6)" /><ellipse cx="9.4" cy="-2.75" rx="8.5" ry="11.55" fill="#171719" transform="rotate(21 9.4 -2.75)" /><path d="M-9 11q2-3 5 0 1 4 4 4 3 0 5-3 2-2 4 0 2 3-3 6-8 5-14-1-2-3-1-6Z" fill="#171719" /></g>
+</svg>

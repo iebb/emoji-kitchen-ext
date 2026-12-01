@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Amphora × Fly</title>
+<desc>The fly is fired in terracotta. Its two open wings are functional amphora handles, and the eyes and legs are glazed into the same pot. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M43 42Q37 36 31 24Q23 10 15 15Q5 20 8 36Q11 55 30 70L37 64Q23 54 17 44Q12 35 13 26Q14 19 19 21Q24 23 29 33Q35 44 44 48ZM84 38Q94 30 101 19Q109 8 118 12Q126 17 122 32Q117 54 89 71L84 66Q107 51 113 34Q117 24 114 20Q109 16 102 26Q94 39 86 46Z" fill="#8c451e" />
+<path d="M32 64Q18 53 14 40Q9 26 14 20Q20 14 27 23Q34 36 44 43L44 46Q34 42 28 29Q22 21 18 21Q13 23 14 31Q16 49 34 65ZM86 41Q97 33 104 21Q110 14 115 16Q123 20 118 35Q113 53 87 68L87 65Q108 52 114 36Q119 25 115 20Q110 17 104 25Q96 38 86 44Z" fill="#e87e42" />
+<path d="M25 64L18 73L12 73M48 90L40 102L31 107M83 86L94 97L102 94M97 72L109 73L116 79" fill="none" stroke="#9d4d29" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M45 19Q49 30 44 44Q40 49 33 55Q20 67 29 91Q36 107 58 111Q75 113 92 103Q108 94 107 76Q110 61 96 53Q88 46 84 40Q79 31 84 19Z" fill="#d05c2e" />
+<path d="M48 19Q53 32 47 44Q42 51 35 57Q25 67 32 88Q39 106 58 108Q74 111 92 101Q104 92 104 76Q106 62 93 55Q85 47 81 41Q76 29 81 19Z" fill="#ff8a50" />
+<path d="M33 61Q43 50 51 41Q61 45 80 40L84 47Q67 53 38 62Z" fill="#ffab65" />
+<path d="M43 17Q44 12 49 12L85 10Q90 10 89 17Q88 23 82 25L50 27Q42 26 43 17Z" fill="#71371d" />
+<path d="M45 14Q48 11 87 11L88 15Q79 19 52 18Q45 18 45 14Z" fill="#9b5028" />
+<path d="M45 36Q60 38 81 33L82 40Q65 44 45 43Z" fill="#7f4023" />
+<path d="M34 56Q50 53 88 48L93 53Q86 56 30 61Z" fill="#894022" />
+<path d="M31 64Q45 59 60 59Q76 58 89 67Q100 79 88 91Q72 103 49 94Q30 87 31 64Z" fill="#f0773c" />
+<path d="M37 99Q64 104 96 92L91 100Q68 111 43 105Z" fill="#8e4122" />
+<path d="M54 105Q61 110 76 104Q78 112 85 116Q85 120 77 121L53 121Q44 120 46 116Q51 113 54 105Z" fill="#8d4422" />
+<path d="M53 112Q65 116 79 111L82 116Q70 121 48 118Z" fill="#cc6835" />
+<path d="M40 77Q32 80 29 88Q26 94 18 96M81 82Q88 89 86 98Q86 104 94 109" fill="none" stroke="#b5592e" stroke-width="7" stroke-linecap="round" />
+<path d="M39 77Q33 80 31 88Q27 94 19 95M81 82Q88 89 87 97Q87 102 93 108" fill="none" stroke="#ed8a4d" stroke-width="3.7" stroke-linecap="round" />
+<ellipse cx="48.7" cy="72.4" rx="10.2" ry="13.2" transform="rotate(15 48.7 72.4)" fill="#af3120" />
+<ellipse cx="71.7" cy="72.9" rx="11.2" ry="13.9" transform="rotate(14 71.7 72.9)" fill="#aa2e1e" />
+<ellipse cx="46.6" cy="71.7" rx="9.3" ry="12.6" transform="rotate(15 46.6 71.7)" fill="#312019" />
+<ellipse cx="69.5" cy="72.0" rx="10.3" ry="13.3" transform="rotate(14 69.5 72.0)" fill="#312019" />
+<path d="M52 86Q58 94 64 86" fill="none" stroke="#362015" stroke-width="4.8" stroke-linecap="round" />
+</svg>

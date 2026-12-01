@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Clapper board × Fly</title>
+<desc>Original flat vector mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M37 61l80-5 4 50q0 5-6 6l-69 6q-6 0-7-6Z" fill="#353639" />
+<path d="M42 84l74-6 2 25-73 6Z" fill="#46484d" />
+<path d="M44 88l46-4v3l-46 4Zm1 10 62-5v3l-62 5Z" fill="#eff3ee" />
+<path d="M38 62l78-6 1 16-78 7Z" fill="#232427" />
+<path d="M48 61l9-1 9 16-11 1Zm22-1 10-1 10 15-11 1Zm23-2 10-1 9 15-10 1Z" fill="#f3f3e8" />
+<path d="M38 52q-6-22-17-30-8-6-13 2-2 8 7 20 9 9 22 13Z" fill="#70c8d5" />
+<path d="M39 51q-5-16 3-29 8-11 17-6 6 5 3 12-6 17-21 26Z" fill="#56bacc" />
+<path d="M16 27q9 10 18 23m7-3q4-14 12-24" fill="none" stroke="#3c9fb5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M29 53q-12 0-16 8L8 63m21-2q-11 4-10 12l-5 4m20-9q-9 6-7 13l-3 3" fill="none" stroke="#61686b" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 49q10-14 28-9 12 2 18 13 2 11-7 20-9 9-25 5-16-4-17-15Z" fill="#575d61" />
+<ellipse cx="40" cy="57" rx="14" ry="13" fill="#83888a" transform="rotate(-21 40 57)" />
+<path d="M38 62l63-38 8 13-63 39Z" fill="#303237" />
+<path d="M43 59l10-6 10 11-10 7Zm18-11 11-7 10 11-11 7Zm19-11 10-6 11 10-10 7Z" fill="#f3f3e8" />
+<path d="M38 60q5-4 10 1 5 5 3 10-3 5-9 5-4-3-6-8-1-5 2-8Z" fill="#686b70" />
+<ellipse cx="44" cy="67" rx="2.25" ry="2.34" fill="#caced0" transform="rotate(0 44 67)" />
+<path d="M43 50q9-8 16-8l10 1m-22 14q10-5 18-4l8-3m-30 14q9 3 16 2l6 2" fill="none" stroke="#777b7d" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(37 57) rotate(-9) scale(0.7)"><path d="M-25-2q1-18 16-23 17-5 30 7 10 9 8 22-1 15-15 22-13 6-28-1-14-7-11-27Z" fill="#5e6366" /><ellipse cx="-12.5" cy="-5" rx="8.65" ry="11.4" fill="#bc3e23" transform="rotate(19 -12.5 -5)" /><ellipse cx="11.1" cy="-1.7" rx="9.35" ry="12.1" fill="#bc3e23" transform="rotate(20 11.1 -1.7)" /><ellipse cx="-14" cy="-6" rx="7.8" ry="10.75" fill="#171719" transform="rotate(20 -14 -6)" /><ellipse cx="9.4" cy="-2.75" rx="8.5" ry="11.55" fill="#171719" transform="rotate(21 9.4 -2.75)" /><path d="M-9 11q2-3 5 0 1 4 4 4 3 0 5-3 2-2 4 0 2 3-3 6-8 5-14-1-2-3-1-6Z" fill="#171719" /></g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Alien × Fly</title>
+<desc>A tilted silver alien head and two large dark copper-rimmed eyes lead a slate fly in low flight. The two feelers emerge from the crown. Original flat mashup inspired by Google Emoji Kitchen. Adapted from pinned Noto Emoji 2D artwork, copyright 2013 Google, Inc., Apache 2.0.</desc>
+<g id="far-legs" fill="none" stroke="#53636b" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"><path d="M45 81 25 93 16 92" /><path d="M66 75 69 91 80 103" /><path d="M86 68 99 78 111 79" /></g>
+<g id="upright-wing"><path fill="#84c0c9" d="M71 73C60 65 53 54 52 43c-2-9 1-20 4-27 5-9 12-13 18-7 7 7 9 18 11 30 2 10 2 19-2 27z" /><path fill="#b6dce1" d="M63 22c2-7 7-12 11-7 5 5 6 13 7 22L62 48c-2-8-2-16 1-26z" /><path fill="none" stroke="#629eae" stroke-width="2.5" stroke-linecap="round" d="M71 67c-3-18 0-36 0-48m-1 26 10-7" /></g>
+<path id="abdomen" fill="#414d55" d="M66 46c13-12 32-11 42 2 9 13 7 31-5 42-10 9-23 12-37 7-10-4-16-13-16-24 0-10 6-20 16-27z" />
+<path fill="#60767d" d="M84 39c9-1 18 2 24 9 9 13 7 30-5 40-4 4-9 7-15 8 13-10 17-32 9-44-4-6-8-9-13-13z" />
+<path id="thorax" fill="#81999f" d="M46 54c7-10 24-13 34-7 13 7 16 19 12 30-5 12-17 20-32 18-15-2-23-11-22-23 1-7 4-14 8-18z" />
+<g id="swept-wing"><path fill="#6aafbd" d="M73 82c4-18 16-35 31-44 8-5 14-5 17 1 4 8-4 21-14 30-11 10-23 15-34 13z" /><path fill="#96cad3" d="M101 45c8-5 14-7 17-3 2 3-1 10-5 14l-18 4z" /><path fill="none" stroke="#558e9b" stroke-width="2.6" stroke-linecap="round" d="M76 80c11-9 19-21 33-31M92 65l4-12m1 9 12-2" /></g>
+<g id="near-legs" fill="none" stroke="#758e93" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"><path d="M52 87 45 102 35 108 31 116" /><path d="M67 86 72 100 66 111 68 117" /><path d="M81 82 92 91 93 105 102 110" /></g>
+<g id="feelers" fill="none" stroke="#657c84" stroke-width="5.3" stroke-linecap="round"><path d="M36 57c-3-9-9-17-17-19l-7 1" /><path d="M50 54c0-10-1-22-8-28l-8-3" /></g>
+<path id="head" fill="#afd3d3" d="M17 56c11-8 32-12 44-4 10 7 13 21 9 32-4 12-14 24-25 25-11 1-24-7-32-17C4 81 6 66 17 56z" />
+<path fill="#c6e2df" d="M12 70c3-11 15-17 27-19 9-1 16 1 20 4-11-3-22 1-29 7-6 5-12 8-18 8z" />
+<path fill="#84adb2" d="M11 81c10 13 22 23 31 24 6 1 15-4 23-12-5 9-12 15-20 16-13 1-29-11-34-23z" />
+<g id="eyes"><path fill="#af432f" d="M17 66c7-3 16 1 20 8 4 6 2 13-4 14-7 0-16-6-19-12-2-4-1-8 3-10z" /><path fill="#111719" d="M15 66c7-3 16 2 20 8 3 6 1 10-4 11-6 0-14-4-17-10-2-4-2-7 1-9z" /><path fill="#af432f" d="M53 62c7 1 11 7 9 14-2 8-8 14-14 13-6-1-8-7-6-15 1-8 5-13 11-12z" /><path fill="#101517" d="M52 61c6 0 9 5 8 12-2 7-7 13-13 13-6-1-7-6-5-14 1-7 5-11 10-11z" /></g>
+<path id="smile" fill="#1d2d2f" d="M34 94c1-2 3-2 5-1 3 2 5 2 9 0 3-2 5 1 3 3-3 6-12 6-17 1-1-1-1-2 0-3z" />
+</svg>
