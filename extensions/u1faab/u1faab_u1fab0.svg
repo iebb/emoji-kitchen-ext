@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Low battery × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M34 24q26-13 64 0v83q0 15-32 16-32-1-32-16Z" fill="#829eab" />
+<path d="M34 27q8 6 18 9v79q-14-2-18-10Z" fill="#a5bfca" />
+<path d="M80 31q12-1 18-7v83q-3 9-15 12Z" fill="#6c8c9f" />
+<ellipse cx="66" cy="25" rx="32" ry="15.1" fill="#a9bec6" transform="rotate(0 66 25)" />
+<ellipse cx="66" cy="24" rx="26.9" ry="11.1" fill="#dce9e4" transform="rotate(0 66 24)" />
+<ellipse cx="66" cy="23" rx="19.7" ry="8.2" fill="#b7cccf" transform="rotate(0 66 23)" />
+<path d="M58 23v-4q1-4 8-4 8 0 9 4v4q-8 6-17 0Z" fill="#94abad" />
+<ellipse cx="66.3" cy="19.2" rx="8.4" ry="3.45" fill="#edf6ec" transform="rotate(0 66.3 19.2)" />
+<path d="M34 93q32 12 64 0v14q0 15-32 16-32-1-32-16Z" fill="#d54042" />
+<path d="M36 95q27 11 59 1v7q-30 13-58 1Z" fill="#f36a5c" />
+<path d="M65 43h6v7h8v6h-8v7h-6v-7h-8v-6h8Zm-4 61h14v5H61Z" fill="#edf8ee" />
+<path d="M42 85Q19 80 12 67 8 57 15 54 27 52 38 68l9 12Z" fill="#9cdbe0" />
+<path d="M44 82q6-18 18-24 10-5 14 2 5 12-21 26Z" fill="#71aeb8" />
+<path d="M16 60q10 9 21 16m17 1q9-8 14-14" fill="none" stroke="#518899" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 84q13-11 30-9 16 3 22 14 6 12-8 21-17 11-36 3-15-5-16-18 0-6 8-11Z" fill="#59646e" />
+<path d="M23 84q9-8 25-7 11 2 14 8-9 10-24 10-10 0-15-3Z" fill="#78838a" />
+<path d="M51 99q13 3 22 1l4-4m-28 9q10 7 18 4l3-3m-30 5q-4 6-15 4m1-12q-10 10-17 6" fill="none" stroke="#7e8890" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="29.35" cy="91.95" rx="7.8" ry="8.7" fill="#b53a21" transform="rotate(15 29.35 91.95)" />
+<ellipse cx="28" cy="91" rx="7.3" ry="8.35" fill="#14171a" transform="rotate(15 28 91)" />
+<ellipse cx="48.35" cy="89.95" rx="8.6" ry="9.049999999999999" fill="#b53a21" transform="rotate(17 48.35 89.95)" />
+<ellipse cx="47" cy="89" rx="8.1" ry="8.7" fill="#14171a" transform="rotate(17 47 89)" />
+<path d="M20 86q7-8 17-2l-2 7-15 2Zm19-2q8-8 18-1l-2 7-16 2Z" fill="#75818a" />
+<path d="M33 104q5-2 8 1" fill="none" stroke="#2b363d" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

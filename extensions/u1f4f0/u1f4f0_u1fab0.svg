@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Newspaper × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M26 17 91 18q7 0 8 8v77q0 10-8 13H29Z" fill="#a8b7b7" />
+<path d="M79 49Q66 35 72 22 76 15 84 18 94 23 90 45Z" fill="#9edbe0" />
+<path d="M89 52q13-18 27-17 6 1 7 8 0 10-18 17Z" fill="#67beca" />
+<path d="M77 22q1 12 9 21m12 11q11-6 19-12" fill="none" stroke="#458d9b" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M82 51q15-9 28 0 12 8 9 22-4 15-20 17-18 2-28-12-8-13 11-27Z" fill="#5e666e" />
+<path d="M18 21q5-5 11-5l63 2q-7 3-7 13v71q0 11 6 14l-65-3q-14 1-14-14V29q0-4 6-8Z" fill="#f5f4e9" />
+<path d="M17 26q2-6 10-8h57v6H29l-9 5ZM13 100q5 10 14 9l55 2 4 5-60-3q-11 0-13-13Z" fill="#c8d9d9" />
+<path d="M20 33h56v8H20Z" fill="#708d95" />
+<path d="M20 53h24v22H20Z" fill="#c0d7d8" />
+<path d="M22 71q6-10 10-7 3 4 10-4l1 14H22Z" fill="#8db7bb" />
+<path d="M35 56q3-2 5 1 1 3-2 4-4 0-3-5Z" fill="#e4eeee" />
+<path d="M21 47h52M50 55h22m-22 6h19m-19 6h23m-23 6h17M21 83h24m-24 6h22m-22 7h24m5-13h22m-22 6h19m-19 6h15" fill="none" stroke="#a0b9bd" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M86 38q8-9 19-10l-2 24-17 14Z" fill="#cfe1e0" />
+<path d="M86 65l16-14-16 7Z" fill="#94afba" />
+<path d="M91 62q-9 2-15-4l-2-5m17 17q-7 8-15 5l-3-3m32 7q5 9-1 12l-7 0" fill="none" stroke="#79848c" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92 57q11-9 23-2 12 7 10 19-3 10-15 12-14 1-23-8-6-7 5-21Z" fill="#626b70" />
+<ellipse cx="99.3" cy="67.85" rx="6.8999999999999995" ry="8.549999999999999" fill="#b63d29" transform="rotate(-18 99.3 67.85)" />
+<ellipse cx="98" cy="67" rx="6.3" ry="8.1" fill="#151719" transform="rotate(-18 98 67)" />
+<ellipse cx="113.3" cy="68.85" rx="7.6" ry="9.45" fill="#b63d29" transform="rotate(-11 113.3 68.85)" />
+<ellipse cx="112" cy="68" rx="7" ry="9" fill="#151719" transform="rotate(-11 112 68)" />
+<path d="M101 79q4 2 7-1" fill="none" stroke="#151719" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
