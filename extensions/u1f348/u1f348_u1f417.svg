@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Melon × Boar</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="50" ry="4.65" fill="#e2c8a4" />
+<path d="M14 65c13-11 30-20 50-20 18 0 38 6 51 17 1 14-17 24-42 27-25 2-48-8-59-24Z" fill="#8da15b" />
+<path d="M26 60q17-9 36-8m6 0q22 2 36 9" fill="none" stroke="#b3bb6c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25 64q13-11 29-15l12-21c14 0 24 10 26 19 12 4 18 11 22 18-13 7-30 13-52 13-18 0-33-3-37-14Z" fill="#a6ab65" />
+<g transform="translate(64 64) rotate(-7) scale(0.78 0.78) translate(0 0)"><path d="M-25 6l-4-6 6-5-1-7 7 1 4-6 8 2 4-6 7 5 7-3 6 5 6 2-2 6 5 4-4 7-2 7-7 2-7 6-9-2-9 1-9-5Z" fill="#739256" /><g transform="translate(-1 -4) rotate(0) scale(0.7 0.7) translate(0 0)"><ellipse cx="-17" cy="-7" rx="3.25" ry="4.3875" fill="#5a7447" transform="rotate(-3 -17 -7)" /><ellipse cx="17" cy="-8" rx="3.25" ry="4.3225" fill="#5a7447" transform="rotate(3 17 -8)" /></g><path d="M-20 14q-6-8-7-13 4-1 8 6l4 3Zm34 0q5-4 7-10l3-2c1 5-2 11-6 15Z" fill="#a9a150" /><g transform="translate(-2 0) rotate(0) scale(0.75 0.75) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)"><path d="M-26 10q3-10 25-12c14-2 25 5 25 13-1 12-10 17-25 17s-27-7-25-18Z" fill="#c1ca88" /><ellipse cx="-11" cy="10" rx="3.25" ry="3.85" fill="#5a7447" transform="rotate(-5 -11 10)" /><ellipse cx="10" cy="9" rx="3.4" ry="3.8" fill="#5a7447" transform="rotate(7 10 9)" /><path d="M-8 17q8 6 16 0" fill="none" stroke="#5a7447" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+<path d="M15 65c5 17 24 35 46 39 24 5 47-5 56-23l-2-18c-10 16-29 21-50 21-22 1-40-9-50-19Z" fill="#759353" />
+<path d="M18 65q20 19 47 19 29 0 50-21l2 14c-7 16-29 22-53 20-24-2-35-9-46-32Z" fill="#e2bc7c" />
+<path d="M36 84q10 7 24 8m23 0q13-3 21-10" fill="none" stroke="#d79e67" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
