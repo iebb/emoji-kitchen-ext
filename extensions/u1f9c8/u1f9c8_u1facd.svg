@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">Butter × Orca</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="91" rx="55" ry="24" fill="#8cadb2" transform="rotate(-14 64 91)" />
+<ellipse cx="64" cy="88" rx="52" ry="21" fill="#c1d1bf" transform="rotate(-14 64 88)" />
+<path d="M16 76l71-39 33 14-69 42-35-11Z" fill="#b99e61" />
+<path d="M18 73l69-40 31 15-70 43Z" fill="#efcd7a" />
+<path d="M26 66l12-25 42-24 31 16 3 25-54 32-34-15Z" fill="#d6b168" />
+<path d="M37 42l44-25 29 16-47 29Z" fill="#f4d47c" />
+<path d="M63 61l47-28 4 24-52 31Z" fill="#e4b95e" />
+<g transform="translate(68 56) rotate(-21) scale(0.62 0.44639999999999996)"><path d="M6-41Q16-55 31-55Q39-54 36-47l-7 11 1 6Z" fill="#d9a848" /><path d="M-51-5Q-52-25-34-38Q-17-50 7-43Q29-38 38-19Q49-2 40 16Q33 25 25 32L17 25Q27 11 18 6Q10 1 0 8Q-14 20-39 15Q-53 11-51-5Z" fill="#d9a848" /><path d="M-52-2Q-44-13-29-13Q-16-14-5-4Q5 3 16-3Q28-8 33-2Q24 16 14 20Q7 12-5 17Q-32 27-49 12Z" fill="#ffe7a3" /><path d="M-49 7Q-31 22-10 15l10-4q8-5 13 5-7-4-14 2-28 12-48-11Z" fill="#f2d38b" /><path d="M26-33Q34-29 37-19Q26-17 21-23Q18-29 26-33Z" fill="#ecc46a" /><path d="M-36-20q6-14 18-14 8 1 6 8-1 8-14 11l-9 5Z" fill="#ffe7a3" /><ellipse cx="-37" cy="-13" rx="3.0" ry="3.45" fill="#8a6745" transform="rotate(-11 -37 -13)" /><path d="M-50 -2q9-.5 17-7" fill="none" stroke="#8a6745" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M16 84l19-12 17 12-20 14Z" fill="#ebce87" />
+<path d="M19 84l16-9 14 10-17 10Z" fill="#f5dda3" />
+<g transform="translate(115 25) rotate(13) scale(0.42 0.42)"><path d="M0-8l4-8m-2 17 10-6m-10 14 9 2" fill="none" stroke="#d09a5c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">Orca × Tamale</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M13 92q9-27 39-47 24-19 56-29l13 25-16 31-17 12q-27 30-71 33Z" fill="#b98959" />
+<path d="M17 93q9-25 37-44 26-18 52-28l10 21-14 28-16 10q-26 30-67 34Z" fill="#e9ba7b" />
+<path d="M54 56l44-26" fill="none" stroke="#ca9c64" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M48 70l55-31" fill="none" stroke="#ca9c64" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M50 80l53-32" fill="none" stroke="#ca9c64" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M55 88l45-31" fill="none" stroke="#ca9c64" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(63 76) rotate(-38) scale(0.66 0.4818)"><path d="M-11 10Q-11 25 5 27Q12 30 13 25Q7 21 3 15Z" fill="#e5b957" /><path d="M-54-6Q-53-20-34-29Q-10-41 15-32Q40-24 50-12Q67-7 72-10Q78-13 80-7Q80-3 65 2Q41 4 26 13Q9 24-22 15Q-45 13-54 3Z" fill="#d9a848" /><path d="M-53 0Q-40-6-26-5Q-13-6 1 3Q8 6 21 2Q37-2 47-5Q40 8 25 15Q9 23-24 15Q-46 13-53 0Z" fill="#ffe7a3" /><path d="M-51 3Q-32 12-10 14Q6 17 23 10Q34 5 45 1Q31 13 22 15Q2 24-23 15Q-43 14-51 3Z" fill="#f2d38b" /><path d="M29-26q12 3 15 15-7 0-16-5-5-4 1-10Z" fill="#ecc46a" /><path d="M-40-13q5-12 17-10 8 0 7 7-2 7-13 8l-11 3Z" fill="#ffe7a3" /><ellipse cx="-40" cy="-10" rx="3.0" ry="3.45" fill="#8a6745" transform="rotate(-11 -40 -10)" /><path d="M-52 0q9-.5 17-7" fill="none" stroke="#8a6745" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="28" cy="99" rx="20" ry="13" fill="#b88758" transform="rotate(25 28 99)" />
+<ellipse cx="27" cy="98" rx="16" ry="9.2" fill="#f2d28b" transform="rotate(25 27 98)" />
+<path d="M10 94q13 4 21 16m37-30 11 7-6 13m-8-20 14 4m-7 0 11-8" fill="none" stroke="#f4dc9c" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

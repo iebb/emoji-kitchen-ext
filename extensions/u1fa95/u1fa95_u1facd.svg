@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">Banjo × Orca</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M60 74l39-53 10 6-35 53Z" fill="#a77c65" />
+<path d="M63 74l38-49 4 3-33 47Z" fill="#d5ab81" />
+<path d="M97 23l9-12 17 10-5 11-10 2Z" fill="#a97b67" />
+<ellipse cx="58" cy="86" rx="31" ry="28" fill="#ae8268" transform="rotate(-14 58 86)" />
+<ellipse cx="58" cy="85" rx="25" ry="24" fill="#e2d5b8" transform="rotate(-14 58 85)" />
+<ellipse cx="58" cy="86" rx="11" ry="9" fill="#bfaf98" transform="rotate(-14 58 86)" />
+<g transform="translate(54 83) rotate(-26) scale(0.67 0.5226000000000001)"><path d="M-55-10Q-54-41-20-48Q12-54 33-35Q57-15 53 12Q50 32 34 42Q15 58 2 46Q12 40 14 30Q17 17 2 8Q-14 0-37 2Q-56 5-55-10Z" fill="#927052" /><path d="M-53-3Q-39-14-26-15Q-13-15-1-6Q11 4 24 0Q36-4 42 5Q46 12 42 14Q39 16 35 11Q30 7 30 12Q36 27 22 39Q14 46 7 45Q19 30 13 19Q5 2-38 2Q-50 4-53-3Z" fill="#f8dca0" /><path d="M-52-1q8 4 18 1Q-3-1 12 15Q21 28 8 46l-4 0Q16 28 8 17Q-1 4-33 4-49 7-52-1Z" fill="#dbb884" /><path d="M35-27Q47-26 50-15Q41-14 31-19Q27-22 35-27Z" fill="#bb9c6b" /><path d="M-39-23q4-12 16-12 6 0 6 7-1 8-12 10l-10 4Z" fill="#f8dca0" /><ellipse cx="-39" cy="-17" rx="3.0" ry="3.45" fill="#644c3f" transform="rotate(-11 -39 -17)" /><path d="M-53 -4q9-.5 17-7" fill="none" stroke="#644c3f" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M45 102l63-74m-56 77 61-77m-56 78 59-77" fill="none" stroke="#9d8d7b" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(116 56) rotate(9) scale(0.66 0.66)"><path d="M-1 6v-14l8 2" fill="none" stroke="#b6869d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#b6869d" transform="rotate(-18 -3 5)" /></g>
+</svg>

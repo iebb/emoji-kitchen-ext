@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">Long drum × Orca</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 53q23-16 50-4l14 44-18 23-57-4 12-23Z" fill="#a57b65" />
+<path d="M46 57q22-14 43-4l12 40-17 18-47-4 12-17Z" fill="#cfa276" />
+<ellipse cx="67" cy="51" rx="28" ry="13" fill="#a58986" transform="rotate(-9 67 51)" />
+<ellipse cx="67" cy="50" rx="23" ry="9.7" fill="#e1cdad" transform="rotate(-9 67 50)" />
+<g transform="translate(63 49) rotate(-11) scale(0.63 0.42840000000000006)"><path d="M-26 8q0 14 14 22 5 3 10-1-1-7-6-17Z" fill="#a78058" /><path d="M-51-5Q-52-25-34-38Q-17-50 7-43Q29-38 38-19Q49-2 40 16Q33 25 25 32L17 25Q27 11 18 6Q10 1 0 8Q-14 20-39 15Q-53 11-51-5Z" fill="#927052" /><path d="M-52-2Q-44-13-29-13Q-16-14-5-4Q5 3 16-3Q28-8 33-2Q24 16 14 20Q7 12-5 17Q-32 27-49 12Z" fill="#f8dca0" /><path d="M-49 7Q-31 22-10 15l10-4q8-5 13 5-7-4-14 2-28 12-48-11Z" fill="#dbb884" /><path d="M26-33Q34-29 37-19Q26-17 21-23Q18-29 26-33Z" fill="#bb9c6b" /><path d="M-36-20q6-14 18-14 8 1 6 8-1 8-14 11l-9 5Z" fill="#f8dca0" /><path d="M-40 -13q2.7 -4 6 0" fill="none" stroke="#644c3f" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" /><path d="M-50 -2q9-.5 17-7" fill="none" stroke="#644c3f" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M74 41q7-2 14 3l4 8q-3 5-10 5l-12-7Z" fill="#d6ad7a" />
+<path d="M43 57l12 31m38-30L80 88M62 57l4 42m16-44-7 49" fill="none" stroke="#a87f70" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M35 106q30 5 49-1l10-10-11 15-47 1Z" fill="#ac8067" />
+<g transform="translate(106 29) rotate(10) scale(0.68 0.68)"><path d="M-1 6v-14l8 2" fill="none" stroke="#b78c9e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#b78c9e" transform="rotate(-18 -3 5)" /></g>
+</svg>

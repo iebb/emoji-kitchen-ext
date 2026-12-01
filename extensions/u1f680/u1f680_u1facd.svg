@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">Rocket × Orca</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M26 95q11-12 27-10-3 12-13 17-10 7-15 16 1-9 6-17L18 108Z" fill="#d38a63" />
+<path d="M31 96q9-6 17-7-5 9-18 17Z" fill="#e8bc71" />
+<path d="M42 88q-1-29 11-48 13-20 43-29 9 23-8 47-14 18-38 37Z" fill="#746a86" />
+<path d="M47 88q-2-24 9-44 10-17 36-27 7 20-8 40-13 18-34 32Z" fill="#acafbd" />
+<g transform="translate(68 50) rotate(135) scale(0.7 0.5529999999999999)"><path d="M-54-6Q-53-20-34-29Q-10-41 15-32Q40-24 50-12Q67-7 72-10Q78-13 80-7Q80-3 65 2Q41 4 26 13Q9 24-22 15Q-45 13-54 3Z" fill="#486172" /><path d="M-53 0Q-40-6-26-5Q-13-6 1 3Q8 6 21 2Q37-2 47-5Q40 8 25 15Q9 23-24 15Q-46 13-53 0Z" fill="#dce4d7" /><path d="M-51 3Q-32 12-10 14Q6 17 23 10Q34 5 45 1Q31 13 22 15Q2 24-23 15Q-43 14-51 3Z" fill="#9eafb2" /><path d="M29-26q12 3 15 15-7 0-16-5-5-4 1-10Z" fill="#859da5" /><path d="M-40-13q5-12 17-10 8 0 7 7-2 7-13 8l-11 3Z" fill="#dce4d7" /><ellipse cx="-40" cy="-10" rx="3.0" ry="3.45" fill="#324858" transform="rotate(-11 -40 -10)" /><path d="M-52 0q9-.5 17-7" fill="none" stroke="#324858" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="74" cy="43" rx="9.4" ry="8.9" fill="none" stroke="#6d7595" stroke-width="3.75" transform="rotate(-18 74 43)" />
+<ellipse cx="74" cy="43" rx="6.1" ry="5.6" fill="#a3c8c2" transform="rotate(0 74 43)" />
+<path d="M52 69l-17 4-14 17 23-6Zm21-12 14 5-4 19-14-8Z" fill="#ae7499" />
+<path d="M42 84l10 10 13-10-7-12Z" fill="#7d7295" />
+<path d="M47 87l6 6 8-7" fill="none" stroke="#c6a6b3" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(109 31) rotate(11) scale(0.57 0.57)"><path d="M0-8l4-8m-2 17 10-6m-10 14 9 2" fill="none" stroke="#d09a5c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(16 38) rotate(-13) scale(0.43 0.43)"><path d="M-1 6v-14l8 2" fill="none" stroke="#a4a5c3" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#a4a5c3" transform="rotate(-18 -3 5)" /></g>
+</svg>

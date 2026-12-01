@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" aria-labelledby="title" role="img">
+<title id="title">Waffle × Orca</title>
+<desc>Original flat mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M10 62l51-40 59 34-50 56L10 75Z" fill="#a9764c" />
+<path d="M10 63l51-42 61 33-53 46Z" fill="#d8a368" />
+<path d="M15 64l46-36 54 29-47 38Z" fill="#e8ba80" />
+<path d="M25 66l44 24m-33-36 43 25m-31-37 44 25m-30-34 43 25m-34-24-44 38m55-31-45 38m57-31-45 39m56-31-45 42" fill="none" stroke="#b48556" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(63 64) rotate(-20) scale(0.72 0.4752)"><path d="M-54-6Q-53-20-34-29Q-10-41 15-32Q40-24 50-12Q67-7 72-10Q78-13 80-7Q80-3 65 2Q41 4 26 13Q9 24-22 15Q-45 13-54 3Z" fill="#d9a848" /><path d="M-53 0Q-40-6-26-5Q-13-6 1 3Q8 6 21 2Q37-2 47-5Q40 8 25 15Q9 23-24 15Q-46 13-53 0Z" fill="#ffe7a3" /><path d="M-51 3Q-32 12-10 14Q6 17 23 10Q34 5 45 1Q31 13 22 15Q2 24-23 15Q-43 14-51 3Z" fill="#f2d38b" /><path d="M29-26q12 3 15 15-7 0-16-5-5-4 1-10Z" fill="#ecc46a" /><path d="M-40-13q5-12 17-10 8 0 7 7-2 7-13 8l-11 3Z" fill="#ffe7a3" /><ellipse cx="-40" cy="-10" rx="3.0" ry="3.45" fill="#8a6745" transform="rotate(-11 -40 -10)" /><path d="M-52 0q9-.5 17-7" fill="none" stroke="#8a6745" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M64 54l13-8 13 6-11 11Z" fill="#e6c17d" />
+<path d="M66 52l11-8 12 7-12 9Z" fill="#ffe5a0" />
+</svg>
