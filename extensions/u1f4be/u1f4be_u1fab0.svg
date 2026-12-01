@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Floppy disk × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M36 56Q17 54 10 42 4 30 15 27 29 24 46 49Z" fill="#6ebdc7" />
+<path d="M88 56Q98 29 112 28 124 28 121 39 119 51 97 60Z" fill="#9fdbe0" />
+<path d="M14 32Q25 39 36 49m66-1q8-7 13-14" fill="none" stroke="#4f9ca8" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34 78q-14 8-13 15l-6 3m20-9q-9 8-5 14m69-24q11 1 13 8l6 3m-18-2q8 6 8 13" fill="none" stroke="#79828a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M36 20h49l20 19v64q0 9-9 9H34q-9 0-9-9V31q0-11 11-11Z" fill="#34383d" />
+<path d="M36 20h49l20 19v60h-9V43L83 29H25q1-9 11-9Z" fill="#4d565d" />
+<path d="M41 20h45v36q0 8-8 8H49q-8 0-8-8Z" fill="#b0bec5" />
+<path d="M41 20h45v10H41Z" fill="#d8e3e6" />
+<path d="M44 29h5v21q0 7 5 10h-5q-5-2-5-8Z" fill="#cbd6db" />
+<path d="M39 74q0-5 5-5h41q6 0 6 6v13l-7 11H39Z" fill="#eaf7f3" />
+<path d="M84 88h7l-7 11Z" fill="#b7d6d6" />
+<path d="M25 101h80v4q0 7-9 7H34q-9 0-9-8Z" fill="#06a6ce" />
+<path d="M45 51q2-13 12-16 13-4 23 2 9 8 5 18-6 13-20 13-14-1-20-7Z" fill="#73747a" />
+<ellipse cx="57.4" cy="46" rx="7.5" ry="9.5" fill="#b23921" transform="rotate(14 57.4 46)" />
+<ellipse cx="56" cy="45" rx="7.0" ry="9.2" fill="#151619" transform="rotate(14 56 45)" />
+<ellipse cx="73.4" cy="48" rx="8.0" ry="10.3" fill="#b23921" transform="rotate(17 73.4 48)" />
+<ellipse cx="72" cy="47" rx="7.5" ry="10" fill="#151619" transform="rotate(17 72 47)" />
+<path d="M63 58q4 3 8-1" fill="none" stroke="#151619" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

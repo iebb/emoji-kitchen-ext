@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Basket × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M39 62Q24 15 40 13 59 7 72 60m1-3Q81 9 97 14 114 19 102 64" fill="none" stroke="#d98730" stroke-width="10.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M41 56Q28 19 41 16 54 14 67 48m11 2q8-35 20-30 7 5 0 31" fill="none" stroke="#ffd375" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="66" cy="65" rx="51" ry="17" fill="#e3a23e" transform="rotate(-8 66 65)" />
+<ellipse cx="65" cy="65" rx="45" ry="11" fill="#8b5528" transform="rotate(-8 65 65)" />
+<path d="M65 57Q59 40 68 30 75 21 81 30 88 42 76 60Z" fill="#6ebdc7" />
+<path d="M70 56Q90 43 107 43 115 44 116 50 113 62 85 64Z" fill="#9fdbe0" />
+<path d="M75 30q0 12-5 24m12 4q18-5 26-10" fill="none" stroke="#4494a2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M44 55q9-12 22-11 16 1 23 12 6 11-8 22-16 10-31 0-12-8-6-23Z" fill="#5a666b" />
+<path d="M14 70q46 11 101-13-3 29-14 42-15 17-60 15-17-10-27-44Z" fill="#d58936" />
+<path d="M18 72q31 10 94-12-4 20-14 29-30 14-70 11-6-11-10-28Z" fill="#f6b354" />
+<path d="M23 81q37 6 85-15m-81 23q32 7 77-12m-72 21q25 9 66-8m-58 17q26 7 50-7" fill="none" stroke="#ac6c30" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M33 76l-2 8m9-3-1 8m7-11 0 6m5 4 0 7m8-20-1 7m4 4 0 7m7-18 1 6m2 3 1 7m8-22 0 8m4 4-1 9m9-22-1 7m-2 4-1 8m-40 9 0 7m14-10 1 7m12-9-1 7m14-11-1 7" fill="none" stroke="#fff0a2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M14 66q10 11 38 10 26 1 60-18l3-1 0 9Q97 82 64 86 26 91 16 77Z" fill="#f7bb5b" />
+<path d="M20 73q13 7 34 7 25 0 48-12" fill="none" stroke="#ffe58c" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M60 68q-11 1-13-7-1-8-6-13l-3 3m32 17q10 4 10 10l-5 4" fill="none" stroke="#79828a" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="54.4" cy="62" rx="7.3" ry="8.9" fill="#b23921" transform="rotate(-9 54.4 62)" />
+<ellipse cx="53" cy="61" rx="6.8" ry="8.6" fill="#151619" transform="rotate(-9 53 61)" />
+<ellipse cx="68.4" cy="59" rx="8.1" ry="9.5" fill="#b23921" transform="rotate(6 68.4 59)" />
+<ellipse cx="67" cy="58" rx="7.6" ry="9.2" fill="#151619" transform="rotate(6 67 58)" />
+</svg>

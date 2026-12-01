@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Optical disk × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<defs><clipPath id="disc"><path clip-rule="evenodd" d="M120 63a50 50 0 1 1-100 0 50 50 0 1 1 100 0ZM82 64a12 12 0 1 0-24 0 12 12 0 1 0 24 0Z" /></clipPath></defs>
+<g clip-path="url(#disc)"><ellipse cx="70" cy="63" rx="50" ry="50" fill="#a6e0e7" transform="rotate(0 70 63)" /><path d="M24 56Q38 19 71 20 100 21 114 45L75 67Z" fill="#8fd5e2" /><path d="M75 67 52 113Q25 102 18 77l7-32Z" fill="#c8eeed" /><path d="M75 67 114 42Q124 69 110 94L77 80Z" fill="#b7edeb" /><path d="M75 67 108 95Q90 118 60 116L65 83Z" fill="#93d8e3" /><path d="M22 53 30 41 72 62 68 70Z" fill="#f3d7da" /><path d="M82 66 116 75 111 84 81 72Z" fill="#e3e5b0" /><path d="M29 53 41 37 75 60 64 64Z" fill="#e4ecb9" /><path d="M83 70 115 89l-8 11-25-20Z" fill="#f3cfd5" /></g>
+<path d="M20 65Q24 109 70 112 99 113 114 88 101 116 72 117 30 117 20 80Z" fill="#74b7c9" />
+<path d="M31 77Q12 73 8 58 7 51 13 49 22 45 35 69Z" fill="#6ebdc7" />
+<path d="M32 72Q22 52 30 42 36 37 42 43 50 54 41 72Z" fill="#9fdbe0" />
+<path d="M14 55q9 7 14 15m8-23q5 10 2 19" fill="none" stroke="#4494a2" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M43 78q12-9 15-15 4-3 9-2m-20 23q13 4 16-5l5-3m-40 16q-6 9-14 6m19-3q3 10-5 15" fill="none" stroke="#79828a" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20 82q5-12 22-11 17 1 21 11 3 13-12 21-15 6-27-2-9-7-4-19Z" fill="#59616a" />
+<ellipse cx="32.4" cy="86" rx="7.6" ry="9.200000000000001" fill="#b23921" transform="rotate(13 32.4 86)" />
+<ellipse cx="31" cy="85" rx="7.1" ry="8.9" fill="#151619" transform="rotate(13 31 85)" />
+<ellipse cx="47.4" cy="87" rx="8.0" ry="9.5" fill="#b23921" transform="rotate(15 47.4 87)" />
+<ellipse cx="46" cy="86" rx="7.5" ry="9.2" fill="#151619" transform="rotate(15 46 86)" />
+<path d="M37 97q3 2 7-1" fill="none" stroke="#151619" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
