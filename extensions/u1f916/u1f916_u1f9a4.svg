@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Robot × Dodo</title>
+<desc>Original vector composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="113" rx="39" ry="3.45" fill="#d3c4a5" />
+<g transform="translate(97 71) rotate(9) scale(0.63)"><path d="M-11-2Q-16-14-8-19Q0-24 5-16Q10-25 20-21Q29-17 25-8Q29-6 30 2Q29 14 17 17Q6 21-6 14Q-13 10-9 5Q-6 1-1 3Q-2 0-11-2Z" fill="#d0c2c9" /><path d="M21-19q7 4 4 10-4 6-11 2-5-3-2-9 2 7 7 5 3-3 2-8z" fill="#ae9fb3" /><path d="M3-3q6 9 10 6 5-4-1-8 9 1 8 10-1 7-10 7-8-1-11-8 3 3 6 2z" fill="#ae9fb3" /></g>
+<g transform="translate(53 105) rotate(-8) scale(0.65)"><path d="M-2-13Q3-15 7-9Q3-4 7-1Q14 3 13 7Q11 10 4 8Q-3 9-11 9Q-18 9-19 6Q-20 3-14 1Q-5-1-2-13Z" fill="#a68676" /><path d="M-13 4q4-2 9-2m9 3q4 1 6 1" fill="none" stroke="#a68676" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(78 104) rotate(-8) scale(0.7)"><path d="M-2-13Q3-15 7-9Q3-4 7-1Q14 3 13 7Q11 10 4 8Q-3 9-11 9Q-18 9-19 6Q-20 3-14 1Q-5-1-2-13Z" fill="#c49c81" /><path d="M-13 4q4-2 9-2m9 3q4 1 6 1" fill="none" stroke="#a68676" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M39 60l37-13 26 14 12 21-12 19-51 7-22-13-4-18Z" fill="#7d7b8d" />
+<path d="M42 60l34-11 24 13 12 20-12 17-48 7-21-11-4-17Z" fill="#a9a8ad" />
+<path d="M77 68l19 7 8 12-13 12-20-5-10-10Z" fill="#8b8797" />
+<path d="M71 81l24 4m-20 3 18 4" fill="none" stroke="#bcb4b7" stroke-width="2.58" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M36 64l-1-20-14-5 2-16 13-11 27 5 10 16-6 27-11 8Z" fill="#787585" />
+<path d="M38 62l-1-20-14-5 3-13 11-10 25 5 8 15-6 25-10 8Z" fill="#c6bcba" />
+<rect x="37" y="22" width="24" height="10" rx="4" fill="#696774" />
+<ellipse cx="44" cy="27" rx="2.64" ry="2.64" fill="#b4d2a7" />
+<ellipse cx="54" cy="27" rx="2.62" ry="2.62" fill="#cbddac" />
+<g transform="translate(35 38) rotate(-7) scale(0.72 0.72) translate(0 0)"><path d="M-30-3Q-26-4-22-2L-10 2Q-8 9-14 12Q-20 11-24 6L-33 4Z" fill="#c7bbc8" /><path d="M-36 1Q-33-11-26-16Q-19-20-13-15Q-7-11-9-4Q-12 3-18 5Q-23 6-28 2Q-32 1-35 4Q-38 5-36 1Z" fill="#c49c81" /><path d="M-35 2Q-32-1-27 0Q-22 3-15 3Q-19 6-24 5Q-30 2-35 4Z" fill="#a68676" /><path d="M-31 2Q-18 2-8 3Q-11 11-20 10Q-27 7-31 2Z" fill="#564e64" /><path d="M-28 3q10-1 18 1l-1 3q-11 1-17-4z" fill="#c7bbc8" /></g>
+<ellipse cx="60" cy="54" rx="3.05" ry="3.05" fill="#dfa772" />
+<ellipse cx="96" cy="86" rx="3.74" ry="3.74" fill="#dda777" />
+</svg>

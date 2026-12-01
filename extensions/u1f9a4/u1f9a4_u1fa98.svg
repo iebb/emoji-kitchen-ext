@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dodo × Long drum</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 53q23-16 50-4l14 44-18 23-57-4 12-23Z" fill="#a57b65" />
+<path d="M46 57q22-14 43-4l12 40-17 18-47-4 12-17Z" fill="#cfa276" />
+<ellipse cx="67" cy="51" rx="28" ry="13" fill="#a58986" transform="rotate(-9 67 51)" />
+<ellipse cx="67" cy="50" rx="23" ry="9.7" fill="#e1cdad" transform="rotate(-9 67 50)" />
+<g transform="translate(76 54) rotate(-13) scale(0.64)"><path d="M-22-10Q-8-21 8-15Q26-6 22 8Q24 16 13 20Q4 23-9 13Q-21 9-22-10Z" fill="#c69769" /><path d="M-19-11Q-13-10-12-4Q-11 9-3 16Q5 23 12 19Q8 13 11 7Q17 0 14-7M11 9q-6-2-9-10m7 15q-9-2-14-10" fill="none" stroke="#97694d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(60 39) rotate(-10) scale(0.7)"><path d="M-15-9Q-4-21 10-18Q22-15 24-4Q24 9 12 16Q5 21-6 16Q-15 14-19 5Z" fill="#c69769" /><path d="M-23-9Q-15-7-8-11Q-1-18 4-14Q12-9 10 1Q8 14-2 15Q-10 13-15 7L-25 2Z" fill="#f1d09a" /><path d="M-20 0Q-14 2-8 5Q1 10 7 4Q5 13-2 15Q-12 13-18 7Z" fill="#dfb280" /><path d="M-30-3Q-26-4-22-2L-10 2Q-8 9-14 12Q-20 11-24 6L-33 4Z" fill="#dfb280" /><path d="M-36 1Q-33-11-26-16Q-19-20-13-15Q-7-11-9-4Q-12 3-18 5Q-23 6-28 2Q-32 1-35 4Q-38 5-36 1Z" fill="#e9b878" /><path d="M-35 2Q-32-1-27 0Q-22 3-15 3Q-19 6-24 5Q-30 2-35 4Z" fill="#97694d" /><path d="M-32 2q13-1 25 2" fill="none" stroke="#6f5043" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" /><path d="M-6-4q5-6 9-1" fill="none" stroke="#6f5043" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M74 41q7-2 14 3l4 8q-3 5-10 5l-12-7Z" fill="#d6ad7a" />
+<path d="M43 57l12 31m38-30L80 88M62 57l4 42m16-44-7 49" fill="none" stroke="#a87f70" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(58 54) rotate(-11) scale(0.46)"><path d="M-1-13Q4-14 6-8Q5-2 11 1Q18 5 12 10Q7 14 2 9Q-2 10-6 6Q-11 7-13 2Q-16-3-11-5Q-7-6-4-3Q-2-7-1-13Z" fill="#e9b878" /><path d="M-13 4q4-2 9-2m9 3q4 1 6 1" fill="none" stroke="#97694d" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M35 106q30 5 49-1l10-10-11 15-47 1Z" fill="#ac8067" />
+<g transform="translate(106 29) rotate(10) scale(0.68 0.68) translate(0 0)"><path d="M-1 6v-14l8 2" fill="none" stroke="#b78c9e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#b78c9e" transform="rotate(-18 -3 5)" /></g>
+</svg>

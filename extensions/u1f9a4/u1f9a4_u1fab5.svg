@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Dodo × Wood</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M9 90l13-17 12-18 21-8 18-16 14 7 9-20 13 10 4 20 10 14-5 29-20 24-31 7-34-8-20-14Z" fill="#8b634c" />
+<path d="M14 90l12-15 11-16 20-8 17-17 14 9 9-20 8 8 4 19 10 13-5 27-19 21-29 7-32-8-17-11Z" fill="#bb875e" />
+<path d="M24 84l19-22 16-6 16-16 14 9 10-19 6 17-18 22-25 11Z" fill="#d6a273" />
+<path d="M36 72q15-15 29-15 12-7 24-3 13 6 16 14l-16 13-31 7-19-5Z" fill="#c69769" />
+<g transform="translate(91 60) rotate(-8) scale(0.76)"><path d="M-11-2Q-16-14-8-19Q0-24 5-16Q10-25 20-21Q29-17 25-8Q29-6 30 2Q29 14 17 17Q6 21-6 14Q-13 10-9 5Q-6 1-1 3Q-2 0-11-2Z" fill="#f1d09a" /><path d="M21-19q7 4 4 10-4 6-11 2-5-3-2-9 2 7 7 5 3-3 2-8z" fill="#dfb280" /><path d="M3-3q6 9 10 6 5-4-1-8 9 1 8 10-1 7-10 7-8-1-11-8 3 3 6 2z" fill="#dfb280" /></g>
+<g transform="translate(76 67) rotate(-2) scale(0.7)"><path d="M-22-10Q-8-21 8-15Q26-6 22 8Q24 16 13 20Q4 23-9 13Q-21 9-22-10Z" fill="#c69769" /><path d="M-19-11Q-13-10-12-4Q-11 9-3 16Q5 23 12 19Q8 13 11 7Q17 0 14-7M11 9q-6-2-9-10m7 15q-9-2-14-10" fill="none" stroke="#97694d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(46 62) rotate(-2) scale(0.83)"><path d="M-15-9Q-4-21 10-18Q22-15 24-4Q24 9 12 16Q5 21-6 16Q-15 14-19 5Z" fill="#c69769" /><path d="M-23-9Q-15-7-8-11Q-1-18 4-14Q12-9 10 1Q8 14-2 15Q-10 13-15 7L-25 2Z" fill="#f1d09a" /><path d="M-20 0Q-14 2-8 5Q1 10 7 4Q5 13-2 15Q-12 13-18 7Z" fill="#dfb280" /><path d="M-30-3Q-26-4-22-2L-10 2Q-8 9-14 12Q-20 11-24 6L-33 4Z" fill="#dfb280" /><path d="M-36 1Q-33-11-26-16Q-19-20-13-15Q-7-11-9-4Q-12 3-18 5Q-23 6-28 2Q-32 1-35 4Q-38 5-36 1Z" fill="#e9b878" /><path d="M-35 2Q-32-1-27 0Q-22 3-15 3Q-19 6-24 5Q-30 2-35 4Z" fill="#97694d" /><path d="M-32 2q13-1 25 2" fill="none" stroke="#6f5043" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(-2 -6) rotate(28) scale(1)"><ellipse cx="0" cy="0" rx="2.9" ry="3.45" fill="#6f5043" /></g></g>
+<ellipse cx="88" cy="92" rx="25" ry="19" fill="#936951" transform="rotate(-16 88 92)" />
+<ellipse cx="87" cy="91" rx="21" ry="15" fill="#daa879" transform="rotate(-16 87 91)" />
+<path d="M73 94q4-12 20-12 10 0 8 7-1 8-17 12-6-1-3-6l11-6m-68 10q15 10 39 8M32 79l-13 6m56-37 7-6" fill="none" stroke="#a17157" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
