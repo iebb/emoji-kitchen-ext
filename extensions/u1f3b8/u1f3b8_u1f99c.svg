@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Guitar × Parrot</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M18 96q-9-18 7-31 10-9 25-5 10 1 14-8 4-10 15-9 10 1 15 9 7 10-2 21-6 6-3 14 5 16-19 29-25 11-50-20Z" fill="#a77861" />
+<path d="M22 94q-7-14 7-25 7-7 20-4 16 4 18-10 2-7 11-7 8 1 11 9 5 9-2 15-8 7-4 15 4 17-16 26-23 10-45-19Z" fill="#d6a97a" />
+<path d="M59 76l40-61 12 7-44 66Z" fill="#a97e62" />
+<path d="M62 76l39-58 7 4-42 61Z" fill="#deb984" />
+<path d="M99 16l10-8 13 9-8 13-10-3Z" fill="#9b7060" />
+<g transform="translate(55 67) rotate(39) scale(0.67) scale(-1 1)"><path d="M-21-17q14-15 29-1 11 9 17 26l15 23q-8 3-17-1-18-4-26-9-24-11-18-38Z" fill="#c79661" /><path d="M-19-12q13-13 26-2 9 8 12 22-11-5-20-2-16-2-18-18Z" fill="#dcb075" /><path d="M11 12q6 8 13 11" fill="none" stroke="#a57353" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(68 56) rotate(-12) scale(0.66) scale(-1 1)"><path d="M-21 0q-3-12 5-21 12-11 28-6 16 4 20 21l2 23-12 14-32-1-9-19Z" fill="#bd8d60" /><path d="M-22-1q-4-12 7-22 12-10 27-4l7 4-5 10-7 3-11-4-10 5Z" fill="#d19566" /><path d="M-18-10q4-8 11-8l12 2-5 7-13 4Z" fill="#ac755a" /><path d="M-11-10q5-7 14-5 9 1 11 7l4 3-6 3q-3 5-11 6-9 0-12-8-2-3 0-6Z" fill="#f5d49f" /><path d="M-13 4q11 9 25 11l12 14-17 5-15-6Z" fill="#d6ae7d" /><path d="M-18-1q-6-4-12 2-9 9-5 19 3 9 8 8-2-6 2-11 8-3 12-8 3-7-5-10Z" fill="#eec076" /><path d="M-34 17q3 6 7 1l2-3 5 0q-3 6-9 7l2 6q-6 0-7-11Z" fill="#c18b57" /><ellipse cx="-25" cy="5" rx="1.35" ry="1.35" fill="#c18b57" /><ellipse cx="0" cy="-7" rx="4.15" ry="5.1" fill="#705043" transform="rotate(12 0 -7)" /><ellipse cx="-1.55" cy="-8.85" rx="1.28" ry="1.28" fill="#f5d49f" /></g>
+<path d="M42 87q-3-15 9-25l12-12 10 8q-12 11-15 27l-9 9Z" fill="#c79870" />
+<path d="M49 87q2-17 18-31" fill="none" stroke="#ecc185" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="53" cy="84" rx="2.7" ry="2.7" fill="#edcd9d" />
+<path d="M44 101l63-79m-59 82 61-79m-56 80 58-77" fill="none" stroke="#edc693" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="66" cy="81" rx="7.4" ry="6.5" fill="#9c735c" transform="rotate(-17 66 81)" />
+<g transform="translate(111 56) rotate(11) scale(0.62 0.62) translate(0 0)"><path d="M-1 6v-14l8 2" fill="none" stroke="#bc8da0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#bc8da0" transform="rotate(-18 -3 5)" /></g>
+</svg>
