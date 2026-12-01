@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hamster × Alien</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="110" rx="45" ry="4.2" fill="#ded3ac" />
+<g transform="translate(39 42) rotate(-22) scale(0.82 0.82) translate(0 0)"><path d="M-12-1c-3-8 2-14 9-15 8-2 15 4 16 11 1 8-6 14-13 13-5 0-10-3-12-9Z" fill="#abc986" /><path d="M-7-2c-1-5 2-8 6-8 5-1 8 3 8 7 0 4-4 7-8 6-4 0-6-2-6-5Z" fill="#a5c48c" /></g>
+<g transform="translate(91 37) rotate(15) scale(-0.88 0.88) translate(0 0)"><path d="M-12-1c-3-8 2-14 9-15 8-2 15 4 16 11 1 8-6 14-13 13-5 0-10-3-12-9Z" fill="#abc986" /><path d="M-7-2c-1-5 2-8 6-8 5-1 8 3 8 7 0 4-4 7-8 6-4 0-6-2-6-5Z" fill="#a5c48c" /></g>
+<path d="M17 62c2-22 25-37 50-38 27-1 43 14 43 35 2 22-25 43-48 45-22-1-46-20-45-42Z" fill="#7d9d72" />
+<path d="M18 61c4-20 24-35 48-36 27-1 41 13 42 32 2 21-23 42-46 45-21-2-46-20-44-41Z" fill="#abc483" />
+<path d="M62 48q8 0 12 15c3 7 11 12 10 20-2 8-17 15-23 11-13 4-24-4-22-12 0-8 10-12 13-19 4-12 6-15 10-15Z" fill="#c8d597" />
+<ellipse cx="43" cy="58" rx="9.9" ry="12.4" fill="#45686b" transform="rotate(-26 43 58)" />
+<ellipse cx="86" cy="56" rx="9.8" ry="12.1" fill="#45686b" transform="rotate(21 86 56)" />
+<ellipse cx="40" cy="54" rx="2.35" ry="3.42" fill="#dae2ac" transform="rotate(-27 40 54)" />
+<ellipse cx="84" cy="52" rx="2.24" ry="3.5" fill="#dae2ac" transform="rotate(24 84 52)" />
+<path d="M57 81h10v6h-9Z" fill="#ece4b7" />
+<path d="M52 79q5 5 10 1 6 3 10-2m-29-2-6 2m43-4 7 2" fill="none" stroke="#628064" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 39q1 3 4 4q-3 1 -4 4q-1 -3 -4 -4q3 -1 4 -4Z" fill="#cbd69a" />
+<path d="M112 38.5q1 3.5 4.5 4.5q-3.5 1 -4.5 4.5q-1 -3.5 -4.5 -4.5q3.5 -1 4.5 -4.5Z" fill="#ccd897" />
+</svg>

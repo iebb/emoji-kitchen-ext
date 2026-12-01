@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hamster × Tamale</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="48" ry="4.2" fill="#e5caa1" />
+<path d="M15 79c13-28 40-47 70-54 15-3 26-13 35-17-2 28-15 57-40 72-20 12-45 19-65-1Z" fill="#9f9359" />
+<path d="M17 78c14-26 40-45 68-52 15-4 25-12 34-17-2 28-15 54-39 70-20 11-45 17-63-1Z" fill="#b5a66b" />
+<path d="M38 77q46-21 73-54m-20 37q11-10 16-15m-59 27q15-13 41-26" fill="none" stroke="#9f935c" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(41 57) rotate(-19) scale(0.57 0.57) translate(0 0)"><path d="M-12-1c-3-8 2-14 9-15 8-2 15 4 16 11 1 8-6 14-13 13-5 0-10-3-12-9Z" fill="#e2c99d" /><path d="M-7-2c-1-5 2-8 6-8 5-1 8 3 8 7 0 4-4 7-8 6-4 0-6-2-6-5Z" fill="#dbb48d" /></g>
+<g transform="translate(72 46) rotate(11) scale(-0.66 0.66) translate(0 0)"><path d="M-12-1c-3-8 2-14 9-15 8-2 15 4 16 11 1 8-6 14-13 13-5 0-10-3-12-9Z" fill="#e2c99d" /><path d="M-7-2c-1-5 2-8 6-8 5-1 8 3 8 7 0 4-4 7-8 6-4 0-6-2-6-5Z" fill="#dbb48d" /></g>
+<path d="M21 66c9-16 33-22 52-16 13 4 19 18 11 30-9 14-25 24-43 24-23-1-30-20-20-38Z" fill="#ba915f" />
+<path d="M22 66c10-15 32-22 51-16 12 4 17 18 10 29-9 13-25 23-42 23-22-1-28-18-19-36Z" fill="#e9bf7b" />
+<g transform="translate(49 74) rotate(-16) scale(0.72 0.72) translate(0 0)"><path d="M0-20c11 0 6 15 13 24 5 5 17 8 16 20-1 9-12 12-23 8-3-2-4-3-6-4-4 4-9 6-16 6-9-1-14-4-13-12 0-12 10-15 16-20 6-7 1-21 13-22Z" fill="#f5dfb1" /><ellipse cx="-16" cy="-1" rx="3" ry="4.08" fill="#725a43" transform="rotate(-5 -16 -1)" /><ellipse cx="16" cy="-1" rx="3" ry="4.08" fill="#725a43" transform="rotate(5 16 -1)" /><path d="M-4 16h9l-1 7q-2 1-4-1l-3 1Z" fill="#fff2ce" /><path d="M-10 14q4 5 10 1 5 4 10-1" fill="none" stroke="#725a43" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><path d="M-5 10q0-2 5-2 6 0 5 2-2 4-5 4-2 0-5-4Z" fill="#725a43" /><path d="M-16 14l-9 4m10-1-7 5m39-8 9 4m-10-1 7 5" fill="none" stroke="#b69a74" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M24 88q4 7 13 8m20-4q9-4 14-11" fill="none" stroke="#f2cf91" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Watermelon × Hamster</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="48" ry="4.4" fill="#ead1a9" />
+<g transform="translate(35 53) rotate(-22) scale(0.69 0.69) translate(0 0)"><path d="M-12-1c-3-8 2-14 9-15 8-2 15 4 16 11 1 8-6 14-13 13-5 0-10-3-12-9Z" fill="#df745b" /><path d="M-7-2c-1-5 2-8 6-8 5-1 8 3 8 7 0 4-4 7-8 6-4 0-6-2-6-5Z" fill="#e48b79" /></g>
+<g transform="translate(91 41) rotate(12) scale(-0.62 0.62) translate(0 0)"><path d="M-12-1c-3-8 2-14 9-15 8-2 15 4 16 11 1 8-6 14-13 13-5 0-10-3-12-9Z" fill="#df745b" /><path d="M-7-2c-1-5 2-8 6-8 5-1 8 3 8 7 0 4-4 7-8 6-4 0-6-2-6-5Z" fill="#e48b79" /></g>
+<path d="M17 61 107 28c11 21 10 46-8 63-19 19-57 19-74 4-7-7-9-24-8-34Z" fill="#739451" />
+<path d="M19 61 107 29c9 18 9 38-8 53-16 16-52 20-72 6-7-4-8-18-8-27Z" fill="#adbb70" />
+<path d="M23 60 105 30c7 18 5 34-7 46-16 15-49 17-66 8-7-4-8-14-9-24Z" fill="#df7c69" />
+<g transform="translate(65 66) rotate(-14) scale(0.74 0.74) translate(0 0)"><path d="M0-20c11 0 6 15 13 24 5 5 17 8 16 20-1 9-12 12-23 8-3-2-4-3-6-4-4 4-9 6-16 6-9-1-14-4-13-12 0-12 10-15 16-20 6-7 1-21 13-22Z" fill="#f2a172" /><ellipse cx="-16" cy="-1" rx="3" ry="4.08" fill="#743b38" transform="rotate(-5 -16 -1)" /><ellipse cx="16" cy="-1" rx="3" ry="4.08" fill="#743b38" transform="rotate(5 16 -1)" /><path d="M-4 16h9l-1 7q-2 1-4-1l-3 1Z" fill="#f9d9ad" /><path d="M-10 14q4 5 10 1 5 4 10-1" fill="none" stroke="#743b38" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><path d="M-5 10q0-2 5-2 6 0 5 2-2 4-5 4-2 0-5-4Z" fill="#743b38" /><path d="M-16 14l-9 4m10-1-7 5m39-8 9 4m-10-1 7 5" fill="none" stroke="#be524d" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M32 58l2 5m11-10 2 4m38-18 3 4m7 9-4 5m9 8-4 4" fill="none" stroke="#85534e" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 88q13 6 28 5m13-3 9-4" fill="none" stroke="#d1cf85" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

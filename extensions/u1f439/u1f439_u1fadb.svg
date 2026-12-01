@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Hamster × Pea pod</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="52" ry="4.2" fill="#e1d0a4" />
+<path d="M17 83c11-10 22-26 40-37 23-14 38-6 56-27 7 23-7 54-29 71-15 13-39 18-57 15-10-2-15-11-10-22Z" fill="#678c4c" />
+<path d="M19 83c11-10 22-25 40-36 23-14 37-6 54-27 6 23-7 52-29 69-16 12-39 18-56 15-10-2-14-11-9-21Z" fill="#94aa60" />
+<path d="M26 81c17-11 21-24 42-34 14-7 28-5 41-16-7 25-27 47-47 54-10 6-28 8-36-4Z" fill="#648b4f" />
+<ellipse cx="79" cy="59" rx="12.2" ry="10.4" fill="#bac878" transform="rotate(-26 79 59)" />
+<ellipse cx="95" cy="47" rx="9.2" ry="7.4" fill="#aebf6d" transform="rotate(-33 95 47)" />
+<g transform="translate(36 75) rotate(-20) scale(0.51 0.51) translate(0 0)"><path d="M-12-1c-3-8 2-14 9-15 8-2 15 4 16 11 1 8-6 14-13 13-5 0-10-3-12-9Z" fill="#a9b968" /><path d="M-7-2c-1-5 2-8 6-8 5-1 8 3 8 7 0 4-4 7-8 6-4 0-6-2-6-5Z" fill="#b3aa62" /></g>
+<g transform="translate(60 64) rotate(16) scale(-0.52 0.52) translate(0 0)"><path d="M-12-1c-3-8 2-14 9-15 8-2 15 4 16 11 1 8-6 14-13 13-5 0-10-3-12-9Z" fill="#a9b968" /><path d="M-7-2c-1-5 2-8 6-8 5-1 8 3 8 7 0 4-4 7-8 6-4 0-6-2-6-5Z" fill="#b3aa62" /></g>
+<path d="M31 78c2-10 15-17 26-16 13 0 18 8 13 17-5 9-18 14-30 14-11 0-13-6-9-15Z" fill="#b1bb69" />
+<g transform="translate(47 76) rotate(-19) scale(0.59 0.59) translate(0 0)"><path d="M0-20c11 0 6 15 13 24 5 5 17 8 16 20-1 9-12 12-23 8-3-2-4-3-6-4-4 4-9 6-16 6-9-1-14-4-13-12 0-12 10-15 16-20 6-7 1-21 13-22Z" fill="#d0d68b" /><ellipse cx="-16" cy="-1" rx="3" ry="4.08" fill="#516d47" transform="rotate(-5 -16 -1)" /><ellipse cx="16" cy="-1" rx="3" ry="4.08" fill="#516d47" transform="rotate(5 16 -1)" /><path d="M-4 16h9l-1 7q-2 1-4-1l-3 1Z" fill="#ece3ac" /><path d="M-10 14q4 5 10 1 5 4 10-1" fill="none" stroke="#516d47" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /><path d="M-5 10q0-2 5-2 6 0 5 2-2 4-5 4-2 0-5-4Z" fill="#516d47" /><path d="M-16 14l-9 4m10-1-7 5m39-8 9 4m-10-1 7 5" fill="none" stroke="#769656" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M34 99q19 0 33-7m15-9q13-9 17-18m-23-9 5-3" fill="none" stroke="#c4c578" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
