@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ping pong × Fly</title>
+<desc>The Fly raises a red paddle by its wooden grip and tracks the small white ball. Original artwork informed by flat Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M57 66q11-29 26-39 16-10 30-3 11 6 12 20-1 21-20 36-20 16-36 4z" fill="#b52e31" />
+<path d="M60 65q9-27 23-37 17-10 30-4 10 6 10 19-1 19-20 34-18 15-32 5z" fill="#f1463b" />
+<path d="M73 47Q91 25 111 29q-16 3-29 20-5 7-9 7z" fill="#ff785c" />
+<path d="M68 77l10 7-20 35-10-6z" fill="#af7046" />
+<path d="M68 78l7 6-18 31-7-3z" fill="#f6bd76" />
+<ellipse cx="100" cy="12" rx="8.2" ry="8.0" fill="#e4dfd7" />
+<ellipse cx="98.9" cy="10.9" rx="6.7" ry="6.1" fill="#fff8e7" />
+<path d="M27 54q7-16 23-18 13 0 22 13 6 15-3 28-12 11-26 6-16-7-16-29z" fill="#555c60" />
+<path d="M30 57Q21 44 10 41q-8-3-7-9 3-8 12-9 15 1 23 15 6 11-4 19z" fill="#a4cdd1" />
+<path d="M33 52Q23 36 10 30m15 11 5-6" fill="none" stroke="#619ca8" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 54q-1-18 11-30 8-9 17-6 8 4 4 16-6 13-16 21z" fill="#80bdc7" />
+<path d="M45 53q11-18 20-29m-11 12 0-10m1 10 7-1" fill="none" stroke="#538f9d" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M33 74l-13 8-8 0m31-7-4 12 2 8m14-9 4 12 8 2" fill="none" stroke="#6a7276" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25 91l-10 12-8 1m35-13 0 15-7 8m24-21 8-2 3-8" fill="none" stroke="#83888a" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M13 63q5-12 18-17 13-4 26 3 10 7 12 18 0 13-12 21-14 9-28 3-14-6-17-18-1-5 1-10z" fill="#5e6366" />
+<ellipse cx="30.7" cy="62.7" rx="7.15" ry="9.049999999999999" fill="#a8321e" transform="rotate(-19 30.7 62.7)" />
+<ellipse cx="28.75" cy="61.7" rx="6.0" ry="8.45" fill="#111515" transform="rotate(-19 28.75 61.7)" />
+<ellipse cx="49.7" cy="66.7" rx="8.6" ry="10.049999999999999" fill="#a8321e" transform="rotate(-19 49.7 66.7)" />
+<ellipse cx="47.75" cy="65.7" rx="7.45" ry="9.45" fill="#111515" transform="rotate(-19 47.75 65.7)" />
+<path d="M28 77q5 7 13 3" fill="none" stroke="#111515" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M53 87l10 5 6-8" fill="none" stroke="#83888a" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
