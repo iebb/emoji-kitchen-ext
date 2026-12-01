@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Camel × Sauropod</title>
+<desc>The camel’s bowed neck lengthens into a sauropod neck while the single green hump and tapered dinosaur tail stay visible below. Inspired by Google Emoji Kitchen and adapted from Noto Emoji 2D artwork. Copyright 2013 Google, Inc. Licensed under Apache 2.0.</desc>
+<ellipse cx="64" cy="110" rx="52" ry="7" fill="#c7cda4" />
+<path d="M55 92l-4 17m17-14 0 17m23-17 4 14m8-18 3 16" fill="none" stroke="#7e9d62" stroke-width="6.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M43 91q1-16 14-23 5-11 17-13 13 0 23 15 17 4 24-10 5 15-10 28-9 10-26 12-24 7-42-9z" fill="#96b477" />
+<path d="M52 88q13-11 34-11l13 12q-27 16-47-1z" fill="#b8c987" />
+<path d="M46 93q-3-22-2-42 4-26 29-37l10 12Q65 37 65 58l4 27z" fill="#9bb977" />
+<path d="M52 85q-5-25 3-46 5-10 13-13-10 22-7 37l4 17z" fill="#b4c78a" />
+<g transform="translate(77 29) rotate(-8) scale(0.42) translate(-64 -64)"><path d="M41 40q-20 3-21-8 1-8 11-5 9 3 14 9zm49 3-1-8q14-8 22-4 3 6-5 10-8 4-16 2z" fill="#82a263" /><path d="M26 27q5-3 13 9-11 0-13-9zm67 10q8-11 13-8-3 6-13 8z" fill="#bbcd86" /><path d="M39 42q1-8 14-14 6-8 12-7 8-1 9 7 15 0 22 12 5 9 4 26 0 20-13 33-1 11 5 21Q77 127 59 124q-8 0-10-4 7-11 5-22-14-4-24-18-5-11 0-22z" fill="#a5b970" /><path d="M85 35q15 11 13 33-3 20-10 32 0 12 3 20q-10 5-21 6l1-6q7-11 5-22 14-22 9-63z" fill="#82a263" /><path d="M50 89q10 8 28 4-5 12-3 23H54q4-14-4-27z" fill="#a2ba77" /><path d="M35 65q5-12 16-10 9 3 17 1 18-4 26 9 4 9-4 21-12 11-33 10-18-1-26-13-4-10 4-18z" fill="#bbcd86" /><path d="M35 80q11 8 22 7 19 0 34-9-2 11-16 16-23 7-36-6z" fill="#84a06c" /><ellipse cx="47" cy="53" rx="4.8" ry="4.3" fill="#415547" /><ellipse cx="83" cy="52" rx="4.6" ry="4.3" fill="#415547" /><path d="M43 54l-5 4m6-2-2 5m44-8 5 3m-5-1 3 5" fill="none" stroke="#415547" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" /><path d="M42 70q4-3 8 1m26 0q4-4 8-1" fill="none" stroke="#82a263" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M44 79q7 7 18 2 13 7 24-2" fill="none" stroke="#415547" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(29 100) rotate(-17) scale(0.58) translate(-64 -64)"><path d="M62 78q2-17 12-24m-13 16q-4-11-8-12" fill="none" stroke="#8ca671" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(72 56) rotate(-33) scale(0.43) translate(-64 -64)"><path d="M43 73Q49 47 83 49q-1 25-40 24z" fill="#94ad73" /><path d="M51 68q9-8 23-13" fill="none" stroke="#78965f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<ellipse cx="78" cy="69" rx="4.4" ry="3.2" fill="#7e9d62" />
+<circle cx="91" cy="77" r="3.3" fill="#7e9d62" />
+</svg>

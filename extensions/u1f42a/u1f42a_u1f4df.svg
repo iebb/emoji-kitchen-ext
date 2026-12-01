@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Camel × Pager</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M21 24l79-4 17 13-2 63-13 13-76-2q-13-1-14-14l1-53q0-10 8-16Z" fill="#55678e" />
+<path d="M23 27l80-4 12 12-2 53q-1 12-13 13H24q-10 0-10-11l1-51q1-8 8-12Z" fill="#8391af" />
+<path d="M23 37l67-4 4 46H24Z" fill="#38576f" />
+<path d="M28 43l57-3 2 33H30Z" fill="#acc6b1" />
+<g transform="translate(60 62) rotate(-10) scale(0.43 0.43) translate(0 0)"><path d="M-26-25q-5-10-3-13 3-5 7-2l8 11" fill="#84a99a" /><path d="M-43-18q-2-11 8-16 12-7 25-4 14-1 20 9 6 7 1 17-5 9-5 19-1 12 14 19 14 5 27 4l-3 13q-17 5-43-4-18-9-21-24-4-10 0-24-12 5-17-1-7-3-6-8Z" fill="#add0a5" /><path d="M-42-21q9-6 15-3 3 4-3 8 4 1 6 8-10 4-17-3Z" fill="#c3d5aa" /><path d="M-4-17q-5 13-15 11l3 11q13 0 16-18Z" fill="#84a99a" /><ellipse cx="-35" cy="-19" rx="2.55" ry="1.85" fill="#699381" transform="rotate(-13 -35 -19)" /><path d="M-22-25q4 6 10 1" fill="none" stroke="#46695c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-37-11q8 3 15-2" fill="none" stroke="#699381" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<circle cx="103" cy="47" r="3.8" fill="#dec085" />
+<circle cx="103" cy="58" r="3.6" fill="#dec085" />
+<path d="M96 76h12m-12 7h12" fill="none" stroke="#5d6e93" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(106 20) rotate(-25) scale(0.57 0.57) translate(0 0)"><path d="M0-8l5-6m-1 14 11-4m-12 10 9 3" fill="none" stroke="#c2a6aa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

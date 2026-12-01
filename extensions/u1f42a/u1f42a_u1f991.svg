@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Camel × Squid</title>
+<desc>A pointed squid mantle grows from the camel’s crown. Its long neck fans out into violet arms in the water. Inspired by Google Emoji Kitchen and adapted from Noto Emoji 2D artwork. Copyright 2013 Google, Inc. Licensed under Apache 2.0.</desc>
+<ellipse cx="64" cy="109" rx="52" ry="9" fill="#adcbbf" />
+<path d="M17 110q9 5 21 3m54-6 16-4" fill="none" stroke="#dbe9df" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M36 75q1-23 22-41l-8-8 17 2 14-14q17 8 20 28l9-6-3 22-15 26-31 12z" fill="#a982aa" />
+<path d="M44 65q20-33 37-41 13 9 14 22-13-1-20 7-20-5-31 12z" fill="#c8a2c7" />
+<ellipse cx="79" cy="37" rx="4" ry="4.25" fill="#8a6b9e" />
+<circle cx="90" cy="43" r="3.25" fill="#8a6b9e" />
+<path d="M48 76q-26 3-28 21-2 11 11 11m20-21q-13 21-7 27 4 4 12-1m4-22q-4 18 4 25 4 2 10-5m-1-21q11 25 23 17 4-3 0-10m-8-14q20 13 24 6 3-3-5-9" fill="none" stroke="#a37da5" stroke-width="5.45" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(64 65) rotate(-8) scale(0.61) translate(-64 -64)"><path d="M40 43q-17-1-18-17 4-8 10-4 10 4 14 14zm49 0 0-9q7-10 15-11 6 1 4 8-4 9-19 12z" fill="#a37b9d" /><path d="M26 27q5-3 13 9-11 0-13-9zm67 10q8-11 13-8-3 6-13 8z" fill="#e0b7ca" /><path d="M40 41q3-10 14-12 3-9 13-9 7 1 7 8 17 0 23 12 6 13 1 29-3 16-12 29l5 22-43 0q7-12 4-23-13-6-18-13-6-13 0-24z" fill="#cda5bd" /><path d="M85 35q15 11 13 33-3 20-10 32 0 12 3 20q-10 5-21 6l1-6q7-11 5-22 14-22 9-63z" fill="#a37b9d" /><path d="M50 89q10 8 28 4-5 12-3 23H54q4-14-4-27z" fill="#c8a1bf" /><path d="M35 65q5-12 16-10 9 3 17 1 18-4 26 9 4 9-4 21-12 11-33 10-18-1-26-13-4-10 4-18z" fill="#e0b7ca" /><path d="M35 80q11 8 22 7 19 0 34-9-2 11-16 16-23 7-36-6z" fill="#a9819f" /><ellipse cx="47" cy="53" rx="4.8" ry="4.3" fill="#5e4b67" /><ellipse cx="83" cy="52" rx="4.6" ry="4.3" fill="#5e4b67" /><path d="M43 54l-5 4m6-2-2 5m44-8 5 3m-5-1 3 5" fill="none" stroke="#5e4b67" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" /><path d="M42 70q4-3 8 1m26 0q4-4 8-1" fill="none" stroke="#a37b9d" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M44 79q7 7 18 2 13 7 24-2" fill="none" stroke="#5e4b67" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<circle cx="109" cy="53" r="3.3" fill="#a5c4c3" />
+</svg>

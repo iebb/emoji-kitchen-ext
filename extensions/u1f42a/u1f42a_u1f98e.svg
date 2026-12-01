@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Camel × Lizard</title>
+<desc>A small green camel crouches over four splayed lizard feet. Its curved neck bends toward a stone and its tail hooks upward. Inspired by Google Emoji Kitchen and adapted from Noto Emoji 2D artwork. Copyright 2013 Google, Inc. Licensed under Apache 2.0.</desc>
+<ellipse cx="64" cy="110" rx="52" ry="7" fill="#c7cda4" />
+<path d="M17 107l28-16 26 5 20-9 20 16-37 12z" fill="#a4af96" />
+<g transform="translate(62 64) rotate(0) scale(0.96) translate(-64 -64)"><path d="M83 83q14-9 23 1 12 12 15-3 2-10-12-13" fill="none" stroke="#8ba66d" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M104 86q7 6 12 0" fill="none" stroke="#adc27e" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M49 79l-15 17-10 0m10-1-3 8m31-11-11 15h-8m32-16 10 9 10 1m-6-13 13 7 8-2m-9 2 2 5" fill="none" stroke="#7b9c63" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M43 82q10-17 27-19 20-2 30 18-19 19-39 18z" fill="#8aac6d" />
+<path d="M52 82q13-12 33-7l7 6q-17 13-34 10z" fill="#a9bf7f" />
+<circle cx="65" cy="76" r="4.8" fill="#71945f" />
+<circle cx="80" cy="82" r="5.2" fill="#709760" />
+<g transform="translate(43 64) rotate(-17) scale(0.56) translate(-64 -64)"><path d="M41 40q-20 3-21-8 1-8 11-5 9 3 14 9zm49 3-1-8q14-8 22-4 3 6-5 10-8 4-16 2z" fill="#82a263" /><path d="M26 27q5-3 13 9-11 0-13-9zm67 10q8-11 13-8-3 6-13 8z" fill="#bbcd86" /><path d="M40 41q3-10 14-12 3-9 13-9 7 1 7 8 17 0 23 12 6 13 1 29-3 16-12 29l5 22-43 0q7-12 4-23-13-6-18-13-6-13 0-24z" fill="#a5b970" /><path d="M85 35q15 11 13 33-3 20-10 32 0 12 3 20q-10 5-21 6l1-6q7-11 5-22 14-22 9-63z" fill="#82a263" /><path d="M50 89q10 8 28 4-5 12-3 23H54q4-14-4-27z" fill="#a2ba77" /><path d="M35 65q5-12 16-10 9 3 17 1 18-4 26 9 4 9-4 21-12 11-33 10-18-1-26-13-4-10 4-18z" fill="#bbcd86" /><path d="M35 80q11 8 22 7 19 0 34-9-2 11-16 16-23 7-36-6z" fill="#84a06c" /><ellipse cx="47" cy="53" rx="4.8" ry="4.3" fill="#415547" /><ellipse cx="83" cy="52" rx="4.6" ry="4.3" fill="#415547" /><path d="M43 54l-5 4m6-2-2 5m44-8 5 3m-5-1 3 5" fill="none" stroke="#415547" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" /><path d="M42 70q4-3 8 1m26 0q4-4 8-1" fill="none" stroke="#82a263" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" /><path d="M44 79q7 7 18 2 13 7 24-2" fill="none" stroke="#415547" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>
