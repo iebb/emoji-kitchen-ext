@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Saxophone × Ewe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M57 54q9 4 7 14-8 20 5 29 14 6 23-12-20 0-20-11 9-17 29-16 19 0 14 18-5 36-32 44-21 6-34-11-7-10-4-27l7-25Z" fill="#b78048" />
+<path d="M59 57q7 3 3 13-5 20 7 28 16 7 25-15-20 2-19-8 8-17 27-17 14 1 10 17-7 30-26 40-21 9-34-7-7-13-1-34l5-16Z" fill="#ebbb60" />
+<ellipse cx="96" cy="68" rx="14.7" ry="7.4" fill="#a47149" transform="rotate(-12 96 68)" />
+<path d="M50 80q-4 11 5 24" fill="none" stroke="#f9da87" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="49" cy="83" r="2.25" fill="#a07452" />
+<circle cx="51" cy="93" r="2.25" fill="#a07452" />
+<circle cx="57" cy="103" r="2.25" fill="#a07452" />
+<g transform="translate(49 53) rotate(-15) scale(-0.7 0.7) translate(0 0)"><path d="M-29-10q-13-4-22 2-7 4-1 9 8 8 24-1m52-11q14-5 24 1 7 5 1 9-10 6-24-1Z" fill="#a28053" /><path d="M-47-8q8-2 15 0-8 6-15 4Zm74 1q9-3 16 1-6 4-16-1Z" fill="#e4ba7b" /><path d="M-34-7q-6-18 9-23 3-12 16-9 8-12 22-5 6 2 10 10 13-1 18 11 3 13-8 22-6 16-31 15-25 0-36-18Z" fill="#bd985f" /><path d="M-32-7q-6-16 10-20 1-11 14-8 8-11 20-5 7 3 8 10 14-1 18 10 2 11-9 18-7 13-29 13-24 0-32-18Z" fill="#f7d693" /><path d="M-25-10q12-10 20 0 8-11 19-1 6 6 5 16-2 16-14 24-12 8-26-4-8-6-8-19Z" fill="#a28053" /><ellipse cx="-13" cy="16" rx="12" ry="8" fill="#e4ba7b" transform="rotate(-9 -13 16)" /><ellipse cx="-21" cy="-2" rx="3.75" ry="4.25" fill="#685345" transform="rotate(13 -21 -2)" /><ellipse cx="-3" cy="0" rx="4.1" ry="4.65" fill="#685345" transform="rotate(14 -3 0)" /><circle cx="-22.2" cy="-3.2" r="1.07" fill="#f7d693" /><circle cx="-4.3" cy="-1.55" r="1.13" fill="#f7d693" /><path d="M-23 11q10 5 19 1-2 14-11 11-7-2-8-12Z" fill="#685345" /><path d="M-18 19q4-2 8 1l-5 3Z" fill="#e4ba7b" /></g>
+<path d="M58 66q6-9 14-10l4 6-13 12-7-3Z" fill="#d29d58" />
+<g transform="translate(78 68) rotate(-32) scale(0.47 0.47) translate(0 0)"><path d="M-10 11q-4-7-2-16 2-9 6-12 8-5 13 2 5 6 4 26-8 7-21 0Z" fill="#bd985f" /><path d="M-9 8q5 1 9-1 5 3 11 0l-2 7q-7 5-17 0Z" fill="#a28053" /></g>
+<g transform="translate(106 39) rotate(22) scale(0.72 0.72) translate(0 0)"><path d="M-1 5v-13l7 2" fill="none" stroke="#ca9c71" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#ca9c71" transform="rotate(-18 -3 5)" /></g>
+</svg>

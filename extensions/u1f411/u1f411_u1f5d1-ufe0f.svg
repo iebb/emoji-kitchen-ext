@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ewe × Wastebasket</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="66" cy="54" rx="39" ry="14" fill="#738f9d" transform="rotate(-8 66 54)" />
+<path d="M28 56l74-7-8 49q-7 15-27 17-27 1-32-14Z" fill="#7495a6" />
+<path d="M31 61q31 11 68-5l-8 40q-7 10-24 12-20 1-27-10Z" fill="#a1b9be" />
+<path d="M35 67q27 10 61-4m-58 17q23 9 56-5M40 90q24 7 48-5M42 65l9 38m7-35v40m15-39-2 38m16-44-7 40" fill="none" stroke="#7d9fae" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="66" cy="54" rx="39" ry="14" fill="#657f91" transform="rotate(-8 66 54)" />
+<g transform="translate(69 46) rotate(-12) scale(0.65 0.65) translate(0 0)"><path d="M-29-10q-13-4-22 2-7 4-1 9 8 8 24-1m52-11q14-5 24 1 7 5 1 9-10 6-24-1Z" fill="#8098a6" /><path d="M-47-8q8-2 15 0-8 6-15 4Zm74 1q9-3 16 1-6 4-16-1Z" fill="#b7c9ca" /><path d="M-34-7q-6-18 9-23 3-12 16-9 8-12 22-5 6 2 10 10 13-1 18 11 3 13-8 22-6 16-31 15-25 0-36-18Z" fill="#859fae" /><path d="M-32-7q-6-16 10-20 1-11 14-8 8-11 20-5 7 3 8 10 14-1 18 10 2 11-9 18-7 13-29 13-24 0-32-18Z" fill="#dbe4df" /><path d="M-25-10q12-10 20 0 8-11 19-1 6 6 5 16-2 16-14 24-12 8-26-4-8-6-8-19Z" fill="#8098a6" /><ellipse cx="-13" cy="16" rx="12" ry="8" fill="#b7c9ca" transform="rotate(-9 -13 16)" /><ellipse cx="-21" cy="-2" rx="3.75" ry="4.25" fill="#435c70" transform="rotate(13 -21 -2)" /><ellipse cx="-3" cy="0" rx="4.1" ry="4.65" fill="#435c70" transform="rotate(14 -3 0)" /><circle cx="-22.2" cy="-3.2" r="1.07" fill="#dbe4df" /><circle cx="-4.3" cy="-1.55" r="1.13" fill="#dbe4df" /><path d="M-23 11q10 5 19 1-2 14-11 11-7-2-8-12Z" fill="#435c70" /><path d="M-18 19q4-2 8 1l-5 3Z" fill="#b7c9ca" /></g>
+<path d="M30 58q38 17 72-9" fill="none" stroke="#bdc6c1" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(46 57) rotate(-26) scale(0.44 0.44) translate(0 0)"><path d="M-10 11q-4-7-2-16 2-9 6-12 8-5 13 2 5 6 4 26-8 7-21 0Z" fill="#859fae" /><path d="M-9 8q5 1 9-1 5 3 11 0l-2 7q-7 5-17 0Z" fill="#8098a6" /></g>
+</svg>

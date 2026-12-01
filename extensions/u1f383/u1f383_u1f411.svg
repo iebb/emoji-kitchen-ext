@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Jack-o-lantern × Ewe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="113" rx="49" ry="7" fill="#decca6" />
+<path d="M70 37c1-14 7-24 16-23" fill="none" stroke="#7c995d" stroke-width="7.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M75 38q15-15 30-7-7 13-24 14z" fill="#9db46d" />
+<ellipse cx="53" cy="75" rx="29" ry="34" fill="#d17d4d" transform="rotate(-13 53 75)" />
+<ellipse cx="89" cy="77" rx="29" ry="33" fill="#d48a56" transform="rotate(12 89 77)" />
+<ellipse cx="70" cy="78" rx="28" ry="33" fill="#eba96b" />
+<path d="M87 60q9 19 0 38m-13-34 1 29" fill="none" stroke="#c58452" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(53 68) rotate(-10) scale(0.67 0.67)"><path d="M-29-10c-12-9-14-12-21-11 0 12 8 19 21 15zm43-5c12-8 20-8 27-5-5 10-14 15-26 11z" fill="#e8a16b" /><path d="M-33-11q-7 0-11-7 7 0 12 5zm52-2q8-5 15-5-6 5-15 6z" fill="#ca8353" /><path d="M-35-11c-1-11 5-23 16-26 9-4 23-2 34 4 13 8 17 23 13 38-3 13-15 26-29 27-18 1-28-14-31-28z" fill="#e8a16b" /><path d="M-9 19q10 4 20-3c-3 10-14 17-22 13z" fill="#ca8353" /><path d="M-33-10c-11-1-14-10-8-18 1-8 7-11 16-9 4-9 17-13 25-6 10-3 19 2 20 10 9 0 13 7 10 15-4 9-17 11-27 6-8 6-18 5-23-1-5 4-9 4-13 3z" fill="#ca8353" /><path d="M-32-13c-9-1-10-8-4-14 1-6 8-9 14-6 3-9 14-11 21-4 8-4 17 0 17 7 8-1 11 5 8 11-4 8-15 7-23 3-6 5-15 4-20-1-5 3-10 4-13 4z" fill="#f1b674" /><circle cx="-20" cy="-5" r="4.2" fill="#735039" /><circle cx="7" cy="-2" r="4.7" fill="#735039" /><path d="M-16 10l6 4 6-4m-6 4v5m-7 0q4 5 7 0 3 5 8 0" fill="none" stroke="#735039" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="m42 66 5-7 4 8zm-13 10q10 7 24 1-3 12-14 11-9-1-10-12z" fill="#8e593e" />
+<path d="M109 22q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#eac08b" />
+</svg>

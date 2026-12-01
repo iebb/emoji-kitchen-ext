@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Melon × Ewe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="50" ry="4.65" fill="#e2c8a4" />
+<path d="M14 65c13-11 30-20 50-20 18 0 38 6 51 17 1 14-17 24-42 27-25 2-48-8-59-24Z" fill="#8da15b" />
+<path d="M26 60q17-9 36-8m6 0q22 2 36 9" fill="none" stroke="#b3bb6c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25 64q13-11 29-15l12-21c14 0 24 10 26 19 12 4 18 11 22 18-13 7-30 13-52 13-18 0-33-3-37-14Z" fill="#a6ab65" />
+<g transform="translate(64 64) rotate(-7) scale(0.78 0.78) translate(0 0)"><g transform="translate(0 -7) rotate(0) scale(0.8 0.8) translate(0 0)"><ellipse cx="-18" cy="-11" rx="3.8" ry="5.054" fill="#48653e" transform="rotate(-6 -18 -11)" /><ellipse cx="18" cy="-11" rx="3.8" ry="5.054" fill="#48653e" transform="rotate(6 18 -11)" /><ellipse cx="-19.2" cy="-13" rx="1.2" ry="1.2" fill="#e0d59f" /><ellipse cx="16.8" cy="-13" rx="1.2" ry="1.2" fill="#e0d59f" /></g><g transform="translate(0 5) rotate(0) scale(0.86 0.86) translate(0 0)"><g transform="translate(0 0) rotate(0) scale(1 1) translate(0 0)"><path d="M-18 5c-2-9 6-16 17-17 14 0 20 6 20 16-1 15-8 23-17 24-12-1-17-10-20-23Z" fill="#bdc77c" /><path d="M-12 15q10-5 25 0c-1 6-5 11-12 12-7 0-12-5-13-12Z" fill="#719352" /><path d="M-5 7q5-3 10 0 0 4-5 5-5-1-5-5Z" fill="#48653e" /><path d="M-6 15q6 7 12 0" fill="none" stroke="#48653e" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+<path d="M15 65c5 17 24 35 46 39 24 5 47-5 56-23l-2-18c-10 16-29 21-50 21-22 1-40-9-50-19Z" fill="#759353" />
+<path d="M18 65q20 19 47 19 29 0 50-21l2 14c-7 16-29 22-53 20-24-2-35-9-46-32Z" fill="#e2bc7c" />
+<path d="M36 84q10 7 24 8m23 0q13-3 21-10" fill="none" stroke="#d79e67" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

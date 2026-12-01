@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ewe × Banjo</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M70 63 98 13l11 7-25 56Z" fill="#976851" />
+<path d="M94 17q0-8 8-10 8-1 11 6l-4 12Z" fill="#af7f62" />
+<path d="M94 13l15 5m-16-1 15 5" fill="none" stroke="#dfad76" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="54" cy="84" rx="32" ry="31" fill="#976e63" transform="rotate(-17 54 84)" />
+<ellipse cx="54" cy="79" rx="32" ry="27" fill="#ddad74" transform="rotate(-17 54 79)" />
+<ellipse cx="54" cy="79" rx="23" ry="20" fill="#ead9ab" transform="rotate(-17 54 79)" />
+<g transform="translate(55 77) rotate(-17) scale(0.59 0.59) translate(0 0)"><path d="M-29-10q-13-4-22 2-7 4-1 9 8 8 24-1m52-11q14-5 24 1 7 5 1 9-10 6-24-1Z" fill="#b48269" /><path d="M-47-8q8-2 15 0-8 6-15 4Zm74 1q9-3 16 1-6 4-16-1Z" fill="#ddaa89" /><path d="M-34-7q-6-18 9-23 3-12 16-9 8-12 22-5 6 2 10 10 13-1 18 11 3 13-8 22-6 16-31 15-25 0-36-18Z" fill="#b08a7a" /><path d="M-32-7q-6-16 10-20 1-11 14-8 8-11 20-5 7 3 8 10 14-1 18 10 2 11-9 18-7 13-29 13-24 0-32-18Z" fill="#f1d2ab" /><path d="M-25-10q12-10 20 0 8-11 19-1 6 6 5 16-2 16-14 24-12 8-26-4-8-6-8-19Z" fill="#b48269" /><ellipse cx="-13" cy="16" rx="12" ry="8" fill="#ddaa89" transform="rotate(-9 -13 16)" /><ellipse cx="-21" cy="-2" rx="3.75" ry="4.25" fill="#5e494f" transform="rotate(13 -21 -2)" /><ellipse cx="-3" cy="0" rx="4.1" ry="4.65" fill="#5e494f" transform="rotate(14 -3 0)" /><circle cx="-22.2" cy="-3.2" r="1.07" fill="#f1d2ab" /><circle cx="-4.3" cy="-1.55" r="1.13" fill="#f1d2ab" /><path d="M-18 11l4 3 5-3m-5 3v5m-6 0q3 3 6 0 4 3 6-1" fill="none" stroke="#5e494f" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M45 94 104 14M49 96l57-80" fill="none" stroke="#fff0c7" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 89l21 10-2 5-21-11Z" fill="#a87957" />
+<g transform="translate(109 52) rotate(21) scale(0.63 0.63) translate(0 0)"><path d="M-1 5v-13l7 2" fill="none" stroke="#c98c91" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#c98c91" transform="rotate(-18 -3 5)" /></g>
+</svg>

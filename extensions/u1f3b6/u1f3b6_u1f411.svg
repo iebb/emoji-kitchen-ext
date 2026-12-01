@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Musical notes × Ewe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 88V42l55-13v51" fill="none" stroke="#75668e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M42 35 97 20v15L42 50Z" fill="#a592b1" />
+<ellipse cx="30" cy="91" rx="17" ry="12" fill="#9d83a5" transform="rotate(-23 30 91)" />
+<ellipse cx="86" cy="83" rx="16" ry="11" fill="#9d83a5" transform="rotate(-19 86 83)" />
+<g transform="translate(67 58) rotate(-11) scale(-0.65 0.65) translate(0 0)"><path d="M-29-10q-13-4-22 2-7 4-1 9 8 8 24-1m52-11q14-5 24 1 7 5 1 9-10 6-24-1Z" fill="#917a9f" /><path d="M-47-8q8-2 15 0-8 6-15 4Zm74 1q9-3 16 1-6 4-16-1Z" fill="#c0a6c8" /><path d="M-34-7q-6-18 9-23 3-12 16-9 8-12 22-5 6 2 10 10 13-1 18 11 3 13-8 22-6 16-31 15-25 0-36-18Z" fill="#9e8bad" /><path d="M-32-7q-6-16 10-20 1-11 14-8 8-11 20-5 7 3 8 10 14-1 18 10 2 11-9 18-7 13-29 13-24 0-32-18Z" fill="#e0ccde" /><path d="M-25-10q12-10 20 0 8-11 19-1 6 6 5 16-2 16-14 24-12 8-26-4-8-6-8-19Z" fill="#917a9f" /><ellipse cx="-13" cy="16" rx="12" ry="8" fill="#c0a6c8" transform="rotate(-9 -13 16)" /><ellipse cx="-21" cy="-2" rx="3.75" ry="4.25" fill="#574968" transform="rotate(13 -21 -2)" /><ellipse cx="-3" cy="0" rx="4.1" ry="4.65" fill="#574968" transform="rotate(14 -3 0)" /><circle cx="-22.2" cy="-3.2" r="1.07" fill="#e0ccde" /><circle cx="-4.3" cy="-1.55" r="1.13" fill="#e0ccde" /><path d="M-23 11q10 5 19 1-2 14-11 11-7-2-8-12Z" fill="#574968" /><path d="M-18 19q4-2 8 1l-5 3Z" fill="#c0a6c8" /></g>
+<g transform="translate(20 49) rotate(-25) scale(0.72 0.72) translate(0 0)"><path d="M-1 5v-13l7 2" fill="none" stroke="#bc8da2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#bc8da2" transform="rotate(-18 -3 5)" /></g>
+<g transform="translate(109 52) rotate(16) scale(0.83 0.83) translate(0 0)"><path d="M-1 5v-13l7 2" fill="none" stroke="#bc8da2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#bc8da2" transform="rotate(-18 -3 5)" /></g>
+</svg>
