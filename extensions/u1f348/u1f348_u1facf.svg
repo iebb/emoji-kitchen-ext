@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Melon × Donkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="51" ry="4.3" fill="#e1cda6" />
+<path d="M17 64c4-15 24-29 51-29 24 0 45 12 48 28 4 21-18 42-50 43-26 0-51-18-49-42Z" fill="#81934f" />
+<path d="M18 65c4-16 33-23 51-25 26-1 44 9 47 23 2 14-22 32-48 32-24 0-53-15-50-30Z" fill="#e0b46d" />
+<path d="M24 63c10-10 30-17 47-18 19 0 34 7 39 15-4 12-28 25-42 25-18 0-41-11-44-22Z" fill="#efca86" />
+<path d="M26 77q13 16 34 23m30-8q14-9 19-18m-47 23 12-2" fill="none" stroke="#adb367" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(46 58) rotate(-15) scale(0.53 0.53) translate(0 0)"><path d="M-8 10c-5-16-3-34 5-42 7 4 11 20 11 36-1 6-10 7-16 6Z" fill="#b9894e" /><path d="M-6 9c-5-16-3-33 3-39 6 4 10 19 10 34-1 5-8 6-13 5Z" fill="#eab75c" /><path d="M-3 7c-4-13-3-25 0-29 4 7 6 17 6 28-2 3-4 3-6 1Z" fill="#f7d58d" /></g>
+<g transform="translate(84 57) rotate(17) scale(-0.52 0.52) translate(0 0)"><path d="M-8 10c-5-16-3-34 5-42 7 4 11 20 11 36-1 6-10 7-16 6Z" fill="#b9894e" /><path d="M-6 9c-5-16-3-33 3-39 6 4 10 19 10 34-1 5-8 6-13 5Z" fill="#eab75c" /><path d="M-3 7c-4-13-3-25 0-29 4 7 6 17 6 28-2 3-4 3-6 1Z" fill="#f7d58d" /></g>
+<path d="M43 63c2-5 10-15 23-14 12 0 22 9 22 16-3 9-12 11-21 8-8 5-22 0-24-10Z" fill="#e4aa65" />
+<g transform="translate(65 63) rotate(-1) scale(0.64 0.64) translate(0 0)"><path d="M-21-21c2-7 11-13 21-13 8 0 15 4 19 10l-7-1-5 5-7-3-7 6-6-5-8 4Z" fill="#b9894e" /><ellipse cx="-16" cy="-6" rx="5.5" ry="6.9" fill="#f7d58d" transform="rotate(-8 -16 -6)" /><ellipse cx="16" cy="-6" rx="5.5" ry="6.9" fill="#f7d58d" transform="rotate(8 16 -6)" /><ellipse cx="-16" cy="-6" rx="3.07" ry="4.22" fill="#775639" transform="rotate(-5 -16 -6)" /><ellipse cx="16" cy="-6" rx="3.07" ry="4.22" fill="#775639" transform="rotate(5 16 -6)" /><path d="M-19 8c6-7 14-8 21-7 12 0 21 5 22 15 2 10-9 18-24 18-15 1-25-9-24-17 0-4 3-6 5-9Z" fill="#f7d58d" /><ellipse cx="-10" cy="14" rx="2.74" ry="3.48" fill="#cf9d54" transform="rotate(-12 -10 14)" /><ellipse cx="11" cy="14" rx="2.71" ry="3.44" fill="#cf9d54" transform="rotate(14 11 14)" /><path d="M-10 22q10 6 20-1" fill="none" stroke="#775639" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M35 67l-4 3m63-5 8-1" fill="none" stroke="#f8d9a0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

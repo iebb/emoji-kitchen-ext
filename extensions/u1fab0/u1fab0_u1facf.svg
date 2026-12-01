@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Fly × Donkey</title>
+<desc>A fly-donkey balances on long green legs. An amber compound eye takes the place of the small dark eye within a pale ring. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<ellipse cx="78" cy="35" rx="16" ry="22" fill="#b4cccd" />
+<ellipse cx="79" cy="34" rx="10" ry="17" fill="#c5d8d6" />
+<ellipse cx="101" cy="45" rx="17" ry="13" fill="#aec7c9" />
+<path fill="none" stroke="#dce7db" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M70 38q8-10 14-14m12 19 15 2" />
+<path fill="none" stroke="#6d8b85" stroke-width="4.75" stroke-linecap="round" stroke-linejoin="round" d="M61 78 46 95 29 97m36-17 4 21-8 7m20-31 15 22 13 1m-24-25 20 9 14-7" />
+<path fill="#87a29a" d="M54 68q14-22 40-17 22 6 21 24-3 21-33 23-21-1-28-30z" />
+<path fill="#6b8a85" d="M83 55q12 13 7 38l6-7q7-16-5-30z" />
+<g transform="translate(41 70) rotate(-5) scale(0.63 0.63) translate(-59 -62)"><path fill="#9bb0a6" d="M55 47Q25 28 20 14q1-9 12-4 15 7 32 27zm11-3Q76 15 96 6q11-5 13 4-2 17-26 39z" /><path fill="#b4c2aa" d="M47 35Q30 24 26 16q10 0 25 20zm31 1q14-21 24-23-5 11-20 25z" /><path fill="#9bb0a6" d="M32 62q12-19 25-28 14-9 31 2 11 8 11 23 0 15-14 22-13 3-22 13-13 12-31 10-19-6-18-18-1-8 18-24z" /><path fill="#7e9991" d="M77 38q15 1 20 13 7 19-12 29-12 4-21 13-8 8-22 10 17-17 20-28 11-8 15-37z" /><path fill="#607f7e" d="M59 35q15-16 37-8 7 3 10 10-13-5-23 3-11 12-20 8z" /><path fill="#e0e3bd" d="M22 74q13-10 28-1 11 8 7 18-5 11-19 12-17-2-25-13-2-9 9-16z" /><ellipse cx="56" cy="61" rx="9" ry="9.8" fill="#ac786e" /><ellipse cx="53" cy="58" rx="3.4" ry="2.95" fill="#dba488" /><ellipse cx="28" cy="82" rx="3.6" ry="2.65" fill="#607f7e" /><path fill="none" stroke="#607f7e" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M26 94q8 6 18-2" /></g>
+</svg>

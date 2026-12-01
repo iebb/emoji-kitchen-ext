@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ferris wheel × Donkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<circle cx="64" cy="56" r="39" fill="none" stroke="#9a8da8" stroke-width="5.4" />
+<path d="M64 17v78m-39-39h78M36 29l57 53m-57 0 57-53" fill="none" stroke="#bdb1c5" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40 110l22-54m21 54-18-54m-31 55h61" fill="none" stroke="#8a8fa7" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="9" y="42" width="32" height="22" rx="7" fill="#c391a2" />
+<rect x="87" y="62" width="31" height="22" rx="7" fill="#9db5ad" />
+<rect x="49" y="7" width="29" height="18" rx="6" fill="#c5b38b" />
+<g transform="translate(27 58) rotate(-4) scale(-0.4 0.4)"><path d="M12-21q20 1 24 11l10 25-16 18-19-4-7-29z" fill="#976279" /><path d="M-10-12q-15-15-20-39-1-9 4-10 14 7 25 39zM7-16q0-25 14-46 7-4 8 5-1 28-11 46z" fill="#ce929e" /><path d="M-8-18q-12-14-17-35 11 10 18 31zm18-5q6-22 13-31-3 23-10 34z" fill="#edb1b3" /><path d="M-22-12q13-15 31-9 19 5 21 18 3 15-10 26L1 36q-17 8-27-4-8-8-5-16l6-16z" fill="#ce929e" /><path d="M-31 15q7-7 21-3 12 4 8 15-2 11-17 12-18 0-16-14z" fill="#edc1b9" /><ellipse cx="-10" cy="-2" rx="5.3" ry="6.0" fill="#f0e0cf" transform="rotate(-6 -10 -2)" /><ellipse cx="-11" cy="-2" rx="2.6" ry="3.2" fill="#62394e" transform="rotate(-12 -11 -2)" /><ellipse cx="-23" cy="22" rx="3.5" ry="2.9" fill="#af7287" transform="rotate(-19 -23 22)" /><path d="M-29 30q6 4 13 0" fill="none" stroke="#af7287" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(103 78) rotate(5) scale(0.42 0.42)"><path d="M12-21q20 1 24 11l10 25-16 18-19-4-7-29z" fill="#69886e" /><path d="M-10-12q-15-15-20-39-1-9 4-10 14 7 25 39zM7-16q0-25 14-46 7-4 8 5-1 28-11 46z" fill="#a1b48e" /><path d="M-8-18q-12-14-17-35 11 10 18 31zm18-5q6-22 13-31-3 23-10 34z" fill="#bdc99e" /><path d="M-22-12q13-15 31-9 19 5 21 18 3 15-10 26L1 36q-17 8-27-4-8-8-5-16l6-16z" fill="#a1b48e" /><path d="M-31 15q7-7 21-3 12 4 8 15-2 11-17 12-18 0-16-14z" fill="#d1d9b5" /><ellipse cx="-10" cy="-2" rx="5.3" ry="6.0" fill="#f0e0cf" transform="rotate(-6 -10 -2)" /><ellipse cx="-11" cy="-2" rx="2.6" ry="3.2" fill="#415643" transform="rotate(-12 -11 -2)" /><ellipse cx="-23" cy="22" rx="3.5" ry="2.9" fill="#829474" transform="rotate(-19 -23 22)" /><path d="M-29 30q6 4 13 0" fill="none" stroke="#829474" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<circle cx="64" cy="56" r="6.5" fill="#e2c59e" />
+<path d="M111 26q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#e5c397" />
+</svg>

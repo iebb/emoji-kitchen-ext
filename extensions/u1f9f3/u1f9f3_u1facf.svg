@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Luggage × Donkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="114" rx="51" ry="5" fill="#d6c3a7" />
+<rect x="24" y="16" width="79" height="67" rx="12" fill="#9385a2" />
+<rect x="30" y="23" width="67" height="57" rx="8" fill="#b8a8b8" />
+<rect x="35" y="29" width="56" height="49" rx="6" fill="#837993" />
+<rect x="56" y="12" width="17" height="9" rx="3" fill="#d2b894" />
+<path d="M17 73q49-16 93 1l8 14-10 13H21L10 86z" fill="#7d758b" />
+<g transform="translate(66 65) rotate(-6) scale(0.82 0.82)"><path d="M27 34q21 4 27-7 5-9-5-14" fill="none" stroke="#8e857c" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M-24 18q14-15 33-13 25 3 25 29 1 17-15 20h-38q-11-6-9-17z" fill="#bbb1a6" /><path d="M8 25q15-9 22 7 7 14-10 18-4 2-15-1-10-7 3-24z" fill="#d0c3b6" /><g transform="translate(-18 9) rotate(-10) scale(0.72 0.72)"><path d="M12-21q20 1 24 11l10 25-16 18-19-4-7-29z" fill="#8e857c" /><path d="M-10-12q-15-15-20-39-1-9 4-10 14 7 25 39zM7-16q0-25 14-46 7-4 8 5-1 28-11 46z" fill="#bbb1a6" /><path d="M-8-18q-12-14-17-35 11 10 18 31zm18-5q6-22 13-31-3 23-10 34z" fill="#b49e92" /><path d="M-22-12q13-15 31-9 19 5 21 18 3 15-10 26L1 36q-17 8-27-4-8-8-5-16l6-16z" fill="#bbb1a6" /><path d="M-31 15q7-7 21-3 12 4 8 15-2 11-17 12-18 0-16-14z" fill="#e5d9cd" /><path d="M-16 0q3-5 9-2" fill="none" stroke="#645c57" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-23" cy="22" rx="3.5" ry="2.9" fill="#958d84" transform="rotate(-19 -23 22)" /><path d="M-29 30q6 4 13 0" fill="none" stroke="#958d84" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(-23 49) rotate(-14) scale(0.53 0.53)"><path d="M-10-10h17l6 12-2 8h-22l-1-5z" fill="#bbb1a6" /><path d="M-11 3h23l-1 7h-22z" fill="#645c57" /></g><g transform="translate(10 49) rotate(12) scale(0.51 0.51)"><path d="M-10-10h17l6 12-2 8h-22l-1-5z" fill="#bbb1a6" /><path d="M-11 3h23l-1 7h-22z" fill="#645c57" /></g></g>
+<path d="M10 86q53 10 107-1l-4 23-8 8H23q-9-1-12-11z" fill="#9d8ba6" />
+<path d="M47 93v8q18 9 36 0v-8" fill="none" stroke="#e0bc94" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(39 90) rotate(-13) scale(0.53 0.53)"><path d="M-10-10h17l6 12-2 8h-22l-1-5z" fill="#bbb1a6" /><path d="M-11 3h23l-1 7h-22z" fill="#645c57" /></g>
+<g transform="translate(70 89) rotate(9) scale(0.49 0.49)"><path d="M-10-10h17l6 12-2 8h-22l-1-5z" fill="#bbb1a6" /><path d="M-11 3h23l-1 7h-22z" fill="#645c57" /></g>
+<rect x="92" y="92" width="12" height="9" rx="3" fill="#dcbc96" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Rocket × Donkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M9 114q11-22 36-36l15 14c-12 17-22 20-51 22z" fill="#d99d85" />
+<path d="M35 92q9-44 74-69 0 46-33 73l-25 10z" fill="#a0adc2" />
+<path d="M76 37q21-12 33-14l-2 27q-14 0-31-13z" fill="#cc95a6" />
+<circle cx="78" cy="63" r="18" fill="#7c97ad" />
+<circle cx="78" cy="63" r="14" fill="#d2dbcf" />
+<g transform="translate(76 67) rotate(-11) scale(-0.34 0.34)"><path d="M12-21q20 1 24 11l10 25-16 18-19-4-7-29z" fill="#786184" /><path d="M-10-12q-15-15-20-39-1-9 4-10 14 7 25 39zM7-16q0-25 14-46 7-4 8 5-1 28-11 46z" fill="#ac9ab9" /><path d="M-8-18q-12-14-17-35 11 10 18 31zm18-5q6-22 13-31-3 23-10 34z" fill="#ceadca" /><path d="M-22-12q13-15 31-9 19 5 21 18 3 15-10 26L1 36q-17 8-27-4-8-8-5-16l6-16z" fill="#ac9ab9" /><path d="M-31 15q7-7 21-3 12 4 8 15-2 11-17 12-18 0-16-14z" fill="#d6c4d1" /><ellipse cx="-10" cy="-2" rx="5.3" ry="6.0" fill="#f0e0cf" transform="rotate(-6 -10 -2)" /><ellipse cx="-11" cy="-2" rx="2.6" ry="3.2" fill="#513d59" transform="rotate(-12 -11 -2)" /><ellipse cx="-23" cy="22" rx="3.5" ry="2.9" fill="#8a769e" transform="rotate(-19 -23 22)" /><path d="M-29 30q6 4 13 0" fill="none" stroke="#8a769e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M41 76 17 87l9-19 22-10zm21 17 7 17 20-18-4-19z" fill="#b7879e" />
+<path d="M34 18q1 7 8 8q-7 1 -8 8q-1 -7 -8 -8q7 -1 8 -8z" fill="#ebc292" />
+<path d="M112 85q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7z" fill="#ebc292" />
+</svg>

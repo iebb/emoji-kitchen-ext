@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Jellyfish × Donkey</title>
+<desc>A jellyfish-donkey drifts beneath its rounded violet bell. The two purple ears follow the same curve as the flowing arms beneath. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<circle cx="20" cy="29" r="3.3" fill="#acd0d3" />
+<circle cx="30" cy="18" r="3.7" fill="#acd0d3" />
+<circle cx="110" cy="15" r="2.7" fill="#acd0d3" />
+<path fill="none" stroke="#b48db6" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" d="M42 75q-17 13-11 23 11 12 4 19m19-38q-10 17-4 27 4 7-3 13m20-38q-2 16 4 22 6 8 3 16m11-41q9 16 16 22 9 9 2 16m-3-38q17 8 18 22" />
+<path fill="#c6a7c5" d="M19 66q2-24 23-39 23-15 48-6 21 8 28 27 7 16-5 28-10 9-30 5-12 6-24 2-12 5-25-4-14 1-15-13z" />
+<path fill="#dcbed0" d="M28 56q11-26 43-30 20-1 36 19-9-3-14-3-29-4-65 14z" />
+<g transform="translate(65 57) rotate(0) scale(0.63 0.63) translate(-59 -62)"><path fill="#ceb3cc" d="M39 43Q14 22 14 5q12-8 27 11 9 11 12 26zm41-1Q88 17 109 7q11-6 13 5-4 20-28 36z" /><path fill="#c5a8c7" d="M31 31Q20 16 23 11q12 3 21 25zm60 5q12-21 23-23-3 10-18 26z" /><path fill="#ceb3cc" d="M27 55q5-24 34-23 28-4 44 17 8 19 3 34-5 13-20 20-19 12-41 5-21-7-23-25-3-12 3-28z" /><path fill="#b392b4" d="M83 38q31 14 26 45-2 13-21 25-8 4-22 2 18-18 19-32 3-17-2-40z" /><path fill="#a27ea2" d="M48 39q3-10 19-13 16 2 21 12-10-1-16 6-10 12-22 6z" /><path fill="#eddae1" d="M34 85q3-16 27-18 27 0 39 14 6 13-10 24-20 10-42 5-17-6-14-25z" /><ellipse cx="44" cy="62" rx="7.15" ry="8.15" fill="#eddae1" /><ellipse cx="82" cy="61" rx="7.3" ry="8.5" fill="#eddae1" /><ellipse cx="44" cy="62" rx="3.65" ry="4.85" fill="#2a2826" /><ellipse cx="82" cy="61" rx="3.65" ry="4.8" fill="#2a2826" /><circle cx="49" cy="86" r="3.05" fill="#a27ea2" /><circle cx="83" cy="86" r="3.05" fill="#a27ea2" /><path fill="none" stroke="#a27ea2" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M54 96q11 8 24 0" /></g>
+</svg>

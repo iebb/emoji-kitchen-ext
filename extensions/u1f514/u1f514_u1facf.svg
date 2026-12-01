@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Bell × Donkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M63 40q-13-1-13-15 5-12 17-9 9 2 10 9-1 14-14 15" fill="none" stroke="#a68963" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M16 90q7-9 10-19 2-38 37-39 32 1 38 37 3 12 10 21 1 8-8 11H24q-8-4-8-11z" fill="#d4a460" />
+<path d="M29 87q5-35 12-45 10-12 23-10 21 2 27 13l9 42z" fill="#e9c377" />
+<g transform="translate(64 73) rotate(-3) scale(0.65 0.65)"><path d="M12-21q20 1 24 11l10 25-16 18-19-4-7-29z" fill="#8e857c" /><path d="M-10-12q-15-15-20-39-1-9 4-10 14 7 25 39zM7-16q0-25 14-46 7-4 8 5-1 28-11 46z" fill="#bbb1a6" /><path d="M-8-18q-12-14-17-35 11 10 18 31zm18-5q6-22 13-31-3 23-10 34z" fill="#b49e92" /><path d="M-22-12q13-15 31-9 19 5 21 18 3 15-10 26L1 36q-17 8-27-4-8-8-5-16l6-16z" fill="#bbb1a6" /><path d="M-31 15q7-7 21-3 12 4 8 15-2 11-17 12-18 0-16-14z" fill="#e5d9cd" /><path d="M-16 0q3-5 9-2" fill="none" stroke="#645c57" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-23" cy="22" rx="3.5" ry="2.9" fill="#958d84" transform="rotate(-19 -23 22)" /><path d="M-29 30q6 4 13 0" fill="none" stroke="#958d84" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="16" y="89" width="95" height="11" rx="5" fill="#b68d62" />
+<ellipse cx="64" cy="104" rx="13" ry="8" fill="#9f7d64" />
+<path d="M14 57l-7 9m109-7 6 7" fill="none" stroke="#d2ad70" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

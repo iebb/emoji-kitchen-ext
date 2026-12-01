@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Strawberry × Donkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="49" ry="4.24" fill="#e7c9a8" />
+<g transform="translate(42 56) rotate(-17) scale(0.61 0.61) translate(0 0)"><path d="M-8 10c-5-16-3-34 5-42 7 4 11 20 11 36-1 6-10 7-16 6Z" fill="#ac5149" /><path d="M-6 9c-5-16-3-33 3-39 6 4 10 19 10 34-1 5-8 6-13 5Z" fill="#e2755a" /><path d="M-3 7c-4-13-3-25 0-29 4 7 6 17 6 28-2 3-4 3-6 1Z" fill="#f6a77e" /></g>
+<g transform="translate(92 54) rotate(13) scale(-0.64 0.64) translate(0 0)"><path d="M-8 10c-5-16-3-34 5-42 7 4 11 20 11 36-1 6-10 7-16 6Z" fill="#ac5149" /><path d="M-6 9c-5-16-3-33 3-39 6 4 10 19 10 34-1 5-8 6-13 5Z" fill="#e2755a" /><path d="M-3 7c-4-13-3-25 0-29 4 7 6 17 6 28-2 3-4 3-6 1Z" fill="#f6a77e" /></g>
+<path d="M19 65c6-20 26-27 45-21 17-6 40 1 46 17 6 20-16 41-44 49-21-5-52-25-47-45Z" fill="#ad4e47" />
+<path d="M21 65c6-19 25-26 43-20 17-5 39 1 45 17 5 18-16 39-43 46-20-5-50-24-45-43Z" fill="#dd6e54" />
+<path d="M63 50q-15-3-23-13l13-3-2-12q13 2 18 11 8-10 23-6l-9 9 12 3q-10 9-32 11Z" fill="#819f54" />
+<g transform="translate(65 68) rotate(-4) scale(0.83 0.83) translate(0 0)"><path d="M-21-21c2-7 11-13 21-13 8 0 15 4 19 10l-7-1-5 5-7-3-7 6-6-5-8 4Z" fill="#ac5149" /><ellipse cx="-16" cy="-6" rx="5.5" ry="6.9" fill="#f6a77e" transform="rotate(-8 -16 -6)" /><ellipse cx="16" cy="-6" rx="5.5" ry="6.9" fill="#f6a77e" transform="rotate(8 16 -6)" /><ellipse cx="-16" cy="-6" rx="3.07" ry="4.22" fill="#733d38" transform="rotate(-5 -16 -6)" /><ellipse cx="16" cy="-6" rx="3.07" ry="4.22" fill="#733d38" transform="rotate(5 16 -6)" /><path d="M-19 8c6-7 14-8 21-7 12 0 21 5 22 15 2 10-9 18-24 18-15 1-25-9-24-17 0-4 3-6 5-9Z" fill="#f6a77e" /><ellipse cx="-10" cy="14" rx="2.74" ry="3.48" fill="#cd6d53" transform="rotate(-12 -10 14)" /><ellipse cx="11" cy="14" rx="2.71" ry="3.44" fill="#cd6d53" transform="rotate(14 11 14)" /><path d="M-10 22q10 6 20-1" fill="none" stroke="#733d38" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M32 61l-2 4m9 10 2 4m9 11 3 3m31-4 4-4m9-12 2-4m-3-10-2-3" fill="none" stroke="#f4b181" stroke-width="2.14" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
