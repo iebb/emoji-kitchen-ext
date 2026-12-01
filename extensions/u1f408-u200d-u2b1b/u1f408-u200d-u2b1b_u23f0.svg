@@ -1,37 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
-<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
-  <title>Black Cat × Alarm Clock</title>
-  <path fill="#e4ae70" d="M36 39q-20-11-9-24 8-8 20-3 8 4 12 15Zm42-13 12-14q11-5 21 4 10 11-12 24Z"/>
-  <path fill="none" stroke="#f6d294" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M31 18q6-3 15 4m45-1q7-6 13-2"/>
-  <path fill="none" stroke="#819ca4" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M63 7v17M57 7h12M40 93l-9 19m60-19 9 19"/>
-  <circle cx="64" cy="63" r="44" fill="#bd8566"/>
-  <circle cx="63" cy="62" r="41" fill="#ebba7b"/>
-  <circle cx="63" cy="62" r="34" fill="#fbefdc"/>
-  <path fill="#555460" d="M58.648 37.36q-.128-2.688.64-4.096.512-.64 2.304 1.792 1.408-.512 2.944 0 1.92-2.176 2.304-1.536.768 1.28.256 3.712 1.408 2.176.128 4.48-1.152 1.536-4.224 1.536t-4.224-1.536q-1.152-2.048-.128-4.352"/>
-  <path fill="#d795a1" d="M59.416 34.416q.896.256 1.536 1.28l-1.792 1.28Zm7.04.128.256 2.56-1.664-1.408Zm-4.096 4.48q.64-.512 1.28 0 .256.256-.64.768-.896-.512-.64-.768"/>
-  <path fill="none" stroke="#f8ce7d" stroke-linecap="round" stroke-linejoin="round" stroke-width=".346" d="M60.056 38.512q.64-.896 1.536-.128m2.816 0q.768-.896 1.536.128"/>
-  <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width=".333" d="M63 39.792v.512m-1.28 0q.64.896 1.28 0 .64.896 1.28 0"/>
-  <circle cx="75" cy="41.22" r="1.28" fill="#a99aa4"/>
-  <circle cx="83.78" cy="50" r="1.28" fill="#a99aa4"/>
-  <path fill="#555460" d="M82.648 61.36q-.128-2.688.64-4.096.512-.64 2.304 1.792 1.408-.512 2.944 0 1.92-2.176 2.304-1.536.768 1.28.256 3.712 1.408 2.176.128 4.48-1.152 1.536-4.224 1.536t-4.224-1.536q-1.152-2.048-.128-4.352"/>
-  <path fill="#d795a1" d="M83.416 58.416q.896.256 1.536 1.28l-1.792 1.28Zm7.04.128.256 2.56-1.664-1.408Zm-4.096 4.48q.64-.512 1.28 0 .256.256-.64.768-.896-.512-.64-.768"/>
-  <path fill="none" stroke="#f8ce7d" stroke-linecap="round" stroke-linejoin="round" stroke-width=".346" d="M84.056 62.512q.64-.896 1.536-.128m2.816 0q.768-.896 1.536.128"/>
-  <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width=".333" d="M87 63.792v.512m-1.28 0q.64.896 1.28 0 .64.896 1.28 0"/>
-  <circle cx="83.78" cy="74" r="1.28" fill="#a99aa4"/>
-  <circle cx="75" cy="82.78" r="1.28" fill="#a99aa4"/>
-  <path fill="#555460" d="M58.648 85.36q-.128-2.688.64-4.096.512-.64 2.304 1.792 1.408-.512 2.944 0 1.92-2.176 2.304-1.536.768 1.28.256 3.712 1.408 2.176.128 4.48-1.152 1.536-4.224 1.536t-4.224-1.536q-1.152-2.048-.128-4.352"/>
-  <path fill="#d795a1" d="M59.416 82.416q.896.256 1.536 1.28l-1.792 1.28Zm7.04.128.256 2.56-1.664-1.408Zm-4.096 4.48q.64-.512 1.28 0 .256.256-.64.768-.896-.512-.64-.768"/>
-  <path fill="none" stroke="#f8ce7d" stroke-linecap="round" stroke-linejoin="round" stroke-width=".346" d="M60.056 86.512q.64-.896 1.536-.128m2.816 0q.768-.896 1.536.128"/>
-  <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width=".333" d="M63 87.792v.512m-1.28 0q.64.896 1.28 0 .64.896 1.28 0"/>
-  <circle cx="51" cy="82.78" r="1.28" fill="#a99aa4"/>
-  <circle cx="42.22" cy="74" r="1.28" fill="#a99aa4"/>
-  <path fill="#555460" d="M34.648 61.36q-.128-2.688.64-4.096.512-.64 2.304 1.792 1.408-.512 2.944 0 1.92-2.176 2.304-1.536.768 1.28.256 3.712 1.408 2.176.128 4.48-1.152 1.536-4.224 1.536t-4.224-1.536q-1.152-2.048-.128-4.352"/>
-  <path fill="#d795a1" d="M35.416 58.416q.896.256 1.536 1.28l-1.792 1.28Zm7.04.128.256 2.56-1.664-1.408Zm-4.096 4.48q.64-.512 1.28 0 .256.256-.64.768-.896-.512-.64-.768"/>
-  <path fill="none" stroke="#f8ce7d" stroke-linecap="round" stroke-linejoin="round" stroke-width=".346" d="M36.056 62.512q.64-.896 1.536-.128m2.816 0q.768-.896 1.536.128"/>
-  <path fill="none" stroke="#292938" stroke-linecap="round" stroke-linejoin="round" stroke-width=".333" d="M39 63.792v.512m-1.28 0q.64.896 1.28 0 .64.896 1.28 0"/>
-  <circle cx="42.22" cy="50" r="1.28" fill="#a99aa4"/>
-  <circle cx="51" cy="41.22" r="1.28" fill="#a99aa4"/>
-  <path fill="none" stroke="#68536b" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="m49 52 15 10 17-10"/>
-  <circle cx="63" cy="62" r="3.6" fill="#9e7286"/>
-  <path fill="none" stroke="#e2a77b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.9" d="m17 27-7-7m103 7 7-8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534" role="img" aria-labelledby="title">
+<title id="title">Black cat × Alarm clock</title>
+<desc>Original flat vector mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M101 84q11-9 14-17 7-16-5-25-7-5-10-2-4 3 1 6 8 6 6 15-2 9-12 13Z" fill="#3f464a" />
+<path d="M34 105l-8 14 9 3 13-14Zm45 4 9 13 10-4-7-16Z" fill="#b72f37" />
+<path d="M61 38q11-14 28-11 17 3 25 22 9 24-6 46-13 19-37 19-27-1-41-20-11-16-5-33Z" fill="#3f464a" />
+<path d="M84 32q17 4 25 20 9 18 1 37-5 11-12 13 3-15-3-25-7-15-28-23Z" fill="#555b5e" />
+<path d="M24 24l12 16-6 5-13-15Zm79-2-12 16 7 6 13-16Z" fill="#883e44" />
+<path d="M9 27q-1-13 10-18 13-5 25 6l4 8-33 14Z" fill="#ed443f" />
+<path d="M11 26q0-12 12-15 10-3 19 5-16 3-29 15Z" fill="#ff794d" />
+<path d="M84 17q15-14 28-5 10 6 8 18l-7 6-32-12Z" fill="#ef423d" />
+<path d="M87 15q12-8 24 0 7 4 7 10-15 0-31-10Z" fill="#ff7750" />
+<path d="M61 22v-9q3-4 9-3l5 10-7 5Z" fill="#75b9c7" />
+<path d="M24 77q0-17 10-26 10-11 25-12 21-3 38 11 12 11 12 29 0 18-13 31-14 13-35 13-19 0-31-13-10-13-6-33Z" fill="#eb4641" />
+<path d="M27 74q7-22 23-28 18-8 34 0 6 2 10 6-24-8-48 9-11 8-17 18Z" fill="#ff6650" />
+<ellipse cx="64" cy="81" rx="35" ry="32" fill="#fff3dc" transform="rotate(-9 64 81)" />
+<path d="M64 54v5m23 20h-5m-18 24v-5M40 81h5" fill="none" stroke="#aa6f5e" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 81l-15-9m15 9 17-15" fill="none" stroke="#502d33" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="64" cy="81" rx="3.55" ry="3.55" fill="#ed5147" transform="rotate(0 64 81)" />
+<path d="M37 30l-4-15q-1-4 3-4l15 10q11-4 21 1l15-11q4-2 5 3l-1 19q6 7 3 16-3 11-16 15-13 3-29-3-14-4-17-13-4-11 5-18Z" fill="#555b5e" />
+<path d="M37 16l11 7-10 6Z" fill="#ea9d8c" />
+<path d="M87 17v13l-11-6Z" fill="#ea9d8c" />
+<ellipse cx="52" cy="37" rx="4.8" ry="5.65" fill="#cfda77" transform="rotate(-10 52 37)" />
+<ellipse cx="51.7" cy="37.15" rx="2.928" ry="4.5200000000000005" fill="#202425" transform="rotate(-10 51.7 37.15)" />
+<ellipse cx="50.2" cy="35.1" rx="0.96" ry="1.1300000000000001" fill="#f4eed7" transform="rotate(-10 50.2 35.1)" />
+<ellipse cx="73" cy="37" rx="5.15" ry="5.8" fill="#cfda77" transform="rotate(8 73 37)" />
+<ellipse cx="72.7" cy="37.15" rx="3.1415" ry="4.64" fill="#202425" transform="rotate(8 72.7 37.15)" />
+<ellipse cx="71.2" cy="35.1" rx="1.03" ry="1.16" fill="#f4eed7" transform="rotate(8 71.2 35.1)" />
+<g transform="translate(62 45) rotate(0) scale(0.65 0.65)"><path d="M-6-2q5-2 11 0 2 2 0 4L1 6q-1 1-3-1l-4-4q-1-2 0-3Z" fill="#222627" /></g>
+<path d="M61 47q-3 6-7 4m8-3q3 5 8 3m-38-8 12 1m-12 4 13-1m34-4 13-3m-13 7 12 1" fill="none" stroke="#aeb8b9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M79 53q10-1 14-10l4-7q4-8 10-6 7 1 6 7-2 8-12 15-8 5-19 5Z" fill="#555b5e" />
+<path d="M25 80q1-9 8-10 8-1 12 5 3 8-4 12-7 5-14 2-5-3-2-9Z" fill="#3f464a" />
 </svg>

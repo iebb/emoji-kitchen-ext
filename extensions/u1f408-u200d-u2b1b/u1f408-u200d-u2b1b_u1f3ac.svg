@@ -1,33 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128">
-<!--Contains modified Noto Emoji artwork. Copyright 2013 Google, Inc. Apache-2.0.-->
-  <title>Black Cat × Clapper board</title>
-  <path fill="none" stroke="#32333f" stroke-linecap="round" stroke-linejoin="round" stroke-width="9" d="M85 64q7-21 21-15 7 3 1 11"/>
-  <path fill="none" stroke="#45444f" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M85 64q7-21 21-15 7 3 1 11"/>
-  <g transform="rotate(-13 222.203 -272.526)scale(.71)">
-    <path fill="#45444f" d="M-21 4q-8-13-7-32l1-5q4-1 19 15 8-1 16 0 15-15 19-15l1 5q1 18-7 33Z"/>
-    <path fill="#d48c9f" d="M-22-28q1-2 10 11l-10 7-3-14q0-4 3-4m44 0q-1-2-10 11l10 7 3-14q0-4-3-4"/>
-    <path fill="#45444f" d="M-25-6c1-9 12-14 25-14s24 5 26 16q5 6 3 13C26 21 12 24 0 24s-26-3-29-15q-2-7 4-15"/>
-    <path fill="#32333f" d="M-28 10q9 13 28 13t28-13Q24 25 0 26q-24-1-28-16"/>
-    <path fill="none" stroke="#efd29b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M-15 1q5-6 10 0M5 1q5-6 10 0"/>
-    <path fill="#d48c9f" d="M-4 6c1-3 8-3 8 0-1 2-2 4-4 4s-4-2-4-4"/>
-    <ellipse cy="15" fill="#201e2c" rx="5.4" ry="4.8"/>
-    <path fill="#aa6e85" d="M-3 18q3-3 6 0-2 4-6 0"/>
-    <path fill="none" stroke="#aaa0ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m-18 8-15-5m15 8-15 1m16 3-11 5M18 8l15-5m-15 8 15 1m-16 3 11 5"/>
-  </g>
-  <rect width="78" height="47" x="21" y="58" fill="#333640" rx="5"/>
-  <rect width="73" height="33" x="24" y="64" fill="#505362" rx="3"/>
-  <path fill="none" stroke="#bcb7ba" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M32 80h57m-57 7h42"/>
-  <rect width="57" height="7" x="29" y="62" fill="#6c7182" rx="3"/>
-  <path fill="#3e3d4c" d="m22 58 79-24 6 14-80 23Z"/>
-  <path fill="#ddcfc1" d="m33 54 12-4-4 15-11 4Zm21-6 13-4-4 15-11 3Zm21-7 13-4-4 16-11 3Zm20-6 6-1 4 9-13 4Z"/>
-  <g transform="rotate(-18 233.54 -166.883)">
-    <ellipse fill="#45444f" rx="8" ry="5"/>
-    <path fill="none" stroke="#83808b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M-1.778 4V2m3.556 2V2"/>
-  </g>
-  <g transform="rotate(-18 219.442 -220.893)">
-    <ellipse fill="#45444f" rx="7.5" ry="4.5"/>
-    <path fill="none" stroke="#83808b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M-1.667 3.5v-2m3.334 2v-2"/>
-  </g>
-  <path fill="#e6bd7f" d="m106 12 2.35 4.76 5.26.77-3.81 3.71.9 5.23L106 24l-4.7 2.47.9-5.23-3.81-3.71 5.26-.77Z"/>
-  <path fill="#e8c793" d="M14 86c.7 3.5 1.5 4.3 5 5-3.5.7-4.3 1.5-5 5-.7-3.5-1.5-4.3-5-5 3.5-.7 4.3-1.5 5-5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534" role="img" aria-labelledby="title">
+<title id="title">Black cat × Clapper board</title>
+<desc>Original flat vector mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M72 85q14-6 21-16 7-13 2-18-3-3-8 0-4 2-7-2-2-4 2-8 7-6 17-2 10 4 11 16 1 14-14 27-10 8-22 11Z" fill="#3f464a" />
+<path d="M15 65q9-10 17-11 19-4 33 9 7 8 12 18l-22 20-26 1Q14 99 8 85q-3-11 7-20Z" fill="#555b5e" />
+<path d="M17 78q8 10 16 12 17 4 31-7l-2 17-34 3Q15 99 11 88Z" fill="#484e50" />
+<path d="M44 68l71-6q6-1 7 5l3 40q0 7-8 8l-65 6q-7 0-8-7Z" fill="#323638" />
+<path d="M49 88l70-6 2 22-69 7Z" fill="#44494a" />
+<path d="M54 92l33-4v3l-33 4Zm0 11 52-6v3l-52 6Z" fill="#e7ece6" />
+<path d="M44 69l73-7 3 14-73 10Z" fill="#292b31" />
+<path d="M51 68l9-1 10 14-10 2Zm19-2 8-1 10 13-10 2Zm21-2 9-1 10 13-10 1Z" fill="#f4f1e1" />
+<path d="M44 68l59-36 7 12-59 37Z" fill="#292d31" />
+<path d="M49 65l8-5 9 10-9 6Zm18-11 9-6 9 11-9 5Zm20-13 8-5 9 11-9 5Z" fill="#f9f2df" />
+<path d="M43 66q3-5 8-3 5 1 5 7 0 6-6 8-6 1-8-6Z" fill="#555c5f" />
+<ellipse cx="49" cy="70" rx="2.2" ry="2.2" fill="#a2ada9" transform="rotate(0 49 70)" />
+<path d="M12 59l-2-22q0-5 4-4l13 10q5-1 12 1l13-14q4-3 4 2l1 21q4 10-2 20-7 10-20 11-13 1-22-5-5-5-2-10-5-4 1-10Z" fill="#555b5e" />
+<path d="M15 41l9 9-9 3Zm36-4-8 10 10 4Z" fill="#ea9d8c" />
+<path d="M14 69q9 2 16 0 4 7 11 9-12 7-23 0-5-3-4-9Z" fill="#61676a" />
+<ellipse cx="34" cy="57" rx="4.75" ry="6.0" fill="#dfbd68" transform="rotate(14 34 57)" />
+<ellipse cx="33.7" cy="57.15" rx="2.8975" ry="4.800000000000001" fill="#202425" transform="rotate(14 33.7 57.15)" />
+<ellipse cx="32.2" cy="55.1" rx="0.9500000000000001" ry="1.2000000000000002" fill="#f4eed7" transform="rotate(14 32.2 55.1)" />
+<g transform="translate(13 69) rotate(8) scale(0.67 0.67)"><path d="M-6-2q5-2 11 0 2 2 0 4L1 6q-1 1-3-1l-4-4q-1-2 0-3Z" fill="#222627" /></g>
+<path d="M15 73q3 6 10 4m-13-5-8 0m10 5-8 4m22-6 9 3m-9 2 7 5" fill="none" stroke="#aeb8b9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M42 74q8-12 19-19l8-7q6-5 11-3 5 3 2 7-4 5-11 5L58 69q-4 10-15 10Z" fill="#555b5e" />
+<path d="M69 51q5-4 9-3 3 1 2 3-2 4-5 6-4 2-6-1-1-2 0-5Z" fill="#687174" />
+<path d="M35 84q5-7 12-7 7 0 8 4 0 7-8 9-8 3-12-1-2-2 0-5Z" fill="#3f464a" />
 </svg>
