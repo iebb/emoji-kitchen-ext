@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Rainbow × Hatching chick</title>
+<desc>Original flat emoji mashup inspired by artwork from Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M14 85a50 48 0 0 1 100 0" fill="none" stroke="#e77b67" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20 85a44 42 0 0 1 88 0" fill="none" stroke="#f6b967" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M26 85a38 36 0 0 1 76 0" fill="none" stroke="#f3d77b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M32 85a32 30 0 0 1 64 0" fill="none" stroke="#86b692" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 85a26 24 0 0 1 52 0" fill="none" stroke="#8faccc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(22 92) rotate(0) scale(0.43 0.43)"><path d="M-32 8q-2-10 10-13 3-12 17-14 16-2 25 12 20-3 21 11-1 13-16 15h-43q-13 0-14-11z" fill="#91bacb" /><path d="M-31 5q1-7 11-10 2-12 17-13 16 2 21 13 15-4 21 3-3 13-20 14h-34q-11 0-16-7z" fill="#cbdfe5" /></g>
+<g transform="translate(105 91) rotate(0) scale(0.43 0.43)"><path d="M-32 8q-2-10 10-13 3-12 17-14 16-2 25 12 20-3 21 11-1 13-16 15h-43q-13 0-14-11z" fill="#91bacb" /><path d="M-31 5q1-7 11-10 2-12 17-13 16 2 21 13 15-4 21 3-3 13-20 14h-34q-11 0-16-7z" fill="#cbdfe5" /></g>
+<g transform="translate(64 72) rotate(3) scale(0.63 0.63)"><path d="M-26 3q-11-4-15-15-3-7-8-3-5 5 2 19 4 9 19 15zm52 0q6 7 19 7 9 1 6 8-4 7-18 2l-9-3z" fill="#ffb903" /><path d="M-30 20q-3-18 4-32 7-14 23-15 17-1 26 10 10 11 8 30l-8 17h-47z" fill="#ffb903" /><path d="M-27 17q20 7 48-3l5 14h-52z" fill="#f7a420" /><ellipse cx="-13" cy="-4" rx="3.35" ry="4.15" fill="#2e3030" /><ellipse cx="16" cy="-2" rx="3.35" ry="4.15" fill="#2e3030" /><path d="M-9 9 0 2l8 8-9 7z" fill="#ff8c00" /><path d="M-6 9l5 4 6-3" fill="none" stroke="#ff6003" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(64 91) rotate(3) scale(0.67 0.67)"><path d="M-42-13l8 4 10-6 11 8 13-9 13 8 14-7 11 5 6-5q0 24-14 34-12 9-29 9-32-1-41-23-4-8-2-18z" fill="#e2e3df" /><path d="M-40-1q14 21 41 21 27 0 42-20-3 17-17 25-15 7-28 5-28-2-38-31z" fill="#b2c7cb" /><path d="M-34-7q1 13 10 20" fill="none" stroke="#fdfcf3" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-20" cy="18" rx="2" ry="1.65" fill="#fdfcf3" /></g>
+</svg>
