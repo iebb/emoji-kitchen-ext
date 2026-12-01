@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="534" height="534">
+<title>Dress × Fly</title>
+<desc>Original flat vector drawing inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M48 61Q22 58 12 42 7 30 17 26 30 20 46 41l10 16Z" fill="#a0dce0" />
+<path d="M77 51q15-25 31-23 11 2 11 10-1 16-33 27Z" fill="#60b5c2" />
+<path d="M18 31q10 15 29 25m39 1q15-10 25-22" fill="none" stroke="#458b9b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40 70q-15-4-19 4l-5 1m73-3q12-4 19 4l5 3m-64 29q-1 8-9 10l-5-1m44-9q6 8 16 7" fill="none" stroke="#7d858a" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 17l9-3 9 16q8 4 16 0l8-15 9 2-3 22 1 24q4 19 30 34-9 14-35 16-30 6-63-8l-8-7q25-18 31-37Z" fill="#236bcc" />
+<path d="M42 57q5 10 1 19l-19 29q13 7 24 8l15-43 14-5-4 47q17-1 26-5l-9-23-5-21Z" fill="#3595eb" />
+<path d="M77 66q1 19 14 39-6 8-18 8l-7-19 3-22ZM40 80q-7 12-11 25l-10 0-8-7 12-12Z" fill="#1554b1" />
+<path d="M39 22l8-3 6 12-8 9Zm43-3 7-2-3 19-5 2Z" fill="#55b6f2" />
+<path d="M42 38q9-12 24-10 16-1 23 11 6 12-7 22-14 10-32 2-14-6-8-25Z" fill="#4265a2" />
+<path d="M43 44q11 7 25 4 12-2 19-9 3 12-9 21-15 9-29 1Z" fill="#30568e" />
+<path d="M42 62q22 11 45 0l2 6q-25 12-50 1Z" fill="#75d4ed" />
+<path d="M61 69l6-5 6 5-6 6Z" fill="#ffd165" />
+<ellipse cx="56.4" cy="44" rx="7.4" ry="9.75" fill="#b77255" transform="rotate(15 56.4 44)" />
+<ellipse cx="55" cy="43" rx="6.9" ry="9.4" fill="#161719" transform="rotate(15 55 43)" />
+<ellipse cx="74.4" cy="42" rx="8.2" ry="10.35" fill="#bd7352" transform="rotate(17 74.4 42)" />
+<ellipse cx="73" cy="41" rx="7.7" ry="10" fill="#161719" transform="rotate(17 73 41)" />
+<path d="M61 55q6 2 9-3" fill="none" stroke="#192c52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

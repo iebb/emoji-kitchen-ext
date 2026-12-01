@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Doughnut × Fly</title>
+<desc>The fly wheels on a doughnut with its hole cut through, two wings banking along the glaze. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M48 57Q29 55 20 38Q13 25 19 16Q25 8 35 14Q48 22 55 45Z" fill="#98c3c7" />
+<path d="M56 55Q64 35 83 27Q97 21 103 29Q108 39 95 49Q80 62 57 58Z" fill="#7db4bd" />
+<path d="M48 52Q37 34 25 20m13 16-1-10m25 27q13-11 31-21m-13 12 7 3" fill="none" stroke="#5794a1" stroke-width="2.8" stroke-linecap="round" />
+<path d="M34 85L18 88L13 99M61 99L69 111L64 121M93 85L104 89L116 83" fill="none" stroke="#a96536" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M17 66Q25 38 54 32Q82 27 103 45Q125 64 115 86Q108 105 83 113Q59 120 35 110Q11 100 17 66ZM48 63Q45 76 58 81Q71 84 83 77Q94 70 86 60Q78 50 64 52Q54 53 48 63Z" fill="#b56c37" fill-rule="evenodd" />
+<path d="M20 66Q27 42 54 36Q82 31 101 48Q122 65 112 85Q105 103 82 110Q59 116 37 106Q16 96 20 66ZM46 63Q41 77 57 84Q70 88 84 79Q97 71 88 58Q80 48 64 49Q52 50 46 63Z" fill="#e9a858" fill-rule="evenodd" />
+<path d="M22 60Q32 40 57 35Q80 31 101 50Q113 60 114 74Q114 83 108 85Q103 87 100 83Q96 78 91 84Q84 94 79 89Q74 85 69 89Q62 95 58 91Q54 88 49 90Q42 94 37 88Q33 83 29 85Q23 90 20 83Q16 76 22 60ZM46 62Q42 76 56 82Q70 86 83 78Q94 70 86 59Q79 50 65 51Q53 51 46 62Z" fill="#f087a5" fill-rule="evenodd" />
+<path d="M29 55Q37 45 51 41Q56 41 57 44Q57 47 52 48Q41 50 34 57Q29 61 29 55Z" fill="#fbbac8" />
+<path d="M28 96L20 108L12 108M52 109L48 118L39 120M87 109L97 114L111 110" fill="none" stroke="#ab6b3c" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="60.6" cy="94.5" rx="7.0" ry="8.3" transform="rotate(-15 60.6 94.5)" fill="#b64d61" />
+<ellipse cx="77.7" cy="92.5" rx="7.5" ry="9.2" transform="rotate(-14 77.7 92.5)" fill="#b64d61" />
+<ellipse cx="59.1" cy="93.8" rx="6.5" ry="7.9" transform="rotate(-15 59.1 93.8)" fill="#3b2322" />
+<ellipse cx="76.2" cy="91.8" rx="7" ry="8.8" transform="rotate(-14 76.2 91.8)" fill="#3b2322" />
+<path d="M64 103Q68 107 74 102" fill="none" stroke="#4b2a26" stroke-width="3.55" stroke-linecap="round" />
+<path d="M33 65l5 4m28-27 5 2m21 9 5 3m7 15 5 1" fill="none" stroke="#ffe09c" stroke-width="3.9" stroke-linecap="round" />
+<path d="M33 76l4-2m41-30 4 2m15 17 4-3" fill="none" stroke="#5cbdbe" stroke-width="3.9" stroke-linecap="round" />
+<path d="M30 60l2-3m11-8 4 1m52 22 3 3" fill="none" stroke="#e05271" stroke-width="3.2" stroke-linecap="round" />
+</svg>

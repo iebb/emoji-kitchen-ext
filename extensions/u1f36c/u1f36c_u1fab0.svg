@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Candy × Fly</title>
+<desc>The two tapered candy-wrapper twists unfurl as wings while the striped sweet banks to the right. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M48 58Q41 62 35 54Q23 43 9 43Q7 38 12 35Q20 31 12 25Q9 22 13 18Q17 14 28 21Q33 20 34 13Q35 10 39 12Q45 14 45 24Q52 36 56 50Z" fill="#b74072" />
+<path d="M48 52Q35 53 29 44Q19 38 12 40L14 36Q25 33 19 26Q14 21 17 20Q24 20 32 27Q34 22 39 15 42 20Q43 33 52 47Z" fill="#f080b0" />
+<path d="M69 56Q74 45 86 38Q96 30 104 26L106 34Q119 31 122 35Q125 39 117 46Q121 48 124 54Q120 60 114 60Q100 58 91 64Q80 69 70 63Z" fill="#aa3f75" />
+<path d="M73 55Q92 39 102 31L103 39Q113 34 118 36Q121 39 113 44Q118 47 121 53Q117 57 112 56Q98 54 90 62Q80 65 74 61Z" fill="#ee75a5" />
+<path d="M23 28Q42 37 47 49m-12-10 4-13m40 31q15-7 30-17m-19 12 12 3" fill="none" stroke="#ffd8ce" stroke-width="2.9" stroke-linecap="round" />
+<path d="M41 80L23 85L12 81M63 89L67 103L58 113M87 72L104 78L116 74" fill="none" stroke="#9e3965" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M17 73Q21 56 42 49Q66 43 88 50Q112 55 115 74Q119 90 103 101Q88 113 60 108Q32 109 21 94Q15 84 17 73Z" fill="#ba3e73" />
+<path d="M20 73Q24 58 43 52Q67 46 87 53Q110 58 112 74Q115 90 101 98Q86 110 60 105Q34 107 24 92Q18 82 20 73Z" fill="#e95c92" />
+<path d="M29 65Q38 51 55 50Q43 60 44 75Q45 90 57 105Q45 107 34 101Q24 87 29 65ZM58 52Q69 48 76 51Q66 56 66 72Q65 83 73 93Q77 104 87 104Q78 108 65 105Q54 92 54 75Q53 60 58 52Z" fill="#f8a5bf" />
+<path d="M26 96L20 108L10 110M52 106L48 118L58 120M86 103L96 111L109 109" fill="none" stroke="#b94c7b" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="78.4" cy="74.4" rx="8.1" ry="10" transform="rotate(-22 78.4 74.4)" fill="#b82e58" />
+<ellipse cx="98.5" cy="77.9" rx="7" ry="8.4" transform="rotate(-15 98.5 77.9)" fill="#b82e58" />
+<ellipse cx="76.8" cy="73.7" rx="7.6" ry="9.4" transform="rotate(-22 76.8 73.7)" fill="#39202c" />
+<ellipse cx="96.9" cy="77.2" rx="6.5" ry="8.1" transform="rotate(-15 96.9 77.2)" fill="#39202c" />
+<path d="M80 89Q86 95 92 90" fill="none" stroke="#432133" stroke-width="4.2" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Lollipop × Fly</title>
+<desc>The fly spins over the stick of its own hard-candy body, exposing a broad ribbon spiral as it turns. Original vector composition inspired by 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M50 68Q33 63 24 43Q15 24 25 17Q34 11 45 22Q62 40 63 58Z" fill="#dfa1c3" />
+<path d="M61 64Q71 48 86 39Q103 30 111 36Q119 43 107 58Q96 72 72 75Z" fill="#f19fc7" />
+<path d="M52 62Q39 44 28 23m12 20 1-10m26 36q18-14 37-24m-17 11 2-9m1 9 12 1" fill="none" stroke="#b66ea2" stroke-width="3.0" stroke-linecap="round" />
+<path d="M49 84L20 112Q16 116 11 115Q8 113 12 108L41 77Z" fill="#b99a79" />
+<path d="M49 84L19 113Q14 115 12 113Q11 112 14 109L44 79Z" fill="#f5dfae" />
+<path d="M42 74L28 72L17 78M66 84L67 99L55 112M93 77L106 87L117 84" fill="none" stroke="#a64878" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 61Q30 39 54 35Q76 33 91 48Q105 47 114 60Q124 77 113 93Q104 106 92 106Q78 111 66 103Q46 110 29 97Q15 85 19 61Z" fill="#bb4685" />
+<path d="M22 62Q33 42 54 38Q76 36 90 51Q102 50 111 62Q121 78 110 91Q103 102 91 103Q79 107 66 100Q46 106 31 94Q18 83 22 62Z" fill="#ef79ad" />
+<path d="M27 72Q27 55 46 48Q65 41 79 52Q93 64 83 77Q76 87 62 84Q49 82 49 70Q51 59 60 60Q69 61 69 68Q68 72 63 72" fill="none" stroke="#ffda63" stroke-width="8.0" stroke-linecap="round" />
+<path d="M28 77Q31 94 49 98Q63 101 72 93m-36-37q8-6 18-7m17 4q5 3 8 8" fill="none" stroke="#80cbb1" stroke-width="5.7" stroke-linecap="round" />
+<path d="M29 74Q34 84 45 85Q52 86 55 87" fill="none" stroke="#fbaa9c" stroke-width="3.3" stroke-linecap="round" />
+<path d="M70 69Q75 54 90 54Q103 52 110 65Q116 76 110 90Q102 103 89 103Q76 102 70 91Q66 83 70 69Z" fill="#ec77ab" />
+<path d="M74 66Q81 58 90 58Q95 58 97 62Q98 66 94 66Q87 63 80 69Q73 73 74 66Z" fill="#ffc3cd" />
+<path d="M41 96L33 105L23 105M75 101L78 116L88 121M105 99L117 103L122 97" fill="none" stroke="#b55182" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="84.3" cy="76.0" rx="7.0" ry="9.2" transform="rotate(-20 84.3 76)" fill="#b7316d" />
+<ellipse cx="102.6" cy="79.6" rx="7.0" ry="8.9" transform="rotate(-22 102.6 79.6)" fill="#b7316d" />
+<ellipse cx="82.9" cy="75.3" rx="6.6" ry="8.8" transform="rotate(-20 82.9 75.3)" fill="#32202d" />
+<ellipse cx="101" cy="78.9" rx="6.6" ry="8.4" transform="rotate(-22 101 78.9)" fill="#32202d" />
+<path d="M85 89Q90 96 96 90" fill="none" stroke="#44243a" stroke-width="4" stroke-linecap="round" />
+</svg>
