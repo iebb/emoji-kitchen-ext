@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Phoenix × Bus</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="114" rx="48" ry="4.6" fill="#c1c19b" />
+<path d="M8 74q3-20 21-31l76-13q14-1 16 12l3 50-13 14-78 10-24-11z" fill="#9f745e" />
+<path d="M13 74q3-16 18-26l73-13q10-1 13 8l3 47-11 13-75 9-20-10z" fill="#d29f6d" />
+<path d="M30 53l81-14 2 32-78 17z" fill="#719ba6" />
+<path d="M35 55l72-12 2 25-71 15z" fill="#c3d4b9" />
+<path d="M65 49l4 24m21-28 3 24" fill="none" stroke="#81a193" stroke-width="3.05" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 90l68-15 2 14-67 15z" fill="#bf7b62" />
+<path d="M62 92l44-10" fill="none" stroke="#e9b28a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(68 84) rotate(-10) scale(0.59 0.59) translate(0 0)"><path d="M-23-13q11-17 34-12 14 3 26 20 9 12 23 15-5 11-20 13 5 2 7 7-14 10-36 5-18-4-28-16-10-10-6-32z" fill="#ad7c69" /><path d="M-19-13q15-10 28-4 17 9 32 24-10 8-24 6 12 5 16 11-13 8-29 1-18-7-23-25z" fill="#d8a76e" /><path d="M-9-3q10-6 20-12m-11 23q12-3 22-13M8 17q12-3 21-11" fill="none" stroke="#e9ac62" stroke-width="3.45" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(32 67) rotate(-8) scale(0.69 0.69) translate(0 0)"><path d="M-16-11q4-15 17-16 10-1 20 8 9 9 6 22-5 18-21 20-13 2-23-9-8-11 1-25z" fill="#e75c36" /><path d="M-7-23q16-6 22-12 6-7-1-13 11-1 15 8 2 6-4 12 9-4 13-10 5 9-3 17-5 5-18 6z" fill="#b64139" /><path d="M-4-23q15-3 22-10 3-4 1-11 9 4 6 11-5 6-8 8 13-1 17-10 3 10-7 14-17 7-28-2z" fill="#da5038" /><path d="M-14-8q11-2 22 3 7 3 5 10-8 9-17 7-12-2-14-10z" fill="#f08c50" /><path d="M-16-8q-10 3-17 10 1 5 18 5 7 4 10-4 3-8-11-11z" fill="#f4b178" /><path d="M-31 4q7 2 20-1" fill="none" stroke="#bb5f4d" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-4" cy="-9" rx="4.6" ry="4.7" fill="#774129" transform="rotate(-14 -4 -9)" /><ellipse cx="-5.1" cy="-10.6" rx="1.1" ry="1.1" fill="#f8d995" /></g>
+<ellipse cx="31" cy="104" rx="13.05" ry="13.05" fill="#535b70" />
+<ellipse cx="31" cy="104" rx="7.83" ry="7.83" fill="#cebda0" />
+<ellipse cx="31" cy="104" rx="3.2625" ry="3.2625" fill="#829e9e" />
+<ellipse cx="103" cy="96" rx="15.3" ry="15.3" fill="#535b70" />
+<ellipse cx="103" cy="96" rx="9.18" ry="9.18" fill="#cebda0" />
+<ellipse cx="103" cy="96" rx="3.825" ry="3.825" fill="#829e9e" />
+<path d="M104.55 23q3.45 -1 4.45 -4.45 1 3.45 4.45 4.45q-3.45 1 -4.45 4.45-1 -3.45 -4.45 -4.45z" fill="#e5be8a" />
+</svg>

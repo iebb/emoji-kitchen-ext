@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Watch × Phoenix</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M47 53l6-34q14-5 27 0l7 34-4 53q-14 7-34 0z" fill="#448493" />
+<path d="M56 20q10-4 21 0l5 39-5 45q-10 4-21 0l-4-44z" fill="#60a0a8" />
+<ellipse cx="66" cy="29" rx="2.6" ry="2.6" fill="#337982" />
+<ellipse cx="66" cy="99" rx="2.6" ry="2.6" fill="#337982" />
+<path d="M94 55h10q4 0 4 5v6q0 4-4 4h-10z" fill="#dba555" />
+<ellipse cx="66" cy="62" rx="35" ry="27" fill="#cb9854" />
+<ellipse cx="65" cy="62" rx="29" ry="22" fill="#f0cb80" />
+<g transform="translate(49 61) rotate(-5) scale(0.67)"><path d="M-16 2Q-15-9-4-13Q2-14 7-12Q17-10 17 6Q14 15 7 20Q-4 24-11 16Q-17 12-16 2Z" fill="#ed6220" /><path d="M-10 10Q2 15 13 4Q16 13 4 21Q-5 24-11 16Z" fill="#da3c20" /><path d="M3-11Q12-12 9-17Q7-22 11-21Q20-18 17-9Q15-5 9-5Z" fill="#c31021" /><path d="M8-9Q20-8 20-16Q20-20 23-18Q28-11 23-6Q18-1 10-2Z" fill="#cb171f" /><path d="M14-7q8-1 8-8 3 5-2 8z" fill="#da3c20" /><path d="M-11 0Q-20 0-26 8Q-28 12-24 13Q-17 14-9 8Q-6 6-8 2Z" fill="#ffce7c" /><path d="M-26 11q8-1 16-5L-8 8q-8 6-16 5z" fill="#e99a58" /><path d="M-24 11q9-.8 14-5" fill="none" stroke="#e99a58" stroke-width="1.33" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-5" cy="-3" rx="3.25" ry="3.7" fill="#79311e" /></g>
+<ellipse cx="73" cy="64" rx="13.1" ry="13.3" fill="#fff0ba" />
+<path d="M73 64l-5-4m5 4 7-6" fill="none" stroke="#805e44" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="73" cy="64" rx="2.2" ry="2.2" fill="#805e44" />
+<path d="M104 33q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5z" fill="#e7b875" />
+</svg>
