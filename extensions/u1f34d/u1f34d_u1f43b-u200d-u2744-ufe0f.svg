@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pineapple × Polar bear</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="47" ry="4.5" fill="#e0d0a4" />
+<path d="M62 48c-13-1-18-14-26-24 7-2 15 2 24 8 0-10 6-18 14-26 7 10 4 24-1 33 12-9 21-9 32-8-4 10-17 21-32 20Z" fill="#7c9e55" />
+<path d="M61 45q10-29 21-33 2 15-11 31m12-2q10-6 20-9" fill="#98b05b" />
+<g transform="translate(65 65) rotate(-4) scale(0.99 0.99) translate(0 0)"><g transform="translate(-28 -3) rotate(-12) scale(0.86 0.86) translate(0 0)"><path d="M-13 1c-4-11-1-19 10-18 8 0 15 5 16 12q-8 15-26 6Z" fill="#b98f52" /><path d="M-11 0c-3-9-1-16 8-15 7 0 13 4 14 10q-9 13-22 5Z" fill="#e9bd6e" /><path d="M-7-1q-4-12 4-10 7 2 10 6-5 7-14 4Z" fill="#d4a970" /></g><g transform="translate(28 -3) rotate(13) scale(-0.86 0.86) translate(0 0)"><path d="M-13 1c-4-11-1-19 10-18 8 0 15 5 16 12q-8 15-26 6Z" fill="#b98f52" /><path d="M-11 0c-3-9-1-16 8-15 7 0 13 4 14 10q-9 13-22 5Z" fill="#e9bd6e" /><path d="M-7-1q-4-12 4-10 7 2 10 6-5 7-14 4Z" fill="#d4a970" /></g></g>
+<path d="M26 76c-3-24 10-37 37-39 25-2 45 10 45 32-1 25-18 39-40 41-25 1-38-10-42-34Z" fill="#cc9a4c" />
+<path d="M28 74c-3-23 11-35 36-37 22-1 42 8 42 27-2 20-24 37-42 37-22 1-33-10-36-27Z" fill="#e9b95e" />
+<path d="M33 55l54 46m-41-57 57 47m-43-51 44 32m-70 18 62-43m-49 48 57-38m-45 46 41-30" fill="none" stroke="#c28f49" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="65" cy="72" rx="28" ry="24" fill="#edc06b" transform="rotate(-6 65 72)" />
+<g transform="translate(65 70) rotate(-5) scale(0.73 0.73) translate(0 0)"><path d="M0-8c11 0 17 13 18 24-1 13-8 17-18 17s-18-5-18-17c0-10 7-24 18-24Z" fill="#f5d999" /><ellipse cx="-17" cy="-6" rx="3.1" ry="3.1" fill="#715641" /><ellipse cx="17" cy="-6" rx="3.1" ry="3.1" fill="#715641" /><path d="M-7 4c2-4 12-4 15 0 5 5-4 10-8 10-5-1-12-6-7-10Z" fill="#715641" /><path d="M0 12v4m-10 0q5 7 10 1 5 6 10-1" fill="none" stroke="#715641" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>
