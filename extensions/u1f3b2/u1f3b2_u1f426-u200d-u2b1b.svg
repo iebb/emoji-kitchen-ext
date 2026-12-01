@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Game die × Black bird</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M16 43l48-23 52 23-1 49-47 25-51-24Z" fill="#647f97" />
+<path d="M19 43l45-21 49 21-46 24Z" fill="#aec7c2" />
+<path d="M18 48l46 20 2 47-48-22Z" fill="#92acb9" />
+<path d="M69 68l44-23-1 46-43 23Z" fill="#779cad" />
+<ellipse cx="54" cy="44" rx="4.2" ry="4.2" fill="#668795" />
+<ellipse cx="75" cy="35" rx="4.0" ry="4.0" fill="#668795" />
+<ellipse cx="78" cy="54" rx="4.0" ry="4.0" fill="#668795" />
+<g transform="translate(43 76) rotate(-7) scale(0.38)"><path d="M-4-21q-13 2-19 12-7 12-.5 22 5 7 8 17l15 8 20-9-1-25Q18-11 7-18 2-21-4-21z" fill="#8aadb0" /><path d="M-20-5q5-12 17-13 10-1 18 10-7-6-16-5-10 1-19 8z" fill="#b0c9c1" /><g transform="translate(-25 3) rotate(0) scale(1)"><path d="M4-5q-9 1-14 8-1 4 9 4l8-.3q3-2-3-11z" fill="#d59965" /><path d="M3-3q-4 1-8 6 5-1 9 0z" fill="#ecb779" /></g><ellipse cx="-5.4" cy="-0.7" rx="3.85" ry="4.2735" fill="#314d65" /></g>
+<g transform="translate(50 91) rotate(12) scale(0.33)"><path d="M-23-1q3-12 14-14 15-2 26 8 9 10 2 18-8 13-25 12-13-.7-16-13-2-5-1-11z" fill="#557890" /><g transform="translate(0 -0.5) rotate(0) scale(0.96)"><path d="M-23-1q3-12 14-14 15-2 26 8 9 10 2 18-8 13-25 12-13-.7-16-13-2-5-1-11z" fill="#7ca1ab" /></g><path d="M-13-1q13 12 32 3m-26 7q10 7 22 3" fill="none" stroke="#b0c9c1" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="83" cy="77" rx="4.25" ry="4.25" fill="#d0dcc1" />
+<ellipse cx="99" cy="69" rx="4.25" ry="4.25" fill="#d0dcc1" />
+<ellipse cx="86" cy="96" rx="4.25" ry="4.25" fill="#d0dcc1" />
+<g transform="translate(113 29) rotate(-6) scale(0.64 0.64) translate(0 0)"><path d="M0-7l5-7m-1 15 11-4m-13 9 9 3" fill="none" stroke="#c6ad90" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

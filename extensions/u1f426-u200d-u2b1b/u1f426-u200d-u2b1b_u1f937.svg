@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Black Bird × Person Shrugging</title>
+<desc>A Black Bird turns toward the viewer and lifts both wings in a shrug. Its crooked brow, centered bill, and uneven steps follow the tilt. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<ellipse cx="64" cy="112" rx="44" ry="5.2" fill="#d0c8a8" />
+<g transform="translate(96 77) rotate(18) scale(0.6)"><path d="M-21 16q15-9 26-28 4-4 14-1 13 4 26 13-8 9-22 16L7 28-16 30z" fill="#47505a" /><path d="M2 2q9-12 19-9 9 3 18 8-6 3-13 4L7 14z" fill="#66717a" /><path d="M-6 13q12 1 26-5-8 10-19 13l-12-2z" fill="#34404b" /></g>
+<g transform="translate(65 80) rotate(-2) scale(0.82)"><path d="M-40-6q9-16 27-18 21-3 40 4 13 7 15 21 0 15-16 27-17 10-40 10-20-2-27-18-6-13 1-26z" fill="#4d4d4d" /><path d="M-40 7q15 19 37 20 24 0 42-15-7 16-22 21-29 9-48-4-8-7-9-22z" fill="#34404b" /></g>
+<g transform="translate(45 77) rotate(-18) scale(0.6) scale(-1 1)"><path d="M-19 2q4-10 11-23 12-18 26-19-4 11-13 21 13-11 25-11 0 10-14 20 13-5 21-4-3 10-18 16 8-2 12 1-7 13-27 18-17 0-23-19z" fill="#262b30" /><g transform="translate(0 -0.5) rotate(0) scale(0.96)"><path d="M-19 2q4-10 11-23 12-18 26-19-4 11-13 21 13-11 25-11 0 10-14 20 13-5 21-4-3 10-18 16 8-2 12 1-7 13-27 18-17 0-23-19z" fill="#47505a" /></g><path d="M-13-1q13 12 32 3m-26 7q10 7 22 3" fill="none" stroke="#66717a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(81 73) rotate(-7) scale(0.64)"><path d="M-19 2q4-10 11-23 12-18 26-19-4 11-13 21 13-11 25-11 0 10-14 20 13-5 21-4-3 10-18 16 8-2 12 1-7 13-27 18-17 0-23-19z" fill="#262b30" /><g transform="translate(0 -0.5) rotate(0) scale(0.96)"><path d="M-19 2q4-10 11-23 12-18 26-19-4 11-13 21 13-11 25-11 0 10-14 20 13-5 21-4-3 10-18 16 8-2 12 1-7 13-27 18-17 0-23-19z" fill="#47505a" /></g><path d="M-13-1q13 12 32 3m-26 7q10 7 22 3" fill="none" stroke="#66717a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path fill="#4d4d4d" d="M40 67q-5-17 7-31 13-13 28-7 18 7 22 24-2 16-15 24-29 15-42-10z" />
+<path fill="#66717a" d="M44 48q5-16 23-17 13 3 19 13-16-10-28-4l-14 9z" />
+<ellipse cx="52" cy="57" rx="3.56" ry="4.0495" fill="#1c2127" />
+<circle cx="51.11" cy="55.754" r="0.9345000000000001" fill="#dfebea" />
+<ellipse cx="79" cy="55" rx="3.64" ry="4.1405" fill="#1c2127" />
+<circle cx="78.09" cy="53.726" r="0.9555000000000001" fill="#dfebea" />
+<path fill="#34404b" d="M53 44l9 3-1 3-11-3zm20 1 10-5 2 3-10 6z" />
+<path fill="#f97d23" d="M58 63q8-8 16-2 3 7-6 11-6 0-10-9z" />
+<g transform="translate(51 109) rotate(13) scale(0.61)"><path d="M0-10q0 6-1 10-6 .1-10 2m10-2q-4 3-5 6m5-6q4 0 7 5" fill="none" stroke="#f97d23" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(81 107) rotate(-10) scale(0.59)"><path d="M0-10q0 6-1 10-6 .1-10 2m10-2q-4 3-5 6m5-6q4 0 7 5" fill="none" stroke="#f97d23" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path fill="none" stroke="#c3b485" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M11 45l9 4m89-6 8-5" />
+</svg>

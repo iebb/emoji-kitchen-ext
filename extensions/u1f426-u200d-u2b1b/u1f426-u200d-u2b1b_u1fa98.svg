@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Black bird × Long drum</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M43 53q22-15 48-4l15 44-18 23-57-4 11-23Z" fill="#a57c67" />
+<path d="M46 57q22-15 43-4l12 40-17 18-47-4 12-17Z" fill="#cda079" />
+<ellipse cx="67" cy="51" rx="28" ry="13" fill="#a18786" transform="rotate(-9 67 51)" />
+<ellipse cx="67" cy="50" rx="23" ry="9.7" fill="#dfcaae" transform="rotate(-9 67 50)" />
+<g transform="translate(67 44) rotate(-12) scale(0.6)"><path d="M-44 0q4-14 18-18 18-8 41-4 22 3 29 19 5 13-9 24-14 10-40 11-26 2-39-12-5-9 0-20z" fill="#c89b65" /><path d="M-40 7q15 19 37 20 24 0 42-15-7 16-22 21-29 9-48-4-8-7-9-22z" fill="#9e7058" /></g>
+<g transform="translate(53 36) rotate(-10) scale(0.54)"><path d="M-4-21q-13 2-19 12-7 12-.5 22 5 7 8 17l15 8 20-9-1-25Q18-11 7-18 2-21-4-21z" fill="#c89b65" /><path d="M-20-5q5-12 17-13 10-1 18 10-7-6-16-5-10 1-19 8z" fill="#e2b982" /><g transform="translate(-25 3) rotate(0) scale(1)"><path d="M4-5q-9 1-14 8-1 4 9 4l8-.3q3-2-3-11z" fill="#d78358" /><path d="M3-3q-4 1-8 6 5-1 9 0z" fill="#edaa6b" /></g><ellipse cx="-5.4" cy="-0.7" rx="4.6" ry="5.106" fill="#604c59" /><ellipse cx="-6.7" cy="-2.4" rx="1.1" ry="1.3" fill="#f0d7a6" /></g>
+<path d="M43 57l13 31m38-30L80 88M62 57l4 42m16-44-7 49" fill="none" stroke="#a97f6f" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(72 49) rotate(-13) scale(0.43)"><path d="M-24 0q7-15 23-16 16 1 28 11l7 6q2 4-4 8l-8 1q4 3-2 7l-8 1q1 6-9 7-17 3-25-10-3-6-2-15z" fill="#865d5c" /><g transform="translate(0 -0.5) rotate(0) scale(0.96)"><path d="M-24 0q7-15 23-16 16 1 28 11l7 6q2 4-4 8l-8 1q4 3-2 7l-8 1q1 6-9 7-17 3-25-10-3-6-2-15z" fill="#b58764" /></g><path d="M-13-1q13 12 32 3m-26 7q10 7 22 3" fill="none" stroke="#e2b982" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(58 60) rotate(-10) scale(0.37)"><path d="M0-10q0 6-1 10-6 0-10 2m10-2q-5 3-6 8m6-8q4 0 7 5" fill="none" stroke="#d78358" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M35 106q30 5 49-1l10-10-11 15-47 1Z" fill="#aa7e67" />
+<g transform="translate(107 29) rotate(10) scale(0.69 0.69) translate(0 0)"><path d="M-1 6v-14l8 2" fill="none" stroke="#b68ba1" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-3" cy="5" rx="4" ry="2.8" fill="#b68ba1" transform="rotate(-18 -3 5)" /></g>
+</svg>
