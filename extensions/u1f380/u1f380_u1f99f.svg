@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Ribbon × Mosquito</title>
+<desc>Original flat emoji mashup inspired by pinned 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M63 63Q37 55 28 41Q22 33 29 27Q46 20 65 45L73 52Q91 27 112 23Q120 23 121 31Q121 52 111 62Q100 70 87 65L77 59 71 69Z" fill="#bd7b96" />
+<path d="M65 55Q49 40 35 34Q27 39 40 48Q52 57 65 55M79 54Q95 30 115 30Q114 48 100 53Q87 59 79 54Z" fill="#d79aab" />
+<path d="M68 61Q65 85 48 98L44 87 32 88Q55 77 59 58ZM78 58Q89 80 115 89L106 94 108 104Q83 92 73 65Z" fill="#c689a0" />
+<g transform="translate(70 73) rotate(-1) scale(0.71)"><path d="M-8-5Q12-11 37-8Q50-8 56-3Q62 1 58 5Q53 11 36 11Q14 10-6 7Q-13 3-8-5Z" fill="#aa7592" /><path d="M3-4Q21-9 38-6Q49-7 54-3Q61 1 56 4Q49 8 37 8Q18 7 5 6Q1 3 3-4Z" fill="#a96369" /><path d="M4-2Q19 1 36 1Q48 1 56-2Q56 3 49 6Q39 10 25 7L6 6Q2 4 4-2Z" fill="#805677" /><path d="M37-6Q47-7 53-4Q55-2 52-1Q43 1 36-1Z" fill="#a96369" /></g>
+<g transform="translate(65 70) rotate(-8) scale(0.88)"><path d="M-12-5Q-6-13 2-12Q11-12 16-4Q21 4 14 11Q10 17 1 16Q-8 16-12 9Q-17 2-12-5Z" fill="#aa7592" /><path d="M-11 9Q-3 11 5 9Q12 8 17 3Q17 12 11 14Q1 20-8 13Z" fill="#805677" /></g>
+<path d="M59 76L52 85L43 88" fill="none" stroke="#956c89" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M43 88l-3 12" fill="none" stroke="#956c89" stroke-width="3.08" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M69 76L75 91L66 102" fill="none" stroke="#956c89" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M66 102l-1 7" fill="none" stroke="#956c89" stroke-width="3.08" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M77 75L88 86L104 91" fill="none" stroke="#956c89" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M104 91l8 10" fill="none" stroke="#956c89" stroke-width="3.08" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(48 72) rotate(-3) scale(0.83)"><path d="M-8-4Q-27-4-34-13Q-37-17-40-16" fill="none" stroke="#956c89" stroke-width="2.02" stroke-linecap="round" stroke-linejoin="round" /><path d="M-10 0Q-26 3-37-6Q-42-9-43-12" fill="none" stroke="#956c89" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(0 0) rotate(0) scale(0.74)"><path d="M-10 3Q-15 7-23 13Q-31 19-34 25L-39 38Q-40 42-42 41Q-44 39-41 31L-38 23Q-36 19-31 15Q-21 7-12 1Z" fill="#aa7592" /></g><path d="M-8-6Q-2-10 4-7Q10-5 10 1Q10 7 4 10Q-2 13-8 9Q-13 7-12 2Q-12-3-8-6Z" fill="#aa7592" /><path d="M-11 4Q-6 9 1 8Q6 7 10 4Q9 10 4 11Q-6 14-10 8Z" fill="#805677" /><g transform="translate(-2 0) rotate(26) scale(1)"><ellipse cx="0" cy="0" rx="3.75" ry="4.05" fill="#020204" /></g></g>
+<ellipse cx="74" cy="58" rx="9.8" ry="8" fill="#a4648a" />
+<path d="M69 58q4-3 8-1" fill="none" stroke="#d59eaf" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M18 39q1 2 3 3q-2 1 -3 3q-1 -2 -3 -3q2 -1 3 -3Z" fill="#ddbd82" />
+</svg>
