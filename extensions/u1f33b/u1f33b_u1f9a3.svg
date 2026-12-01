@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Sunflower × Mammoth</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M62 92q5 15 2 23" fill="none" stroke="#809b73" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M63 108q13-15 28-13-4 13-27 18zm0 1q-9-15-25-15 2 15 25 19z" fill="#a9bb83" />
+<g transform="translate(63 58) rotate(0) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="16" fill="#e5b665" /></g>
+<g transform="translate(63 58) rotate(36) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="16" fill="#efc46e" /></g>
+<g transform="translate(63 58) rotate(72) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="16" fill="#e5b665" /></g>
+<g transform="translate(63 58) rotate(108) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="16" fill="#efc46e" /></g>
+<g transform="translate(63 58) rotate(144) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="16" fill="#e5b665" /></g>
+<g transform="translate(63 58) rotate(180) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="16" fill="#efc46e" /></g>
+<g transform="translate(63 58) rotate(216) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="16" fill="#e5b665" /></g>
+<g transform="translate(63 58) rotate(252) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="16" fill="#efc46e" /></g>
+<g transform="translate(63 58) rotate(288) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="16" fill="#e5b665" /></g>
+<g transform="translate(63 58) rotate(324) scale(1 1)"><ellipse cx="0" cy="-37" rx="11" ry="16" fill="#efc46e" /></g>
+<circle cx="63" cy="58" r="34" fill="#d7a062" />
+<g transform="translate(70 59) rotate(-7) scale(0.65 0.65)"><path d="M-38 20q-8-1-12-15-3 4-1 13 4 16 17 13l10-11z" fill="#e6d2ae" /><path d="M-38-22q5-13 17-19l-8-4 14-3-4-4q22-4 33 7l10-2-2 7 10 3-2 8 9 9-4 16-6-3q-2 12-8 15l-3-6q-6 13-13 14l-2-8-11 12-4-5q-13 1-20-8-8-14-5-25z" fill="#b68b67" /><path d="M-30-28q6-9 18-13-2 6 0 11l8-6 10 3q-8-7-6-12-15-3-30 8z" fill="#a47a5a" /><path d="M-31-4q-11 7-17 22-5 15 6 27 8 9 17 5 3-4-2-7-9-3-8-10 2-8 11-10l9-11z" fill="#a47a5a" /><path d="M-31 46q4 3 7 2" fill="none" stroke="#caa277" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" /><path d="M0-22q16-13 30-2 8 11 0 24l-3-9q-2 10-8 12l-5-7-4 8-7-8z" fill="#a47a5a" /><path d="M2-20q13-10 24-4 8 7 4 18l-6-6q-1 12-5 11l-4-8-5 10-7-8z" fill="#bc926f" /><path d="M-18 13q-3 13-12 16-9 4-16-9 3 20 17 19 15-4 20-25-3 1-4-2l-1 4z" fill="#e6d2ae" /><path d="M-16-9q5-5 10-1" fill="none" stroke="#644c40" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M109 12q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#ebca94" />
+</svg>

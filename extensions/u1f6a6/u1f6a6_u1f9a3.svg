@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Vertical traffic light × Mammoth</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M42 8h45q8 0 8 8v95q0 9-9 9H41q-9-1-9-9V17q1-9 10-9Z" fill="#45474a" />
+<path d="M41 10h45q6 0 6 7v93q-1 7-7 8H40q-5-1-5-7V18q0-8 6-8Z" fill="#505456" />
+<ellipse cx="64" cy="30" rx="14.8" ry="14.3" fill="#36383a" />
+<ellipse cx="64" cy="30" rx="12.7" ry="12.15" fill="#a04742" />
+<ellipse cx="64" cy="62" rx="14.8" ry="14.3" fill="#36383a" />
+<ellipse cx="64" cy="62" rx="12.7" ry="12.15" fill="#a27a3e" />
+<ellipse cx="64" cy="95" rx="17.4" ry="16.7" fill="#374944" />
+<ellipse cx="64" cy="95" rx="15.7" ry="15.1" fill="#afe988" />
+<path d="M47 29q2-16 17-16 13 0 17 15M47 61q2-16 17-16 13 0 17 15M45 93q2-17 19-17 15 0 19 15" fill="none" stroke="#767976" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 28q3-5 8-5m-8 37q3-5 8-5" fill="none" stroke="#c38b63" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M54 92l2-4-1-2 4 1 0-3 4 2 1-1 4 2q5 1 7 6l1 8 2 1-2 4-6 0-2-3-2 2-2-1-3 2-4-1v-4l-3 1-3-1 0-5Z" fill="#3f7549" />
+<path d="M56 92q4-5 10-4 7 1 8 7l0 7-4 1-2-3-3 2-1-4-5 2-4-3Z" fill="#6ab66e" />
+<path d="M55 94q-4 5-3 8 1 2 5 1l1-2-3 0v-7Z" fill="#43824e" />
+<path d="M57 96q-3 4-5 2l-2-1q0 4 3 4 4 0 5-4Zm4 0q0 5-5 6-2 0-3-2 3 1 5-1l1-3Z" fill="#fbdf9f" />
+<circle cx="58.2" cy="93.1" r="1.2" fill="#3b5941" />
+<path d="M66 90q4 1 4 4l-1 4-4-3Z" fill="#478756" />
+</svg>

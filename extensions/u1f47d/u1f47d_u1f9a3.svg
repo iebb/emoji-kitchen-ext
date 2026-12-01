@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Alien × Mammoth</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="111" rx="45" ry="4.5" fill="#d5cfaf" />
+<g transform="translate(64 58) rotate(0) scale(0.9 0.9) translate(0 0)"><g transform="translate(-29 -2) rotate(-12) scale(0.9 0.9) translate(0 0)"><path d="M-21-11c6-15 27-18 39-6 9 9 8 23 2 32l-6-4-3 10-5-6-8 7-5-8-9 1c-7-7-9-18-5-26Z" fill="#729581" /><path d="M-18-10c6-12 24-14 35-5 6 7 7 18 2 26l-6-5-5 11-4-5-7 7-5-8-7 0c-5-6-8-14-3-21Z" fill="#c2d795" /></g><g transform="translate(29 -1) rotate(12) scale(-0.9 0.9) translate(0 0)"><path d="M-21-11c6-15 27-18 39-6 9 9 8 23 2 32l-6-4-3 10-5-6-8 7-5-8-9 1c-7-7-9-18-5-26Z" fill="#729581" /><path d="M-18-10c6-12 24-14 35-5 6 7 7 18 2 26l-6-5-5 11-4-5-7 7-5-8-7 0c-5-6-8-14-3-21Z" fill="#c2d795" /></g></g>
+<path d="M27 58c-3-22 11-42 36-44 22-1 38 14 40 38 2 17-9 41-29 50-23 3-42-18-47-44Z" fill="#90b483" />
+<path d="M30 57c-1-23 13-43 33-43 19-1 37 14 39 38 0 15-15 34-33 41-19 1-33-13-39-36Z" fill="#b3cb8f" />
+<ellipse cx="47" cy="51" rx="10" ry="13" fill="#426263" transform="rotate(-29 47 51)" />
+<ellipse cx="81" cy="50" rx="9" ry="13" fill="#426263" transform="rotate(21 81 50)" />
+<ellipse cx="44" cy="47" rx="3" ry="4" fill="#d7dfb1" transform="rotate(-27 44 47)" />
+<ellipse cx="78" cy="46" rx="3" ry="4" fill="#d7dfb1" transform="rotate(21 78 46)" />
+<path d="M65 66q-7 14-9 24 6 11 13 2" fill="none" stroke="#729581" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65 66q-7 14-9 24 6 11 13 2" fill="none" stroke="#abc986" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(68 93) rotate(28) scale(0.65 0.65) translate(0 0)"><ellipse cx="0" cy="0" rx="6.6" ry="4.55" fill="#729581" /><ellipse cx="-1.9" cy="0.4" rx="1.26" ry="1.11" fill="#3f6571" /><ellipse cx="2" cy="0.35" rx="1.26" ry="1.11" fill="#3f6571" /></g>
+<path d="M22 22q1 4 5 5q-4 1 -5 5q-1 -4 -5 -5q4 -1 5 -5Z" fill="#d7d89d" />
+<path d="M107 22q1 3 4 4q-3 1 -4 4q-1 -3 -4 -4q3 -1 4 -4Z" fill="#d6dbab" />
+</svg>
