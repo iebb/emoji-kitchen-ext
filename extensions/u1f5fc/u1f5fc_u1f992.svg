@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Tokyo tower × Giraffe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="110" rx="51" ry="5" fill="#c7c4ad" />
+<path d="M23 110q17-23 25-57l10-30h13l10 31q7 30 24 56H89L75 85H54l-15 25z" fill="#b7827b" />
+<path d="M30 92h69v9H30zM42 62h45v9H42zM53 36h24v9H53z" fill="#e1b6a1" />
+<path d="M65 24V11m-12 34 24 16m-2-15-23 15m3 12 26 14m-3-14-31 16" fill="none" stroke="#a77174" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(60 92) rotate(-8) scale(0.6 0.6)"><path d="M-8-29l-2-13m16 13 4-14" fill="none" stroke="#96644d" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-10" cy="-44" r="4.1" fill="#673f35" /><circle cx="10" cy="-44" r="4.15" fill="#673f35" /><path d="M4-26q17-14 27-4 3 8-9 14L8-16z" fill="#dc9d71" /><path d="M11-24q10-12 18-7 0 6-10 11z" fill="#efba8c" /><path d="M-24-8q3-13 18-20 11-9 23 2 7 10 3 20l-7 12 18 28 10 12-14 8-18-8-7-18L-6 5q-11 7-26 4l-7-4z" fill="#dc9d71" /><path d="M-5 1l8-1 5 6-7 4-5-4zm5 13 7-5 6 7-3 6-10-2zm9 10 8-4 7 8-1 7-8-2zm7 12 9-2 8 7-2 7-10-1z" fill="#96644d" /><path d="M-38 3q5-9 16-10 9-1 12 7-2 11-17 14-10 0-11-11z" fill="#eec39b" /><circle cx="-32" cy="5" r="2.1" fill="#673f35" /><ellipse cx="-8" cy="-12" rx="5.0" ry="5.4" fill="#f1dcaa" transform="rotate(-14 -8 -12)" /><ellipse cx="-9" cy="-11" rx="2.8" ry="3.1" fill="#673f35" transform="rotate(-12 -9 -11)" /><path d="M-34 10q6 3 11-1" fill="none" stroke="#b47c59" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M108 33q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7z" fill="#e7c291" />
+</svg>

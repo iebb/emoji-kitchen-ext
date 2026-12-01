@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Rocket × Giraffe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M9 114q11-22 36-36l15 14c-12 17-22 20-51 22z" fill="#d99d85" />
+<path d="M35 92q9-44 74-69 0 46-33 73l-25 10z" fill="#a0adc2" />
+<path d="M76 37q21-12 33-14l-2 27q-14 0-31-13z" fill="#cc95a6" />
+<circle cx="78" cy="63" r="18" fill="#7c97ad" />
+<circle cx="78" cy="63" r="14" fill="#d2dbcf" />
+<g transform="translate(76 63) rotate(-11) scale(-0.34 0.34)"><path d="M-8-29l-2-13m16 13 4-14" fill="none" stroke="#786184" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-10" cy="-44" r="4.1" fill="#513d59" /><circle cx="10" cy="-44" r="4.15" fill="#513d59" /><path d="M4-26q17-14 27-4 3 8-9 14L8-16z" fill="#ac9ab9" /><path d="M11-24q10-12 18-7 0 6-10 11z" fill="#ceadca" /><path d="M-24-8q3-13 18-20 11-9 23 2 7 10 3 20l-7 12 18 28 10 12-14 8-18-8-7-18L-6 5q-11 7-26 4l-7-4z" fill="#ac9ab9" /><path d="M-5 1l8-1 5 6-7 4-5-4zm5 13 7-5 6 7-3 6-10-2zm9 10 8-4 7 8-1 7-8-2zm7 12 9-2 8 7-2 7-10-1z" fill="#786184" /><path d="M-38 3q5-9 16-10 9-1 12 7-2 11-17 14-10 0-11-11z" fill="#d6c4d1" /><circle cx="-32" cy="5" r="2.1" fill="#513d59" /><ellipse cx="-8" cy="-12" rx="5.0" ry="5.4" fill="#f1dcaa" transform="rotate(-14 -8 -12)" /><ellipse cx="-9" cy="-11" rx="2.8" ry="3.1" fill="#513d59" transform="rotate(-12 -9 -11)" /><path d="M-34 10q6 3 11-1" fill="none" stroke="#8a769e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M41 76 17 87l9-19 22-10zm21 17 7 17 20-18-4-19z" fill="#b7879e" />
+<path d="M34 18q1 7 8 8q-7 1 -8 8q-1 -7 -8 -8q7 -1 8 -8z" fill="#ebc292" />
+<path d="M112 85q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7z" fill="#ebc292" />
+</svg>

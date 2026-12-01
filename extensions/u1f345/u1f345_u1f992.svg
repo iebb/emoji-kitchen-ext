@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Tomato × Giraffe</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="116" rx="40" ry="3.4" fill="#ebc39a" />
+<g transform="translate(83 50) rotate(-18) scale(1 1) translate(0 0)"><path d="M-3 2C3-5 12-9 22-7c4 1 6 4 2 10C18 12 9 14 1 10Z" fill="#f06850" /><path d="M3 4q11-8 19-6-3 9-18 10Z" fill="#e97955" /></g>
+<g transform="translate(68 61) rotate(-9) scale(0.9 0.9) translate(0 0)"><path d="M-7-23l-2-11m16 11 3-12" fill="none" stroke="#ce423e" stroke-width="5.7" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-9" cy="-35" rx="3.45" ry="3.97" fill="#652e2d" /><ellipse cx="10" cy="-36" rx="3.8" ry="4.1" fill="#652e2d" /></g>
+<path d="M18 57c10-11 27-18 45-15 21-10 50 0 52 23 4 23-18 48-47 48-28 1-57-14-56-35 0-8 2-16 6-21Z" fill="#bd493a" />
+<path d="M20 56c10-9 26-17 43-14 21-9 48 1 50 22 2 22-18 44-46 45-28 0-55-14-53-34 0-8 2-15 6-19Z" fill="#e66645" />
+<path d="M56 45q-14-10-23-22 17 3 25 6l6-13q5 11 12 18 9-8 26-9-6 16-22 21l9 7-14 3-12-7-12 8-12-4Z" fill="#609345" />
+<g transform="translate(66 74) rotate(4) scale(1.03 1.03) translate(0 0)"><g transform="translate(0 -19) rotate(18) scale(0.51 0.51) translate(0 0)"><path d="M-9-3-5-8 3-9 9-4 8 4 3 8-5 6Z" fill="#ce423e" /></g><ellipse cx="-8" cy="-9" rx="5.8" ry="6.5" fill="#ffe0b1" transform="rotate(-14 -8 -9)" /><ellipse cx="-9" cy="-8" rx="3.03" ry="3.26" fill="#652e2d" transform="rotate(-12 -9 -8)" /><path d="M-25 0c6-4 15-5 23 1 4 5 3 10-3 15-7 4-23 8-29 2-6-5-1-13 9-18Z" fill="#e97955" /><ellipse cx="-26" cy="7.2" rx="2.05" ry="2.43" fill="#652e2d" transform="rotate(19 -26 7.2)" /><path d="M-27 13q13 3 21-5-6 13-16 11-4-1-5-6Z" fill="#652e2d" /><path d="M-24 14q10 1 16-4l-4 5-8 2Z" fill="#ffe0b1" /></g>
+<g transform="translate(39 82) rotate(-10) scale(0.69 0.69) translate(0 0)"><path d="M-9-3-5-8 3-9 9-4 8 4 3 8-5 6Z" fill="#be4636" /></g>
+<g transform="translate(87 89) rotate(31) scale(0.74 0.74) translate(0 0)"><path d="M-9-3-5-8 3-9 9-4 8 4 3 8-5 6Z" fill="#c24935" /></g>
+<path d="M28 61l9-5m69 13-1 6" fill="none" stroke="#f5a368" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
