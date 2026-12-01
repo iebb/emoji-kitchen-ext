@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Confetti Ball × Baby Chick</title>
+<desc>A chick hops up and away from a split confetti ball. The lifted wing catches a pink streamer and the orange feet stay bent in the air. Adapts pinned 2D Noto Emoji artwork. Copyright 2013 Google, Inc. Licensed under the Apache License, Version 2.0.</desc>
+<path fill="none" stroke="#d0819f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M30 76q-9-15-6-23 7-14 0-18m15 45q2-24 16-27m8 24q0-19 17-28" />
+<g transform="translate(88 64) rotate(-16) scale(0.66)"><g transform="translate(-64 -64) rotate(0) scale(1)"><path d="M76 89Q77 101 79 108" fill="none" stroke="#db7e20" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(79 108) rotate(7) scale(0.96)"><path d="M1-9Q3-2 0 0Q-3 3-11 3M-3 2Q-7 4-12 4" fill="none" stroke="#db7e20" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M59 92Q54 102 43 98L38 92" fill="none" stroke="#fc9301" stroke-width="6.9" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(38 92) rotate(-43) scale(0.96)"><path d="M1-9Q3-2 0 2Q-3 5-10 6M-3 3Q-7 3-10 1" fill="none" stroke="#fc9301" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(24 46) rotate(-11) scale(0.88)"><path d="M-17 0Q-10-5 1-7Q5-4 5 0Q5 5 1 7Q-11 4-17 0Z" fill="#fa9100" /><path d="M-17 0Q-9-5 1-7L3-3Q-8-2-17 0Z" fill="#ff9b13" /></g><path d="M24 48Q20 32 30 21Q40 10 56 13Q73 17 79 35Q91 39 107 39L119 36Q118 57 104 75Q92 90 75 94Q54 100 39 92Q26 83 24 69Z" fill="#ffb903" /><path d="M30 69Q42 83 58 87Q80 94 105 73Q96 91 76 96Q52 102 38 93Q29 83 30 69Z" fill="#f3a514" /><g transform="translate(40 40) rotate(0) scale(1)"><ellipse cx="0" cy="0" rx="4.9" ry="5.25" fill="#2f302b" /><ellipse cx="-1.3" cy="-2" rx="1.0" ry="1.25" fill="#fff0aa" /></g><g transform="translate(66 61) rotate(-18) scale(0.92)"><path d="M-11 8Q-17 2-20-12Q-28-12-28-19Q-23-27-15-23Q-9-29-1-23Q8-25 13-17Q20-10 16 0Q11 13-2 13Z" fill="#f3a514" /><path d="M-21-18Q-14-14-12-6M-10-20Q-5-17-3-10M1-20Q7-16 8-10" fill="none" stroke="#fc9301" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round" /></g></g></g>
+<path fill="#aa7d57" d="M11 90q8-17 26-24l13 22-9 24-21-7z" />
+<path fill="#d1a465" d="M52 87l8-23q24 6 27 31 0 12-12 19l-15-14z" />
+<path fill="#edc681" d="M17 89q7-14 18-17l8 14-8 15-16-6zm46-18q17 7 17 23l-6 11-11-12z" />
+<path fill="#8caf80" d="M30 42l7-8 5 5-7 9zm-16 15-8-2 1-4 7 2zm41-21 7-4 3 6-8 4z" />
+<circle cx="16" cy="47" r="2.8" fill="#e6b26c" />
+<circle cx="44" cy="52" r="2.7" fill="#e6b26c" />
+<circle cx="50" cy="26" r="3.0" fill="#e6b26c" />
+<circle cx="61" cy="42" r="2.65" fill="#e6b26c" />
+<path fill="#e3bb75" d="M105 25.7q1 3.3 4.3 4.3q-3.3 2 -4.3 4.3q-1 -3.3 -4.3 -4.3q3.3 -2 4.3 -4.3z" />
+</svg>
