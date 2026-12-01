@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Monkey × Rocket</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M9 114q11-22 36-36l15 14c-12 17-22 20-51 22z" fill="#d99d85" />
+<path d="M35 92q9-44 74-69 0 46-33 73l-25 10z" fill="#a0adc2" />
+<path d="M76 37q21-12 33-14l-2 27q-14 0-31-13z" fill="#cc95a6" />
+<circle cx="78" cy="63" r="18" fill="#7c97ad" />
+<circle cx="78" cy="63" r="14" fill="#d2dbcf" />
+<g transform="translate(76 63) rotate(-11) scale(-0.34 0.34)"><ellipse cx="-32" cy="-3" rx="12" ry="14" fill="#786184" transform="rotate(-9 -32 -3)" /><ellipse cx="31" cy="-5" rx="12" ry="14" fill="#786184" transform="rotate(11 31 -5)" /><ellipse cx="-34" cy="-3" rx="6.5" ry="8" fill="#ceadca" transform="rotate(-9 -34 -3)" /><ellipse cx="34" cy="-7" rx="6.7" ry="8" fill="#ceadca" transform="rotate(11 34 -7)" /><path d="M-33-9q0-20 22-28 25-11 42 11 11 18 6 36-8 24-33 27-24-2-37-22-5-10 0-24z" fill="#ac9ab9" /><path d="M-27 1q0-14 11-18 9-3 16 4 8-10 17-7 11 5 11 19l-1 9q-1 15-14 22-20 9-33-5-7-9-7-24z" fill="#d6c4d1" /><ellipse cx="-14" cy="-4" rx="3.6" ry="5.5" fill="#513d59" transform="rotate(-13 -14 -4)" /><ellipse cx="15" cy="-5" rx="3.4" ry="5.1" fill="#513d59" transform="rotate(11 15 -5)" /><ellipse cx="1" cy="7" rx="3.4" ry="2.5" fill="#786184" transform="rotate(-13 1 7)" /><ellipse cx="1" cy="16" rx="9" ry="4.9" fill="#d58462" transform="rotate(-8 1 16)" /></g>
+<path d="M41 76 17 87l9-19 22-10zm21 17 7 17 20-18-4-19z" fill="#b7879e" />
+<path d="M34 18q1 7 8 8q-7 1 -8 8q-1 -7 -8 -8q7 -1 8 -8z" fill="#ebc292" />
+<path d="M112 85q1 6 7 7q-6 1 -7 7q-1 -6 -7 -7q6 -1 7 -7z" fill="#ebc292" />
+</svg>

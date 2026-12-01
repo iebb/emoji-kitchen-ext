@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pear × Monkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="64" cy="110" rx="49" ry="4.6" fill="#ded1a5" />
+<path d="M17 83c0-12 13-20 22-32 6-8 5-19 12-23 9-7 21-5 28 2 9 11 5 22 13 33 4 7 19 12 19 25-3 16-22 21-46 21-28 1-48-8-48-26Z" fill="#899f57" />
+<path d="M19 80c3-11 12-18 22-30 6-8 4-18 11-22 10-8 20-5 27 2 8 11 4 23 12 32 6 7 17 14 20 24-9 11-27 16-44 16-22 0-46-5-48-22Z" fill="#a8b46a" />
+<path d="M35 79c4-12 17-21 32-23 18 0 32 6 38 16 6 13-13 24-33 24-16 1-36-3-37-17Z" fill="#b2bc73" />
+<path d="M61 28q3-10 9-14" fill="none" stroke="#83904f" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M68 23q12-11 23-10-4 10-23 10Z" fill="#83a055" />
+<g transform="translate(67 74) rotate(-7) scale(0.8 0.8) translate(0 0)"><path d="M-29-7c1-11 8-17 16-16 5 0 9 3 12 7 4-7 9-9 15-9 9 0 17 10 17 19v9c2 16-14 25-29 25-13 1-31-6-30-22Z" fill="#d7da96" /><ellipse cx="-16" cy="-6" rx="3.11" ry="4.25" fill="#576b43" transform="rotate(-5 -16 -6)" /><ellipse cx="16" cy="-6" rx="3.11" ry="4.25" fill="#576b43" transform="rotate(5 16 -6)" /><path d="M-5 6q1-3 5-3 5 0 6 3-2 4-6 4-2 0-5-4Z" fill="#576b43" /><path d="M-11 15c4-3 16-4 22-1 3 4-2 8-7 10-6 2-16-4-15-9Z" fill="#a2ad69" /><path d="M-7 17q7 4 14-1" fill="none" stroke="#576b43" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="33" cy="73" rx="1.8" ry="1.8" fill="#91a55e" />
+<ellipse cx="43" cy="86" rx="2.1" ry="2.1" fill="#91a55e" />
+<ellipse cx="58" cy="42" rx="1.8" ry="1.8" fill="#91a55e" />
+<ellipse cx="89" cy="60" rx="2.5" ry="2.5" fill="#91a55e" />
+<ellipse cx="93" cy="90" rx="1.6" ry="1.6" fill="#91a55e" />
+</svg>

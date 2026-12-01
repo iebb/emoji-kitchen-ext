@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Jack-o-lantern × Monkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="114" rx="51" ry="5" fill="#d9bc94" />
+<path d="M72 47q3-17 18-24 5 0 9 5" fill="none" stroke="#849a70" stroke-width="5.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M82 40q-13-12-25-7 5 12 21 12z" fill="#a1ad7b" />
+<path d="M104 81q16-13 13-26-3-12-14-7" fill="none" stroke="#9f7057" stroke-width="8.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M14 84q3-28 28-37 20-13 44-3 21-2 33 22 10 45-42 48-58 2-63-30z" fill="#d28d60" />
+<path d="M26 87q1-31 24-41 22-10 38-1 20 19 18 43-13 22-40 24-32-3-40-25z" fill="#e8a56e" />
+<path d="M93 49q19 23 10 50M37 56q-13 25-5 42" fill="none" stroke="#ca865d" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(61 76) rotate(-8) scale(0.78 0.78)"><ellipse cx="-32" cy="-3" rx="12" ry="14" fill="#9f7057" transform="rotate(-9 -32 -3)" /><ellipse cx="31" cy="-5" rx="12" ry="14" fill="#9f7057" transform="rotate(11 31 -5)" /><ellipse cx="-34" cy="-3" rx="6.5" ry="8" fill="#e7b880" transform="rotate(-9 -34 -3)" /><ellipse cx="34" cy="-7" rx="6.7" ry="8" fill="#e7b880" transform="rotate(11 34 -7)" /><path d="M-33-9q0-20 22-28 25-11 42 11 11 18 6 36-8 24-33 27-24-2-37-22-5-10 0-24z" fill="#b4865d" /><path d="M-27 1q0-14 11-18 9-3 16 4 8-10 17-7 11 5 11 19l-1 9q-1 15-14 22-20 9-33-5-7-9-7-24z" fill="#f0cb91" /><path d="M-20-3q5-6 10-1m20 0q5-6 10-1" fill="none" stroke="#47403b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="1" cy="7" rx="3.4" ry="2.5" fill="#9f7057" transform="rotate(-13 1 7)" /><path d="M-11 14q14-4 25-1-1 11-14 13-11-2-11-12z" fill="#d58462" /></g>
+<g transform="translate(42 107) rotate(6) scale(0.57 0.57)"><path d="M-10 4q-2-7 5-11l5-4 4 4 5-1q4 5 2 11-2 7-13 8-7-1-8-7z" fill="#f0cb91" /><path d="M-4-1v5m4-6 1 5m4-6 1 5" fill="none" stroke="#8f6651" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(78 108) rotate(-8) scale(0.57 0.57)"><path d="M-10 4q-2-7 5-11l5-4 4 4 5-1q4 5 2 11-2 7-13 8-7-1-8-7z" fill="#f0cb91" /><path d="M-4-1v5m4-6 1 5m4-6 1 5" fill="none" stroke="#8f6651" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Tomato × Monkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="48" ry="4.24" fill="#e7c8a9" />
+<g transform="translate(45 50) rotate(-16) scale(0.73 0.73) translate(0 0)"><path d="M-12 0c-1-8 6-15 13-15 8 0 14 5 13 13 0 9-6 16-14 16-7 0-12-6-12-14Z" fill="#b25049" /><path d="M-10 0c-1-8 5-14 12-14 7 0 13 5 12 12 0 8-5 14-13 15-7 0-11-5-11-13Z" fill="#e17257" /><path d="M-5 0c0-5 3-8 7-8 4-1 7 3 6 7 0 4-4 8-8 9-3 0-5-3-5-8Z" fill="#f5aa79" /></g>
+<g transform="translate(91 52) rotate(14) scale(-0.7 0.7) translate(0 0)"><path d="M-12 0c-1-8 6-15 13-15 8 0 14 5 13 13 0 9-6 16-14 16-7 0-12-6-12-14Z" fill="#b25049" /><path d="M-10 0c-1-8 5-14 12-14 7 0 13 5 12 12 0 8-5 14-13 15-7 0-11-5-11-13Z" fill="#e17257" /><path d="M-5 0c0-5 3-8 7-8 4-1 7 3 6 7 0 4-4 8-8 9-3 0-5-3-5-8Z" fill="#f5aa79" /></g>
+<path d="M17 69c-2-19 15-35 35-35 8-5 24-5 34-1 20-2 34 11 35 30 2 25-20 41-47 42-27 1-54-9-57-36Z" fill="#ad4d46" />
+<path d="M19 69c-1-18 15-34 34-34 8-4 23-5 33-1 18-1 33 10 34 29 2 24-18 40-46 40-26 1-51-9-55-34Z" fill="#e27358" />
+<path d="M62 37q-12-12-25-6l13 7-11 6q13 8 25 0 14 7 26 1l-11-6 15-6q-13-6-25 1l-2-10-6 2Z" fill="#809f54" />
+<path d="M36 63c9-8 24-14 38-11 14 4 21 17 18 29-7 15-35 19-49 7-8-5-11-17-7-25Z" fill="#ec8f69" />
+<g transform="translate(65 73) rotate(-5) scale(0.9 0.9) translate(0 0)"><path d="M-29-7c1-11 8-17 16-16 5 0 9 3 12 7 4-7 9-9 15-9 9 0 17 10 17 19v9c2 16-14 25-29 25-13 1-31-6-30-22Z" fill="#f5aa79" /><ellipse cx="-16" cy="-6" rx="3.11" ry="4.25" fill="#743e38" transform="rotate(-5 -16 -6)" /><ellipse cx="16" cy="-6" rx="3.11" ry="4.25" fill="#743e38" transform="rotate(5 16 -6)" /><path d="M-5 6q1-3 5-3 5 0 6 3-2 4-6 4-2 0-5-4Z" fill="#743e38" /><path d="M-11 15c4-3 16-4 22-1 3 4-2 8-7 10-6 2-16-4-15-9Z" fill="#ca6c52" /><path d="M-7 17q7 4 14-1" fill="none" stroke="#743e38" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M101 52q8 9 7 16m-2 9-2 4" fill="none" stroke="#f5a373" stroke-width="2.23" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

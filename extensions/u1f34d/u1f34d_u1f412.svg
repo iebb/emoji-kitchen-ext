@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Pineapple × Monkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="47" ry="4.5" fill="#e0d0a4" />
+<path d="M62 48c-13-1-18-14-26-24 7-2 15 2 24 8 0-10 6-18 14-26 7 10 4 24-1 33 12-9 21-9 32-8-4 10-17 21-32 20Z" fill="#7c9e55" />
+<path d="M61 45q10-29 21-33 2 15-11 31m12-2q10-6 20-9" fill="#98b05b" />
+<g transform="translate(65 65) rotate(-4) scale(0.99 0.99) translate(0 0)"><g transform="translate(-28 -4) rotate(-15) scale(0.92 0.92) translate(0 0)"><path d="M-12 0c-1-8 6-15 13-15 8 0 14 5 13 13 0 9-6 16-14 16-7 0-12-6-12-14Z" fill="#b8874f" /><path d="M-10 0c-1-8 5-14 12-14 7 0 13 5 12 12 0 8-5 14-13 15-7 0-11-5-11-13Z" fill="#eab657" /><path d="M-5 0c0-5 3-8 7-8 4-1 7 3 6 7 0 4-4 8-8 9-3 0-5-3-5-8Z" fill="#f7d68e" /></g><g transform="translate(28 -4) rotate(11) scale(-0.91 0.91) translate(0 0)"><path d="M-12 0c-1-8 6-15 13-15 8 0 14 5 13 13 0 9-6 16-14 16-7 0-12-6-12-14Z" fill="#b8874f" /><path d="M-10 0c-1-8 5-14 12-14 7 0 13 5 12 12 0 8-5 14-13 15-7 0-11-5-11-13Z" fill="#eab657" /><path d="M-5 0c0-5 3-8 7-8 4-1 7 3 6 7 0 4-4 8-8 9-3 0-5-3-5-8Z" fill="#f7d68e" /></g></g>
+<path d="M26 76c-3-24 10-37 37-39 25-2 45 10 45 32-1 25-18 39-40 41-25 1-38-10-42-34Z" fill="#cc9a4c" />
+<path d="M28 74c-3-23 11-35 36-37 22-1 42 8 42 27-2 20-24 37-42 37-22 1-33-10-36-27Z" fill="#e9b95e" />
+<path d="M33 55l54 46m-41-57 57 47m-43-51 44 32m-70 18 62-43m-49 48 57-38m-45 46 41-30" fill="none" stroke="#c28f49" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="65" cy="72" rx="28" ry="24" fill="#edc06b" transform="rotate(-6 65 72)" />
+<g transform="translate(65 70) rotate(-5) scale(0.73 0.73) translate(0 0)"><path d="M-29-7c1-11 8-17 16-16 5 0 9 3 12 7 4-7 9-9 15-9 9 0 17 10 17 19v9c2 16-14 25-29 25-13 1-31-6-30-22Z" fill="#f7d68e" /><ellipse cx="-16" cy="-6" rx="3.11" ry="4.25" fill="#78583e" transform="rotate(-5 -16 -6)" /><ellipse cx="16" cy="-6" rx="3.11" ry="4.25" fill="#78583e" transform="rotate(5 16 -6)" /><path d="M-5 6q1-3 5-3 5 0 6 3-2 4-6 4-2 0-5-4Z" fill="#78583e" /><path d="M-11 15c4-3 16-4 22-1 3 4-2 8-7 10-6 2-16-4-15-9Z" fill="#d29e55" /><path d="M-7 17q7 4 14-1" fill="none" stroke="#78583e" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

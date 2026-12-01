@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Airplane × Monkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<path d="M48 63 29 32l15-4 35 26 21 5 17-18 5 5-5 25-21 11-60 1z" fill="#89a6bb" />
+<path d="M9 70q5-14 23-17l22 4 39 5q24 1 28 13-9 17-65 19-30 1-44-10-6-5-3-14z" fill="#afc4cb" />
+<g transform="translate(38 66) rotate(-14) scale(0.72 0.72)"><ellipse cx="-32" cy="-3" rx="12" ry="14" fill="#597e98" transform="rotate(-9 -32 -3)" /><ellipse cx="31" cy="-5" rx="12" ry="14" fill="#597e98" transform="rotate(11 31 -5)" /><ellipse cx="-34" cy="-3" rx="6.5" ry="8" fill="#a6c8d0" transform="rotate(-9 -34 -3)" /><ellipse cx="34" cy="-7" rx="6.7" ry="8" fill="#a6c8d0" transform="rotate(11 34 -7)" /><path d="M-33-9q0-20 22-28 25-11 42 11 11 18 6 36-8 24-33 27-24-2-37-22-5-10 0-24z" fill="#86b5c2" /><path d="M-27 1q0-14 11-18 9-3 16 4 8-10 17-7 11 5 11 19l-1 9q-1 15-14 22-20 9-33-5-7-9-7-24z" fill="#bdd5d3" /><ellipse cx="-14" cy="-4" rx="3.6" ry="5.5" fill="#385260" transform="rotate(-13 -14 -4)" /><ellipse cx="15" cy="-5" rx="3.4" ry="5.1" fill="#385260" transform="rotate(11 15 -5)" /><ellipse cx="1" cy="7" rx="3.4" ry="2.5" fill="#597e98" transform="rotate(-13 1 7)" /><ellipse cx="1" cy="16" rx="9" ry="4.9" fill="#d58462" transform="rotate(-8 1 16)" /></g>
+<ellipse cx="73" cy="77" rx="9" ry="4" fill="#c3d4d4" transform="rotate(-11 73 77)" />
+<path d="M63 65q18-3 34 4" fill="none" stroke="#bdd5d3" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M47 75 68 58l16 4 8 13-15 7zm20 7 29-2-32 35-15 1z" fill="#7d9eb3" />
+<path d="M11 47l18-8m68 62 13-8m-31 18 13-3" fill="none" stroke="#aac9ce" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M108 20q1 5 6 6q-5 1 -6 6q-1 -5 -6 -6q5 -1 6 -6z" fill="#eac692" />
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Watermelon × Monkey</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="111" rx="50" ry="4.25" fill="#e7cfa9" />
+<g transform="translate(39 60) rotate(-20) scale(0.67 0.67) translate(0 0)"><path d="M-12 0c-1-8 6-15 13-15 8 0 14 5 13 13 0 9-6 16-14 16-7 0-12-6-12-14Z" fill="#b25049" /><path d="M-10 0c-1-8 5-14 12-14 7 0 13 5 12 12 0 8-5 14-13 15-7 0-11-5-11-13Z" fill="#e17257" /><path d="M-5 0c0-5 3-8 7-8 4-1 7 3 6 7 0 4-4 8-8 9-3 0-5-3-5-8Z" fill="#f5aa79" /></g>
+<g transform="translate(93 53) rotate(13) scale(-0.64 0.64) translate(0 0)"><path d="M-12 0c-1-8 6-15 13-15 8 0 14 5 13 13 0 9-6 16-14 16-7 0-12-6-12-14Z" fill="#b25049" /><path d="M-10 0c-1-8 5-14 12-14 7 0 13 5 12 12 0 8-5 14-13 15-7 0-11-5-11-13Z" fill="#e17257" /><path d="M-5 0c0-5 3-8 7-8 4-1 7 3 6 7 0 4-4 8-8 9-3 0-5-3-5-8Z" fill="#f5aa79" /></g>
+<path d="M17 62l88-34c11 21 11 43-4 61-18 18-57 23-75 8-7-7-10-22-9-35Z" fill="#759452" />
+<path d="M19 62l86-33c10 19 10 41-6 57-17 17-55 21-71 7-6-7-10-18-9-31Z" fill="#b3ba71" />
+<path d="M22 62l82-33c8 18 9 38-7 52-14 14-47 17-64 8-8-6-11-17-11-27Z" fill="#dd7864" />
+<path d="M47 56c4-7 11-10 18-7 3 1 5 2 7 2 3-5 8-11 16-10 9 1 13 12 9 23-5 15-18 23-31 24-14 0-24-14-19-32Z" fill="#ee9877" />
+<g transform="translate(72 65) rotate(-16) scale(0.75 0.75) translate(0 0)"><ellipse cx="-16" cy="-6" rx="3.11" ry="4.25" fill="#743e38" transform="rotate(-5 -16 -6)" /><ellipse cx="16" cy="-6" rx="3.11" ry="4.25" fill="#743e38" transform="rotate(5 16 -6)" /><path d="M-5 6q1-3 5-3 5 0 6 3-2 4-6 4-2 0-5-4Z" fill="#743e38" /><path d="M-11 15c4-3 16-4 22-1 3 4-2 8-7 10-6 2-16-4-15-9Z" fill="#ca6c52" /><path d="M-7 17q7 4 14-1" fill="none" stroke="#743e38" stroke-width="1.63" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M35 58l1 4m2 16 3 4m46-43 5-2m9 22 2 4m-9 12 4 2" fill="none" stroke="#8d534e" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40 91q12 6 27 5m12-4 10-4" fill="none" stroke="#c6ca81" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

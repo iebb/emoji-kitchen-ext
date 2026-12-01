@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="534" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Monkey × Face with bags under eyes</title>
+<desc>Original composition with artwork adapted from 2D Noto Emoji. Copyright 2013 Google, Inc. Apache License 2.0.</desc>
+<ellipse cx="65" cy="115" rx="51" ry="5" fill="#cdbfad" />
+<g transform="translate(64 68) rotate(2) scale(1.04 1.04)"><ellipse cx="-32" cy="-3" rx="12" ry="14" fill="#8e77a3" transform="rotate(-9 -32 -3)" /><ellipse cx="31" cy="-5" rx="12" ry="14" fill="#8e77a3" transform="rotate(11 31 -5)" /><ellipse cx="-34" cy="-3" rx="6.5" ry="8" fill="#bf9fb9" transform="rotate(-9 -34 -3)" /><ellipse cx="34" cy="-7" rx="6.7" ry="8" fill="#bf9fb9" transform="rotate(11 34 -7)" /><path d="M-33-9q0-20 22-28 25-11 42 11 11 18 6 36-8 24-33 27-24-2-37-22-5-10 0-24z" fill="#ab99b6" /><path d="M-27 1q0-14 11-18 9-3 16 4 8-10 17-7 11 5 11 19l-1 9q-1 15-14 22-20 9-33-5-7-9-7-24z" fill="#dfcfd3" /><path d="M-19-4q4 4 9-1m20-1q5 5 9-1" fill="none" stroke="#55465f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="1" cy="7" rx="3.4" ry="2.5" fill="#8e77a3" transform="rotate(-13 1 7)" /><ellipse cx="1" cy="17" rx="7" ry="3.6" fill="#8e77a3" /></g>
+<ellipse cx="54" cy="68" rx="7.8" ry="3" fill="#927da0" transform="rotate(8 54 68)" />
+<ellipse cx="75" cy="69" rx="7.9" ry="3.1" fill="#927da0" transform="rotate(-8 75 69)" />
+<g transform="translate(38 110) rotate(-12) scale(0.63 0.63)"><path d="M-10 4q-2-7 5-11l5-4 4 4 5-1q4 5 2 11-2 7-13 8-7-1-8-7z" fill="#dfcfd3" /><path d="M-4-1v5m4-6 1 5m4-6 1 5" fill="none" stroke="#8a77a0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(88 110) rotate(10) scale(0.63 0.63)"><path d="M-10 4q-2-7 5-11l5-4 4 4 5-1q4 5 2 11-2 7-13 8-7-1-8-7z" fill="#dfcfd3" /><path d="M-4-1v5m4-6 1 5m4-6 1 5" fill="none" stroke="#8a77a0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M113 33.3q1 4.7 5.7 5.7q-4.7 1 -5.7 5.7q-1 -4.7 -5.7 -5.7q4.7 -1 5.7 -5.7z" fill="#d9b7ad" />
+</svg>
